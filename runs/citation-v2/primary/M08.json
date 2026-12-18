@@ -1,0 +1,161 @@
+{
+  "id": "M08",
+  "question": "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?",
+  "before": "**Selector:** `SelectFromModel` — it is a meta-transformer that works with any estimator assigning feature importance via an attribute such as `coef_` or `feature_importances_` (or an `importance_getter` callable) after fitting, and removes features whose importance falls below the `threshold` parameter [E1]. It can be coupled with tree-based estimators that compute impurity-based importances [E5].\n\n**Bias:** Impurity-based (MDI) importances **favor high-cardinality features**, i.e., features with many unique values [E2]. An ID-like column (many unique values) could therefore appear overly important. They also are computed on training statistics and do not necessarily reflect importance for held-out predictions [E2]. Permutation importance is noted as an alternative that does not suffer from these flaws [E2].",
+  "after": "**Selector:** `SelectFromModel` — it is a meta-transformer that works with any estimator assigning feature importance via an attribute such as `coef_` or `feature_importances_` (or an `importance_getter` callable) after fitting, and removes features whose importance falls below the `threshold` parameter [E1]. It can be coupled with tree-based estimators that compute impurity-based importances [E5].\n\n**Bias:** Impurity-based (MDI) importances **favor high-cardinality features**, i.e., features with many unique values [E2]. An ID-like column (many unique values) could therefore appear overly important[E2]. They also are computed on training statistics and do not necessarily reflect importance for held-out predictions [E2]. Permutation importance is noted as an alternative that does not suffer from these flaws [E2].",
+  "body_sha256": "b6dbacaad9dfb3241bf2be56db0e3fa9e2ac3782f0ff30398e0d3c9a78b011e8",
+  "context_sha256": "03f48be5eaf22c28633fba2f0ed5977f60f2a95ebdd287825b7928eed4251e52",
+  "units": [
+    {
+      "u": 1,
+      "text": "**Selector:** `SelectFromModel` — it is a meta-transformer that works with any estimator assigning feature importance via an attribute such as `coef_` or `feature_importances_` (or an `importance_getter` callable) after fitting, and removes features whose importance falls below the `threshold` parameter",
+      "start": 305,
+      "end": 309,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "It can be coupled with tree-based estimators that compute impurity-based importances",
+      "start": 396,
+      "end": 400,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "**Bias:** Impurity-based (MDI) importances **favor high-cardinality features**, i.e., features with many unique values",
+      "start": 522,
+      "end": 526,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "An ID-like column (many unique values) could therefore appear overly important.",
+      "start": 606,
+      "end": 606,
+      "ids": []
+    },
+    {
+      "u": 5,
+      "text": "They also are computed on training statistics and do not necessarily reflect importance for held-out predictions",
+      "start": 721,
+      "end": 725,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "Permutation importance is noted as an alternative that does not suffer from these flaws",
+      "start": 815,
+      "end": 819,
+      "ids": [
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E5"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 directly describes SelectFromModel and threshold removal."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5 states tree-based estimators compute impurity-based importances coupled with SelectFromModel."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 warns impurity-based importances favor high-cardinality features."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2's high-cardinality warning implies ID-like columns may appear overly important."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states importances are computed on training statistics and may not reflect held-out predictions."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 notes permutation importance as an alternative without these flaws."
+    }
+  ],
+  "calls": [
+    "primary-M08-edit-0",
+    "primary-M08-audit-1-6-0"
+  ]
+}

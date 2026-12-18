@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly uses clf__C but declines to specify n_iter=14 because the excerpts lack RandomizedSearchCV documentation.",
+  "calls": [
+    "judge-bbe8e9b9ff940cdca2e01b824014f74d2779d7cd5ca15804c181d965215d0a8c-0"
+  ]
+}

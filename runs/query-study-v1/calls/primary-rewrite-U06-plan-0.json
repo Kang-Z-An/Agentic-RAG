@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-U06-plan-0",
+  "sent": "2026-11-19T11:13:41.252343+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003696,
+  "text": "{\"queries\": [\"RandomForestRegressor held-out R-squared mean squared error relationship\", \"random forest regression R2 score mean squared error\", \"model evaluation R-squared mean squared error regression metrics\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 132,
+    "completion_tokens": 41,
+    "total_tokens": 173,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 132
+  },
+  "response_id": "58b89368-9a42-4c19-8232-83fc6e302682",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000592,
+  "latency_ms": 1418.03
+}

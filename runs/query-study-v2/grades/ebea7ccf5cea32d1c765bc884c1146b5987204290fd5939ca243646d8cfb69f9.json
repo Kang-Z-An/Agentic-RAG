@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E2 for the final estimator input and E3 for out-of-sample predictions, but the splitter restriction is not stated in the provided excerpts, so the first criterion is not affirmatively answered.",
+  "calls": [
+    "judge-ebea7ccf5cea32d1c765bc884c1146b5987204290fd5939ca243646d8cfb69f9-0"
+  ]
+}

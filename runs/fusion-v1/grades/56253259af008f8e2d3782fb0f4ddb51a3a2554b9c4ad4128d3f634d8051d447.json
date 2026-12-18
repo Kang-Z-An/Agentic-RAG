@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E5 confirms DummyClassifier(strategy='prior') predicts the majority class and returns class priors, and E4 confirms return_estimator and return_indices retain fitted estimators and indices.",
+  "calls": [
+    "judge-56253259af008f8e2d3782fb0f4ddb51a3a2554b9c4ad4128d3f634d8051d447-0"
+  ],
+  "reused_verdict": false
+}

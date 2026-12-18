@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly uses a list of two dictionaries with gamma only in the RBF dictionary, and E1 explicitly supports this.",
+  "calls": [
+    "judge-24cc46b733163c7dbb258da6da362fc0f9d0ac71de1543c1b35f9d2208cfca77-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

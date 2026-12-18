@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer matches the reference criterion and is directly supported by E1.",
+  "calls": [
+    "judge-6415f11a54467558a5a20c6478a6eb7b36e23f58216e3de3fef553105a4818b6-0"
+  ],
+  "reused_verdict": false
+}

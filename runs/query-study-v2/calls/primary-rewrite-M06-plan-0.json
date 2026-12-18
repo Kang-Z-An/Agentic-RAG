@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-M06-plan-0",
+  "sent": "2026-11-19T11:14:53.513602+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.00378,
+  "text": "{\"query\": \"scikit-learn scale sparse counts without centering SelectKBest univariate feature selection\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 135,
+    "completion_tokens": 21,
+    "total_tokens": 156,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 135
+  },
+  "response_id": "a9890220-902a-4fee-b786-e7fddff66003",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000438,
+  "latency_ms": 906.59
+}

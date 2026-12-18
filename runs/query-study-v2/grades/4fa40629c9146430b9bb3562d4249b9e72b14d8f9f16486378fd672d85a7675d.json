@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies MaxAbsScaler and StandardScaler(with_mean=False) for sparse scaling, and SelectKBest with k for fixed feature count, with citations supporting each claim.",
+  "calls": [
+    "judge-4fa40629c9146430b9bb3562d4249b9e72b14d8f9f16486378fd672d85a7675d-0"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "M12",
+  "question": "A fitted ensemble is used to rank five candidate classes per query, and a case counts if its true class is in the top two. Which metric implements this and how does ensemble-mode CalibratedClassifierCV aggregate fold probabilities before ranking?",
+  "before": "The metric is **top-k accuracy** (`top_k_accuracy_score`), with k=2: a prediction counts as correct if the true label is among the k highest predicted scores, and accuracy_score is the special case k=1 [E1][E3]. It covers binary and multiclass but not multilabel [E1][E3].\n\nIn ensemble mode (`ensemble=True`), `CalibratedClassifierCV` trains k (classifier, calibrator) couples across CV splits, and the main instance's `predict_proba` output is the **average of the predicted probabilities of the k estimators** in `calibrated_classifiers_` [E2]. Ranking would then be done on these averaged probabilities (the docs state `predict` picks the highest-probability class) [E2].\n\nNote: the excerpts do not explicitly state that top-k ranking is applied to the averaged ensemble probabilities; that combination is inferred, not directly documented.",
+  "after": "The metric is **top-k accuracy** (`top_k_accuracy_score`), with k=2: a prediction counts as correct if the true label is among the k highest predicted scores, and accuracy_score is the special case k=1 [E1][E3]. It covers binary and multiclass but not multilabel [E1][E3].\n\nIn ensemble mode (`ensemble=True`), `CalibratedClassifierCV` trains k (classifier, calibrator) couples across CV splits, and the main instance's `predict_proba` output is the **average of the predicted probabilities of the k estimators** in `calibrated_classifiers_` [E2]. Ranking would then be done on these averaged probabilities (the docs state `predict` picks the highest-probability class) [E2].\n\nNote: the excerpts do not explicitly state that top-k ranking is applied to the averaged ensemble probabilities; that combination is inferred, not directly documented.",
+  "body_sha256": "7f2b8ed094baf0720e3793c926f288d3581d73a20829002852ff80e55193f4e4",
+  "context_sha256": "ac849a4799d2f2001e3872893e82484aca967882a14b40561eac598f50021e53",
+  "units": [
+    {
+      "u": 1,
+      "text": "The metric is **top-k accuracy** (`top_k_accuracy_score`), with k=2: a prediction counts as correct if the true label is among the k highest predicted scores, and accuracy_score is the special case k=1",
+      "start": 202,
+      "end": 210,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "It covers binary and multiclass but not multilabel",
+      "start": 263,
+      "end": 271,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "In ensemble mode (`ensemble=True`), `CalibratedClassifierCV` trains k (classifier, calibrator) couples across CV splits, and the main instance's `predict_proba` output is the **average of the predicted probabilities of the k estimators** in `calibrated_classifiers_`",
+      "start": 541,
+      "end": 545,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "Ranking would then be done on these averaged probabilities (the docs state `predict` picks the highest-probability class)",
+      "start": 669,
+      "end": 673,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "Note: the excerpts do not explicitly state that top-k ranking is applied to the averaged ensemble probabilities; that combination is inferred, not directly documented.",
+      "start": 842,
+      "end": 842,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E3"
+    ],
+    [
+      "E1",
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E3 define top-k accuracy with k=2 and accuracy_score as k=1."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E3 state covers binary and multiclass but not multilabel."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says predict_proba is average of k estimators' probabilities."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states predict picks highest-probability class."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E2"
+        ],
+        [
+          "E2",
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Combination of top-k ranking and averaged probabilities is inferred, not directly documented."
+    }
+  ],
+  "calls": [
+    "primary-M12-edit-0",
+    "primary-M12-audit-1-5-0"
+  ]
+}

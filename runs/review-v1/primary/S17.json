@@ -1,0 +1,20 @@
+{
+  "id": "S17",
+  "question": "For a BaggingClassifier, which two switches control sampling with replacement on the row axis and on the feature axis?",
+  "baseline": "runs/query-study-v2/primary/decompose/S17.json",
+  "passages_sha256": "38b60c831fd3c773407aa233bd1f1d5f7cb788918eb7fc5c8201fcf445156453",
+  "context_sha256": "dc8404408aa0b03e5717f76110f32450f74e4b204103ef794bcc141445ef3307",
+  "evidence_tokens": 1983,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S17-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The two switches are `bootstrap` (for samples/rows) and `bootstrap_features` (for features): \"``bootstrap`` and ``bootstrap_features`` control whether samples and features are drawn with or without replacement\" [E1].",
+  "complete": true
+}

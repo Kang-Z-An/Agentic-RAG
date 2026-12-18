@@ -1,0 +1,298 @@
+{
+  "id": "M13",
+  "question": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?",
+  "queries": [
+    "ColumnTransformer combine preprocessing branches same inputs FeatureUnion merge transformer outputs",
+    "GridSearchCV results table cv_results_ attribute compare parameter settings"
+  ],
+  "rankings": [
+    {
+      "query": "ColumnTransformer combine preprocessing branches same inputs FeatureUnion merge transformer outputs",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          0.5009641647338867
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          0.4608114957809448
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+          0.448771208524704
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+          0.44866225123405457
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1273-L1304",
+          0.4377595782279968
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+          0.3916178345680237
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+          0.39118093252182007
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+          0.3788209557533264
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+          0.3785496652126312
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+          0.36639899015426636
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          0.35908782482147217
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.352431982755661
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+          0.3448536992073059
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+          0.33791929483413696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.33696630597114563
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1057-L1088",
+          0.33690664172172546
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          0.31544339656829834
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+          0.30710530281066895
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1033-L1064",
+          0.2939554750919342
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1225-L1256",
+          0.2908106744289398
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+          0.03125
+        ]
+      ]
+    },
+    {
+      "query": "GridSearchCV results table cv_results_ attribute compare parameter settings",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1033-L1064",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          0.6167372465133667
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.6147713661193848
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.5302236080169678
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+          0.50855952501297
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+          0.47893279790878296
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+          0.46782851219177246
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.45818331837654114
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          0.4558257460594177
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+          0.45061057806015015
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+          0.4468264579772949
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          0.4055202007293701
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L649-L680",
+          0.37814706563949585
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L529-L560",
+          0.3738093376159668
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+          0.371837854385376
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+          0.3653085231781006
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.3605309724807739
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+          0.3544703722000122
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L145-L176",
+          0.3515031635761261
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.3486758768558502
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L673-L704",
+          0.34658506512641907
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.031746031746031744
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+          0.030536130536130537
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+      "body": "transformer that combines their output. A :class:`FeatureUnion` takes\na list of transformer objects. During fitting, each of these\nis fit to the data independently. The transformers are applied in parallel,\nand the feature matrices they output are concatenated side-by-side into a\nlarger matrix.\n\nWhen you want to apply different transformations to each field of the data,\nsee the related class :class:`~sklearn.compose.ColumnTransformer`\n(see :ref:`user guide <column_transformer>`).\n\n:class:`FeatureUnion` serves the same purposes as :class:`Pipeline` -\nconvenience and joint parameter estimation and validation.\n\n:class:`FeatureUnion` and :class:`Pipeline` can be combined to\ncreate complex models.\n\n(A :class:`FeatureUnion` has no way of checking whether two transformers\nmight produce identical features. It only produces a union when the\nfeature sets are disjoint, and making sure they are is the caller's\nresponsibility.)\n\n\nUsage\n-----\n\nA :class:`FeatureUnion` is built using a list of ``(key, value)`` pairs,\nwhere the ``key`` is the name you want to give to a given transformation\n(an arbitrary string; it only serves as an identifier)\nand ``value`` is an estimator object::\n\n    >>> from sklearn.pipeline import FeatureUnion\n    >>> from sklearn.decomposition import PCA",
+      "label": "E1"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 625,
+      "end": 656,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+      "body": "  >>> from sklearn.pipeline import Pipeline\n  >>> from sklearn.feature_selection import SelectKBest\n  >>> pipe = Pipeline([\n  ...    ('select', SelectKBest()),\n  ...    ('model', calibrated_forest)])\n  >>> param_grid = {\n  ...    'select__k': [1, 2],\n  ...    'model__estimator__max_depth': [2, 4, 6, 8]}\n  >>> search = GridSearchCV(pipe, param_grid, cv=5).fit(X, y)\n\nPlease refer to :ref:`pipeline` for performing parameter searches over\npipelines.\n\nModel selection: development and evaluation\n-------------------------------------------\n\nModel selection by evaluating various parameter settings can be seen as a way\nto use the labeled data to \"train\" the parameters of the grid.\n\nWhen evaluating the resulting model it is important to do it on\nheld-out samples that were not seen during the grid search process:\nit is recommended to split the data into a **development set** (to\nbe fed to the :class:`GridSearchCV` instance) and an **evaluation set**\nto compute performance metrics.\n\nThis can be done by using the :func:`train_test_split`\nutility function.\n\nParallelism\n-----------\n\nThe parameter search tools evaluate each parameter combination on each data",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+      "body": "  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: -1.57\n\n.. note::\n\n   The transformation can be triggered by setting either ``transformer`` or the\n   pair of functions ``func`` and ``inverse_func``. However, setting both\n   options will raise an error.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_transformed_target.py`\n\n\n.. _feature_union:\n\nFeatureUnion: composite feature spaces\n======================================\n\n.. currentmodule:: sklearn.pipeline\n\n:class:`FeatureUnion` combines several transformer objects into a new\ntransformer that combines their output. A :class:`FeatureUnion` takes\na list of transformer objects. During fitting, each of these\nis fit to the data independently. The transformers are applied in parallel,\nand the feature matrices they output are concatenated side-by-side into a\nlarger matrix.\n\nWhen you want to apply different transformations to each field of the data,\nsee the related class :class:`~sklearn.compose.ColumnTransformer`",
+      "label": "E3"
+    },
+    {
+      "file": "compose.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+      "body": "\n      >>> from sklearn.model_selection import GridSearchCV\n      >>> param_grid = dict(reduce_dim__n_components=[2, 5, 10],\n      ...                   clf__C=[0.1, 10, 100])\n      >>> grid_search = GridSearchCV(pipe, param_grid=param_grid)\n\n  Individual steps may also be replaced as parameters, and non-final steps may be\n  ignored by setting them to ``'passthrough'``::\n\n      >>> param_grid = dict(reduce_dim=['passthrough', PCA(5), PCA(10)],\n      ...                   clf=[SVC(), LogisticRegression()],\n      ...                   clf__C=[0.1, 10, 100])\n      >>> grid_search = GridSearchCV(pipe, param_grid=param_grid)\n\n  .. seealso::\n\n    * :ref:`composite_grid_search`\n\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_feature_selection_pipeline.py`\n* :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_text_feature_extraction.py`\n* :ref:`sphx_glr_auto_examples_compose_plot_digits_pipe.py`\n* :ref:`sphx_glr_auto_examples_miscellaneous_plot_kernel_approximation.py`\n* :ref:`sphx_glr_auto_examples_svm_plot_svm_anova.py`\n* :ref:`sphx_glr_auto_examples_compose_plot_compare_reduction.py`\n* :ref:`sphx_glr_auto_examples_miscellaneous_plot_pipeline_display.py`\n\n\n.. _pipeline_cache:\n",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 409,
+      "end": 440,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+      "body": "    FeatureUnion(transformer_list=[('linear_pca', PCA()),\n                                   ('kernel_pca', 'drop')])\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_feature_union.py`\n\n\n.. _column_transformer:\n\nColumnTransformer for heterogeneous data\n========================================\n\nMany datasets contain features of different types, say text, floats, and dates,\nwhere each type of feature requires separate preprocessing or feature\nextraction steps.  Often it is easiest to preprocess data before applying\nscikit-learn methods, for example using `pandas <https://pandas.pydata.org/>`__.\nProcessing your data before passing it to scikit-learn might be problematic for\none of the following reasons:\n\n1. Incorporating statistics from test data into the preprocessors makes\n   cross-validation scores unreliable (known as *data leakage*),\n   for example in the case of scalers or imputing missing values.\n2. You may want to include the parameters of the preprocessors in a\n   :ref:`parameter search <grid_search>`.\n\nThe :class:`~sklearn.compose.ColumnTransformer` helps performing different\ntransformations for different columns of the data, within a\n:class:`~sklearn.pipeline.Pipeline` that is safe from data leakage and that can\nbe parametrized. :class:`~sklearn.compose.ColumnTransformer` works on\narrays, sparse matrices, and\n`pandas DataFrames <https://pandas.pydata.org/pandas-docs/stable/>`__.",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1589,
+  "retrieval_ms": 4.722584038972855,
+  "reused": false,
+  "answer": "**Merging outputs:** `FeatureUnion` combines several transformer objects into a new transformer that combines their output; the transformers are applied in parallel and their output feature matrices are concatenated side-by-side into a larger matrix [E1][E3]. Each transformer is fit to the data independently during fitting [E1][E3].\n\n**Table of search results:** Use `GridSearchCV` (e.g., `GridSearchCV(pipe, param_grid, cv=5).fit(X, y)`) [E2]. The excerpts show how to construct and fit the search but do not explicitly state where the results table is obtained (e.g., an attribute such as `cv_results_`); that detail cannot be determined from the supplied documentation.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-M13-answer-0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly declines the first criterion due to missing documentation and supports the second with E3.",
+  "calls": [
+    "judge-11af68de8a3fa5377bf3d5aaa7fd0ec3435189c8ead154f6d51ed4fa33ced52d-0"
+  ]
+}

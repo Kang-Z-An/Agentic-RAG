@@ -1,0 +1,77 @@
+{
+  "id": "S18",
+  "question": "Two voters choose different labels in a tied, equally weighted hard vote. How is the winning class selected?",
+  "before": "In a tie, the `VotingClassifier` selects the class based on ascending sort order [E1][E3]. For example, if classifier 1 predicts class 2 and classifier 2 predicts class 1, class label 1 is assigned [E1][E3].",
+  "after": "In a tie, the `VotingClassifier` selects the class based on ascending sort order [E1][E3]. For example, if classifier 1 predicts class 2 and classifier 2 predicts class 1, class label 1 is assigned [E1][E3].",
+  "body_sha256": "3c61690321f40536cc936d3d125adcb86fe785bccb46a565d6a1ffb9fd10fec9",
+  "context_sha256": "e7ed99bac7df62137abaf586e0708a1475f0bee838fccad4796ca3043495a7d9",
+  "units": [
+    {
+      "u": 1,
+      "text": "In a tie, the `VotingClassifier` selects the class based on ascending sort order",
+      "start": 81,
+      "end": 89,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "For example, if classifier 1 predicts class 2 and classifier 2 predicts class 1, class label 1 is assigned",
+      "start": 198,
+      "end": 206,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E3"
+    ],
+    [
+      "E1",
+      "E3"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 state tie selects class by ascending sort order."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 give example: class 2 vs class 1 -> class 1."
+    }
+  ],
+  "calls": [
+    "primary-S18-edit-0",
+    "primary-S18-audit-1-2-0"
+  ]
+}

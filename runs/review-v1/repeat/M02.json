@@ -1,0 +1,20 @@
+{
+  "id": "M02",
+  "question": "I want calibrated probabilities for a soft voting classifier. How should I choose calibration data for each already trained voter, and how does weighted voting combine their probabilities?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M02.json",
+  "passages_sha256": "b5b90b07e984ea09db3157fabf58afd97dd44a74ad2be806cd9f399af9159654",
+  "context_sha256": "090d218d06315ce07e748eb43b1c87680eba98b37f0df3f39aa6af543a6a6252",
+  "evidence_tokens": 1370,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M02-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**Calibration data for each trained voter:** The supplied excerpts do not describe how to choose calibration data for individual voters in a soft VotingClassifier. This cannot be determined from the documentation provided; information on calibration data selection is missing.\n\n**Weighted soft voting combination:** Soft voting returns the class label as the argmax of the sum of predicted probabilities [E3]. When weights are provided, each classifier's predicted class probabilities are collected, multiplied by that classifier's weight, and averaged; the final label is the class with the highest average probability [E3]. Weights are supplied via the `weights` parameter, e.g. `weights=[2,5,1]` [E1]. Estimators used in soft voting must support `predict_proba` [E1].",
+  "complete": true
+}

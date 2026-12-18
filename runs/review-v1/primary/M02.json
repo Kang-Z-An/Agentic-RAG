@@ -1,0 +1,30 @@
+{
+  "id": "M02",
+  "question": "I want calibrated probabilities for a soft voting classifier. How should I choose calibration data for each already trained voter, and how does weighted voting combine their probabilities?",
+  "baseline": "runs/query-study-v2/primary/decompose/M02.json",
+  "passages_sha256": "eb3e5f459211fbdeacde73751e8248ed2064a107313169b9dac7096251f73314",
+  "context_sha256": "846c70bbe33f92aeaf854e2d9b3cbc26fffc244193d5f05e526d5b5ec96c8f70",
+  "evidence_tokens": 1519,
+  "review": {
+    "action": "repair",
+    "issues": [
+      {
+        "issue": "The draft is empty; it must answer both parts: calibration data should ideally be independent of the classifier's training data (fit the calibrator on held-out data, e.g., via CalibratedClassifierCV's cross-validation), and weighted soft voting collects each classifier's predicted class probabilities, multiplies by its weight, averages them, and picks the class with highest average probability.",
+        "sources": [
+          "E2",
+          "E1"
+        ]
+      }
+    ]
+  },
+  "route": "missing_draft",
+  "review_calls": [
+    "primary-M02-review-0"
+  ],
+  "repair_calls": [
+    "primary-M02-repair-0"
+  ],
+  "used_revision": true,
+  "answer": "Fit each calibrator on data independent of the voter’s training data, since using training-set outputs yields a biased calibrator [E2]; `CalibratedClassifierCV` uses cross-validation to ensure unbiased calibration data [E2][E4]. For weighted soft voting, each classifier’s predicted class probabilities are multiplied by its weight and averaged, and the class with the highest average probability is chosen [E1].",
+  "complete": true
+}

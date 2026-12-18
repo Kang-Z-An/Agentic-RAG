@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer is empty, so it provides no support for either criterion.",
+  "calls": [
+    "judge-37610b1a40f6deaf0c6af0a31fb84dbd739873ee88f77c36a97112a11bf78f25-0"
+  ]
+}

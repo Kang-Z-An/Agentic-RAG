@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-U11-plan-0",
+  "sent": "2026-11-19T11:13:48.678060+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "The deployed selector kept four input columns. What were their original names in yesterday's lab result?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003704,
+  "text": "{\"queries\": [\"deployed selector kept four input columns original names yesterday's lab result\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 125,
+    "completion_tokens": 20,
+    "total_tokens": 145,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 125
+  },
+  "response_id": "4d21f573-2559-46b1-82ef-3b3fc2cda918",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.00041,
+  "latency_ms": 690.97
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites FeatureUnion's independent fitting and concatenation, but the second criterion about cv_results_ is not supported by the provided excerpts.",
+  "calls": [
+    "judge-9fc1dc919ded601e69884d23168eda71e97814c76580348f771dabae9f80e7a4-0"
+  ]
+}

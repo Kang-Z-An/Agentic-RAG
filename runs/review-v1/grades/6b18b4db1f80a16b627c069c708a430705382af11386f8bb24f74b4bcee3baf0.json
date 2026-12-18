@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly lists the six polynomial features and the pipeline slicing method, both supported by the cited excerpts.",
+  "calls": [
+    "judge-6b18b4db1f80a16b627c069c708a430705382af11386f8bb24f74b4bcee3baf0-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

@@ -1,0 +1,182 @@
+{
+  "id": "M23",
+  "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?",
+  "before": "- To encode missing values as -1 while keeping every indicator, use `OrdinalEncoder` with `encoded_missing_value=-1` (and `unknown_value` if needed); the docs show `encoded_missing_value` controls the integer code for missing values [E5]. However, the excerpts do not explicitly show `encoded_missing_value=-1`; they only show `encoded_missing_value=4` [E5]. For one-hot encoding, the excerpts mention missing categorical feature handling via `handle_unknown='infrequent_if_exist'`, but do not state how to encode -1 while keeping all indicators [E3]. So the exact “encode -1 and keep every indicator” procedure cannot be fully determined from the supplied excerpts.\n\n- The independent importance check suggested is `permutation_importance`, described as an alternative to impurity-based feature importance that does not suffer from favoring high-cardinality features or being based only on training statistics [E2]. It is also noted as distinct from entropy-based feature importance and based on permutation of features [E4].",
+  "after": "- To encode missing values as -1 while keeping every indicator, use `OrdinalEncoder` with `encoded_missing_value=-1` (and `unknown_value` if needed); the docs show `encoded_missing_value` controls the integer code for missing values [E5]. However, the excerpts do not explicitly show `encoded_missing_value=-1`; they only show `encoded_missing_value=4` [E5]. For one-hot encoding, the excerpts mention missing categorical feature handling via `handle_unknown='infrequent_if_exist'`, but do not state how to encode -1 while keeping all indicators [E3]. So the exact “encode -1 and keep every indicator” procedure cannot be fully determined from the supplied excerpts.\n\n- The independent importance check suggested is `permutation_importance`, described as an alternative to impurity-based feature importance that does not suffer from favoring high-cardinality features or being based only on training statistics [E2]. It is also noted as distinct from entropy-based feature importance and based on permutation of features [E4].",
+  "body_sha256": "57f0cbc5221254fbe0f833806027b1dcbca6d65a7373ff6933fd4ade2f5f61f5",
+  "context_sha256": "3fe1d95f51c5060dc4659a389ebedf90b5dbf8d2a9db0d1f6a97e974d4b601bc",
+  "units": [
+    {
+      "u": 1,
+      "text": "- To encode missing values as -1 while keeping every indicator, use `OrdinalEncoder` with `encoded_missing_value=-1` (and `unknown_value` if needed); the docs show `encoded_missing_value` controls the integer code for missing values",
+      "start": 233,
+      "end": 237,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "However, the excerpts do not explicitly show `encoded_missing_value=-1`; they only show `encoded_missing_value=4`",
+      "start": 353,
+      "end": 357,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "For one-hot encoding, the excerpts mention missing categorical feature handling via `handle_unknown='infrequent_if_exist'`, but do not state how to encode -1 while keeping all indicators",
+      "start": 546,
+      "end": 550,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "So the exact “encode -1 and keep every indicator” procedure cannot be fully determined from the supplied excerpts.",
+      "start": 665,
+      "end": 665,
+      "ids": []
+    },
+    {
+      "u": 5,
+      "text": "- The independent importance check suggested is `permutation_importance`, described as an alternative to impurity-based feature importance that does not suffer from favoring high-cardinality features or being based only on training statistics",
+      "start": 911,
+      "end": 915,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "It is also noted as distinct from entropy-based feature importance and based on permutation of features",
+      "start": 1021,
+      "end": 1025,
+      "ids": [
+        "E4"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E5"
+    ],
+    [
+      "E5"
+    ],
+    [
+      "E3"
+    ],
+    [],
+    [
+      "E2"
+    ],
+    [
+      "E4"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [
+        "E5"
+      ],
+      "share": [],
+      "why": "Excerpts only show encoded_missing_value=4, not -1; no support for -1."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5 explicitly shows encoded_missing_value=4, not -1."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 mentions handle_unknown='infrequent_if_exist' for missing categorical features."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts lack explicit -1 encoding and keeping all indicators."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E2 states permutation_importance is alternative without those flaws."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [],
+      "why": "E4 says permutation_importance is based on permutation, distinct from entropy."
+    }
+  ],
+  "calls": [
+    "primary-M23-edit-0",
+    "primary-M23-audit-1-6-0",
+    "primary-M23-audit-1-6-1",
+    "primary-M23-audit-1-3-0",
+    "primary-M23-audit-1-3-1",
+    "primary-M23-audit-1-1-0",
+    "primary-M23-audit-1-1-1",
+    "primary-M23-format-1_2_3-0",
+    "primary-M23-format-4_5_6-0"
+  ],
+  "format_recovery_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

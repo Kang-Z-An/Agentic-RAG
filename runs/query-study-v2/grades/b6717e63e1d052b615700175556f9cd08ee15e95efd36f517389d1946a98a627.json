@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the tie-breaking rule and cites E1/E3, which explicitly describe ascending sort order selection.",
+  "calls": [
+    "judge-b6717e63e1d052b615700175556f9cd08ee15e95efd36f517389d1946a98a627-0"
+  ]
+}

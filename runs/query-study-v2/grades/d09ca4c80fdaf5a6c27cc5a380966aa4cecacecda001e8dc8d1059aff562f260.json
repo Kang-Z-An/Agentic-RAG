@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites SFS for coefficient-free selection, but uses RepeatedKFold instead of the required ShuffleSplit for shuffled train/test draws.",
+  "calls": [
+    "judge-d09ca4c80fdaf5a6c27cc5a380966aa4cecacecda001e8dc8d1059aff562f260-0"
+  ]
+}

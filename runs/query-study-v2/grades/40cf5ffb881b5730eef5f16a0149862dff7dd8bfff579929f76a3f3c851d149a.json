@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly declines to answer because the provided excerpts do not contain the smoothing definition, parameter name, or grid search example.",
+  "calls": [
+    "judge-40cf5ffb881b5730eef5f16a0149862dff7dd8bfff579929f76a3f3c851d149a-0"
+  ]
+}

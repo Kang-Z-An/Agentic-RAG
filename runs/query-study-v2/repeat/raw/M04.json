@@ -1,0 +1,66 @@
+{
+  "id": "M04",
+  "question": "My median-imputed dataset hides which measurements were absent. How can I expose this to a linear model, and how could histogram boosting instead learn from NaNs directly?",
+  "queries": [
+    "My median-imputed dataset hides which measurements were absent. How can I expose this to a linear model, and how could histogram boosting instead learn from NaNs directly?"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "impute.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "body": "  >>> imputer = SimpleImputer()\n  >>> X = np.array([[np.nan, 1], [np.nan, 2], [np.nan, 3]])\n  >>> imputer.fit_transform(X)\n  array([[1.],\n         [2.],\n         [3.]])\n\nThe first feature in `X` containing only `np.nan` was dropped after the\nimputation. While this feature will not help in predictive setting, dropping\nthe columns will change the shape of `X` which could be problematic when using\nimputers in a more complex machine-learning pipeline. The parameter\n`keep_empty_features` offers the option to keep the empty features by imputing\nwith a constant values. In most of the cases, this constant value is zero::\n\n  >>> imputer.set_params(keep_empty_features=True)\n  SimpleImputer(keep_empty_features=True)\n  >>> imputer.fit_transform(X)\n  array([[0., 1.],\n         [0., 2.],\n         [0., 3.]])\n\n.. _missing_indicator:\n\nMarking imputed values\n======================\n\nThe :class:`MissingIndicator` transformer is useful to transform a dataset into\ncorresponding binary matrix indicating the presence of missing values in the\ndataset. This transformation is useful in conjunction with imputation. When\nusing imputation, preserving the information about which values had been\nmissing can be informative. Note that both the :class:`SimpleImputer` and\n:class:`IterativeImputer` have the boolean parameter ``add_indicator``",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+      "body": "\n.. _histogram_based_gradient_boosting:\n\nHistogram-Based Gradient Boosting\n----------------------------------\n\nScikit-learn 0.21 introduced two new implementations of\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`\nand :class:`HistGradientBoostingRegressor`, inspired by\n`LightGBM <https://github.com/Microsoft/LightGBM>`__ (See [LightGBM]_).\n\nThese histogram-based estimators can be **orders of magnitude faster**\nthan :class:`GradientBoostingClassifier` and\n:class:`GradientBoostingRegressor` when the number of samples is larger\nthan tens of thousands of samples.\n\nThey also have built-in support for missing values, which avoids the need\nfor an imputer.\n\nThese fast estimators first bin the input samples ``X`` into\ninteger-valued bins (typically 256 bins) which tremendously reduces the\nnumber of splitting points to consider, and allows the algorithm to\nleverage integer-based data structures (histograms) instead of relying on\nsorted continuous values when building the trees. The API of these\nestimators is slightly different, and some of the features from\n:class:`GradientBoostingClassifier` and :class:`GradientBoostingRegressor`\nare not yet supported, for instance some loss functions.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_inspection_plot_partial_dependence.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_hist_grad_boosting_comparison.py`",
+      "label": "E2"
+    },
+    {
+      "file": "impute.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+      "body": "(e.g. :class:`SimpleImputer`). By contrast, multivariate imputation\nalgorithms use the entire set of available feature dimensions to estimate the\nmissing values (e.g. :class:`IterativeImputer`).\n\n\n.. _single_imputer:\n\nUnivariate feature imputation\n=============================\n\nThe :class:`SimpleImputer` class provides basic strategies for imputing missing\nvalues. Missing values can be imputed with a provided constant value, or using\nthe statistics (mean, median or most frequent) of each column in which the\nmissing values are located. This class also allows for different missing values\nencodings.\n\nThe following snippet demonstrates how to replace missing values,\nencoded as ``np.nan``, using the mean value of the columns (axis 0)\nthat contain the missing values::\n\n    >>> import numpy as np\n    >>> from sklearn.impute import SimpleImputer\n    >>> imp = SimpleImputer(missing_values=np.nan, strategy='mean')\n    >>> imp.fit([[1, 2], [np.nan, 3], [7, 6]])\n    SimpleImputer()\n    >>> X = [[np.nan, 2], [6, np.nan], [7, 6]]\n    >>> print(imp.transform(X))\n    [[4.          2.        ]\n     [6.          3.666...]\n     [7.          6.        ]]\n\nThe :class:`SimpleImputer` class also supports sparse matrices::",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+      "body": "\n`Gradient Tree Boosting <https://en.wikipedia.org/wiki/Gradient_boosting>`_\nor Gradient Boosted Decision Trees (GBDT) is a generalization\nof boosting to arbitrary differentiable loss functions, see the seminal work of\n[Friedman2001]_. GBDT is an excellent model for both regression and\nclassification, in particular for tabular data.\n\n.. topic:: :class:`GradientBoostingClassifier` vs :class:`HistGradientBoostingClassifier`\n\n  Scikit-learn provides two implementations of gradient-boosted trees:\n  :class:`HistGradientBoostingClassifier` vs\n  :class:`GradientBoostingClassifier` for classification, and the\n  corresponding classes for regression. The former can be **orders of\n  magnitude faster** than the latter when the number of samples is\n  larger than tens of thousands of samples.\n\n  Missing values and categorical data are natively supported by the\n  Hist... version, removing the need for additional preprocessing such as\n  imputation.\n\n  :class:`GradientBoostingClassifier` and\n  :class:`GradientBoostingRegressor`, might be preferred for small sample\n  sizes since binning may lead to split points that are too approximate\n  in this setting.\n\n.. _histogram_based_gradient_boosting:\n\nHistogram-Based Gradient Boosting\n----------------------------------\n\nScikit-learn 0.21 introduced two new implementations of\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+      "body": "new feature of integers (0 to n_categories - 1)::\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male', 'from US', 'uses Safari'], ['female', 'from Europe', 'uses Firefox']]\n    >>> enc.fit(X)\n    OrdinalEncoder()\n    >>> enc.transform([['female', 'from US', 'uses Safari']])\n    array([[0., 1., 1.]])\n\nSuch integer representation can, however, not be used directly with all\nscikit-learn estimators, as these expect continuous input, and would interpret\nthe categories as being ordered, which is often not desired (i.e. the set of\nbrowsers was ordered arbitrarily).\n\nBy default, :class:`OrdinalEncoder` will also passthrough missing values that\nare indicated by `np.nan`.\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [nan],\n           [ 0.]])\n\n:class:`OrdinalEncoder` provides a parameter `encoded_missing_value` to encode\nthe missing values without the need to create a pipeline and using\n:class:`~sklearn.impute.SimpleImputer`.\n\n    >>> enc = preprocessing.OrdinalEncoder(encoded_missing_value=-1)\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)",
+      "label": "E5"
+    }
+  ],
+  "answer": "To expose missingness to a linear model, use `MissingIndicator` to create a binary matrix marking where values were missing; the docs note this is \"useful in conjunction with imputation\" because \"preserving the information about which values had been missing can be informative\" [E1]. Also, both `SimpleImputer` and `IterativeImputer` have a boolean `add_indicator` parameter for this purpose [E1].\n\nFor histogram boosting, `HistGradientBoostingClassifier` and `HistGradientBoostingRegressor` \"have built-in support for missing values, which avoids the need for an imputer\" [E2]; the docs likewise state missing values are \"natively supported by the Hist... version, removing the need for additional preprocessing such as imputation\" [E4]. They bin inputs into integer-valued bins (typically 256) to reduce splitting points [E2].\n\nThe excerpts do not explain the internal mechanism by which histogram boosting handles NaNs during splitting, so that detail cannot be determined from the supplied documentation.",
+  "complete": true,
+  "calls": [
+    "repeat-raw-M04-answer-0"
+  ],
+  "evidence_tokens": 1676,
+  "online_ms": 1960.68
+}

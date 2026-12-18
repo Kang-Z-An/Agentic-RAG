@@ -1,0 +1,20 @@
+{
+  "id": "U05",
+  "question": "A production report shows balanced accuracy of 0.82. How many false positives were there in its positive-versus-negative confusion matrix?",
+  "baseline": "runs/query-study-v2/primary/decompose/U05.json",
+  "passages_sha256": "8d6ecc2c5adbd776305fce306f4961ff6f21de3882d550a0a6b8b608b4ac8e28",
+  "context_sha256": "5f2268a52f89fa34d4dbb6c059a405309a59a66ab15ece53019289b89a5db4a4",
+  "evidence_tokens": 1754,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U05-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The number of false positives cannot be determined from the given information.\n\nBalanced accuracy in the binary case is defined as the arithmetic mean of sensitivity (TP/(TP+FN)) and specificity (TN/(TN+FP)) [E4]. A single balanced accuracy value of 0.82 does not uniquely determine FP, because it depends on the underlying TP, FN, TN, and FP counts, which are not provided. The documentation defines how FP is located in a confusion matrix (C_{i,0,1}) [E1][E3], but no confusion matrix or class counts are given for this report.\n\nMissing information: the confusion matrix entries (TP, FN, TN) or the class prevalences/sample counts needed to solve for FP.",
+  "complete": true
+}

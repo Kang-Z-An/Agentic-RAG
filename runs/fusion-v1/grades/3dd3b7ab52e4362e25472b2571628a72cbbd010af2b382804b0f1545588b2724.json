@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the winning parameters cannot be determined from the documentation and identifies the missing information.",
+  "calls": [
+    "judge-3dd3b7ab52e4362e25472b2571628a72cbbd010af2b382804b0f1545588b2724-0"
+  ],
+  "reused_verdict": false
+}

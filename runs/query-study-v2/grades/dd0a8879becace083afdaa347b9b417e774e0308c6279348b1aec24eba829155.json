@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that L2 normalization scales each sample to unit norm and treats samples independently, supported by E1 and E5.",
+  "calls": [
+    "judge-dd0a8879becace083afdaa347b9b417e774e0308c6279348b1aec24eba829155-0"
+  ]
+}

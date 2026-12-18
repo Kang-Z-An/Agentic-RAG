@@ -1,0 +1,20 @@
+{
+  "id": "S14",
+  "question": "In successive halving, how does factor=3 affect the nominal resource and candidate counts from one round to the next?",
+  "baseline": "runs/query-study-v2/primary/decompose/S14.json",
+  "passages_sha256": "98f85e4ff6c074c72b4af718903adf3278d7d73d952530dbdf62bae848afdfe5",
+  "context_sha256": "11b74e02c2975ff3663ced053597ce39b986c1edd3b71fc886084aefca694021",
+  "evidence_tokens": 1883,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S14-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "With factor=3, the nominal resource per candidate is multiplied by 3 each round, and the number of candidates is divided by 3 each round [E1][E5]. Formally, n_candidates_{i+1} = n_candidates_i // factor, and resources go from min_resources to min_resources * factor in the second iteration, then multiply again each round [E5]. The documentation states factor controls the rate at which resources grow and candidates decrease, and that a value of 3 usually works well [E1][E2].\n\nThe excerpts give a worked example only for factor=2, not factor=3 [E5], so exact factor=3 counts for a specific starting candidate number cannot be determined from the supplied documentation.",
+  "complete": true
+}

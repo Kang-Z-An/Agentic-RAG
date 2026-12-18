@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E2 for the final estimator input, but the splitter restriction is not stated in the provided excerpts and the candidate appropriately identifies it as missing.",
+  "calls": [
+    "judge-f9e689608b851042fe5898063a28576ad0b4926a408cd2f24e50e4ce19fa6fbf-0"
+  ]
+}

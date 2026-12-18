@@ -1,0 +1,20 @@
+{
+  "id": "M21",
+  "question": "A regression pipeline is judged by squared loss but my report needs a number in the same units as y. What metric should I report and which samples should be used after selecting hyperparameters?",
+  "baseline": "runs/query-study-v2/primary/decompose/M21.json",
+  "passages_sha256": "b6310ca055384a1a2845419afa5685611c13b2a4f825ac8e2d3050ab431af56f",
+  "context_sha256": "2995e531a162c5b36e6cca99920aad7342709cb4f0913542a8393cfb5ec98629",
+  "evidence_tokens": 1830,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M21-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Report **root mean squared error (RMSE)**: taking the square root of MSE gives a measure in the same units as the target variable, and it is available via `root_mean_squared_error` [E1].\n\nFor sample selection after hyperparameter selection: hyperparameters should not be tuned on the test set, because that leaks test-set knowledge and makes metrics no longer report generalization performance; a validation set (or cross-validation) should be used for tuning, with final evaluation on the test set [E2]. The excerpts do not specify a single exact sample set for the final report beyond this train/validation/test separation, so the precise final reporting protocol cannot be fully determined from the supplied documentation.",
+  "complete": true
+}

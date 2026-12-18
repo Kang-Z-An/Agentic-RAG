@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer declines to answer and identifies missing information, but the reference criteria are not supported by the provided excerpts.",
+  "calls": [
+    "judge-07331b04ba7e8210a33b6879343c10a5d6680ae394d6f2aaaf6c54336e10fb5d-0"
+  ]
+}

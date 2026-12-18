@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer does not use RobustScaler or median absolute error; it suggests Huber/absolute_error and a generic robust scaler.",
+  "calls": [
+    "judge-e7f381c6d4c7babbb736ae1262efaefefaa6c4dc7bd959e3d4c1d2c9be49def6-0"
+  ]
+}

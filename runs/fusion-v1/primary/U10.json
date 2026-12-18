@@ -1,0 +1,282 @@
+{
+  "id": "U10",
+  "question": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?",
+  "queries": [
+    "calibration curve one point per bin fraction of positives bin count",
+    "calibration_curve returns fraction of positives per bin number of samples"
+  ],
+  "rankings": [
+    {
+      "query": "calibration curve one point per bin fraction of positives bin count",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1033-L1064",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1009-L1040",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2017-L2048",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.6043283939361572
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.5890835523605347
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.4236186146736145
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1033-L1064",
+          0.42103123664855957
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.41840359568595886
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+          0.4163960814476013
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.39643529057502747
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+          0.3920384347438812
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1081-L1112",
+          0.37583592534065247
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.3741753101348877
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1009-L1040",
+          0.3726048171520233
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+          0.36320868134498596
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.35858023166656494
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1105-L1136",
+          0.35238713026046753
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.34875112771987915
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          0.3402617871761322
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+          0.33873605728149414
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+          0.3383268713951111
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+          0.33626195788383484
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.32925671339035034
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.03057889822595705
+        ]
+      ]
+    },
+    {
+      "query": "calibration_curve returns fraction of positives per bin number of samples",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1681-L1712",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.6393617391586304
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.6241999268531799
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+          0.48504120111465454
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.46300411224365234
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.45250698924064636
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+          0.4511701762676239
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.4264744520187378
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.4174831211566925
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.4171083867549896
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.4124033451080322
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.4112814962863922
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+          0.406640887260437
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+          0.40529385209083557
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+          0.40097782015800476
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.3942253589630127
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.39145922660827637
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+          0.3865702152252197
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+          0.38653677701950073
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+          0.38308778405189514
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          0.3829178214073181
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.03252247488101534
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "calibration.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+      "body": "0.8, approximately 80% actually belong to the positive class.\n\nBefore we show how to re-calibrate a classifier, we first need a way to detect how\ngood a classifier is calibrated.\n\n.. note::\n    Strictly proper scoring rules for probabilistic predictions like\n    :func:`sklearn.metrics.brier_score_loss` and\n    :func:`sklearn.metrics.log_loss` assess calibration (reliability) and\n    discriminative power (resolution) of a model, as well as the randomness of the data\n    (uncertainty) at the same time. This follows from the well-known Brier score\n    decomposition of Murphy [1]_. As it is not clear which term dominates, the score is\n    of limited use for assessing calibration alone (unless one computes each term of\n    the decomposition). A lower Brier loss, for instance, does not necessarily\n    mean a better calibrated model, it could also mean a worse calibrated model with much\n    more discriminatory power, e.g. using many more features.\n\n.. _calibration_curve:\n\nCalibration curves\n------------------\n\nCalibration curves, also referred to as *reliability diagrams* (Wilks 1995 [2]_),\ncompare how well the probabilistic predictions of a binary classifier are calibrated.\nIt plots the frequency of the positive label (to be more precise, an estimation of the\n*conditional event probability* :math:`P(Y=1|\\text{predict_proba})`) on the y-axis\nagainst the predicted probability :term:`predict_proba` of a model on the x-axis.\nThe tricky part is to get values for the y-axis.\nIn scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).",
+      "label": "E1"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+      "body": "It plots the frequency of the positive label (to be more precise, an estimation of the\n*conditional event probability* :math:`P(Y=1|\\text{predict_proba})`) on the y-axis\nagainst the predicted probability :term:`predict_proba` of a model on the x-axis.\nThe tricky part is to get values for the y-axis.\nIn scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).\n\nThe top calibration curve plot is created with\n:func:`CalibrationDisplay.from_estimator`, which uses :func:`calibration_curve` to\ncalculate the per bin average predicted probabilities and fraction of positives.\n:func:`CalibrationDisplay.from_estimator`\ntakes as input a fitted classifier, which is used to calculate the predicted\nprobabilities. The classifier thus must have :term:`predict_proba` method. For\nthe few classifiers that do not have a :term:`predict_proba` method, it is\npossible to use :class:`CalibratedClassifierCV` to calibrate the classifier\noutputs to probabilities.\n\nThe bottom histogram gives some insight into the behavior of each classifier\nby showing the number of samples in each predicted probability bin.\n\n.. figure:: ../auto_examples/calibration/images/sphx_glr_plot_compare_calibration_001.png\n   :target: ../auto_examples/calibration/plot_compare_calibration.html\n   :align: center\n\n.. currentmodule:: sklearn.linear_model\n\n:class:`LogisticRegression` is more likely to return well calibrated predictions by itself as it has a\ncanonical link function for its loss, i.e. the logit-link for the :ref:`log_loss`.\nIn the unpenalized case, this leads to the so-called **balance property**, see [8]_ and :ref:`Logistic_regression`.\nIn the plot above, data is generated according to a linear mechanism, which is",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+      "body": "  >>> clf = HistGradientBoostingClassifier(max_iter=100).fit(X_train, y_train)\n  >>> clf.score(X_test, y_test)\n  0.8965\n\nAvailable losses for **regression** are:\n\n- 'squared_error', which is the default loss;\n- 'absolute_error', which is less sensitive to outliers than the squared error;\n- 'gamma', which is well suited to model strictly positive outcomes;\n- 'poisson', which is well suited to model counts and frequencies;\n- 'quantile', which allows for estimating a conditional quantile that can later\n  be used to obtain prediction intervals.\n\nFor **classification**, 'log_loss' is the only option. For binary classification\nit uses the binary log loss, also known as binomial deviance or binary\ncross-entropy. For `n_classes >= 3`, it uses the multi-class log loss function,\nwith multinomial deviance and categorical cross-entropy as alternative names.\nThe appropriate loss version is selected based on :term:`y` passed to\n:term:`fit`.\n\nThe size of the trees can be controlled through the ``max_leaf_nodes``,\n``max_depth``, and ``min_samples_leaf`` parameters.\n\nThe number of bins used to bin the data is controlled with the ``max_bins``\nparameter. Using less bins acts as a form of regularization. It is generally\nrecommended to use as many bins as possible (255), which is the default.\n\nThe ``l2_regularization`` parameter acts as a regularizer for the loss function,\nand corresponds to :math:`\\lambda` in the following expression (see equation (2)\nin [XGBoost]_):\n\n.. math::",
+      "label": "E3"
+    }
+  ],
+  "evidence_tokens": 1256,
+  "retrieval_ms": 3.060249611735344,
+  "reused": false,
+  "answer": "The number of positive cases in bin three cannot be determined from the given information.\n\nThe documentation states that the y-axis (fraction of positives) is \"the proportion of samples whose class is the positive class (in each bin)\" [E1][E2]. A fraction of 0.6 means 60% of the samples in that bin are positive, but without knowing the total number of samples in bin three, the absolute count of positives cannot be computed. The documentation notes that a histogram shows \"the number of samples in each predicted probability bin\" [E2], but no such count is provided here.\n\nMissing information: the total number of samples in bin three (or the total sample count and binning details).",
+  "complete": true,
+  "answer_receipts": [
+    "primary-U10-answer-0"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "U11",
+  "question": "The deployed selector kept four input columns. What were their original names in yesterday's lab result?",
+  "baseline": "runs/query-study-v2/primary/decompose/U11.json",
+  "passages_sha256": "d88562d248badeb5fa96e99b117bc81f260b9834e69d9e3157aeabc8f5b9177b",
+  "context_sha256": "3f7326b77c5d105faaf940e6541dd21b53b293641177c343ae0e9088d8766d19",
+  "evidence_tokens": 1479,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U11-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The supplied documentation does not contain any information about a deployed selector, the number of input columns it kept, or \"yesterday's lab result.\" Therefore the original names of the four retained columns cannot be determined from these excerpts.\n\nWhat is missing: a record of the selector's configuration/output (e.g., `get_feature_names_out()` results) and the original feature/column names from the lab dataset. The excerpts only show generic examples of feature-name tracking (e.g., `SelectKBest(k=2)` yielding `['x2', 'x3']` [E2]) and unrelated column-transformer examples [E1], none of which identify the four columns in question.",
+  "complete": true
+}

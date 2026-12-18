@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E1 explicitly states neighbors can differ per feature, and E5 instructs setting random_state to an integer for identical splits.",
+  "calls": [
+    "judge-51ffa3e5d1c627a1ee5a6d0d35c7890e15121bff0e9278c846f37a2d72081d36-0"
+  ]
+}

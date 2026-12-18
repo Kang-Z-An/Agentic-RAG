@@ -1,0 +1,20 @@
+{
+  "id": "M09",
+  "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?",
+  "baseline": "runs/query-study-v2/primary/decompose/M09.json",
+  "passages_sha256": "deda61c0a595d37901b61668aaa2dcd52feca2b0f664676e13361182ddafdba0",
+  "context_sha256": "5c7948b127684deee1a55e87f7d19e5a78af000318b170feae58178884a19ba7",
+  "evidence_tokens": 1850,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M09-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Checking class presence in every fold is necessary because a class-aware splitter only approximately preserves class frequencies; it does not guarantee that every class appears in both train and test subsets of every split. For calibrated models, the documentation warns that all classes should be present in both train and test subsets for every split [E3]. If a class is absent from the train subset, its predicted probability defaults to 0 for that split's (classifier, calibrator) couple, skewing the averaged predict_proba [E3]. If a class is absent from the test subset, the calibrator for that class within that split is affected (the excerpt is truncated) [E3].\n\nStratified splitters such as StratifiedKFold and StratifiedShuffleSplit only ensure that relative class frequencies are approximately preserved in each train and validation fold [E2][E5]. With very rare classes, this approximation can still leave a class missing from a fold, so presence should be verified explicitly.\n\nWhat cannot be determined from the excerpts: the exact consequence when a class is absent from the test subset, since the passage is cut off [E3]; and any specific recommended method for checking class presence per fold.",
+  "complete": true
+}

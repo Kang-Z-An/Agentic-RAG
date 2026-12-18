@@ -1,0 +1,67 @@
+{
+  "id": "dev02",
+  "question": "How can ColumnTransformer keep columns omitted from my transformer list, and where are those columns placed?",
+  "queries": [
+    "ColumnTransformer keep columns omitted from transformer list placement"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 505,
+      "end": 536,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+      "body": "  ...       make_column_selector(pattern='city', dtype_include=object))])\n  >>> ct.fit_transform(X)\n  array([[ 0.904...,  0.      ,  1. ,  0. ,  0. ],\n         [-1.507...,  1.414...,  1. ,  0. ,  0. ],\n         [-0.301...,  0.      ,  0. ,  1. ,  0. ],\n         [ 0.904..., -1.414...,  0. ,  0. ,  1. ]])\n\nStrings can reference columns if the input is a DataFrame, integers are always\ninterpreted as the positional columns.\n\nWe can keep the remaining rating columns by setting\n``remainder='passthrough'``. The values are appended to the end of the\ntransformation::\n\n  >>> column_trans = ColumnTransformer(\n  ...     [('city_category', OneHotEncoder(dtype='int'),['city']),\n  ...      ('title_bow', CountVectorizer(), 'title')],\n  ...     remainder='passthrough')\n\n  >>> column_trans.fit_transform(X)\n  array([[1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 5, 4],\n         [1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0, 3, 5],\n         [0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 4, 4],\n         [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 5, 3]]...)\n\nThe ``remainder`` parameter can be set to an estimator to transform the\nremaining rating columns. The transformed values are appended to the end of\nthe transformation::\n\n  >>> from sklearn.preprocessing import MinMaxScaler\n  >>> column_trans = ColumnTransformer(\n  ...     [('city_category', OneHotEncoder(), ['city']),",
+      "label": "E1"
+    },
+    {
+      "file": "compose.rst",
+      "start": 481,
+      "end": 512,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+      "body": "         [1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0],\n         [0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],\n         [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1]]...)\n\nIn the above example, the\n:class:`~sklearn.feature_extraction.text.CountVectorizer` expects a 1D array as\ninput and therefore the columns were specified as a string (``'title'``).\nHowever, :class:`~sklearn.preprocessing.OneHotEncoder`\nas most of other transformers expects 2D data, therefore in that case you need\nto specify the column as a list of strings (``['city']``).\n\nApart from a scalar or a single item list, the column selection can be specified\nas a list of multiple items, an integer array, a slice, a boolean mask, or\nwith a :func:`~sklearn.compose.make_column_selector`. The\n:func:`~sklearn.compose.make_column_selector` is used to select columns based\non data type or column name::\n\n  >>> from sklearn.preprocessing import StandardScaler\n  >>> from sklearn.compose import make_column_selector\n  >>> ct = ColumnTransformer([\n  ...       ('scale', StandardScaler(),\n  ...       make_column_selector(dtype_include=np.number)),\n  ...       ('onehot',\n  ...       OneHotEncoder(),\n  ...       make_column_selector(pattern='city', dtype_include=object))])\n  >>> ct.fit_transform(X)\n  array([[ 0.904...,  0.      ,  1. ,  0. ,  0. ],\n         [-1.507...,  1.414...,  1. ,  0. ,  0. ],\n         [-0.301...,  0.      ,  0. ,  1. ,  0. ],\n         [ 0.904..., -1.414...,  0. ,  0. ,  1. ]])\n\nStrings can reference columns if the input is a DataFrame, integers are always",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 409,
+      "end": 440,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+      "body": "    FeatureUnion(transformer_list=[('linear_pca', PCA()),\n                                   ('kernel_pca', 'drop')])\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_feature_union.py`\n\n\n.. _column_transformer:\n\nColumnTransformer for heterogeneous data\n========================================\n\nMany datasets contain features of different types, say text, floats, and dates,\nwhere each type of feature requires separate preprocessing or feature\nextraction steps.  Often it is easiest to preprocess data before applying\nscikit-learn methods, for example using `pandas <https://pandas.pydata.org/>`__.\nProcessing your data before passing it to scikit-learn might be problematic for\none of the following reasons:\n\n1. Incorporating statistics from test data into the preprocessors makes\n   cross-validation scores unreliable (known as *data leakage*),\n   for example in the case of scalers or imputing missing values.\n2. You may want to include the parameters of the preprocessors in a\n   :ref:`parameter search <grid_search>`.\n\nThe :class:`~sklearn.compose.ColumnTransformer` helps performing different\ntransformations for different columns of the data, within a\n:class:`~sklearn.pipeline.Pipeline` that is safe from data leakage and that can\nbe parametrized. :class:`~sklearn.compose.ColumnTransformer` works on\narrays, sparse matrices, and\n`pandas DataFrames <https://pandas.pydata.org/pandas-docs/stable/>`__.",
+      "label": "E3"
+    },
+    {
+      "file": "compose.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+      "body": "\nThe ``remainder`` parameter can be set to an estimator to transform the\nremaining rating columns. The transformed values are appended to the end of\nthe transformation::\n\n  >>> from sklearn.preprocessing import MinMaxScaler\n  >>> column_trans = ColumnTransformer(\n  ...     [('city_category', OneHotEncoder(), ['city']),\n  ...      ('title_bow', CountVectorizer(), 'title')],\n  ...     remainder=MinMaxScaler())\n\n  >>> column_trans.fit_transform(X)[:, -2:]\n  array([[1. , 0.5],\n         [0. , 1. ],\n         [0.5, 0.5],\n         [1. , 0. ]])\n\n.. _make_column_transformer:\n\nThe :func:`~sklearn.compose.make_column_transformer` function is available\nto more easily create a :class:`~sklearn.compose.ColumnTransformer` object.\nSpecifically, the names will be given automatically. The equivalent for the\nabove example would be::\n\n  >>> from sklearn.compose import make_column_transformer\n  >>> column_trans = make_column_transformer(\n  ...     (OneHotEncoder(), ['city']),\n  ...     (CountVectorizer(), 'title'),\n  ...     remainder=MinMaxScaler())\n  >>> column_trans\n  ColumnTransformer(remainder=MinMaxScaler(),\n                    transformers=[('onehotencoder', OneHotEncoder(), ['city']),",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 553,
+      "end": 584,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+      "body": "  >>> from sklearn.compose import make_column_transformer\n  >>> column_trans = make_column_transformer(\n  ...     (OneHotEncoder(), ['city']),\n  ...     (CountVectorizer(), 'title'),\n  ...     remainder=MinMaxScaler())\n  >>> column_trans\n  ColumnTransformer(remainder=MinMaxScaler(),\n                    transformers=[('onehotencoder', OneHotEncoder(), ['city']),\n                                  ('countvectorizer', CountVectorizer(),\n                                   'title')])\n\nIf :class:`~sklearn.compose.ColumnTransformer` is fitted with a dataframe\nand the dataframe only has string column names, then transforming a dataframe\nwill use the column names to select the columns::\n\n\n  >>> ct = ColumnTransformer(\n  ...          [(\"scale\", StandardScaler(), [\"expert_rating\"])]).fit(X)\n  >>> X_new = pd.DataFrame({\"expert_rating\": [5, 6, 1],\n  ...                       \"ignored_new_col\": [1.2, 0.3, -0.1]})\n  >>> ct.transform(X_new)\n  array([[ 0.9...],\n         [ 2.1...],\n         [-3.9...]])\n\n.. _visualizing_composite_estimators:\n\nVisualizing Composite Estimators\n================================\n\nEstimators are displayed with an HTML representation when shown in a\njupyter notebook. This is useful to diagnose or visualize a Pipeline with",
+      "label": "E5"
+    }
+  ],
+  "answer": "Set `remainder='passthrough'` to keep the omitted columns; their values are appended to the end of the transformation [E1]. Alternatively, `remainder` can be set to an estimator to transform the remaining columns, and those transformed values are also appended to the end [E1][E4].",
+  "complete": true,
+  "calls": [
+    "dev-rewrite-dev02-plan-0",
+    "dev-rewrite-dev02-answer-0"
+  ],
+  "evidence_tokens": 2053,
+  "online_ms": 3794.95
+}

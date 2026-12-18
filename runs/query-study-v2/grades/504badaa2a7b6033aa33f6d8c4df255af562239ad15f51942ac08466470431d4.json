@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that ExtraTrees draws random thresholds and picks the best, and the cited excerpt E1 directly supports this.",
+  "calls": [
+    "judge-504badaa2a7b6033aa33f6d8c4df255af562239ad15f51942ac08466470431d4-0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites E3 for approximate class preservation but does not address the calibration-specific criterion.",
+  "calls": [
+    "judge-a26bca4d2f3f3e2d096774553b3f88f2291e9ba0a169f60ece6a3fa953b276d4-0"
+  ]
+}

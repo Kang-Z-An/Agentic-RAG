@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-M23-plan-0",
+  "sent": "2026-11-19T11:13:54.535697+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.004076,
+  "text": "{\"queries\":[\"SimpleImputer add_indicator missing values integer encoded -1 keep every indicator\",\"missing values indicator features inspect missingness every column\",\"permutation importance feature importance random forest scikit-learn\",\"permutation_importance guide independent importance check\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 161,
+    "completion_tokens": 52,
+    "total_tokens": 213,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 161
+  },
+  "response_id": "dab9b6f1-9a80-4fa0-84cc-f41e58e274b6",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000738,
+  "latency_ms": 1315.12
+}

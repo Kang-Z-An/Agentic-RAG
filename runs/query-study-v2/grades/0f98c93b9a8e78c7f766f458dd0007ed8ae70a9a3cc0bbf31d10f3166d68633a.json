@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer explicitly declines to answer all three criteria, stating the information is missing from the excerpts.",
+  "calls": [
+    "judge-0f98c93b9a8e78c7f766f458dd0007ed8ae70a9a3cc0bbf31d10f3166d68633a-0"
+  ]
+}

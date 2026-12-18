@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly describes the list-of-dictionaries pattern and cites E1, which contains the exact example with gamma only in the RBF dictionary.",
+  "calls": [
+    "judge-6d75f97ed6e67f0a4b5fcb58f0b2413eaba15e8506a154902900d498420a408c-0"
+  ],
+  "reused_verdict": false
+}

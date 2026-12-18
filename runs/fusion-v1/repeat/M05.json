@@ -1,0 +1,298 @@
+{
+  "id": "M05",
+  "question": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?",
+  "queries": [
+    "robust scaler outlier resistant preprocessing scikit-learn",
+    "regression loss robust to outliers Huber epsilon-insensitive squared_error"
+  ],
+  "rankings": [
+    {
+      "query": "robust scaler outlier resistant preprocessing scikit-learn",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2665-L2696",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.40693116188049316
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+          0.3769456744194031
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          0.3520718216896057
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+          0.3305700421333313
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+          0.2992734909057617
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1057-L1088",
+          0.2593553364276886
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.2547484040260315
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488",
+          0.25103890895843506
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          0.2463504672050476
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.2456427663564682
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.24476099014282227
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+          0.24279096722602844
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.24263301491737366
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+          0.24081872403621674
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+          0.23738279938697815
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+          0.23722484707832336
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+          0.23660850524902344
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176",
+          0.23050415515899658
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          0.23012332618236542
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+          0.2289319634437561
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+          0.031009615384615385
+        ]
+      ]
+    },
+    {
+      "query": "regression loss robust to outliers Huber epsilon-insensitive squared_error",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2929-L2960",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2665-L2696",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2377-L2408",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2521-L2552",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2905-L2936",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.49033230543136597
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          0.42323726415634155
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.42225000262260437
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+          0.40042322874069214
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.3795185685157776
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          0.355124294757843
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+          0.3477599322795868
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+          0.34429821372032166
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3049-L3080",
+          0.3388156294822693
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          0.32330000400543213
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+          0.31783753633499146
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2521-L2552",
+          0.3167944550514221
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2905-L2936",
+          0.31600451469421387
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+          0.31216150522232056
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+          0.311835914850235
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+          0.30705252289772034
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.30663207173347473
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.3053489923477173
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+          0.30507445335388184
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+          0.30400550365448
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+          0.031054405392392875
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "body": ".. _preprocessing:\n\n==================\nPreprocessing data\n==================\n\n.. currentmodule:: sklearn.preprocessing\n\nThe ``sklearn.preprocessing`` package provides several common\nutility functions and transformer classes to change raw feature vectors\ninto a representation that is more suitable for the downstream estimators.\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set\n(see :ref:`sphx_glr_auto_examples_preprocessing_plot_scaling_importance.py`).\nIf some outliers are present in the set, robust scalers or other transformers can\nbe more appropriate. The behaviors of the different scalers, transformers, and\nnormalizers on a dataset containing marginal outliers is highlighted in\n:ref:`sphx_glr_auto_examples_preprocessing_plot_all_scaling.py`.\n\n\n.. _preprocessing_scaler:\n\nStandardization, or mean removal and variance scaling\n=====================================================\n\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 745,
+      "end": 776,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+      "body": "  the :math:`M` iterations. The probability that :math:`x_i` belongs to class\n  k is modeled as a softmax of the :math:`F_{M,k}(x_i)` values.\n\n  Note that even for a classification task, the :math:`h_m` sub-estimator is\n  still a regressor, not a classifier. This is because the sub-estimators are\n  trained to predict (negative) *gradients*, which are always continuous\n  quantities.\n\n.. _gradient_boosting_loss:\n\nLoss Functions\n^^^^^^^^^^^^^^\n\nThe following loss functions are supported and can be specified using\nthe parameter ``loss``:\n\n.. dropdown:: Regression\n\n  * Squared error (``'squared_error'``): The natural choice for regression\n    due to its superior computational properties. The initial model is\n    given by the mean of the target values.\n  * Absolute error (``'absolute_error'``): A robust loss function for\n    regression. The initial model is given by the median of the\n    target values.\n  * Huber (``'huber'``): Another robust loss function that combines\n    least squares and least absolute deviation; use ``alpha`` to\n    control the sensitivity with regards to outliers (see [Friedman2001]_ for\n    more details).\n  * Quantile (``'quantile'``): A loss function for quantile regression.\n    Use ``0 < alpha < 1`` to specify the quantile. This loss function\n    can be used to create prediction intervals\n    (see :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_quantile.py`).",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "body": "\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each\nfeature, then scale it by dividing non-constant features by their\nstandard deviation.\n\nFor instance, many elements used in the objective function of\na learning algorithm (such as the RBF kernel of Support Vector\nMachines or the l1 and l2 regularizers of linear models) may assume that\nall features are centered around zero or have variance in the same\norder. If a feature has a variance that is orders of magnitude larger\nthan others, it might dominate the objective function and make the\nestimator unable to learn from other features correctly as expected.\n\n\nThe :mod:`~sklearn.preprocessing` module provides the\n:class:`StandardScaler` utility class, which is a quick and\neasy way to perform the following operation on an array-like\ndataset::\n\n  >>> from sklearn import preprocessing\n  >>> import numpy as np\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  >>> scaler = preprocessing.StandardScaler().fit(X_train)\n  >>> scaler",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 769,
+      "end": 800,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+      "body": "  * Huber (``'huber'``): Another robust loss function that combines\n    least squares and least absolute deviation; use ``alpha`` to\n    control the sensitivity with regards to outliers (see [Friedman2001]_ for\n    more details).\n  * Quantile (``'quantile'``): A loss function for quantile regression.\n    Use ``0 < alpha < 1`` to specify the quantile. This loss function\n    can be used to create prediction intervals\n    (see :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_quantile.py`).\n\n.. dropdown:: Classification\n\n  * Binary log-loss (``'log-loss'``): The binomial\n    negative log-likelihood loss function for binary classification. It provides\n    probability estimates.  The initial model is given by the\n    log odds-ratio.\n  * Multi-class log-loss (``'log-loss'``): The multinomial\n    negative log-likelihood loss function for multi-class classification with\n    ``n_classes`` mutually exclusive classes. It provides\n    probability estimates.  The initial model is given by the\n    prior probability of each class. At each iteration ``n_classes``\n    regression trees have to be constructed which makes GBRT rather\n    inefficient for data sets with a large number of classes.\n  * Exponential loss (``'exponential'``): The same loss function\n    as :class:`AdaBoostClassifier`. Less robust to mislabeled\n    examples than ``'log-loss'``; can only be used for binary\n    classification.\n\n.. _gradient_boosting_shrinkage:\n\nShrinkage via learning rate\n^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 409,
+      "end": 440,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+      "body": "    FeatureUnion(transformer_list=[('linear_pca', PCA()),\n                                   ('kernel_pca', 'drop')])\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_feature_union.py`\n\n\n.. _column_transformer:\n\nColumnTransformer for heterogeneous data\n========================================\n\nMany datasets contain features of different types, say text, floats, and dates,\nwhere each type of feature requires separate preprocessing or feature\nextraction steps.  Often it is easiest to preprocess data before applying\nscikit-learn methods, for example using `pandas <https://pandas.pydata.org/>`__.\nProcessing your data before passing it to scikit-learn might be problematic for\none of the following reasons:\n\n1. Incorporating statistics from test data into the preprocessors makes\n   cross-validation scores unreliable (known as *data leakage*),\n   for example in the case of scalers or imputing missing values.\n2. You may want to include the parameters of the preprocessors in a\n   :ref:`parameter search <grid_search>`.\n\nThe :class:`~sklearn.compose.ColumnTransformer` helps performing different\ntransformations for different columns of the data, within a\n:class:`~sklearn.pipeline.Pipeline` that is safe from data leakage and that can\nbe parametrized. :class:`~sklearn.compose.ColumnTransformer` works on\narrays, sparse matrices, and\n`pandas DataFrames <https://pandas.pydata.org/pandas-docs/stable/>`__.",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1712,
+  "retrieval_ms": 5.330750253051519,
+  "reused": false,
+  "answer": "**Scaler:** Use a robust scaler. The documentation states that \"If some outliers are present in the set, robust scalers or other transformers can be more appropriate\" [E1]. (Note: the excerpts do not name a specific robust scaler class such as `RobustScaler`; they only refer generically to \"robust scalers.\")\n\n**Regression loss:** Use `'absolute_error'` or `'huber'`. The docs describe absolute error as \"A robust loss function for regression\" [E2], and Huber as \"Another robust loss function that combines least squares and least absolute deviation; use `alpha` to control the sensitivity with regards to outliers\" [E2][E4].\n\n**Pair:** robust scaler + `'absolute_error'` (or `'huber'` with tuned `alpha`).\n\n**What cannot be determined:** The excerpts do not specify which concrete robust scaler class to use, nor do they compare the outlier resistance of absolute error vs. Huber quantitatively.",
+  "complete": true,
+  "answer_receipts": [
+    "repeat-M05-answer-0"
+  ]
+}

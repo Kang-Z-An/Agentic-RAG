@@ -1,0 +1,14 @@
+{
+  "facts": [
+    false,
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate declines the encoding answer due to missing documentation, so the first two criteria are not affirmatively answered; the permutation importance criterion is supported by E2.",
+  "calls": [
+    "judge-9f4de67942287922bd214757fd9da313cb0252863d32ea9089c83a4b70b3ec3d-0"
+  ],
+  "reused_verdict": false
+}

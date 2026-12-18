@@ -1,0 +1,20 @@
+{
+  "id": "U02",
+  "question": "My deployed text model encodes the merchant field with OneHotEncoder. Give the exact output column index for merchant QX-917.",
+  "baseline": "runs/query-study-v2/primary/decompose/U02.json",
+  "passages_sha256": "883d22fe595f79b3c62c2c03fd8ab219b4a1d68ec9ad8d368e94657ad0db3548",
+  "context_sha256": "54ce501d59a28013575c08a44f4750785c9293b1b766158c6829a23275f9c15e",
+  "evidence_tokens": 1246,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U02-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The exact output column index for merchant QX-917 cannot be determined from the supplied documentation.\n\nThe excerpts describe how OneHotEncoder assigns columns generally (e.g., feature names like `x0_cat`, `x0_rabbit`, `x0_infrequent_sklearn` [E1][E2]), but they do not include the fitted categories for your merchant field or the position of \"QX-917\" among them. The column index depends on the encoder's learned `categories_` ordering and any infrequent-category grouping [E1][E2], none of which is provided here.\n\nMissing information: the fitted `categories_` (or `get_feature_names_out()`) for the merchant field, and whether infrequent-category handling (`min_frequency`/`max_categories`) was configured [E1][E2].",
+  "complete": true
+}

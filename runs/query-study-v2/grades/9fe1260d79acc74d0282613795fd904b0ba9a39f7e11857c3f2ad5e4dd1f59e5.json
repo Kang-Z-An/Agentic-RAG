@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states 19 fits and 18 examples per training set, and the cited E2 excerpt explicitly supports this for n samples.",
+  "calls": [
+    "judge-9fe1260d79acc74d0282613795fd904b0ba9a39f7e11857c3f2ad5e4dd1f59e5-0"
+  ]
+}

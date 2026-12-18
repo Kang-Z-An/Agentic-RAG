@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the final estimator input but fails to identify the splitter restriction, instead claiming it is not stated.",
+  "calls": [
+    "judge-caba329dae95b817fb16c6a5d13295cdcd0299d38d0258832f05f979887849c1-0"
+  ]
+}

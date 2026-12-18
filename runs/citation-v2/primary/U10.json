@@ -1,0 +1,181 @@
+{
+  "id": "U10",
+  "question": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?",
+  "before": "The number of positive cases in bin three cannot be determined from the given information.\n\nThe documentation states that the y-axis is the \"fraction of positives\" in each bin, defined as \"the proportion of samples whose class is the positive class (in each bin)\" [E1][E2]. A fraction of 0.6 means 60% of the samples in that bin are positive, but the total number of samples in the bin is not provided. Without the bin's sample count, the absolute number of positive cases cannot be computed.\n\nThe documentation notes that a histogram shows \"the number of samples in each predicted probability bin\" [E1], but no such counts are included in the excerpts. That missing sample count per bin is the information needed.",
+  "after": "The number of positive cases in bin three cannot be determined from the given information.\n\nThe documentation states that the y-axis is the \"fraction of positives\" in each bin, defined as \"the proportion of samples whose class is the positive class (in each bin)\" [E1][E2]. A fraction of 0.6 means 60% of the samples in that bin are positive, but the total number of samples in the bin is not provided. Without the bin's sample count, the absolute number of positive cases cannot be computed.\n\nThe documentation notes that a histogram shows \"the number of samples in each predicted probability bin\" [E1], but no such counts are included in the excerpts. That missing sample count per bin is the information needed.",
+  "body_sha256": "813c44648ebc3466a23daf3fa8be46c3449c77228a005910398ddd79fca45838",
+  "context_sha256": "c40f28874fef63d34f7636c96635fa4c09f7cd1f50f2e160cfd78b1fcd247a21",
+  "units": [
+    {
+      "u": 1,
+      "text": "The number of positive cases in bin three cannot be determined from the given information.",
+      "start": 89,
+      "end": 89,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "The documentation states that the y-axis is the \"fraction of positives\" in each bin, defined as \"the proportion of samples whose class is the positive class (in each bin)\"",
+      "start": 264,
+      "end": 272,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "A fraction of 0.6 means 60% of the samples in that bin are positive, but the total number of samples in the bin is not provided.",
+      "start": 401,
+      "end": 401,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "Without the bin's sample count, the absolute number of positive cases cannot be computed.",
+      "start": 491,
+      "end": 491,
+      "ids": []
+    },
+    {
+      "u": 5,
+      "text": "The documentation notes that a histogram shows \"the number of samples in each predicted probability bin\"",
+      "start": 599,
+      "end": 603,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 6,
+      "text": ", but no such counts are included in the excerpts.",
+      "start": 652,
+      "end": 652,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "That missing sample count per bin is the information needed.",
+      "start": 713,
+      "end": 713,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1",
+      "E2"
+    ],
+    [],
+    [],
+    [
+      "E1"
+    ],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts define fraction of positives but give no bin sample count."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both excerpts state y-axis is fraction of positives, proportion of positive class."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Fraction 0.6 means 60% positive; total bin count not provided."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Without sample count, absolute positives cannot be computed."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says bottom histogram shows number of samples per bin."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No counts are included in the excerpts."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Missing sample count per bin is needed to compute positives."
+    }
+  ],
+  "calls": [
+    "primary-U10-edit-0",
+    "primary-U10-audit-1-7-0"
+  ]
+}

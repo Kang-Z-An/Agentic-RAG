@@ -1,0 +1,1509 @@
+{
+  "primary": {
+    "omit_M09": {
+      "gain": [
+        "M03",
+        "M04",
+        "M07",
+        "M13",
+        "M18",
+        "M19",
+        "M21"
+      ],
+      "loss": [
+        "M02"
+      ],
+      "exact_p": 0.070312
+    },
+    "counts": {
+      "rewrite": 6,
+      "union": 5,
+      "split": 11,
+      "swapped": 8,
+      "rewrite_qa": 10,
+      "split_qa": 17
+    },
+    "paired": {
+      "rewrite_to_split": {
+        "gain": [
+          "M03",
+          "M04",
+          "M13",
+          "M15",
+          "M18",
+          "M19"
+        ],
+        "loss": [
+          "M01"
+        ],
+        "exact_p": 0.125
+      },
+      "union_to_split": {
+        "gain": [
+          "M02",
+          "M03",
+          "M04",
+          "M06",
+          "M12",
+          "M18",
+          "M19"
+        ],
+        "loss": [
+          "M05"
+        ],
+        "exact_p": 0.070312
+      },
+      "split_to_swapped": {
+        "gain": [],
+        "loss": [
+          "M03",
+          "M04",
+          "M19"
+        ],
+        "exact_p": 0.25
+      },
+      "rewrite_qa_to_split_qa": {
+        "gain": [
+          "M03",
+          "M04",
+          "M07",
+          "M09",
+          "M13",
+          "M18",
+          "M19",
+          "M21"
+        ],
+        "loss": [
+          "M02"
+        ],
+        "exact_p": 0.039062
+      }
+    },
+    "qa_gains_with_new_span": [
+      "M03",
+      "M04",
+      "M13",
+      "M18",
+      "M19"
+    ],
+    "qa_gains_still_missing_span": [
+      "M07",
+      "M09",
+      "M21"
+    ],
+    "random_fifth_slot": {
+      "seeds": "0-99",
+      "mean": 9.48,
+      "sd": 0.8183,
+      "minimum": 8,
+      "maximum": 11,
+      "counts": [
+        10,
+        9,
+        11,
+        9,
+        10,
+        9,
+        10,
+        9,
+        10,
+        9,
+        9,
+        9,
+        10,
+        9,
+        8,
+        9,
+        10,
+        10,
+        10,
+        9,
+        8,
+        9,
+        9,
+        10,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        9,
+        9,
+        9,
+        10,
+        9,
+        8,
+        8,
+        8,
+        10,
+        10,
+        10,
+        9,
+        10,
+        11,
+        9,
+        11,
+        9,
+        10,
+        10,
+        10,
+        9,
+        10,
+        10,
+        10,
+        9,
+        9,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        9,
+        10,
+        9,
+        10,
+        10,
+        9,
+        10,
+        11,
+        10,
+        9,
+        9,
+        11,
+        9,
+        10,
+        10,
+        8,
+        11,
+        8,
+        9,
+        9,
+        11,
+        11,
+        9,
+        10,
+        9,
+        8,
+        9,
+        8,
+        9,
+        9,
+        9,
+        11,
+        9,
+        11,
+        10,
+        11,
+        11
+      ]
+    },
+    "rows": [
+      {
+        "id": "M01",
+        "rewrite": true,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L721-L752",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776"
+        ]
+      },
+      {
+        "id": "M02",
+        "rewrite": true,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1417-L1448",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1321-L1352"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496"
+        ]
+      },
+      {
+        "id": "M03",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544"
+        ]
+      },
+      {
+        "id": "M04",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56"
+        ]
+      },
+      {
+        "id": "M05",
+        "rewrite": false,
+        "union": true,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2665-L2696"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800"
+        ]
+      },
+      {
+        "id": "M06",
+        "rewrite": true,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152"
+        ]
+      },
+      {
+        "id": "M07",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600"
+        ]
+      },
+      {
+        "id": "M08",
+        "rewrite": true,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128"
+        ]
+      },
+      {
+        "id": "M09",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L505-L536",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344"
+        ]
+      },
+      {
+        "id": "M10",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3145-L3176"
+        ]
+      },
+      {
+        "id": "M11",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56"
+        ]
+      },
+      {
+        "id": "M12",
+        "rewrite": true,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L73-L104",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L649-L680",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80"
+        ]
+      },
+      {
+        "id": "M13",
+        "rewrite": false,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656"
+        ]
+      },
+      {
+        "id": "M14",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296"
+        ]
+      },
+      {
+        "id": "M15",
+        "rewrite": false,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368"
+        ]
+      },
+      {
+        "id": "M16",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472"
+        ]
+      },
+      {
+        "id": "M17",
+        "rewrite": true,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1153-L1184",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1177-L1208"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1153-L1184",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176"
+        ]
+      },
+      {
+        "id": "M18",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3145-L3176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L385-L416"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608"
+        ]
+      },
+      {
+        "id": "M19",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1201-L1232",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632"
+        ]
+      },
+      {
+        "id": "M20",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L361-L392"
+        ]
+      },
+      {
+        "id": "M21",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608"
+        ]
+      },
+      {
+        "id": "M22",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L385-L416",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L553-L584"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L385-L416"
+        ]
+      },
+      {
+        "id": "M23",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136"
+        ]
+      },
+      {
+        "id": "M24",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944"
+        ]
+      }
+    ]
+  },
+  "repeat": {
+    "omit_M09": {
+      "gain": [
+        "M02",
+        "M03",
+        "M04",
+        "M07",
+        "M10",
+        "M13",
+        "M15",
+        "M17",
+        "M19",
+        "M21",
+        "M22"
+      ],
+      "loss": [
+        "M20"
+      ],
+      "exact_p": 0.006348
+    },
+    "counts": {
+      "rewrite": 5,
+      "union": 8,
+      "split": 12,
+      "swapped": 11,
+      "rewrite_qa": 8,
+      "split_qa": 19
+    },
+    "paired": {
+      "rewrite_to_split": {
+        "gain": [
+          "M04",
+          "M07",
+          "M10",
+          "M13",
+          "M15",
+          "M18",
+          "M21"
+        ],
+        "loss": [],
+        "exact_p": 0.015625
+      },
+      "union_to_split": {
+        "gain": [
+          "M01",
+          "M04",
+          "M13",
+          "M18",
+          "M21"
+        ],
+        "loss": [
+          "M22"
+        ],
+        "exact_p": 0.21875
+      },
+      "split_to_swapped": {
+        "gain": [
+          "M22"
+        ],
+        "loss": [
+          "M01",
+          "M04"
+        ],
+        "exact_p": 1.0
+      },
+      "rewrite_qa_to_split_qa": {
+        "gain": [
+          "M02",
+          "M03",
+          "M04",
+          "M07",
+          "M09",
+          "M10",
+          "M13",
+          "M15",
+          "M17",
+          "M19",
+          "M21",
+          "M22"
+        ],
+        "loss": [
+          "M20"
+        ],
+        "exact_p": 0.003418
+      }
+    },
+    "qa_gains_with_new_span": [
+      "M04",
+      "M07",
+      "M10",
+      "M13",
+      "M15",
+      "M21"
+    ],
+    "qa_gains_still_missing_span": [
+      "M02",
+      "M03",
+      "M09",
+      "M19",
+      "M22"
+    ],
+    "random_fifth_slot": {
+      "seeds": "0-99",
+      "mean": 11.62,
+      "sd": 0.8577,
+      "minimum": 10,
+      "maximum": 13,
+      "counts": [
+        12,
+        13,
+        11,
+        11,
+        13,
+        10,
+        12,
+        12,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        11,
+        13,
+        11,
+        11,
+        13,
+        10,
+        12,
+        11,
+        12,
+        11,
+        11,
+        13,
+        12,
+        10,
+        11,
+        11,
+        12,
+        11,
+        11,
+        11,
+        10,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        10,
+        12,
+        11,
+        11,
+        13,
+        12,
+        11,
+        11,
+        12,
+        12,
+        10,
+        12,
+        11,
+        13,
+        12,
+        13,
+        12,
+        13,
+        11,
+        12,
+        13,
+        13,
+        10,
+        11,
+        11,
+        11,
+        12,
+        13,
+        11,
+        12,
+        12,
+        11,
+        10,
+        13,
+        11,
+        11,
+        11,
+        13,
+        12,
+        11,
+        11,
+        11,
+        11,
+        12,
+        11,
+        12,
+        11,
+        11,
+        11,
+        11,
+        13,
+        11,
+        13,
+        12
+      ]
+    },
+    "rows": [
+      {
+        "id": "M01",
+        "rewrite": true,
+        "union": false,
+        "split": true,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728"
+        ]
+      },
+      {
+        "id": "M02",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1417-L1448",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1321-L1352"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1417-L1448",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496"
+        ]
+      },
+      {
+        "id": "M03",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592"
+        ]
+      },
+      {
+        "id": "M04",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56"
+        ]
+      },
+      {
+        "id": "M05",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L73-L104",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648"
+        ]
+      },
+      {
+        "id": "M06",
+        "rewrite": true,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56"
+        ]
+      },
+      {
+        "id": "M07",
+        "rewrite": false,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3001-L3032"
+        ]
+      },
+      {
+        "id": "M08",
+        "rewrite": true,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296"
+        ]
+      },
+      {
+        "id": "M09",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L505-L536",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L505-L536"
+        ]
+      },
+      {
+        "id": "M10",
+        "rewrite": false,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L409-L440",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608"
+        ]
+      },
+      {
+        "id": "M11",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L289-L320"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56"
+        ]
+      },
+      {
+        "id": "M12",
+        "rewrite": true,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L649-L680",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L649-L680",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152"
+        ]
+      },
+      {
+        "id": "M13",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1033-L1064",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512"
+        ]
+      },
+      {
+        "id": "M14",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296"
+        ]
+      },
+      {
+        "id": "M15",
+        "rewrite": false,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576"
+        ]
+      },
+      {
+        "id": "M16",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L649-L680"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472"
+        ]
+      },
+      {
+        "id": "M17",
+        "rewrite": true,
+        "union": true,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1153-L1184",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1177-L1208"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1153-L1184",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176"
+        ]
+      },
+      {
+        "id": "M18",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3145-L3176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L385-L416"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608"
+        ]
+      },
+      {
+        "id": "M19",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1201-L1232",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632"
+        ]
+      },
+      {
+        "id": "M20",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416"
+        ]
+      },
+      {
+        "id": "M21",
+        "rewrite": false,
+        "union": false,
+        "split": true,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200"
+        ]
+      },
+      {
+        "id": "M22",
+        "rewrite": false,
+        "union": true,
+        "split": false,
+        "swapped": true,
+        "rewrite_qa": false,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L481-L512"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L481-L512"
+        ]
+      },
+      {
+        "id": "M23",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": false,
+        "split_qa": false,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136"
+        ]
+      },
+      {
+        "id": "M24",
+        "rewrite": false,
+        "union": false,
+        "split": false,
+        "swapped": false,
+        "rewrite_qa": true,
+        "split_qa": true,
+        "union_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464"
+        ],
+        "swapped_docs": [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944"
+        ]
+      }
+    ]
+  }
+}

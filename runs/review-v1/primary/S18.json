@@ -1,0 +1,20 @@
+{
+  "id": "S18",
+  "question": "Two voters choose different labels in a tied, equally weighted hard vote. How is the winning class selected?",
+  "baseline": "runs/query-study-v2/primary/decompose/S18.json",
+  "passages_sha256": "98a45f14a299cb2344c5ca4dde216c87d452fc1e347504067b9fb6c2f0599afc",
+  "context_sha256": "e7ed99bac7df62137abaf586e0708a1475f0bee838fccad4796ca3043495a7d9",
+  "evidence_tokens": 995,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S18-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "In a tie, the `VotingClassifier` selects the class based on ascending sort order [E1][E3]. For example, if classifier 1 predicts class 2 and classifier 2 predicts class 1, class label 1 is assigned [E1][E3].",
+  "complete": true
+}

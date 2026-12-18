@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly describes halving's tournament allocation but explicitly states the documentation does not provide the warm_start setting, so the second criterion is not affirmatively answered.",
+  "calls": [
+    "judge-f6ce0f08fae682cb54ce166e0f6095979f80f4b572c56b3e1bc97cd9f3e32ac8-0"
+  ]
+}

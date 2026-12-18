@@ -1,0 +1,20 @@
+{
+  "id": "dev01",
+  "question": "Why does enabling Pipeline caching leave my original PCA object unfitted, and where can I inspect the fitted transformer?",
+  "baseline": "runs/query-study-v2/dev/decompose/dev01.json",
+  "passages_sha256": "5d03c4f2c51a8f0664601d70b4fee8eb7d35f0d230a676cbdc153f4012cb37e6",
+  "context_sha256": "e116f073b384f9278bd2abfea5bb147377b4b2c1936790682bb3ede200303f39",
+  "evidence_tokens": 1068,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "dev-dev01-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Enabling caching triggers a clone of the transformers before fitting, so the transformer instance given to the pipeline cannot be inspected directly; accessing the original PCA object (e.g., `pca2`) will raise an `AttributeError` because it remains an unfitted transformer [E1].\n\nTo inspect the fitted transformer, use the `named_steps` attribute of the pipeline, e.g., `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1].",
+  "complete": true
+}

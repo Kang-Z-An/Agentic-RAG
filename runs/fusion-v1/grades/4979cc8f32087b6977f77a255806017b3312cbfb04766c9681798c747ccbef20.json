@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E1 states calibrator should be fit on data independent of training data, and E2 describes weighted averaging of probabilities for soft voting.",
+  "calls": [
+    "judge-4979cc8f32087b6977f77a255806017b3312cbfb04766c9681798c747ccbef20-0"
+  ],
+  "reused_verdict": false
+}

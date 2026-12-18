@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E5 confirms TransformedTargetRegressor transforms y and inverse-transforms predictions; E1 defines max_error as worst-case residual error, and the combination is a reasonable direct inference.",
+  "calls": [
+    "judge-e790c781a039974bda2981f465ba189296fa05d72197ea9a9e6a62a39c8ef05c-0"
+  ]
+}

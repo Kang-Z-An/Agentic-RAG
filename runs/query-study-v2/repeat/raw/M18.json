@@ -1,0 +1,66 @@
+{
+  "id": "M18",
+  "question": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?",
+  "queries": [
+    "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L721-L752",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 3121,
+      "end": 3152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+      "body": "  set class distribution.\n- ``most_frequent`` always predicts the most frequent label in the training set.\n- ``prior`` always predicts the class that maximizes the class prior\n  (like ``most_frequent``) and ``predict_proba`` returns the class prior.\n- ``uniform`` generates predictions uniformly at random.\n- ``constant`` always predicts a constant label that is provided by the user.\n   A major motivation of this method is F1-scoring, when the positive class\n   is in the minority.\n\nNote that with all these strategies, the ``predict`` method completely ignores\nthe input data!\n\nTo illustrate :class:`DummyClassifier`, first let's create an imbalanced\ndataset::\n\n  >>> from sklearn.datasets import load_iris\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = load_iris(return_X_y=True)\n  >>> y[y != 1] = -1\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0)\n\nNext, let's compare the accuracy of ``SVC`` and ``most_frequent``::\n\n  >>> from sklearn.dummy import DummyClassifier\n  >>> from sklearn.svm import SVC\n  >>> clf = SVC(kernel='linear', C=1).fit(X_train, y_train)\n  >>> clf.score(X_test, y_test)\n  0.63...\n  >>> clf = DummyClassifier(strategy='most_frequent', random_state=0)\n  >>> clf.fit(X_train, y_train)\n  DummyClassifier(random_state=0, strategy='most_frequent')\n  >>> clf.score(X_test, y_test)",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+      "body": "\nAnd for multiple metric evaluation, the return value is a dict with the\nfollowing keys -\n``['test_<scorer1_name>', 'test_<scorer2_name>', 'test_<scorer...>', 'fit_time', 'score_time']``\n\n``return_train_score`` is set to ``False`` by default to save computation time.\nTo evaluate the scores on the training set as well you need to set it to\n``True``. You may also retain the estimator fitted on each training set by\nsetting ``return_estimator=True``. Similarly, you may set\n`return_indices=True` to retain the training and testing indices used to split\nthe dataset into train and test sets for each cv split.\n\nThe multiple metrics can be specified either as a list, tuple or set of\npredefined scorer names::\n\n    >>> from sklearn.model_selection import cross_validate\n    >>> from sklearn.metrics import recall_score\n    >>> scoring = ['precision_macro', 'recall_macro']\n    >>> clf = svm.SVC(kernel='linear', C=1, random_state=0)\n    >>> scores = cross_validate(clf, X, y, scoring=scoring)\n    >>> sorted(scores.keys())\n    ['fit_time', 'score_time', 'test_precision_macro', 'test_recall_macro']\n    >>> scores['test_recall_macro']\n    array([0.96..., 1.  ..., 0.96..., 0.96..., 1.        ])\n\nOr as a dict mapping scorer name to a predefined or custom scoring function::\n\n    >>> from sklearn.metrics import make_scorer\n    >>> scoring = {'prec_macro': 'precision_macro',\n    ...            'rec_macro': make_scorer(recall_score, average='macro')}\n    >>> scores = cross_validate(clf, X, y, scoring=scoring,\n    ...                         cv=5, return_train_score=True)",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 3097,
+      "end": 3128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+      "body": "\nClustering metrics\n==================\n\n.. currentmodule:: sklearn.metrics\n\nThe :mod:`sklearn.metrics` module implements several loss, score, and utility\nfunctions to measure clustering performance. For more information see the\n:ref:`clustering_evaluation` section for instance clustering, and\n:ref:`biclustering_evaluation` for biclustering.\n\n.. _dummy_estimators:\n\n\nDummy estimators\n=================\n\n.. currentmodule:: sklearn.dummy\n\nWhen doing supervised learning, a simple sanity check consists of comparing\none's estimator against simple rules of thumb. :class:`DummyClassifier`\nimplements several such simple strategies for classification:\n\n- ``stratified`` generates random predictions by respecting the training\n  set class distribution.\n- ``most_frequent`` always predicts the most frequent label in the training set.\n- ``prior`` always predicts the class that maximizes the class prior\n  (like ``most_frequent``) and ``predict_proba`` returns the class prior.\n- ``uniform`` generates predictions uniformly at random.\n- ``constant`` always predicts a constant label that is provided by the user.\n   A major motivation of this method is F1-scoring, when the positive class\n   is in the minority.",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 721,
+      "end": 752,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L721-L752",
+      "body": "\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_005.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\n.. _leave_one_group_out:\n\nLeave One Group Out\n^^^^^^^^^^^^^^^^^^^\n\n:class:`LeaveOneGroupOut` is a cross-validation scheme where each split holds\nout samples belonging to one specific group. Group information is\nprovided via an array that encodes the group of each sample.\n\nEach training set is thus constituted by all the samples except the ones\nrelated to a specific group. This is the same as :class:`LeavePGroupsOut` with\n`n_groups=1` and the same as :class:`GroupKFold` with `n_splits` equal to the\nnumber of unique labels passed to the `groups` parameter.\n\nFor example, in the cases of multiple experiments, :class:`LeaveOneGroupOut`\ncan be used to create a cross-validation based on the different experiments:\nwe create a training set using the samples of all the experiments except one::\n\n  >>> from sklearn.model_selection import LeaveOneGroupOut\n\n  >>> X = [1, 5, 10, 50, 60, 70, 80]\n  >>> y = [0, 1, 1, 2, 2, 2, 2]\n  >>> groups = [1, 1, 2, 2, 3, 3, 3]\n  >>> logo = LeaveOneGroupOut()\n  >>> for train, test in logo.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 73,
+      "end": 104,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+      "body": "we drastically reduce the number of samples\nwhich can be used for learning the model,\nand the results can depend on a particular random choice for the pair of\n(train, validation) sets.\n\nA solution to this problem is a procedure called\n`cross-validation <https://en.wikipedia.org/wiki/Cross-validation_(statistics)>`_\n(CV for short).\nA test set should still be held out for final evaluation,\nbut the validation set is no longer needed when doing CV.\nIn the basic approach, called *k*-fold CV,\nthe training set is split into *k* smaller sets\n(other approaches are described below,\nbut generally follow the same principles).\nThe following procedure is followed for each of the *k* \"folds\":\n\n* A model is trained using :math:`k-1` of the folds as training data;\n* the resulting model is validated on the remaining part of the data\n  (i.e., it is used as a test set to compute a performance measure\n  such as accuracy).\n\nThe performance measure reported by *k*-fold cross-validation\nis then the average of the values computed in the loop.\nThis approach can be computationally expensive,\nbut does not waste too much data\n(as is the case when fixing an arbitrary validation set),\nwhich is a major advantage in problems such as inverse inference\nwhere the number of samples is very small.\n\n.. image:: ../images/grid_search_cross_validation.png\n   :width: 500px\n   :height: 300px",
+      "label": "E5"
+    }
+  ],
+  "answer": "Use `DummyClassifier(strategy='prior')`: it predicts the class maximizing the class prior (like `most_frequent`) and `predict_proba` returns the class prior [E1][E3].\n\nTo retain each fitted baseline and the test indices during CV, use `cross_validate` with `return_estimator=True` and `return_indices=True` [E2]. The fitted estimators and the train/test indices used for each CV split are then retained [E2].\n\nWhat cannot be determined from the excerpts: the exact key names under which the estimators and indices are stored in the returned dict, and whether `return_indices` stores test indices separately or only jointly with train indices. The excerpts only state that training and testing indices are retained [E2].",
+  "complete": true,
+  "calls": [
+    "repeat-raw-M18-answer-0"
+  ],
+  "evidence_tokens": 1784,
+  "online_ms": 1551.76
+}

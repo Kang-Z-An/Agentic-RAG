@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly reports RMSE and held-out evaluation, both supported by the cited excerpts.",
+  "calls": [
+    "judge-40702bb0ddeef7cb9d624299e28cb75424ff94f1dd09d38b46b80410e24b497f-0"
+  ],
+  "reused_verdict": false
+}

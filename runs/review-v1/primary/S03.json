@@ -1,0 +1,20 @@
+{
+  "id": "S03",
+  "question": "How does multiclass probability calibration turn separate binary calibrations into a valid probability vector?",
+  "baseline": "runs/query-study-v2/primary/decompose/S03.json",
+  "passages_sha256": "fdbb2ac917d6805bb0a7ec9ddcb298d5f45776bcfa9784d05732995bbb692780",
+  "context_sha256": "9223e5f0c7ce3326514ad789f5ada7d292c49e94844ddf7c51817ed049390eff",
+  "evidence_tokens": 1237,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S03-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "`CalibratedClassifierCV` handles multiclass by calibrating each class separately in a one-vs-rest fashion, provided the `base_estimator` supports multiclass predictions [E1]. At prediction time, the calibrated probability for each class is predicted separately; because those per-class probabilities do not necessarily sum to one, a postprocessing step normalizes them into a probability vector [E1].",
+  "complete": true
+}

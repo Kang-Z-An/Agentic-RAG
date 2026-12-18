@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt explicitly states that ties are broken by ascending sort order and gives the example where class 1 is selected.",
+  "calls": [
+    "judge-040ccbd3a4006b8bef6f13f3b56639e8403e6cfb51683e364a600686e17f5f44-0"
+  ],
+  "reused_verdict": false
+}

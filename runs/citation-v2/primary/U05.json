@@ -1,0 +1,152 @@
+{
+  "id": "U05",
+  "question": "A production report shows balanced accuracy of 0.82. How many false positives were there in its positive-versus-negative confusion matrix?",
+  "before": "The number of false positives cannot be determined from the given information.\n\nBalanced accuracy in the binary case is defined as the arithmetic mean of sensitivity (TP/(TP+FN)) and specificity (TN/(TN+FP)) [E4]. A single balanced accuracy value of 0.82 does not uniquely determine FP, because it depends on the underlying TP, FN, TN, and FP counts, which are not provided. The documentation defines how FP is located in a confusion matrix (C_{i,0,1}) [E1][E3], but no confusion matrix or class counts are given for this report.\n\nMissing information: the confusion matrix entries (TP, FN, TN) or the class prevalences/sample counts needed to solve for FP.",
+  "after": "The number of false positives cannot be determined from the given information.\n\nBalanced accuracy in the binary case is defined as the arithmetic mean of sensitivity (TP/(TP+FN)) and specificity (TN/(TN+FP)) [E4]. A single balanced accuracy value of 0.82 does not uniquely determine FP, because it depends on the underlying TP, FN, TN, and FP counts, which are not provided. The documentation defines how FP is located in a confusion matrix (C_{i,0,1}) [E1][E3], but no confusion matrix or class counts are given for this report.\n\nMissing information: the confusion matrix entries (TP, FN, TN) or the class prevalences/sample counts needed to solve for FP.",
+  "body_sha256": "e2c6c1799692783dfd7c541554bd1c897421b7e8e8b1c8df6c44e74534d4bfd1",
+  "context_sha256": "5f2268a52f89fa34d4dbb6c059a405309a59a66ab15ece53019289b89a5db4a4",
+  "units": [
+    {
+      "u": 1,
+      "text": "The number of false positives cannot be determined from the given information.",
+      "start": 77,
+      "end": 77,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "Balanced accuracy in the binary case is defined as the arithmetic mean of sensitivity (TP/(TP+FN)) and specificity (TN/(TN+FP))",
+      "start": 208,
+      "end": 212,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "A single balanced accuracy value of 0.82 does not uniquely determine FP, because it depends on the underlying TP, FN, TN, and FP counts, which are not provided.",
+      "start": 373,
+      "end": 373,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "The documentation defines how FP is located in a confusion matrix (C_{i,0,1})",
+      "start": 453,
+      "end": 461,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", but no confusion matrix or class counts are given for this report.",
+      "start": 528,
+      "end": 528,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "Missing information: the confusion matrix entries (TP, FN, TN) or the class prevalences/sample counts needed to solve for FP.",
+      "start": 655,
+      "end": 655,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E4"
+    ],
+    [],
+    [
+      "E1",
+      "E3"
+    ],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 gives balanced accuracy formula requiring TP, FN, TN, FP; FP not determined by value alone."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 states binary balanced accuracy is arithmetic mean of sensitivity and specificity."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 formula shows FP depends on other counts; single value insufficient."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E3 define FP as C_{i,0,1} in multilabel confusion matrix."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 provides only balanced accuracy value, no confusion matrix or counts."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 formula requires TP, FN, TN or class counts to solve FP."
+    }
+  ],
+  "calls": [
+    "primary-U05-edit-0",
+    "primary-U05-audit-1-6-0"
+  ]
+}

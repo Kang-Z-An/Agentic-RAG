@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly uses ensemble=False for a single calibrated model and cites E1; it also correctly explains shuffled validation risk for timestamped data and cites E4.",
+  "calls": [
+    "judge-3b743303da5efcfc3d9d86a22f22f08370d7585d5447749df989eb638896ee0b-0"
+  ]
+}

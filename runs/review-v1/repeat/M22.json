@@ -1,0 +1,20 @@
+{
+  "id": "M22",
+  "question": "A classifier supplies no feature coefficients. How could I still greedily select a subset, and how can a splitter produce separately shuffled train/test draws with repeatable randomness?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M22.json",
+  "passages_sha256": "5252a06292dd13770f51b437039015c4655b702edd5bcaa68a3b84e783120623",
+  "context_sha256": "6c1dfb84793df06341060614fd8ed123b7bb02c021a7020060d4dcdd2719d94f",
+  "evidence_tokens": 1770,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M22-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "For greedy subset selection without feature coefficients: use Sequential Feature Selection (SFS), available as `SequentialFeatureSelector`. SFS \"does not require the underlying model to expose a `coef_` or `feature_importances_` attribute\" [E1]. Forward-SFS starts with zero features and greedily adds the feature maximizing a cross-validated score, stopping at `n_features_to_select` [E1][E3]; backward-SFS starts with all features and greedily removes them, controlled by the `direction` parameter [E1].\n\nFor separately shuffled train/test draws with repeatable randomness: some CV iterators such as `KFold` have an inbuilt shuffle option; by default no shuffling occurs, and `random_state` defaults to `None`, meaning shuffling differs each iteration [E2]. \"To get identical results for each split, set `random_state` to an integer\" [E2]. Note that `train_test_split` still returns a random split [E2].\n\nWhat cannot be determined from the excerpts: the specific mechanism by which a splitter produces *separately* shuffled train and test draws (beyond the shuffle option and `random_state` guidance) is not detailed; the excerpts do not describe the internal splitting algorithm.",
+  "complete": true
+}

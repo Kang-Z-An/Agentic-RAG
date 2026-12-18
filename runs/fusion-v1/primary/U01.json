@@ -1,0 +1,290 @@
+{
+  "id": "U01",
+  "question": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?",
+  "queries": [
+    "GridSearchCV best_params_ attribute retrieve best parameter settings after fitting",
+    "GridSearchCV cv_results_ params ranking best estimator parameters"
+  ],
+  "rankings": [
+    {
+      "query": "GridSearchCV best_params_ attribute retrieve best parameter settings after fitting",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.5815364122390747
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          0.5712060928344727
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+          0.5543303489685059
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.539355993270874
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.5193537473678589
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+          0.5148063898086548
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+          0.47632524371147156
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+          0.43545350432395935
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+          0.4246825575828552
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          0.4120141863822937
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L529-L560",
+          0.3965449333190918
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.36931291222572327
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.32812973856925964
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+          0.3276028037071228
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+          0.3237304389476776
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L673-L704",
+          0.32252874970436096
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368",
+          0.3205607533454895
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.31272590160369873
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          0.3061068654060364
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+          0.30555272102355957
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+          0.03200204813108039
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.03055037313432836
+        ]
+      ]
+    },
+    {
+      "query": "GridSearchCV cv_results_ params ranking best estimator parameters",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2329-L2360",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2233-L2264",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L505-L536"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.600040078163147
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.5728920102119446
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          0.5605749487876892
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1465-L1496",
+          0.5338215231895447
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+          0.529314398765564
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.5213063955307007
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.4916491210460663
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          0.4697243571281433
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+          0.4441559314727783
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+          0.4409043490886688
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+          0.427541583776474
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L529-L560",
+          0.4156968593597412
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L1-L32",
+          0.4015190005302429
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+          0.39190176129341125
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+          0.3858588635921478
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.3706071972846985
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L457-L488",
+          0.36666297912597656
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+          0.35822081565856934
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.3512677550315857
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L673-L704",
+          0.35030409693717957
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.03131881575727918
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "grid_search.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+      "body": "A search consists of:\n\n- an estimator (regressor or classifier such as ``sklearn.svm.SVC()``);\n- a parameter space;\n- a method for searching or sampling candidates;\n- a cross-validation scheme; and\n- a :ref:`score function <gridsearch_scoring>`.\n\nTwo generic approaches to parameter search are provided in\nscikit-learn: for given values, :class:`GridSearchCV` exhaustively considers\nall parameter combinations, while :class:`RandomizedSearchCV` can sample a\ngiven number of candidates from a parameter space with a specified\ndistribution. Both these tools have successive halving counterparts\n:class:`HalvingGridSearchCV` and :class:`HalvingRandomSearchCV`, which can be\nmuch faster at finding a good parameter combination.\n\nAfter describing these tools we detail :ref:`best practices\n<grid_search_tips>` applicable to these approaches. Some models allow for\nspecialized, efficient parameter search strategies, outlined in\n:ref:`alternative_cv`.\n\nNote that it is common that a small subset of those parameters can have a large\nimpact on the predictive or computation performance of the model while others\ncan be left to their default values. It is recommended to read the docstring of\nthe estimator class to get a finer understanding of their expected behavior,\npossibly by reading the enclosed reference to the literature.\n\nExhaustive Grid Search\n======================\n\nThe grid search provided by :class:`GridSearchCV` exhaustively generates\ncandidates from a grid of parameter values specified with the ``param_grid``",
+      "label": "E1"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+      "body": "``<estimator>__<parameter>`` syntax::\n\n  >>> from sklearn.model_selection import GridSearchCV\n  >>> from sklearn.calibration import CalibratedClassifierCV\n  >>> from sklearn.ensemble import RandomForestClassifier\n  >>> from sklearn.datasets import make_moons\n  >>> X, y = make_moons()\n  >>> calibrated_forest = CalibratedClassifierCV(\n  ...    estimator=RandomForestClassifier(n_estimators=10))\n  >>> param_grid = {\n  ...    'estimator__max_depth': [2, 4, 6, 8]}\n  >>> search = GridSearchCV(calibrated_forest, param_grid, cv=5)\n  >>> search.fit(X, y)\n  GridSearchCV(cv=5,\n               estimator=CalibratedClassifierCV(estimator=RandomForestClassifier(n_estimators=10)),\n               param_grid={'estimator__max_depth': [2, 4, 6, 8]})\n\nHere, ``<estimator>`` is the parameter name of the nested estimator,\nin this case ``estimator``.\nIf the meta-estimator is constructed as a collection of estimators as in\n`pipeline.Pipeline`, then ``<estimator>`` refers to the name of the estimator,\nsee :ref:`pipeline_nested_parameters`. In practice, there can be several\nlevels of nesting::\n\n  >>> from sklearn.pipeline import Pipeline\n  >>> from sklearn.feature_selection import SelectKBest\n  >>> pipe = Pipeline([\n  ...    ('select', SelectKBest()),\n  ...    ('model', calibrated_forest)])\n  >>> param_grid = {\n  ...    'select__k': [1, 2],\n  ...    'model__estimator__max_depth': [2, 4, 6, 8]}",
+      "label": "E2"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+      "body": "the estimator class to get a finer understanding of their expected behavior,\npossibly by reading the enclosed reference to the literature.\n\nExhaustive Grid Search\n======================\n\nThe grid search provided by :class:`GridSearchCV` exhaustively generates\ncandidates from a grid of parameter values specified with the ``param_grid``\nparameter. For instance, the following ``param_grid``::\n\n  param_grid = [\n    {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n    {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n   ]\n\nspecifies that two grids should be explored: one with a linear kernel and\nC values in [1, 10, 100, 1000], and the second one with an RBF kernel,\nand the cross-product of C values ranging in [1, 10, 100, 1000] and gamma\nvalues in [0.001, 0.0001].\n\nThe :class:`GridSearchCV` instance implements the usual estimator API: when\n\"fitting\" it on a dataset all the possible combinations of parameter values are\nevaluated and the best combination is retained.\n\n.. currentmodule:: sklearn.model_selection\n\n.. rubric:: Examples\n\n- See :ref:`sphx_glr_auto_examples_model_selection_plot_nested_cross_validation_iris.py`\n  for an example of Grid Search within a cross validation loop on the iris\n  dataset. This is the best practice for evaluating the performance of a\n  model with grid search.",
+      "label": "E3"
+    },
+    {
+      "file": "compose.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+      "body": "\n  You can also provide custom feature names for the input data using\n  ``get_feature_names_out``::\n\n      >>> pipe[:-1].get_feature_names_out(iris.feature_names)\n      array(['petal length (cm)', 'petal width (cm)'], ...)\n\n.. _pipeline_nested_parameters:\n\nAccess to nested parameters\n...........................\n\nIt is common to adjust the parameters of an estimator within a pipeline. This parameter\nis therefore nested because it belongs to a particular sub-step. Parameters of the\nestimators in the pipeline are accessible using the ``<estimator>__<parameter>``\nsyntax::\n\n    >>> pipe = Pipeline(steps=[(\"reduce_dim\", PCA()), (\"clf\", SVC())])\n    >>> pipe.set_params(clf__C=10)\n    Pipeline(steps=[('reduce_dim', PCA()), ('clf', SVC(C=10))])\n\n.. dropdown:: When does it matter?\n\n  This is particularly important for doing grid searches::\n\n      >>> from sklearn.model_selection import GridSearchCV\n      >>> param_grid = dict(reduce_dim__n_components=[2, 5, 10],\n      ...                   clf__C=[0.1, 10, 100])\n      >>> grid_search = GridSearchCV(pipe, param_grid=param_grid)\n\n  Individual steps may also be replaced as parameters, and non-final steps may be\n  ignored by setting them to ``'passthrough'``::",
+      "label": "E4"
+    }
+  ],
+  "evidence_tokens": 1422,
+  "retrieval_ms": 3.751958254724741,
+  "reused": false,
+  "answer": "The exact winning parameter dictionary cannot be determined from the supplied documentation.\n\nWhat the excerpts establish:\n- GridSearchCV exhaustively evaluates all parameter combinations from the `param_grid` and retains the best combination [E3].\n- The `param_grid` is user-specified, and examples show how such grids are structured [E3][E2].\n\nWhat is missing:\n- No excerpt shows how to retrieve the winning parameters from a saved GridSearchCV object (e.g., via `best_params_`), nor does any excerpt contain the actual `param_grid` or results of your 30-configuration SVM run.\n- Therefore, the specific winning dictionary for your run cannot be identified from these excerpts.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-U01-answer-0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the excerpts do not describe top-k accuracy or CalibratedClassifierCV, and identifies the missing information.",
+  "calls": [
+    "judge-4833cae188c9102a76d05efcb67ebca287370ee0f381900a76bbaba3ecb7f7bb-0"
+  ]
+}

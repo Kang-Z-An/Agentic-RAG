@@ -1,0 +1,299 @@
+{
+  "id": "M14",
+  "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?",
+  "queries": [
+    "binary target encoding smoothing parameter effect high-cardinality categorical features scikit-learn",
+    "compare multiple smoothing values target encoder named preprocessing pipeline step enc scikit-learn"
+  ],
+  "rankings": [
+    {
+      "query": "binary target encoding smoothing parameter effect high-cardinality categorical features scikit-learn",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L913-L944",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1153-L1184",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1009-L1040"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.5281983613967896
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          0.46206608414649963
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.43753910064697266
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L289-L320",
+          0.42285192012786865
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          0.42116475105285645
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.41287359595298767
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+          0.40838804841041565
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+          0.38757896423339844
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.3869568705558777
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.3831603527069092
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536",
+          0.38307350873947144
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.378034770488739
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.36902132630348206
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.36664456129074097
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+          0.36315202713012695
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.36081549525260925
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L553-L584",
+          0.35936111211776733
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.3580980896949768
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+          0.35716670751571655
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208",
+          0.3515269458293915
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          0.0315136476426799
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          0.030834914611005692
+        ]
+      ]
+    },
+    {
+      "query": "compare multiple smoothing values target encoder named preprocessing pipeline step enc scikit-learn",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.5806584358215332
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          0.48252665996551514
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+          0.47022074460983276
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+          0.43454089760780334
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.43129146099090576
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.4220816195011139
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.4151802659034729
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.4059525728225708
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.40382009744644165
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.3929908871650696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+          0.3845139145851135
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.38218045234680176
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+          0.38025468587875366
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536",
+          0.37105792760849
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+          0.35881614685058594
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+          0.35854169726371765
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.35835617780685425
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.35711830854415894
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+          0.35220199823379517
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          0.35181528329849243
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+          0.03200204813108039
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 865,
+      "end": 896,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+      "body": "If there are infrequent categories with the same cardinality at the cutoff of\n`max_categories`, then then the first `max_categories` are taken based on lexicon\nordering. In the following example, \"b\", \"c\", and \"d\", have the same cardinality\nand with `max_categories=2`, \"b\" and \"c\" are infrequent because they have a higher\nlexicon order.\n\n   >>> X = np.asarray([[\"a\"] * 20 + [\"b\"] * 10 + [\"c\"] * 10 + [\"d\"] * 10], dtype=object).T\n   >>> enc = preprocessing.OneHotEncoder(max_categories=3).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['b', 'c'], dtype=object)]\n\n.. _target_encoder:\n\nTarget Encoder\n--------------\n\n.. currentmodule:: sklearn.preprocessing\n\nThe :class:`TargetEncoder` uses the target mean conditioned on the categorical\nfeature for encoding unordered categories, i.e. nominal categories [PAR]_\n[MIC]_. This encoding scheme is useful with categorical features with high\ncardinality, where one-hot encoding would inflate the feature space making it\nmore expensive for a downstream model to process. A classical example of high\ncardinality categories are location based such as zip code or region.\n\n.. dropdown:: Binary classification targets\n\n  For the binary classification target, the target encoding is given by:\n\n  .. math::\n      S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\n",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 553,
+      "end": 584,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+      "body": "\n:class:`OrdinalEncoder` provides a parameter `encoded_missing_value` to encode\nthe missing values without the need to create a pipeline and using\n:class:`~sklearn.impute.SimpleImputer`.\n\n    >>> enc = preprocessing.OrdinalEncoder(encoded_missing_value=-1)\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [-1.],\n           [ 0.]])\n\nThe above processing is equivalent to the following pipeline::\n\n    >>> from sklearn.pipeline import Pipeline\n    >>> from sklearn.impute import SimpleImputer\n    >>> enc = Pipeline(steps=[\n    ...     (\"encoder\", preprocessing.OrdinalEncoder()),\n    ...     (\"imputer\", SimpleImputer(strategy=\"constant\", fill_value=-1)),\n    ... ])\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [-1.],\n           [ 0.]])\n\nAnother possibility to convert categorical features to features that can be used\nwith scikit-learn estimators is to use a one-of-K, also known as one-hot or\ndummy encoding.\nThis type of encoding can be obtained with the :class:`OneHotEncoder`,\nwhich transforms each categorical feature with",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 961,
+      "end": 992,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+      "body": "\nThe :meth:`~TargetEncoder.fit` method does **not** use any :term:`cross fitting`\nschemes and learns one encoding on the entire training set, which is used to\nencode categories in :meth:`~TargetEncoder.transform`.\nThis encoding is the same as the 'full data'\nencoding learned in :meth:`~TargetEncoder.fit_transform`.\n\n.. note::\n  :class:`TargetEncoder` considers missing values, such as `np.nan` or `None`,\n  as another category and encodes them like any other category. Categories\n  that are not seen during `fit` are encoded with the target mean, i.e.\n  `target_mean_`.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_preprocessing_plot_target_encoder.py`\n* :ref:`sphx_glr_auto_examples_preprocessing_plot_target_encoder_cross_val.py`\n\n.. rubric:: References\n\n.. [MIC] :doi:`Micci-Barreca, Daniele. \"A preprocessing scheme for high-cardinality\n    categorical attributes in classification and prediction problems\"\n    SIGKDD Explor. Newsl. 3, 1 (July 2001), 27-32. <10.1145/507533.507538>`\n\n.. [PAR] :doi:`Pargent, F., Pfisterer, F., Thomas, J. et al. \"Regularized target\n    encoding outperforms traditional methods in supervised machine learning with\n    high cardinality features\" Comput Stat 37, 2671-2692 (2022)\n    <10.1007/s00180-022-01207-6>`\n\n.. _preprocessing_discretization:\n\nDiscretization",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+      "body": "new feature of integers (0 to n_categories - 1)::\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male', 'from US', 'uses Safari'], ['female', 'from Europe', 'uses Firefox']]\n    >>> enc.fit(X)\n    OrdinalEncoder()\n    >>> enc.transform([['female', 'from US', 'uses Safari']])\n    array([[0., 1., 1.]])\n\nSuch integer representation can, however, not be used directly with all\nscikit-learn estimators, as these expect continuous input, and would interpret\nthe categories as being ordered, which is often not desired (i.e. the set of\nbrowsers was ordered arbitrarily).\n\nBy default, :class:`OrdinalEncoder` will also passthrough missing values that\nare indicated by `np.nan`.\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [nan],\n           [ 0.]])\n\n:class:`OrdinalEncoder` provides a parameter `encoded_missing_value` to encode\nthe missing values without the need to create a pipeline and using\n:class:`~sklearn.impute.SimpleImputer`.\n\n    >>> enc = preprocessing.OrdinalEncoder(encoded_missing_value=-1)\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)",
+      "label": "E4"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+      "body": "(:class:`~sklearn.preprocessing.OneHotEncoder`), because one-hot encoding\nrequires more tree depth to achieve equivalent splits. It is also usually\nbetter to rely on the native categorical support rather than to treat\ncategorical features as continuous (ordinal), which happens for ordinal-encoded\ncategorical data, since categories are nominal quantities where order does not\nmatter.\n\nTo enable categorical support, a boolean mask can be passed to the\n`categorical_features` parameter, indicating which feature is categorical. In\nthe following, the first feature will be treated as categorical and the\nsecond feature as numerical::\n\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[True, False])\n\nEquivalently, one can pass a list of integers indicating the indices of the\ncategorical features::\n\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[0])\n\nWhen the input is a DataFrame, it is also possible to pass a list of column\nnames::\n\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[\"site\", \"manufacturer\"])\n\nFinally, when the input is a DataFrame we can use\n`categorical_features=\"from_dtype\"` in which case all columns with a categorical\n`dtype` will be treated as categorical features.\n\nThe cardinality of each categorical feature must be less than the `max_bins`\nparameter. For an example using histogram-based gradient boosting on categorical\nfeatures, see\n:ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py`.",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1704,
+  "retrieval_ms": 5.414999555796385,
+  "reused": false,
+  "answer": "",
+  "complete": false,
+  "answer_receipts": [
+    "primary-M14-answer-0",
+    "primary-M14-answer-1"
+  ]
+}

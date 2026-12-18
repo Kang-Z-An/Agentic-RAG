@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states the fraction alone is insufficient and cites the documentation's definition of the y-axis as a proportion, while noting the missing total bin count.",
+  "calls": [
+    "judge-37ca1fab6a068c4312267b9f203194323afbaa5003c5e0cb7acd142348a7942b-0"
+  ],
+  "reused_verdict": false
+}

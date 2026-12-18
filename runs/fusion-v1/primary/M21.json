@@ -1,0 +1,298 @@
+{
+  "id": "M21",
+  "question": "A regression pipeline is judged by squared loss but my report needs a number in the same units as y. What metric should I report and which samples should be used after selecting hyperparameters?",
+  "queries": [
+    "scikit-learn regression pipeline squared loss metric same units as y RMSE root mean squared error",
+    "scikit-learn evaluate model after hyperparameter selection test set or cross-validation samples"
+  ],
+  "rankings": [
+    {
+      "query": "scikit-learn regression pipeline squared loss metric same units as y RMSE root mean squared error",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2377-L2408",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2521-L2552",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3001-L3032"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          0.6468208432197571
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+          0.6107533574104309
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+          0.5497400760650635
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2521-L2552",
+          0.5254971981048584
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          0.5115371942520142
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.5074663162231445
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          0.4921630024909973
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.4752548933029175
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.46395590901374817
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+          0.460051953792572
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2641-L2672",
+          0.44441771507263184
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2713-L2744",
+          0.444114625453949
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.4433841109275818
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+          0.44146937131881714
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+          0.43789923191070557
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          0.4377696216106415
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.43432047963142395
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1921-L1952",
+          0.42355528473854065
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.4205770492553711
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+          0.41837596893310547
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+          0.03149801587301587
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          0.03125763125763126
+        ]
+      ]
+    },
+    {
+      "query": "scikit-learn evaluate model after hyperparameter selection test set or cross-validation samples",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          0.5905932784080505
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+          0.5597308278083801
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+          0.49114713072776794
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+          0.48014843463897705
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L337-L368",
+          0.450049489736557
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+          0.44081228971481323
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L409-L440",
+          0.4349447190761566
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          0.428295373916626
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344",
+          0.42796140909194946
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+          0.42547059059143066
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.4241463541984558
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+          0.4215657711029053
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+          0.4170771539211273
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L433-L464",
+          0.4157296419143677
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+          0.4142824411392212
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+          0.4132869243621826
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+          0.41233789920806885
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L73-L104",
+          0.4119776487350464
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L145-L176",
+          0.41034191846847534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+          0.4093869924545288
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+          0.030117753623188408
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 2569,
+      "end": 2600,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+      "body": "  >>> mean_squared_error(y_true, y_pred)\n  0.7083...\n\n.. rubric:: Examples\n\n* See :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n  for an example of mean squared error usage to evaluate gradient boosting regression.\n\nTaking the square root of the MSE, called the root mean squared error (RMSE), is another\ncommon metric that provides a measure in the same units as the target variable. RSME is\navailable through the :func:`root_mean_squared_error` function.\n\n.. _mean_squared_log_error:\n\nMean squared logarithmic error\n------------------------------\n\nThe :func:`mean_squared_log_error` function computes a risk metric\ncorresponding to the expected value of the squared logarithmic (quadratic)\nerror or loss.\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample,\nand :math:`y_i` is the corresponding true value, then the mean squared\nlogarithmic error (MSLE) estimated over :math:`n_{\\text{samples}}` is\ndefined as\n\n.. math::\n\n  \\text{MSLE}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples} - 1} (\\log_e (1 + y_i) - \\log_e (1 + \\hat{y}_i) )^2.\n\nWhere :math:`\\log_e (x)` means the natural logarithm of :math:`x`. This metric\nis best to use when targets having exponential growth, such as population",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+      "body": "  ...     X, y, test_size=0.4, random_state=0)\n\n  >>> X_train.shape, y_train.shape\n  ((90, 4), (90,))\n  >>> X_test.shape, y_test.shape\n  ((60, 4), (60,))\n\n  >>> clf = svm.SVC(kernel='linear', C=1).fit(X_train, y_train)\n  >>> clf.score(X_test, y_test)\n  0.96...\n\nWhen evaluating different settings (\"hyperparameters\") for estimators,\nsuch as the ``C`` setting that must be manually set for an SVM,\nthere is still a risk of overfitting *on the test set*\nbecause the parameters can be tweaked until the estimator performs optimally.\nThis way, knowledge about the test set can \"leak\" into the model\nand evaluation metrics no longer report on generalization performance.\nTo solve this problem, yet another part of the dataset can be held out\nas a so-called \"validation set\": training proceeds on the training set,\nafter which evaluation is done on the validation set,\nand when the experiment seems to be successful,\nfinal evaluation can be done on the test set.\n\nHowever, by partitioning the available data into three sets,\nwe drastically reduce the number of samples\nwhich can be used for learning the model,\nand the results can depend on a particular random choice for the pair of\n(train, validation) sets.\n\nA solution to this problem is a procedure called\n`cross-validation <https://en.wikipedia.org/wiki/Cross-validation_(statistics)>`_\n(CV for short).",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2593,
+      "end": 2624,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+      "body": "defined as\n\n.. math::\n\n  \\text{MSLE}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples} - 1} (\\log_e (1 + y_i) - \\log_e (1 + \\hat{y}_i) )^2.\n\nWhere :math:`\\log_e (x)` means the natural logarithm of :math:`x`. This metric\nis best to use when targets having exponential growth, such as population\ncounts, average sales of a commodity over a span of years etc. Note that this\nmetric penalizes an under-predicted estimate greater than an over-predicted\nestimate.\n\nHere is a small example of usage of the :func:`mean_squared_log_error`\nfunction::\n\n  >>> from sklearn.metrics import mean_squared_log_error\n  >>> y_true = [3, 5, 2.5, 7]\n  >>> y_pred = [2.5, 5, 4, 8]\n  >>> mean_squared_log_error(y_true, y_pred)\n  0.039...\n  >>> y_true = [[0.5, 1], [1, 2], [7, 6]]\n  >>> y_pred = [[0.5, 2], [1, 2.5], [8, 8]]\n  >>> mean_squared_log_error(y_true, y_pred)\n  0.044...\n\nThe root mean squared logarithmic error (RMSLE) is available through the\n:func:`root_mean_squared_log_error` function.\n\n.. _mean_absolute_percentage_error:\n\nMean absolute percentage error\n------------------------------",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "body": "e.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.\n\n.. _group_cv:\n\nCross-validation iterators for grouped data\n-------------------------------------------\n\nThe i.i.d. assumption is broken if the underlying generative process yields\ngroups of dependent samples.\n\nSuch a grouping of data is domain specific. An example would be when there is\nmedical data collected from multiple patients, with multiple samples taken from\neach patient. And such data is likely to be dependent on the individual group.\nIn our example, the patient id for each sample will be its group identifier.\n\nIn this case we would like to know if a model trained on a particular set of\ngroups generalizes well to the unseen groups. To measure this, we need to\nensure that all the samples in the validation fold come from groups that are\nnot represented at all in the paired training fold.\n\nThe following cross-validation splitters can be used to do that.\nThe grouping identifier for the samples is specified via the ``groups``\nparameter.\n\n.. _group_k_fold:\n\nGroup k-fold\n^^^^^^^^^^^^\n",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2617,
+      "end": 2648,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+      "body": "\nThe root mean squared logarithmic error (RMSLE) is available through the\n:func:`root_mean_squared_log_error` function.\n\n.. _mean_absolute_percentage_error:\n\nMean absolute percentage error\n------------------------------\nThe :func:`mean_absolute_percentage_error` (MAPE), also known as mean absolute\npercentage deviation (MAPD), is an evaluation metric for regression problems.\nThe idea of this metric is to be sensitive to relative errors. It is for example\nnot changed by a global scaling of the target variable.\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample\nand :math:`y_i` is the corresponding true value, then the mean absolute percentage\nerror (MAPE) estimated over :math:`n_{\\text{samples}}` is defined as\n\n.. math::\n\n  \\text{MAPE}(y, \\hat{y}) = \\frac{1}{n_{\\text{samples}}} \\sum_{i=0}^{n_{\\text{samples}}-1} \\frac{{}\\left| y_i - \\hat{y}_i \\right|}{\\max(\\epsilon, \\left| y_i \\right|)}\n\nwhere :math:`\\epsilon` is an arbitrary small yet strictly positive number to\navoid undefined results when y is zero.\n\nThe :func:`mean_absolute_percentage_error` function supports multioutput.\n\nHere is a small example of usage of the :func:`mean_absolute_percentage_error`\nfunction::\n\n  >>> from sklearn.metrics import mean_absolute_percentage_error\n  >>> y_true = [1, 10, 1e6]\n  >>> y_pred = [0.9, 15, 1.2e6]",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1719,
+  "retrieval_ms": 5.481416825205088,
+  "reused": false,
+  "answer": "**Metric to report:** Root Mean Squared Error (RMSE), available via `root_mean_squared_error`. Taking the square root of MSE \"provides a measure in the same units as the target variable\" [E1].\n\n**Samples to use after selecting hyperparameters:** Use the held-out test set for final evaluation. The documentation warns that tuning hyperparameters against the test set risks overfitting/leakage, so a separate validation set (or cross-validation) should be used during hyperparameter selection, and \"final evaluation can be done on the test set\" [E2].\n\n**What cannot be determined:** The excerpts do not specify the exact API signature/parameters of `root_mean_squared_error`, nor do they give a precise rule for how large the test split should be.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-M21-answer-0"
+  ]
+}

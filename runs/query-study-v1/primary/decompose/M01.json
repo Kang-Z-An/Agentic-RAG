@@ -1,0 +1,70 @@
+{
+  "id": "M01",
+  "question": "In a multi-metric search for an imbalanced classifier, I want the winning model selected by equal weight per class. Which metric and refit setting accomplish that?",
+  "queries": [
+    "scikit-learn GridSearchCV multi-metric scoring refit metric selection",
+    "scikit-learn balanced accuracy scoring metric class imbalance"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "grid_search.rst",
+      "start": 577,
+      "end": 608,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+      "body": "the predefined scorer name(s). See :ref:`multimetric_scoring` for more details.\n\nWhen specifying multiple metrics, the ``refit`` parameter must be set to the\nmetric (string) for which the ``best_params_`` will be found and used to build\nthe ``best_estimator_`` on the whole dataset. If the search should not be\nrefit, set ``refit=False``. Leaving refit to the default value ``None`` will\nresult in an error when using multiple metrics.\n\nSee :ref:`sphx_glr_auto_examples_model_selection_plot_multi_metric_evaluation.py`\nfor an example usage.\n\n:class:`HalvingRandomSearchCV` and :class:`HalvingGridSearchCV` do not support\nmultimetric scoring.\n\n.. _composite_grid_search:\n\nComposite estimators and parameter spaces\n-----------------------------------------\n:class:`GridSearchCV` and :class:`RandomizedSearchCV` allow searching over\nparameters of composite or nested estimators such as\n:class:`~sklearn.pipeline.Pipeline`,\n:class:`~sklearn.compose.ColumnTransformer`,\n:class:`~sklearn.ensemble.VotingClassifier` or\n:class:`~sklearn.calibration.CalibratedClassifierCV` using a dedicated\n``<estimator>__<parameter>`` syntax::\n\n  >>> from sklearn.model_selection import GridSearchCV\n  >>> from sklearn.calibration import CalibratedClassifierCV\n  >>> from sklearn.ensemble import RandomForestClassifier\n  >>> from sklearn.datasets import make_moons\n  >>> X, y = make_moons()\n  >>> calibrated_forest = CalibratedClassifierCV(",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 745,
+      "end": 776,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776",
+      "body": "      have a score of :math:`0` and perfect predictions have a score of :math:`1`..\n    * Class balanced accuracy as described in [Mosley2013]_: the minimum between the precision\n      and the recall for each class is computed. Those values are then averaged over the total\n      number of classes to get the balanced accuracy.\n    * Balanced Accuracy as described in [Urbanowicz2015]_: the average of sensitivity and specificity\n      is computed for each class and then averaged over total number of classes.\n\n.. rubric:: References\n\n.. [Guyon2015] I. Guyon, K. Bennett, G. Cawley, H.J. Escalante, S. Escalera, T.K. Ho, N. Macià,\n    B. Ray, M. Saeed, A.R. Statnikov, E. Viegas, `Design of the 2015 ChaLearn AutoML Challenge\n    <https://ieeexplore.ieee.org/document/7280767>`_, IJCNN 2015.\n.. [Mosley2013] L. Mosley, `A balanced approach to the multi-class imbalance problem\n    <https://lib.dr.iastate.edu/etd/13537/>`_, IJCV 2010.\n.. [Kelleher2015] John. D. Kelleher, Brian Mac Namee, Aoife D'Arcy, `Fundamentals of\n    Machine Learning for Predictive Data Analytics: Algorithms, Worked Examples,\n    and Case Studies <https://mitpress.mit.edu/books/fundamentals-machine-learning-predictive-data-analytics>`_,\n    2015.\n.. [Urbanowicz2015] Urbanowicz R.J.,  Moore, J.H. :doi:`ExSTraCS 2.0: description\n    and evaluation of a scalable learning classifier\n    system <10.1007/s12065-015-0128-8>`, Evol. Intel. (2015) 8: 89.\n\n.. _cohen_kappa:\n\nCohen's kappa\n-------------\n\nThe function :func:`cohen_kappa_score` computes `Cohen's kappa\n<https://en.wikipedia.org/wiki/Cohen%27s_kappa>`_ statistic.\nThis measure is intended to compare labelings by different human annotators,\nnot a classifier versus a ground truth.\n",
+      "label": "E2"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 73,
+      "end": 104,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+      "body": ".. currentmodule:: sklearn.model_selection\n\n.. rubric:: Examples\n\n- See :ref:`sphx_glr_auto_examples_model_selection_plot_nested_cross_validation_iris.py`\n  for an example of Grid Search within a cross validation loop on the iris\n  dataset. This is the best practice for evaluating the performance of a\n  model with grid search.\n\n- See :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_text_feature_extraction.py` for an example\n  of Grid Search coupling parameters from a text documents feature\n  extractor (n-gram count vectorizer and TF-IDF transformer) with a\n  classifier (here a linear SVM trained with SGD with either elastic\n  net or L2 penalty) using a :class:`~sklearn.pipeline.Pipeline` instance.\n\n\n.. dropdown:: Advanced examples\n\n  - See :ref:`sphx_glr_auto_examples_model_selection_plot_nested_cross_validation_iris.py`\n    for an example of Grid Search within a cross validation loop on the iris\n    dataset. This is the best practice for evaluating the performance of a\n    model with grid search.\n\n  - See :ref:`sphx_glr_auto_examples_model_selection_plot_multi_metric_evaluation.py`\n    for an example of :class:`GridSearchCV` being used to evaluate multiple\n    metrics simultaneously.\n\n  - See :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_refit_callable.py`\n    for an example of using ``refit=callable`` interface in\n    :class:`GridSearchCV`. The example shows how this interface adds certain\n    amount of flexibility in identifying the \"best\" estimator. This interface\n    can also be used in multiple metrics evaluation.",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+      "body": "* :ref:`Callable <scoring_callable>`: more complex metrics can be passed via a custom\n  metric callable (e.g., function).\n\nSome tools do also accept multiple metric evaluation. See :ref:`multimetric_scoring`\nfor details.\n\n.. _scoring_string_names:\n\nString name scorers\n-------------------\n\nFor the most common use cases, you can designate a scorer object with the\n``scoring`` parameter via a string name; the table below shows all possible values.\nAll scorer objects follow the convention that **higher return values are better\nthan lower return values**. Thus metrics which measure the distance between\nthe model and the data, like :func:`metrics.mean_squared_error`, are\navailable as 'neg_mean_squared_error' which return the negated value\nof the metric.\n\n====================================   ==============================================     ==================================\nScoring string name                    Function                                           Comment\n====================================   ==============================================     ==================================\n**Classification**\n'accuracy'                             :func:`metrics.accuracy_score`\n'balanced_accuracy'                    :func:`metrics.balanced_accuracy_score`\n'top_k_accuracy'                       :func:`metrics.top_k_accuracy_score`\n'average_precision'                    :func:`metrics.average_precision_score`\n'neg_brier_score'                      :func:`metrics.brier_score_loss`\n'f1'                                   :func:`metrics.f1_score`                           for binary targets\n'f1_micro'                             :func:`metrics.f1_score`                           micro-averaged\n'f1_macro'                             :func:`metrics.f1_score`                           macro-averaged\n'f1_weighted'                          :func:`metrics.f1_score`                           weighted average",
+      "label": "E4"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 553,
+      "end": 584,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+      "body": ".. _gridsearch_scoring:\n\nSpecifying an objective metric\n------------------------------\n\nBy default, parameter search uses the ``score`` function of the estimator\nto evaluate a parameter setting. These are the\n:func:`sklearn.metrics.accuracy_score` for classification and\n:func:`sklearn.metrics.r2_score` for regression.  For some applications,\nother scoring functions are better suited (for example in unbalanced\nclassification, the accuracy score is often uninformative). An alternative\nscoring function can be specified via the ``scoring`` parameter of most\nparameter search tools. See :ref:`scoring_parameter` for more details.\n\n.. _multimetric_grid_search:\n\nSpecifying multiple metrics for evaluation\n------------------------------------------\n\n:class:`GridSearchCV` and :class:`RandomizedSearchCV` allow specifying\nmultiple metrics for the ``scoring`` parameter.\n\nMultimetric scoring can either be specified as a list of strings of predefined\nscores names or a dict mapping the scorer name to the scorer function and/or\nthe predefined scorer name(s). See :ref:`multimetric_scoring` for more details.\n\nWhen specifying multiple metrics, the ``refit`` parameter must be set to the\nmetric (string) for which the ``best_params_`` will be found and used to build\nthe ``best_estimator_`` on the whole dataset. If the search should not be\nrefit, set ``refit=False``. Leaving refit to the default value ``None`` will\nresult in an error when using multiple metrics.\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "Use `scoring='balanced_accuracy'` and set `refit='balanced_accuracy'`.\n\n- `'balanced_accuracy'` is a valid scoring string name [E4], and balanced accuracy is described as averaging per-class sensitivity/specificity (or class-balanced precision/recall) across classes [E2], which matches \"equal weight per class.\"\n- For multi-metric search, `refit` must be set to the metric string used to select `best_params_` and build `best_estimator_`; leaving it `None` errors [E1][E5].\n\nNote: the excerpts do not explicitly state that `balanced_accuracy` is the only metric satisfying \"equal weight per class\"; that inference relies on the balanced-accuracy description in [E2].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M01-plan-0",
+    "primary-decompose-M01-answer-0"
+  ],
+  "evidence_tokens": 1989,
+  "online_ms": 2375.37
+}

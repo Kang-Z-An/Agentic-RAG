@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states the count cannot be determined because the bin's total sample count is missing, and the cited excerpts define the y-axis as a fraction of positives without providing per-bin counts.",
+  "calls": [
+    "judge-9eda227ab57ab60cae2b6eb3f08c5d89f36f4eab05bb057ca2cdc43eadc86b86-0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states the documentation cannot determine a ≥0.02 AUROC increase and cites the relevant note about isotonic ties affecting AUC.",
+  "calls": [
+    "judge-bbe132d939a508c0b946369f58c4a130d51c25e1f2f8c6192b94d3c8812e0c6f-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

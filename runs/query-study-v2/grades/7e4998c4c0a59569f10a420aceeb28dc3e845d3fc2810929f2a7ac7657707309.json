@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines the unsupported expansion size and cites the documented depth advantage for native categorical splits.",
+  "calls": [
+    "judge-7e4998c4c0a59569f10a420aceeb28dc3e845d3fc2810929f2a7ac7657707309-0"
+  ]
+}

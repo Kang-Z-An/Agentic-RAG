@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer does not name RobustScaler or median absolute error, and the cited excerpts do not support those specific recommendations.",
+  "calls": [
+    "judge-6391ab48f175689a65c1e4ebaca8ee135a117aec2c59c38ff218e3bd1c26f53a-0"
+  ]
+}

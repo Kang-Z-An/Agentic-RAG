@@ -1,0 +1,67 @@
+{
+  "id": "S12",
+  "question": "Which variable does the classifier permutation test shuffle, and what does a low p-value suggest?",
+  "queries": [
+    "permutation test classifier shuffle variable low p-value interpretation scikit-learn"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1993-L2024",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L457-L488",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L985-L1002"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 937,
+      "end": 968,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+      "body": "Cross validation and model selection\n====================================\n\nCross validation iterators can also be used to directly perform model\nselection using Grid Search for the optimal hyperparameters of the\nmodel. This is the topic of the next section: :ref:`grid_search`.\n\n.. _permutation_test_score:\n\nPermutation test score\n======================\n\n:func:`~sklearn.model_selection.permutation_test_score` offers another way\nto evaluate the performance of classifiers. It provides a permutation-based\np-value, which represents how likely an observed performance of the\nclassifier would be obtained by chance. The null hypothesis in this test is\nthat the classifier fails to leverage any statistical dependency between the\nfeatures and the labels to make correct predictions on left out data.\n:func:`~sklearn.model_selection.permutation_test_score` generates a null\ndistribution by calculating `n_permutations` different permutations of the\ndata. In each permutation the labels are randomly shuffled, thereby removing\nany dependency between the features and the labels. The p-value output\nis the fraction of permutations for which the average cross-validation score\nobtained by the model is better than the cross-validation score obtained by\nthe model using the original data. For reliable results ``n_permutations``\nshould typically be larger than 100 and ``cv`` between 3-10 folds.\n\nA low p-value provides evidence that the dataset contains real dependency\nbetween features and labels and the classifier was able to utilize this\nto obtain good results. A high p-value could be due to a lack of dependency\nbetween features and labels (there is no difference in feature values between\nthe classes) or because the classifier was not able to use the dependency in",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 961,
+      "end": 992,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992",
+      "body": "the model using the original data. For reliable results ``n_permutations``\nshould typically be larger than 100 and ``cv`` between 3-10 folds.\n\nA low p-value provides evidence that the dataset contains real dependency\nbetween features and labels and the classifier was able to utilize this\nto obtain good results. A high p-value could be due to a lack of dependency\nbetween features and labels (there is no difference in feature values between\nthe classes) or because the classifier was not able to use the dependency in\nthe data. In the latter case, using a more appropriate classifier that\nis able to utilize the structure in the data, would result in a lower\np-value.\n\nCross-validation provides information about how well a classifier generalizes,\nspecifically the range of expected errors of the classifier. However, a\nclassifier trained on a high dimensional dataset with no structure may still\nperform better than expected on cross-validation, just by chance.\nThis can typically happen with small datasets with less than a few hundred\nsamples.\n:func:`~sklearn.model_selection.permutation_test_score` provides information\non whether the classifier has found a real class structure and can help in\nevaluating the performance of the classifier.\n\nIt is important to note that this test has been shown to produce low\np-values even if there is only weak structure in the data because in the\ncorresponding permutated datasets there is absolutely no structure. This\ntest is therefore only able to show when the model reliably outperforms\nrandom guessing.\n\nFinally, :func:`~sklearn.model_selection.permutation_test_score` is computed\nusing brute force and internally fits ``(n_permutations + 1) * n_cv`` models.\nIt is therefore only tractable with small datasets for which fitting an\nindividual model is very fast.",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1993,
+      "end": 2024,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1993-L2024",
+      "body": ".. [Flach2008] Flach, Peter, and Edson Matsubara. `\"On classification, ranking,\n  and probability estimation.\" <https://drops.dagstuhl.de/opus/volltexte/2008/1382/>`_\n  Dagstuhl Seminar Proceedings. Schloss Dagstuhl-Leibniz-Zentrum fr Informatik (2008).\n\n.. _class_likelihood_ratios:\n\nClass likelihood ratios\n-----------------------\n\nThe :func:`class_likelihood_ratios` function computes the `positive and negative\nlikelihood ratios\n<https://en.wikipedia.org/wiki/Likelihood_ratios_in_diagnostic_testing>`_\n:math:`LR_\\pm` for binary classes, which can be interpreted as the ratio of\npost-test to pre-test odds as explained below. As a consequence, this metric is\ninvariant w.r.t. the class prevalence (the number of samples in the positive\nclass divided by the total number of samples) and **can be extrapolated between\npopulations regardless of any possible class imbalance.**\n\nThe :math:`LR_\\pm` metrics are therefore very useful in settings where the data\navailable to learn and evaluate a classifier is a study population with nearly\nbalanced classes, such as a case-control study, while the target application,\ni.e. the general population, has very low prevalence.\n\nThe positive likelihood ratio :math:`LR_+` is the probability of a classifier to\ncorrectly predict that a sample belongs to the positive class divided by the\nprobability of predicting the positive class for a sample belonging to the\nnegative class:\n\n.. math::\n\n   LR_+ = \\frac{\\text{PR}(P+|T+)}{\\text{PR}(P+|T-)}.\n",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 457,
+      "end": 488,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L457-L488",
+      "body": "\nLeave P Out (LPO)\n^^^^^^^^^^^^^^^^^\n\n:class:`LeavePOut` is very similar to :class:`LeaveOneOut` as it creates all\nthe possible training/test sets by removing :math:`p` samples from the complete\nset. For :math:`n` samples, this produces :math:`{n \\choose p}` train-test\npairs. Unlike :class:`LeaveOneOut` and :class:`KFold`, the test sets will\noverlap for :math:`p > 1`.\n\nExample of Leave-2-Out on a dataset with 4 samples::\n\n  >>> from sklearn.model_selection import LeavePOut\n\n  >>> X = np.ones(4)\n  >>> lpo = LeavePOut(p=2)\n  >>> for train, test in lpo.split(X):\n  ...     print(\"%s %s\" % (train, test))\n  [2 3] [0 1]\n  [1 3] [0 2]\n  [1 2] [0 3]\n  [0 3] [1 2]\n  [0 2] [1 3]\n  [0 1] [2 3]\n\n\n.. _ShuffleSplit:\n\nRandom permutations cross-validation a.k.a. Shuffle & Split\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nThe :class:`ShuffleSplit` iterator will generate a user defined number of",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 985,
+      "end": 1002,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L985-L1002",
+      "body": "corresponding permutated datasets there is absolutely no structure. This\ntest is therefore only able to show when the model reliably outperforms\nrandom guessing.\n\nFinally, :func:`~sklearn.model_selection.permutation_test_score` is computed\nusing brute force and internally fits ``(n_permutations + 1) * n_cv`` models.\nIt is therefore only tractable with small datasets for which fitting an\nindividual model is very fast.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_permutation_tests_for_classification.py`\n\n.. dropdown:: References\n\n  * Ojala and Garriga. `Permutation Tests for Studying Classifier Performance\n    <http://www.jmlr.org/papers/volume11/ojala10a/ojala10a.pdf>`_.\n    J. Mach. Learn. Res. 2010.",
+      "label": "E5"
+    }
+  ],
+  "answer": "The classifier permutation test shuffles the **labels**: \"In each permutation the labels are randomly shuffled, thereby removing any dependency between the features and the labels\" [E1].\n\nA low p-value \"provides evidence that the dataset contains real dependency between features and labels and the classifier was able to utilize this to obtain good results\" [E1][E2].",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-S12-plan-0",
+    "primary-rewrite-S12-answer-0"
+  ],
+  "evidence_tokens": 1659,
+  "online_ms": 1886.58
+}

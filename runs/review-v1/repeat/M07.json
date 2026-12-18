@@ -1,0 +1,20 @@
+{
+  "id": "M07",
+  "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M07.json",
+  "passages_sha256": "df12e0b711aa9720be5c0df76def6743e3e5bd9af243d0bc2330b0fd4d87a46b",
+  "context_sha256": "a3a22efd00501ee784077e70894acad3a942290f7f4f0ef2f20491140ec6f035",
+  "evidence_tokens": 1672,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M07-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use **`TransformedTargetRegressor`** as the wrapper and **`max_error`** as the metric.\n\n- `TransformedTargetRegressor` transforms targets `y` before fitting and maps predictions back to the original space via an inverse transform [E1]. It can be configured with either a `transformer` or `func`/`inverse_func` pair [E1][E3][E5].\n- `max_error` computes the maximum residual error, capturing the worst-case error between predicted and true values [E2].\n\nCaveat: the excerpts establish that predictions are mapped back to original space [E1] and that `max_error` measures worst-case error [E2], but they do not explicitly state that `max_error` is computed on the inverse-transformed predictions. That specific integration is not directly documented in the supplied excerpts.",
+  "complete": true
+}

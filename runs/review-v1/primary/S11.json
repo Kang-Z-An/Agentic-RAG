@@ -1,0 +1,20 @@
+{
+  "id": "S11",
+  "question": "If I run LeaveOneOut on 19 examples, how many fits do I need and how many examples are in each training set?",
+  "baseline": "runs/query-study-v2/primary/decompose/S11.json",
+  "passages_sha256": "552be68f581264d0850d631bd706a4c536abba59f74ed2430e06030e01ac2847",
+  "context_sha256": "2dbc392d0c6f281a7d1fb5ac074ce09d0dbfdcdbc06aff7e6d4fe3104c9a2bd5",
+  "evidence_tokens": 1040,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S11-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "For 19 examples, LeaveOneOut requires **19 fits** (one per left-out sample), and each training set contains **18 examples**.\n\n- For n samples, LOO produces n different training sets and n different test sets [E2].\n- Each learning set is created by taking all samples except one, so each model is trained on n − 1 samples [E2].\n- The documentation also states that LOO builds n models from n samples, each trained on n − 1 samples [E1].\n\nApplying n = 19: 19 fits, each training set has 18 examples.",
+  "complete": true
+}

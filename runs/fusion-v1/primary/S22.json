@@ -1,0 +1,282 @@
+{
+  "id": "S22",
+  "question": "Can a feature transformer without a transform method sit between two steps in a Pipeline? What rule applies to the last step?",
+  "queries": [
+    "Pipeline intermediate steps transform method requirement last step estimator fit transform",
+    "Pipeline final step estimator requirement fit predict transform method"
+  ],
+  "rankings": [
+    {
+      "query": "Pipeline intermediate steps transform method requirement last step estimator fit transform",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.6429116725921631
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.6421137452125549
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.5946420431137085
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+          0.4874957203865051
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.4819719195365906
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+          0.46926432847976685
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L337-L361",
+          0.4598029851913452
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.45100951194763184
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.4399039149284363
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.4325343072414398
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          0.40996813774108887
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.4089444577693939
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1273-L1304",
+          0.40421831607818604
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.40251049399375916
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.39239221811294556
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          0.3919408321380615
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.38943377137184143
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+          0.38796788454055786
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+          0.38472315669059753
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+          0.38005179166793823
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.03200204813108039
+        ]
+      ]
+    },
+    {
+      "query": "Pipeline final step estimator requirement fit predict transform method",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.7102263569831848
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.6825346350669861
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.6162939667701721
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.559001624584198
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.5341059565544128
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.5193321108818054
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.5049774646759033
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+          0.4980691969394684
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+          0.48825833201408386
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L337-L361",
+          0.4676913022994995
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.4551343321800232
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.43839383125305176
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+          0.4346124529838562
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.42845597863197327
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.4228232800960541
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.42140841484069824
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.41917288303375244
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.4065956473350525
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+          0.39469626545906067
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          0.39384719729423523
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.03225806451612903
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+      "body": "\nAll estimators in a pipeline, except the last one, must be transformers\n(i.e. must have a :term:`transform` method).\nThe last estimator may be any type (transformer, classifier, etc.).\n\n.. note::\n\n    Calling ``fit`` on the pipeline is the same as calling ``fit`` on\n    each estimator in turn, ``transform`` the input and pass it on to the next step.\n    The pipeline has all the methods that the last estimator in the pipeline has,\n    i.e. if the last estimator is a classifier, the :class:`Pipeline` can be used\n    as a classifier. If the last estimator is a transformer, again, so is the\n    pipeline.\n\n\nUsage\n-----\n\nBuild a pipeline\n................\n\nThe :class:`Pipeline` is built using a list of ``(key, value)`` pairs, where\nthe ``key`` is a string containing the name you want to give this step and ``value``\nis an estimator object::\n\n    >>> from sklearn.pipeline import Pipeline\n    >>> from sklearn.svm import SVC\n    >>> from sklearn.decomposition import PCA\n    >>> estimators = [('reduce_dim', PCA()), ('clf', SVC())]\n    >>> pipe = Pipeline(estimators)\n    >>> pipe\n    Pipeline(steps=[('reduce_dim', PCA()), ('clf', SVC())])",
+      "label": "E1"
+    },
+    {
+      "file": "compose.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+      "body": "\n.. _combining_estimators:\n\n==================================\nPipelines and composite estimators\n==================================\n\nTo build a composite estimator, transformers are usually combined with other\ntransformers or with :term:`predictors` (such as classifiers or regressors).\nThe most common tool used for composing estimators is a :ref:`Pipeline\n<pipeline>`. Pipelines require all steps except the last to be a\n:term:`transformer`. The last step can be anything, a transformer, a\n:term:`predictor`, or a clustering estimator which might have or not have a\n`.predict(...)` method. A pipeline exposes all methods provided by the last\nestimator: if the last step provides a `transform` method, then the pipeline\nwould have a `transform` method and behave like a transformer. If the last step\nprovides a `predict` method, then the pipeline would expose that method, and\ngiven a data :term:`X`, use all steps except the last to transform the data,\nand then give that transformed data to the `predict` method of the last step of\nthe pipeline. The class :class:`Pipeline` is often used in combination with\n:ref:`ColumnTransformer <column_transformer>` or\n:ref:`FeatureUnion <feature_union>` which concatenate the output of transformers\ninto a composite feature space.\n:ref:`TransformedTargetRegressor <transformed_target_regressor>`\ndeals with transforming the :term:`target` (i.e. log-transform :term:`y`).\n\n.. _pipeline:\n\nPipeline: chaining estimators\n=============================\n\n.. currentmodule:: sklearn.pipeline",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+      "body": "deals with transforming the :term:`target` (i.e. log-transform :term:`y`).\n\n.. _pipeline:\n\nPipeline: chaining estimators\n=============================\n\n.. currentmodule:: sklearn.pipeline\n\n:class:`Pipeline` can be used to chain multiple estimators\ninto one. This is useful as there is often a fixed sequence\nof steps in processing the data, for example feature selection, normalization\nand classification. :class:`Pipeline` serves multiple purposes here:\n\nConvenience and encapsulation\n    You only have to call :term:`fit` and :term:`predict` once on your\n    data to fit a whole sequence of estimators.\nJoint parameter selection\n    You can :ref:`grid search <grid_search>`\n    over parameters of all estimators in the pipeline at once.\nSafety\n    Pipelines help avoid leaking statistics from your test data into the\n    trained model in cross-validation, by ensuring that the same samples are\n    used to train the transformers and predictors.\n\nAll estimators in a pipeline, except the last one, must be transformers\n(i.e. must have a :term:`transform` method).\nThe last estimator may be any type (transformer, classifier, etc.).\n\n.. note::\n\n    Calling ``fit`` on the pipeline is the same as calling ``fit`` on",
+      "label": "E3"
+    }
+  ],
+  "evidence_tokens": 929,
+  "retrieval_ms": 2.311292104423046,
+  "reused": false,
+  "answer": "No. All estimators in a pipeline except the last one must be transformers, i.e. must have a `transform` method [E1][E3]. So a feature transformer without a `transform` method cannot sit between two steps.\n\nRule for the last step: the last estimator may be any type (transformer, classifier, etc.) [E1][E3]; it can be a transformer, a predictor, or a clustering estimator that may or may not have a `predict` method [E2]. The pipeline exposes the methods of the last estimator [E1][E2].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S22-answer-0"
+  ]
+}

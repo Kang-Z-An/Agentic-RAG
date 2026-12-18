@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly describes halving resource allocation and warm_start for adding estimators, with both claims supported by the cited excerpts.",
+  "calls": [
+    "judge-3f14a6a92987d2cf7f9729adeea3ac8af9aea42337730c38ff67637275b9f4ff-0"
+  ]
+}

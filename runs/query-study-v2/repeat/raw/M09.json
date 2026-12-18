@@ -1,0 +1,66 @@
+{
+  "id": "M09",
+  "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?",
+  "queries": [
+    "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "calibration.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "body": "\nThe :class:`CalibratedClassifierCV` class is used to calibrate a classifier.\n\n:class:`CalibratedClassifierCV` uses a cross-validation approach to ensure\nunbiased data is always used to fit the calibrator. The data is split into k\n`(train_set, test_set)` couples (as determined by `cv`). When `ensemble=True`\n(default), the following procedure is repeated independently for each\ncross-validation split:\n\n1. a clone of `base_estimator` is trained on the train subset\n2. the trained `base_estimator` makes predictions on the test subset\n3. the predictions are used to fit a calibrator (either a sigmoid or isotonic\n   regressor) (when the data is multiclass, a calibrator is fit for every class)\n\nThis results in an\nensemble of k `(classifier, calibrator)` couples where each calibrator maps\nthe output of its corresponding classifier into [0, 1]. Each couple is exposed\nin the `calibrated_classifiers_` attribute, where each entry is a calibrated\nclassifier with a :term:`predict_proba` method that outputs calibrated\nprobabilities. The output of :term:`predict_proba` for the main\n:class:`CalibratedClassifierCV` instance corresponds to the average of the\npredicted probabilities of the `k` estimators in the `calibrated_classifiers_`\nlist. The output of :term:`predict` is the class that has the highest\nprobability.\n\nIt is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is",
+      "label": "E1"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 385,
+      "end": 416,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+      "body": ":func:`~sklearn.model_selection.cross_val_score` **significantly differ in\neach case**:\n\n- Since `rf_123` was passed an integer, every call to `fit` uses the same RNG:\n  this means that all random characteristics of the random forest estimator\n  will be the same for each of the 5 folds of the CV procedure. In\n  particular, the (randomly chosen) subset of features of the estimator will\n  be the same across all folds.\n- Since `rf_inst` was passed a `RandomState` instance, each call to `fit`\n  starts from a different RNG. As a result, the random subset of features\n  will be different for each folds.\n\nWhile having a constant estimator RNG across folds isn't inherently wrong, we\nusually want CV results that are robust w.r.t. the estimator's randomness. As\na result, passing an instance instead of an integer may be preferable, since\nit will allow the estimator RNG to vary for each fold.\n\n.. note::\n    Here, :func:`~sklearn.model_selection.cross_val_score` will use a\n    non-randomized CV splitter (as is the default), so both estimators will\n    be evaluated on the same splits. This section is not about variability in\n    the splits. Also, whether we pass an integer or an instance to\n    :func:`~sklearn.datasets.make_classification` isn't relevant for our\n    illustration purpose: what matters is what we pass to the\n    :class:`~sklearn.ensemble.RandomForestClassifier` estimator.\n\n.. dropdown:: Cloning\n\n    Another subtle side effect of passing `RandomState` instances is how\n    :func:`~sklearn.base.clone` will work::\n\n        >>> from sklearn import clone",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 913,
+      "end": 944,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+      "body": "validation result. However, the opposite may be true if the samples are not\nindependently and identically distributed. For example, if samples correspond\nto news articles, and are ordered by their time of publication, then shuffling\nthe data will likely lead to a model that is overfit and an inflated validation\nscore: it will be tested on samples that are artificially similar (close in\ntime) to training samples.\n\nSome cross validation iterators, such as :class:`KFold`, have an inbuilt option\nto shuffle the data indices before splitting them. Note that:\n\n* This consumes less memory than shuffling the data directly.\n* By default no shuffling occurs, including for the (stratified) K fold cross-\n  validation performed by specifying ``cv=some_integer`` to\n  :func:`cross_val_score`, grid search, etc. Keep in mind that\n  :func:`train_test_split` still returns a random split.\n* The ``random_state`` parameter defaults to ``None``, meaning that the\n  shuffling will be different every time ``KFold(..., shuffle=True)`` is\n  iterated. However, ``GridSearchCV`` will use the same shuffling for each set\n  of parameters validated by a single call to its ``fit`` method.\n* To get identical results for each split, set ``random_state`` to an integer.\n\nFor more details on how to control the randomness of cv splitters and avoid\ncommon pitfalls, see :ref:`randomness`.\n\nCross validation and model selection\n====================================\n\nCross validation iterators can also be used to directly perform model\nselection using Grid Search for the optimal hyperparameters of the\nmodel. This is the topic of the next section: :ref:`grid_search`.\n\n.. _permutation_test_score:",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+      "body": "stratified sampling as implemented in :class:`StratifiedKFold` and\n:class:`StratifiedShuffleSplit` to ensure that relative class frequencies is\napproximately preserved in each train and validation fold.\n\n.. _stratified_k_fold:\n\nStratified k-fold\n^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedKFold` is a variation of *k-fold* which returns *stratified*\nfolds: each set contains approximately the same percentage of samples of each\ntarget class as the complete set.\n\nHere is an example of stratified 3-fold cross-validation on a dataset with 50 samples from\ntwo unbalanced classes.  We show the number of samples in each class and compare with\n:class:`KFold`.\n\n  >>> from sklearn.model_selection import StratifiedKFold, KFold\n  >>> import numpy as np\n  >>> X, y = np.ones((50, 1)), np.hstack(([0] * 45, [1] * 5))\n  >>> skf = StratifiedKFold(n_splits=3)\n  >>> for train, test in skf.split(X, y):\n  ...     print('train -  {}   |   test -  {}'.format(\n  ...         np.bincount(y[train]), np.bincount(y[test])))\n  train -  [30  3]   |   test -  [15  2]\n  train -  [30  3]   |   test -  [15  2]\n  train -  [30  4]   |   test -  [15  1]\n  >>> kf = KFold(n_splits=3)\n  >>> for train, test in kf.split(X, y):\n  ...     print('train -  {}   |   test -  {}'.format(\n  ...         np.bincount(y[train]), np.bincount(y[test])))\n  train -  [28  5]   |   test -  [17]",
+      "label": "E4"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 433,
+      "end": 464,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464",
+      "body": "    If an integer were passed, `a` and `b` would be exact clones and they would not\n    influence each other.\n\n    .. warning::\n        Even though :func:`~sklearn.base.clone` is rarely used in user code, it is\n        called pervasively throughout scikit-learn codebase: in particular, most\n        meta-estimators that accept non-fitted estimators call\n        :func:`~sklearn.base.clone` internally\n        (:class:`~sklearn.model_selection.GridSearchCV`,\n        :class:`~sklearn.ensemble.StackingClassifier`,\n        :class:`~sklearn.calibration.CalibratedClassifierCV`, etc.).\n\n\nCV splitters\n............\n\nWhen passed a `RandomState` instance, CV splitters yield different splits\neach time `split` is called. When comparing different estimators, this can\nlead to overestimating the variance of the difference in performance between\nthe estimators::\n\n    >>> from sklearn.naive_bayes import GaussianNB\n    >>> from sklearn.discriminant_analysis import LinearDiscriminantAnalysis\n    >>> from sklearn.datasets import make_classification\n    >>> from sklearn.model_selection import KFold\n    >>> from sklearn.model_selection import cross_val_score\n    >>> import numpy as np\n\n    >>> rng = np.random.RandomState(0)\n    >>> X, y = make_classification(random_state=rng)\n    >>> cv = KFold(shuffle=True, random_state=rng)\n    >>> lda = LinearDiscriminantAnalysis()",
+      "label": "E5"
+    }
+  ],
+  "answer": "Checking class presence in every fold is necessary because a class-aware splitter only approximately preserves class frequencies; it does not guarantee every class appears in both train and test subsets of every split.\n\n- Stratified splitters ensure that relative class frequencies are approximately preserved in each train and validation fold [E4].\n- For `CalibratedClassifierCV` with `ensemble=True`, all classes should be present in both train and test subsets for every split [E1].\n- If a class is absent from the train subset, its predicted probability defaults to 0 for that split’s `(classifier, calibrator)` couple, which skews `predict_proba` because it averages across all couples [E1].\n- The excerpt also begins to state a consequence when a class is absent from the test subset, but the supplied text is truncated at “the calibrator for that class … is” [E1], so the full documented consequence cannot be determined from the provided excerpts.\n\nThus, even with a class-aware splitter, you should verify class presence per fold to avoid the documented train-subset absence problem and to catch any test-subset absence issue whose full explanation is missing from the excerpt.",
+  "complete": true,
+  "calls": [
+    "repeat-raw-M09-answer-0"
+  ],
+  "evidence_tokens": 2009,
+  "online_ms": 2088.12
+}

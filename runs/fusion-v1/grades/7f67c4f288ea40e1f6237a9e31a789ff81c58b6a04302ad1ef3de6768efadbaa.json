@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states 19 fits and 18 examples per training set, supported by E1 and E2.",
+  "calls": [
+    "judge-7f67c4f288ea40e1f6237a9e31a789ff81c58b6a04302ad1ef3de6768efadbaa-0"
+  ],
+  "reused_verdict": false
+}

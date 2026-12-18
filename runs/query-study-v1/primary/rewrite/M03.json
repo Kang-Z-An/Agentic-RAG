@@ -1,0 +1,67 @@
+{
+  "id": "M03",
+  "question": "I need an unbiased per-row prediction feature for stacking. What restriction must my splitter satisfy, and what input does the stack's final estimator consume?",
+  "queries": [
+    "stacking cross_val_predict unbiased per-row predictions splitter restriction final estimator input"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "ensemble.rst",
+      "start": 1513,
+      "end": 1544,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+      "body": "   >>> reg1 = GradientBoostingRegressor(random_state=1)\n   >>> reg2 = RandomForestRegressor(random_state=1)\n   >>> reg3 = LinearRegression()\n   >>> ereg = VotingRegressor(estimators=[('gb', reg1), ('rf', reg2), ('lr', reg3)])\n   >>> ereg = ereg.fit(X, y)\n\n.. figure:: ../auto_examples/ensemble/images/sphx_glr_plot_voting_regressor_001.png\n    :target: ../auto_examples/ensemble/plot_voting_regressor.html\n    :align: center\n    :scale: 75%\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_voting_regressor.py`\n\n.. _stacking:\n\nStacked generalization\n======================\n\nStacked generalization is a method for combining estimators to reduce their\nbiases [W1992]_ [HTF]_. More precisely, the predictions of each individual\nestimator are stacked together and used as input to a final estimator to\ncompute the prediction. This final estimator is trained through\ncross-validation.\n\nThe :class:`StackingClassifier` and :class:`StackingRegressor` provide such\nstrategies which can be applied to classification and regression problems.\n\nThe `estimators` parameter corresponds to the list of the estimators which\nare stacked together in parallel on the input data. It should be given as a\nlist of names and estimators::",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1537,
+      "end": 1568,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+      "body": "cross-validation.\n\nThe :class:`StackingClassifier` and :class:`StackingRegressor` provide such\nstrategies which can be applied to classification and regression problems.\n\nThe `estimators` parameter corresponds to the list of the estimators which\nare stacked together in parallel on the input data. It should be given as a\nlist of names and estimators::\n\n  >>> from sklearn.linear_model import RidgeCV, LassoCV\n  >>> from sklearn.neighbors import KNeighborsRegressor\n  >>> estimators = [('ridge', RidgeCV()),\n  ...               ('lasso', LassoCV(random_state=42)),\n  ...               ('knr', KNeighborsRegressor(n_neighbors=20,\n  ...                                           metric='euclidean'))]\n\nThe `final_estimator` will use the predictions of the `estimators` as input. It\nneeds to be a classifier or a regressor when using :class:`StackingClassifier`\nor :class:`StackingRegressor`, respectively::\n\n  >>> from sklearn.ensemble import GradientBoostingRegressor\n  >>> from sklearn.ensemble import StackingRegressor\n  >>> final_estimator = GradientBoostingRegressor(\n  ...     n_estimators=25, subsample=0.5, min_samples_leaf=25, max_features=1,\n  ...     random_state=42)\n  >>> reg = StackingRegressor(\n  ...     estimators=estimators,\n  ...     final_estimator=final_estimator)\n\nTo train the `estimators` and `final_estimator`, the `fit` method needs\nto be called on the training data::\n",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1561,
+      "end": 1592,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+      "body": "  ...     random_state=42)\n  >>> reg = StackingRegressor(\n  ...     estimators=estimators,\n  ...     final_estimator=final_estimator)\n\nTo train the `estimators` and `final_estimator`, the `fit` method needs\nto be called on the training data::\n\n  >>> from sklearn.datasets import load_diabetes\n  >>> X, y = load_diabetes(return_X_y=True)\n  >>> from sklearn.model_selection import train_test_split\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y,\n  ...                                                     random_state=42)\n  >>> reg.fit(X_train, y_train)\n  StackingRegressor(...)\n\nDuring training, the `estimators` are fitted on the whole training data\n`X_train`. They will be used when calling `predict` or `predict_proba`. To\ngeneralize and avoid over-fitting, the `final_estimator` is trained on\nout-samples using :func:`sklearn.model_selection.cross_val_predict` internally.\n\nFor :class:`StackingClassifier`, note that the output of the ``estimators`` is\ncontrolled by the parameter `stack_method` and it is called by each estimator.\nThis parameter is either a string, being estimator method names, or `'auto'`\nwhich will automatically identify an available method depending on the\navailability, tested in the order of preference: `predict_proba`,\n`decision_function` and `predict`.\n\nA :class:`StackingRegressor` and :class:`StackingClassifier` can be used as\nany other regressor or classifier, exposing a `predict`, `predict_proba`, or\n`decision_function` method, e.g.::\n",
+      "label": "E3"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+      "body": "\nIt is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is\nfit on data with no positive class. This results in ineffective calibration.\n\nWhen `ensemble=False`, cross-validation is used to obtain 'unbiased'\npredictions for all the data, via\n:func:`~sklearn.model_selection.cross_val_predict`.\nThese unbiased predictions are then used to train the calibrator. The attribute\n`calibrated_classifiers_` consists of only one `(classifier, calibrator)`\ncouple where the classifier is the `base_estimator` trained on all the data.\nIn this case the output of :term:`predict_proba` for\n:class:`CalibratedClassifierCV` is the predicted probabilities obtained\nfrom the single `(classifier, calibrator)` couple.\n\nThe main advantage of `ensemble=True` is to benefit from the traditional\nensembling effect (similar to :ref:`bagging`). The resulting ensemble should\nboth be well calibrated and slightly more accurate than with `ensemble=False`.\nThe main advantage of using `ensemble=False` is computational: it reduces the\noverall fit time by training only a single base classifier and calibrator\npair, decreases the final model size and increases prediction speed.\n\nAlternatively an already fitted classifier can be calibrated by using a\n:class:`~sklearn.frozen.FrozenEstimator` as\n``CalibratedClassifierCV(estimator=FrozenEstimator(estimator))``.\nIt is up to the user to make sure that the data used for fitting the classifier\nis disjoint from the data used for fitting the regressor.",
+      "label": "E4"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1609,
+      "end": 1640,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+      "body": "base layer and even sometimes outperforms it by combining the different\nstrengths of the these predictors. However, training a stacking predictor is\ncomputationally expensive.\n\n.. note::\n   For :class:`StackingClassifier`, when using `stack_method_='predict_proba'`,\n   the first column is dropped when the problem is a binary classification\n   problem. Indeed, both probability columns predicted by each estimator are\n   perfectly collinear.\n\n.. note::\n   Multiple stacking layers can be achieved by assigning `final_estimator` to\n   a :class:`StackingClassifier` or :class:`StackingRegressor`::\n\n    >>> final_layer_rfr = RandomForestRegressor(\n    ...     n_estimators=10, max_features=1, max_leaf_nodes=5,random_state=42)\n    >>> final_layer_gbr = GradientBoostingRegressor(\n    ...     n_estimators=10, max_features=1, max_leaf_nodes=5,random_state=42)\n    >>> final_layer = StackingRegressor(\n    ...     estimators=[('rf', final_layer_rfr),\n    ...                 ('gbrt', final_layer_gbr)],\n    ...     final_estimator=RidgeCV()\n    ...     )\n    >>> multi_layer_regressor = StackingRegressor(\n    ...     estimators=[('ridge', RidgeCV()),\n    ...                 ('lasso', LassoCV(random_state=42)),\n    ...                 ('knr', KNeighborsRegressor(n_neighbors=20,\n    ...                                             metric='euclidean'))],\n    ...     final_estimator=final_layer\n    ... )\n    >>> multi_layer_regressor.fit(X_train, y_train)\n    StackingRegressor(...)",
+      "label": "E5"
+    }
+  ],
+  "answer": "The final estimator consumes the predictions of the base estimators as input [E2]. To avoid over-fitting, the final estimator is trained on out-of-sample predictions generated internally via `cross_val_predict` [E3].\n\nRegarding the splitter restriction: the supplied excerpts do not state a specific splitter requirement for stacking. The only splitter-related constraint given is for calibration with `ensemble=True`, where all classes must be present in both train and test subsets for every split [E4] — but that passage concerns `CalibratedClassifierCV`, not stacking. Therefore, the exact splitter restriction for stacking cannot be determined from these excerpts; the relevant documentation on the `cv` parameter for `StackingClassifier`/`StackingRegressor` is missing.",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-M03-plan-0",
+    "primary-rewrite-M03-answer-0"
+  ],
+  "evidence_tokens": 1895,
+  "online_ms": 2287.98
+}

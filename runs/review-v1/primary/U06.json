@@ -1,0 +1,20 @@
+{
+  "id": "U06",
+  "question": "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?",
+  "baseline": "runs/query-study-v2/primary/decompose/U06.json",
+  "passages_sha256": "3c09cab117e5342b3ce69835a4219024141cdec66ed54e0a3bd2f90bf4833f94",
+  "context_sha256": "ae800079bb8da86f4da1e5e1f7c7bf25fa5bb8ff7619e2145a993bec9dfdc0fd",
+  "evidence_tokens": 1975,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U06-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The MSE cannot be determined from the given information.\n\n- R-squared (0.70) and MSE are distinct regression metrics; the documentation lists them separately as `'r2'` and `'neg_mean_squared_error'` [E1], and defines MSE as the mean of squared errors [E3], without providing any formula converting R² to MSE.\n- The number of trees (200) is not relevant to computing MSE from R² based on these excerpts.\n- To compute MSE from R², one would need the variance of the target variable (since R² = 1 − MSE/Var(y)), but no such value is supplied in the documentation.\n\nMissing information: the variance (or standard deviation) of the held-out target values, or the MSE itself.",
+  "complete": true
+}

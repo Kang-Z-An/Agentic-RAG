@@ -1,0 +1,298 @@
+{
+  "id": "M08",
+  "question": "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?",
+  "queries": [
+    "SelectFromModel feature selection with fitted estimator feature_importances_ threshold",
+    "feature importance bias high cardinality identifier column impurity-based importance"
+  ],
+  "rankings": [
+    {
+      "query": "SelectFromModel feature selection with fitted estimator feature_importances_ threshold",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L337-L352",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1081-L1112",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1057-L1088",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          0.43485236167907715
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          0.40557020902633667
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          0.40440988540649414
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.39937156438827515
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.396148681640625
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.3808251619338989
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          0.37719881534576416
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+          0.3700678050518036
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          0.3667506277561188
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+          0.363996297121048
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.35738521814346313
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          0.3525599539279938
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L241-L272",
+          0.35132715106010437
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+          0.34626370668411255
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.3454485833644867
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L337-L352",
+          0.3450624346733093
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.34022894501686096
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L577-L608",
+          0.3322797417640686
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+          0.33226102590560913
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L1-L32",
+          0.3312874436378479
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          0.030798389007344232
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          0.030621785881252923
+        ]
+      ]
+    },
+    {
+      "query": "feature importance bias high cardinality identifier column impurity-based importance",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1273-L1304",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L913-L944"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.5030741691589355
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1153-L1184",
+          0.2717966139316559
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+          0.26814520359039307
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+          0.2600557804107666
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2089-L2120",
+          0.25936299562454224
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+          0.2565532624721527
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992",
+          0.25549745559692383
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.25514835119247437
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.2511875629425049
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+          0.2508699893951416
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.24511420726776123
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+          0.23704829812049866
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          0.23181051015853882
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.22789326310157776
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+          0.22753870487213135
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+          0.2267303168773651
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.2224084734916687
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.22193807363510132
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L73-L104",
+          0.22177241742610931
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+          0.21797522902488708
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.030834914611005692
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+      "body": "features that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature\n  elimination example with automatic tuning of the number of features\n  selected with cross-validation.\n\n.. _select_from_model:\n\nFeature selection using SelectFromModel\n=======================================\n\n:class:`SelectFromModel` is a meta-transformer that can be used alongside any\nestimator that assigns importance to each feature through a specific attribute (such as\n``coef_``, ``feature_importances_``) or via an `importance_getter` callable after fitting.\nThe features are considered unimportant and removed if the corresponding\nimportance of the feature values are below the provided\n``threshold`` parameter. Apart from specifying the threshold numerically,\nthere are built-in heuristics for finding a threshold using a string argument.\nAvailable heuristics are \"mean\", \"median\" and float multiples of these like\n\"0.1*mean\". In combination with the `threshold` criteria, one can use the\n`max_features` parameter to set a limit on the number of features to select.\n\nFor examples on how it is to be used refer to the sections below.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1129,
+      "end": 1160,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+      "body": "the top of the tree contribute to the final prediction decision of a\nlarger fraction of the input samples. The **expected fraction of the\nsamples** they contribute to can thus be used as an estimate of the\n**relative importance of the features**. In scikit-learn, the fraction of\nsamples a feature contributes to is combined with the decrease in impurity\nfrom splitting them to create a normalized estimate of the predictive power\nof that feature.\n\nBy **averaging** the estimates of predictive ability over several randomized\ntrees one can **reduce the variance** of such an estimate and use it\nfor feature selection. This is known as the mean decrease in impurity, or MDI.\nRefer to [L2014]_ for more information on MDI and feature importance\nevaluation with Random Forests.\n\n.. warning::\n\n  The impurity-based feature importances computed on tree-based models suffer\n  from two flaws that can lead to misleading conclusions. First they are\n  computed on statistics derived from the training dataset and therefore **do\n  not necessarily inform us on which features are most important to make good\n  predictions on held-out dataset**. Secondly, **they favor high cardinality\n  features**, that is features with many unique values.\n  :ref:`permutation_importance` is an alternative to impurity-based feature\n  importance that does not suffer from these flaws. These two methods of\n  obtaining feature importance are explored in:\n  :ref:`sphx_glr_auto_examples_inspection_plot_permutation_importance.py`.\n\nIn practice those estimates are stored as an attribute named\n``feature_importances_`` on the fitted model. This is an array with shape\n``(n_features,)`` whose values are positive and sum to 1.0. The higher\nthe value, the more important is the contribution of the matching feature\nto the prediction function.",
+      "label": "E2"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+      "body": "Forward-SFS is a greedy procedure that iteratively finds the best new feature\nto add to the set of selected features. Concretely, we initially start with\nzero features and find the one feature that maximizes a cross-validated score\nwhen an estimator is trained on this single feature. Once that first feature\nis selected, we repeat the procedure by adding a new feature to the set of\nselected features. The procedure stops when the desired number of selected\nfeatures is reached, as determined by the `n_features_to_select` parameter.\n\nBackward-SFS follows the same idea but works in the opposite direction:\ninstead of starting with no features and greedily adding features, we start\nwith *all* the features and greedily *remove* features from the set. The\n`direction` parameter controls whether forward or backward SFS is used.\n\n.. dropdown:: Details on Sequential Feature Selection\n\n  In general, forward and backward selection do not yield equivalent results.\n  Also, one may be much faster than the other depending on the requested number\n  of selected features: if we have 10 features and ask for 7 selected features,\n  forward selection would need to perform 7 iterations while backward selection\n  would only need to perform 3.\n\n  SFS differs from :class:`~sklearn.feature_selection.RFE` and\n  :class:`~sklearn.feature_selection.SelectFromModel` in that it does not\n  require the underlying model to expose a `coef_` or `feature_importances_`\n  attribute. It may however be slower considering that more models need to be\n  evaluated, compared to the other approaches. For example in backward\n  selection, the iteration going from `m` features to `m - 1` features using k-fold\n  cross-validation requires fitting `m * k` models, while\n  :class:`~sklearn.feature_selection.RFE` would require only a single fit, and\n  :class:`~sklearn.feature_selection.SelectFromModel` always just does a single\n  fit and requires no iterations.\n",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 865,
+      "end": 896,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+      "body": "If there are infrequent categories with the same cardinality at the cutoff of\n`max_categories`, then then the first `max_categories` are taken based on lexicon\nordering. In the following example, \"b\", \"c\", and \"d\", have the same cardinality\nand with `max_categories=2`, \"b\" and \"c\" are infrequent because they have a higher\nlexicon order.\n\n   >>> X = np.asarray([[\"a\"] * 20 + [\"b\"] * 10 + [\"c\"] * 10 + [\"d\"] * 10], dtype=object).T\n   >>> enc = preprocessing.OneHotEncoder(max_categories=3).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['b', 'c'], dtype=object)]\n\n.. _target_encoder:\n\nTarget Encoder\n--------------\n\n.. currentmodule:: sklearn.preprocessing\n\nThe :class:`TargetEncoder` uses the target mean conditioned on the categorical\nfeature for encoding unordered categories, i.e. nominal categories [PAR]_\n[MIC]_. This encoding scheme is useful with categorical features with high\ncardinality, where one-hot encoding would inflate the feature space making it\nmore expensive for a downstream model to process. A classical example of high\ncardinality categories are location based such as zip code or region.\n\n.. dropdown:: Binary classification targets\n\n  For the binary classification target, the target encoding is given by:\n\n  .. math::\n      S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\n",
+      "label": "E4"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+      "body": "\"0.1*mean\". In combination with the `threshold` criteria, one can use the\n`max_features` parameter to set a limit on the number of features to select.\n\nFor examples on how it is to be used refer to the sections below.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`\n\n.. _l1_feature_selection:\n\nL1-based feature selection\n--------------------------\n\n.. currentmodule:: sklearn\n\n:ref:`Linear models <linear_model>` penalized with the L1 norm have\nsparse solutions: many of their estimated coefficients are zero. When the goal\nis to reduce the dimensionality of the data to use with another classifier,\nthey can be used along with :class:`~feature_selection.SelectFromModel`\nto select the non-zero coefficients. In particular, sparse estimators useful\nfor this purpose are the :class:`~linear_model.Lasso` for regression, and\nof :class:`~linear_model.LogisticRegression` and :class:`~svm.LinearSVC`\nfor classification::\n\n  >>> from sklearn.svm import LinearSVC\n  >>> from sklearn.datasets import load_iris\n  >>> from sklearn.feature_selection import SelectFromModel\n  >>> X, y = load_iris(return_X_y=True)\n  >>> X.shape\n  (150, 4)\n  >>> lsvc = LinearSVC(C=0.01, penalty=\"l1\", dual=False).fit(X, y)",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1894,
+  "retrieval_ms": 6.483625154942274,
+  "reused": false,
+  "answer": "**Selector:** `SelectFromModel` is the meta-transformer that works with any estimator assigning feature importance via an attribute such as `coef_` or `feature_importances_` (or an `importance_getter` callable) after fitting, and it removes features whose importance falls below the `threshold` parameter [E1]. It supports numeric thresholds plus heuristics like \"mean\", \"median\", and multiples such as \"0.1*mean\", and can be combined with `max_features` [E1].\n\n**Bias:** Impurity-based (MDI) importances from tree-based models **favor high-cardinality features**, i.e., features with many unique values [E2]. An ID-like column has many unique values, so it could appear overly important under this measure. These importances are also computed on training statistics and \"do not necessarily inform us on which features are most important to make good predictions on held-out dataset\" [E2]. Permutation importance is noted as an alternative that does not suffer from these flaws [E2].",
+  "complete": true,
+  "answer_receipts": [
+    "repeat-M08-answer-0"
+  ]
+}

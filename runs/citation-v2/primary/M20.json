@@ -1,0 +1,143 @@
+{
+  "id": "M20",
+  "question": "A sensor pipeline uses distance-based imputation. Can neighbors differ for two missing measurements in one row, and how do I evaluate the imputed-data classifier repeatedly on the exact same randomized folds across calls?",
+  "before": "Yes. For KNNImputer, \"If a sample has more than one feature missing, then the neighbors for that sample can be different depending on the particular feature being imputed\" [E1].\n\nTo evaluate repeatedly on the exact same randomized folds across calls, set the CV splitter's `random_state` to an integer: \"To get identical results for each split, set `random_state` to an integer\" [E4]. Note that with `random_state=None`, shuffling differs each time `KFold(..., shuffle=True)` is iterated [E4], and `cross_val_score` calls `cv.split` on the same KFold instance but splits differ each time [E2].",
+  "after": "Yes. For KNNImputer, \"If a sample has more than one feature missing, then the neighbors for that sample can be different depending on the particular feature being imputed\" [E1].\n\nTo evaluate repeatedly on the exact same randomized folds across calls, set the CV splitter's `random_state` to an integer: \"To get identical results for each split, set `random_state` to an integer\" [E4]. Note that with `random_state=None`, shuffling differs each time `KFold(..., shuffle=True)` is iterated [E4], and `cross_val_score` calls `cv.split` on the same KFold instance but splits differ each time [E2].",
+  "body_sha256": "95ed6332b07cb459f56afdd8a55a990ab4b892bae66098428b4edc4da78edcb6",
+  "context_sha256": "344b029d55597fb285b3df4e9cf8630cd0a91d78471b598747ab420673ab20c4",
+  "units": [
+    {
+      "u": 1,
+      "text": "Yes.",
+      "start": 3,
+      "end": 3,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "For KNNImputer, \"If a sample has more than one feature missing, then the neighbors for that sample can be different depending on the particular feature being imputed\"",
+      "start": 172,
+      "end": 176,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "To evaluate repeatedly on the exact same randomized folds across calls, set the CV splitter's `random_state` to an integer: \"To get identical results for each split, set `random_state` to an integer\"",
+      "start": 379,
+      "end": 383,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "Note that with `random_state=None`, shuffling differs each time `KFold(..., shuffle=True)` is iterated",
+      "start": 488,
+      "end": 492,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", and `cross_val_score` calls `cv.split` on the same KFold instance but splits differ each time",
+      "start": 588,
+      "end": 592,
+      "ids": [
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        2
+      ],
+      "why": "E1 states neighbors can differ per feature."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        1
+      ],
+      "why": "E1 contains the exact quoted statement."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 says set random_state to integer for identical splits."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [
+        5
+      ],
+      "why": "E4 states shuffling differs each iteration when random_state=None."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [
+        4
+      ],
+      "why": "E2 says cross_val_score calls cv.split on same instance but splits differ."
+    }
+  ],
+  "calls": [
+    "primary-M20-edit-0",
+    "primary-M20-audit-1-5-0"
+  ]
+}

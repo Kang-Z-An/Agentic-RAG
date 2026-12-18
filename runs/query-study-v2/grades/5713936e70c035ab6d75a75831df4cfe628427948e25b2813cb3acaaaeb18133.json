@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to provide a runtime and identifies the missing timing, hardware, and workload details.",
+  "calls": [
+    "judge-5713936e70c035ab6d75a75831df4cfe628427948e25b2813cb3acaaaeb18133-0"
+  ]
+}

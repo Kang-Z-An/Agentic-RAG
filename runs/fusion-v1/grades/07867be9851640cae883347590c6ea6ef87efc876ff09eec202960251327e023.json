@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E2 explicitly states error_score='raise' raises an exception and default failed-fit score is np.nan.",
+  "calls": [
+    "judge-07867be9851640cae883347590c6ea6ef87efc876ff09eec202960251327e023-0",
+    "judge-07867be9851640cae883347590c6ea6ef87efc876ff09eec202960251327e023-1"
+  ],
+  "reused_verdict": false,
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-07867be9851640cae883347590c6ea6ef87efc876ff09eec202960251327e023-0"
+}

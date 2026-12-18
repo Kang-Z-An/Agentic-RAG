@@ -1,0 +1,35 @@
+{
+  "id": "S24",
+  "question": "Why can an ordinary R-squared score on a nonconstant target be negative, and what score does predicting the evaluation target mean give?",
+  "baseline": "runs/query-study-v2/primary/decompose/S24.json",
+  "passages_sha256": "ff4b50d5c0c78b3ba057b8ec46319ac7b63eb13786142f26ab9dfe461e93c077",
+  "context_sha256": "4af228db4dd6700d5dff482602601d91dea4f1e75a6b6f20087d9c951c272261",
+  "evidence_tokens": 1749,
+  "review": {
+    "action": "repair",
+    "issues": [
+      {
+        "issue": "The draft declines the question, but E2 supports the answer: like R², the best possible score is 1.0 and it can be negative because the model can be arbitrarily worse, and a constant model predicting y_null gets a score of 0.0. The draft should state this rather than claiming the reason cannot be determined.",
+        "sources": [
+          "E2"
+        ]
+      },
+      {
+        "issue": "The draft's claim that E2 'describes D², not ordinary R², so it cannot be used to answer the R² question directly' is too strong: E2 explicitly says 'Like R²' and gives the negative-score and constant-model-zero behavior, which supports the requested answer.",
+        "sources": [
+          "E2"
+        ]
+      }
+    ]
+  },
+  "route": "repair",
+  "review_calls": [
+    "primary-S24-review-0"
+  ],
+  "repair_calls": [
+    "primary-S24-repair-0"
+  ],
+  "used_revision": true,
+  "answer": "An ordinary R² can be negative because the model can be arbitrarily worse, while the best possible score is 1.0 [E2]. A constant model that always predicts \\(y_{\\text{null}}\\), disregarding input features, gets a score of 0.0 [E2]. R² is listed as the regression scorer `'r2'` mapping to `metrics.r2_score` [E1], and it gives the same ranking as squared error [E4].",
+  "complete": true
+}

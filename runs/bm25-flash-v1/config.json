@@ -1,0 +1,8 @@
+{
+  "baseline_sha256": "21835168231a1b14c9185ef2cec71b94b23517ca843d5a5dc066aa65b36aa4be",
+  "generator_sha256": "e20a9f9f0575d4fabb3f7720f751e744e5f6c8d3c3648da72ab269557aa4e796",
+  "freeze_sha256": "19db9f02fd9c529cba0c427fa271e84b4e93323c05f64e88d3b4e754d163f867",
+  "tokenizer_sha256": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+  "corpus_revision": "f159b78dc59f250cdde8fe391a21f0bc871960ad",
+  "model_requested": "deepseek-flash"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dev07",
+  "question": "With pipeline caching on, how do I inspect the fitted transformer, and which preprocessing method should I call on test observations?",
+  "baseline": "runs/query-study-v2/dev/decompose/dev07.json",
+  "passages_sha256": "f904516301463961ccb3d3004562c2b359b7f97fe09ff5e0ae5fe829c320ec24",
+  "context_sha256": "59623ba5ce6d0bb661718594555cebb3fa3e96b9bb5dccd0e39c20afebb9b9e8",
+  "evidence_tokens": 1634,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "dev-dev07-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "With caching enabled, the transformer instance passed to the pipeline is cloned before fitting, so you cannot inspect that original instance directly—accessing it (e.g., `pca2`) raises an `AttributeError` because it remains unfitted [E1]. Instead, inspect the fitted transformer via the pipeline's `named_steps` attribute, e.g., `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1].\n\nFor test observations, call `transform` (not `fit` or `fit_transform`): preprocessing should be learned from the training set and applied to held-out data, using `fit_transform` on train and `transform` on test [E2][E4].",
+  "complete": true
+}

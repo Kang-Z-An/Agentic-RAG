@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the training-set average is used when no neighbor has a defined distance, and this is directly supported by the cited excerpt E1.",
+  "calls": [
+    "judge-8c652cce52190a325973c9c5d6e3c8af55d5c6197a71ec7403452eccdf687b9b-0"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the monotonic_cst values and is supported by E2.",
+  "calls": [
+    "judge-1ec3e86974f0c8ee53077f53eab85bf25ecdecedcacfd69f14de654b0a8a2873-0"
+  ]
+}

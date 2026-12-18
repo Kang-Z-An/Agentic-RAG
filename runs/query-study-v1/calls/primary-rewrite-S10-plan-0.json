@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-S10-plan-0",
+  "sent": "2026-11-19T11:13:52.388776+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003772,
+  "text": "{\"queries\": [\"PredefinedSplit encode validation subset and training rows test_fold\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 132,
+    "completion_tokens": 19,
+    "total_tokens": 151,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 132
+  },
+  "response_id": "29b7dfb0-a357-483a-9144-761bbef6a70d",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000416,
+  "latency_ms": 1159.37
+}

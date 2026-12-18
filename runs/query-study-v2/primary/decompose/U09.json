@@ -1,0 +1,62 @@
+{
+  "id": "U09",
+  "question": "Which scikit-learn release after 1.6.1 first changed the default for the account-tier encoder in our internal fork?",
+  "queries": [
+    "scikit-learn release notes default parameter change encoder",
+    "scikit-learn 1.6.1 changelog default behavior change encoder"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1057-L1088",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1057-L1088",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 937,
+      "end": 968,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+      "body": "  :math:`n_i` is the number of observations with category :math:`i`.\n\n\n:meth:`~TargetEncoder.fit_transform` internally relies on a :term:`cross fitting`\nscheme to prevent target information from leaking into the train-time\nrepresentation, especially for non-informative high-cardinality categorical\nvariables, and help prevent the downstream model from overfitting spurious\ncorrelations. Note that as a result, `fit(X, y).transform(X)` does not equal\n`fit_transform(X, y)`. In :meth:`~TargetEncoder.fit_transform`, the training\ndata is split into *k* folds (determined by the `cv` parameter) and each fold is\nencoded using the encodings learnt using the other *k-1* folds. The following\ndiagram shows the :term:`cross fitting` scheme in\n:meth:`~TargetEncoder.fit_transform` with the default `cv=5`:\n\n.. image:: ../images/target_encoder_cross_validation.svg\n   :width: 600\n   :align: center\n\n:meth:`~TargetEncoder.fit_transform` also learns a 'full data' encoding using\nthe whole training set. This is never used in\n:meth:`~TargetEncoder.fit_transform` but is saved to the attribute `encodings_`,\nfor use when :meth:`~TargetEncoder.transform` is called. Note that the encodings\nlearned for each fold during the :term:`cross fitting` scheme are not saved to\nan attribute.\n\nThe :meth:`~TargetEncoder.fit` method does **not** use any :term:`cross fitting`\nschemes and learns one encoding on the entire training set, which is used to\nencode categories in :meth:`~TargetEncoder.transform`.\nThis encoding is the same as the 'full data'\nencoding learned in :meth:`~TargetEncoder.fit_transform`.\n\n.. note::",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1057,
+      "end": 1088,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1057-L1088",
+      "body": "\n   \\text{precision} = \\frac{\\text{tp}}{\\text{tp} + \\text{fp}},\n\n.. math::\n\n   \\text{recall} = \\frac{\\text{tp}}{\\text{tp} + \\text{fn}},\n\n(Sometimes recall is also called ''sensitivity'')\n\nF-measure is the weighted harmonic mean of precision and recall, with precision's\ncontribution to the mean weighted by some parameter :math:`\\beta`:\n\n.. math::\n\n   F_\\beta = (1 + \\beta^2) \\frac{\\text{precision} \\times \\text{recall}}{\\beta^2 \\text{precision} + \\text{recall}}\n\nTo avoid division by zero when precision and recall are zero, Scikit-Learn calculates F-measure with this\notherwise-equivalent formula:\n\n.. math::\n\n   F_\\beta = \\frac{(1 + \\beta^2) \\text{tp}}{(1 + \\beta^2) \\text{tp} + \\text{fp} + \\beta^2 \\text{fn}}\n\nNote that this formula is still undefined when there are no true positives, false\npositives, or false negatives. By default, F-1 for a set of exclusively true negatives\nis calculated as 0, however this behavior can be changed using the `zero_division`\nparameter.\nHere are some small examples in binary classification::\n\n  >>> from sklearn import metrics\n  >>> y_pred = [0, 1, 0, 0]\n  >>> y_true = [0, 1, 0, 1]",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "body": ".. _preprocessing:\n\n==================\nPreprocessing data\n==================\n\n.. currentmodule:: sklearn.preprocessing\n\nThe ``sklearn.preprocessing`` package provides several common\nutility functions and transformer classes to change raw feature vectors\ninto a representation that is more suitable for the downstream estimators.\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set\n(see :ref:`sphx_glr_auto_examples_preprocessing_plot_scaling_importance.py`).\nIf some outliers are present in the set, robust scalers or other transformers can\nbe more appropriate. The behaviors of the different scalers, transformers, and\nnormalizers on a dataset containing marginal outliers is highlighted in\n:ref:`sphx_glr_auto_examples_preprocessing_plot_all_scaling.py`.\n\n\n.. _preprocessing_scaler:\n\nStandardization, or mean removal and variance scaling\n=====================================================\n\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+      "body": "new feature of integers (0 to n_categories - 1)::\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male', 'from US', 'uses Safari'], ['female', 'from Europe', 'uses Firefox']]\n    >>> enc.fit(X)\n    OrdinalEncoder()\n    >>> enc.transform([['female', 'from US', 'uses Safari']])\n    array([[0., 1., 1.]])\n\nSuch integer representation can, however, not be used directly with all\nscikit-learn estimators, as these expect continuous input, and would interpret\nthe categories as being ordered, which is often not desired (i.e. the set of\nbrowsers was ordered arbitrarily).\n\nBy default, :class:`OrdinalEncoder` will also passthrough missing values that\nare indicated by `np.nan`.\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [nan],\n           [ 0.]])\n\n:class:`OrdinalEncoder` provides a parameter `encoded_missing_value` to encode\nthe missing values without the need to create a pipeline and using\n:class:`~sklearn.impute.SimpleImputer`.\n\n    >>> enc = preprocessing.OrdinalEncoder(encoded_missing_value=-1)\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)",
+      "label": "E4"
+    }
+  ],
+  "answer": "The supplied documentation does not contain any information about an \"account-tier encoder,\" an internal fork, or release histories after scikit-learn 1.6.1. The excerpts cover `TargetEncoder` cross-fitting [E1], precision/recall/F-measure [E2], general preprocessing [E3], and `OrdinalEncoder` [E4] — none mention account-tier encoding or version-specific default changes.\n\nTherefore, the release that first changed that default cannot be determined from these excerpts. Missing information: any documentation of the internal fork, the account-tier encoder, its default parameter, and scikit-learn release notes/changelogs after 1.6.1.",
+  "complete": true,
+  "calls": [
+    "primary-decompose-U09-plan-0",
+    "primary-decompose-U09-answer-0"
+  ],
+  "evidence_tokens": 1389,
+  "online_ms": 2232.07
+}

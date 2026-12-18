@@ -1,0 +1,20 @@
+{
+  "id": "M17",
+  "question": "For a polynomial regression with two numeric inputs, what six columns do default degree-two features generate, and how can I name the transformed features going into the pipeline's regressor?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M17.json",
+  "passages_sha256": "3555671db7d922a077432b7a4985e7a0a2289f3d3b942c46c300c8593d02b82e",
+  "context_sha256": "6c04a4dff45f0119bc6a977c432d2ae97cd72dd3b96877dbb7046264750c7e37",
+  "evidence_tokens": 1652,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M17-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Default degree-two `PolynomialFeatures` on two inputs `(X_1, X_2)` produces six columns: `(1, X_1, X_2, X_1^2, X_1X_2, X_2^2)` [E1].\n\nTo name the transformed features going into the pipeline's regressor, use pipeline slicing with `get_feature_names_out()` on all steps before the regressor, e.g. `pipe[:-1].get_feature_names_out()` [E2]. You can also pass custom input feature names to `get_feature_names_out(...)` [E2][E4].\n\nNote: the excerpts do not show a specific example of naming `PolynomialFeatures` output within a pipeline, so the exact generated names for the polynomial columns cannot be determined from the supplied documentation.",
+  "complete": true
+}

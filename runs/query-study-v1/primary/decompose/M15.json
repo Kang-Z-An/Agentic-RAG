@@ -1,0 +1,70 @@
+{
+  "id": "M15",
+  "question": "I want one CV call to report fit time and negative MSE as well as another score. Which function returns those results and why does it negate MSE?",
+  "queries": [
+    "cross_validate return_train_score fit_time test_neg_mean_squared_error scoring",
+    "why negate mean squared error scorer greater is better sklearn"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L241-L272"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+      "body": "'fowlkes_mallows_score'                :func:`metrics.fowlkes_mallows_score`\n'homogeneity_score'                    :func:`metrics.homogeneity_score`\n'mutual_info_score'                    :func:`metrics.mutual_info_score`\n'normalized_mutual_info_score'         :func:`metrics.normalized_mutual_info_score`\n'rand_score'                           :func:`metrics.rand_score`\n'v_measure_score'                      :func:`metrics.v_measure_score`\n\n**Regression**\n'explained_variance'                   :func:`metrics.explained_variance_score`\n'neg_max_error'                        :func:`metrics.max_error`\n'neg_mean_absolute_error'              :func:`metrics.mean_absolute_error`\n'neg_mean_squared_error'               :func:`metrics.mean_squared_error`\n'neg_root_mean_squared_error'          :func:`metrics.root_mean_squared_error`\n'neg_mean_squared_log_error'           :func:`metrics.mean_squared_log_error`\n'neg_root_mean_squared_log_error'      :func:`metrics.root_mean_squared_log_error`\n'neg_median_absolute_error'            :func:`metrics.median_absolute_error`\n'r2'                                   :func:`metrics.r2_score`\n'neg_mean_poisson_deviance'            :func:`metrics.mean_poisson_deviance`\n'neg_mean_gamma_deviance'              :func:`metrics.mean_gamma_deviance`\n'neg_mean_absolute_percentage_error'   :func:`metrics.mean_absolute_percentage_error`\n'd2_absolute_error_score' \t           :func:`metrics.d2_absolute_error_score`\n====================================   ==============================================     ==================================\n\nUsage examples:\n\n    >>> from sklearn import svm, datasets\n    >>> from sklearn.model_selection import cross_val_score\n    >>> X, y = datasets.load_iris(return_X_y=True)\n    >>> clf = svm.SVC(random_state=0)\n    >>> cross_val_score(clf, X, y, cv=5, scoring='recall_macro')\n    array([0.96..., 0.96..., 0.96..., 0.93..., 1.        ])\n",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+      "body": "* :ref:`Callable <scoring_callable>`: more complex metrics can be passed via a custom\n  metric callable (e.g., function).\n\nSome tools do also accept multiple metric evaluation. See :ref:`multimetric_scoring`\nfor details.\n\n.. _scoring_string_names:\n\nString name scorers\n-------------------\n\nFor the most common use cases, you can designate a scorer object with the\n``scoring`` parameter via a string name; the table below shows all possible values.\nAll scorer objects follow the convention that **higher return values are better\nthan lower return values**. Thus metrics which measure the distance between\nthe model and the data, like :func:`metrics.mean_squared_error`, are\navailable as 'neg_mean_squared_error' which return the negated value\nof the metric.\n\n====================================   ==============================================     ==================================\nScoring string name                    Function                                           Comment\n====================================   ==============================================     ==================================\n**Classification**\n'accuracy'                             :func:`metrics.accuracy_score`\n'balanced_accuracy'                    :func:`metrics.balanced_accuracy_score`\n'top_k_accuracy'                       :func:`metrics.top_k_accuracy_score`\n'average_precision'                    :func:`metrics.average_precision_score`\n'neg_brier_score'                      :func:`metrics.brier_score_loss`\n'f1'                                   :func:`metrics.f1_score`                           for binary targets\n'f1_micro'                             :func:`metrics.f1_score`                           micro-averaged\n'f1_macro'                             :func:`metrics.f1_score`                           macro-averaged\n'f1_weighted'                          :func:`metrics.f1_score`                           weighted average",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+      "body": "    >>> from sklearn.pipeline import make_pipeline\n    >>> clf = make_pipeline(preprocessing.StandardScaler(), svm.SVC(C=1))\n    >>> cross_val_score(clf, X, y, cv=cv)\n    array([0.977..., 0.933..., 0.955..., 0.933..., 0.977...])\n\n  See :ref:`combining_estimators`.\n\n\n.. _multimetric_cross_validation:\n\nThe cross_validate function and multiple metric evaluation\n----------------------------------------------------------\n\nThe :func:`cross_validate` function differs from :func:`cross_val_score` in\ntwo ways:\n\n- It allows specifying multiple metrics for evaluation.\n\n- It returns a dict containing fit-times, score-times\n  (and optionally training scores, fitted estimators, train-test split indices)\n  in addition to the test score.\n\nFor single metric evaluation, where the scoring parameter is a string,\ncallable or None, the keys will be - ``['test_score', 'fit_time', 'score_time']``\n\nAnd for multiple metric evaluation, the return value is a dict with the\nfollowing keys -\n``['test_<scorer1_name>', 'test_<scorer2_name>', 'test_<scorer...>', 'fit_time', 'score_time']``\n\n``return_train_score`` is set to ``False`` by default to save computation time.\nTo evaluate the scores on the training set as well you need to set it to\n``True``. You may also retain the estimator fitted on each training set by",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368",
+      "body": "  the ``greater_is_better`` parameter to ``False`` (``True`` by default; see the\n  parameter description below).\n\n.. _scoring_custom:\n\nCreating a custom scorer object\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nYou can create your own custom scorer object using\n:func:`make_scorer` or for the most flexibility, from scratch. See below for details.\n\n.. dropdown:: Custom scorer objects using `make_scorer`\n\n  You can build a completely custom scorer object\n  from a simple python function using :func:`make_scorer`, which can\n  take several parameters:\n\n  * the python function you want to use (``my_custom_loss_func``\n    in the example below)\n\n  * whether the python function returns a score (``greater_is_better=True``,\n    the default) or a loss (``greater_is_better=False``). If a loss, the output\n    of the python function is negated by the scorer object, conforming to\n    the cross validation convention that scorers return higher values for better models.\n\n  * for classification metrics only: whether the python function you provided requires\n    continuous decision certainties. If the scoring function only accepts probability\n    estimates (e.g. :func:`metrics.log_loss`), then one needs to set the parameter\n    `response_method=\"predict_proba\"`. Some scoring\n    functions do not necessarily require probability estimates but rather non-thresholded\n    decision values (e.g. :func:`metrics.roc_auc_score`). In this case, one can provide a\n    list (e.g., `response_method=[\"decision_function\", \"predict_proba\"]`),",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L241-L272",
+      "body": "\nOr as a dict mapping scorer name to a predefined or custom scoring function::\n\n    >>> from sklearn.metrics import make_scorer\n    >>> scoring = {'prec_macro': 'precision_macro',\n    ...            'rec_macro': make_scorer(recall_score, average='macro')}\n    >>> scores = cross_validate(clf, X, y, scoring=scoring,\n    ...                         cv=5, return_train_score=True)\n    >>> sorted(scores.keys())\n    ['fit_time', 'score_time', 'test_prec_macro', 'test_rec_macro',\n     'train_prec_macro', 'train_rec_macro']\n    >>> scores['train_rec_macro']\n    array([0.97..., 0.97..., 0.99..., 0.98..., 0.98...])\n\nHere is an example of ``cross_validate`` using a single metric::\n\n    >>> scores = cross_validate(clf, X, y,\n    ...                         scoring='precision_macro', cv=5,\n    ...                         return_estimator=True)\n    >>> sorted(scores.keys())\n    ['estimator', 'fit_time', 'score_time', 'test_score']\n\n\nObtaining predictions by cross-validation\n-----------------------------------------\n\nThe function :func:`cross_val_predict` has a similar interface to\n:func:`cross_val_score`, but returns, for each element in the input, the\nprediction that was obtained for that element when it was in the test set. Only\ncross-validation strategies that assign all elements to a test set exactly once\ncan be used (otherwise, an exception is raised).\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "Use `cross_validate`: it allows specifying multiple metrics and returns a dict containing fit-times, score-times, and test scores [E3]. For multiple metric evaluation, the returned keys include `test_<scorer1_name>`, `test_<scorer2_name>`, ..., `fit_time`, and `score_time` [E3]. So you can request `neg_mean_squared_error` plus another scorer and get fit time and both scores in one call.\n\nMSE is negated because all scorer objects follow the convention that higher return values are better than lower return values; metrics measuring distance between model and data, like `mean_squared_error`, are therefore available as `'neg_mean_squared_error'`, which returns the negated value [E2].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M15-plan-0",
+    "primary-decompose-M15-answer-0"
+  ],
+  "evidence_tokens": 1908,
+  "online_ms": 2228.15
+}

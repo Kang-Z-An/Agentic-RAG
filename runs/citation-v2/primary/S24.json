@@ -1,0 +1,115 @@
+{
+  "id": "S24",
+  "question": "Why can an ordinary R-squared score on a nonconstant target be negative, and what score does predicting the evaluation target mean give?",
+  "before": "An ordinary R² can be negative because the model can be arbitrarily worse, while the best possible score is 1.0 [E2]. A constant model that always predicts \\(y_{\\text{null}}\\), disregarding input features, gets a score of 0.0 [E2]. R² is listed as the regression scorer `'r2'` mapping to `metrics.r2_score` [E1], and it gives the same ranking as squared error [E4].",
+  "after": "An ordinary R² can be negative because the model can be arbitrarily worse, while the best possible score is 1.0 [E2]. A constant model that always predicts \\(y_{\\text{null}}\\), disregarding input features, gets a score of 0.0 [E2]. R² is listed as the regression scorer `'r2'` mapping to `metrics.r2_score` [E1], and it gives the same ranking as squared error [E4].",
+  "body_sha256": "d6d2db9a2bfdbdf45fb7a63226f83830168991946a2793d369f7f6fb20375728",
+  "context_sha256": "4af228db4dd6700d5dff482602601d91dea4f1e75a6b6f20087d9c951c272261",
+  "units": [
+    {
+      "u": 1,
+      "text": "An ordinary R² can be negative because the model can be arbitrarily worse, while the best possible score is 1.0",
+      "start": 112,
+      "end": 116,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "A constant model that always predicts \\(y_{\\text{null}}\\), disregarding input features, gets a score of 0.0",
+      "start": 226,
+      "end": 230,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "R² is listed as the regression scorer `'r2'` mapping to `metrics.r2_score`",
+      "start": 307,
+      "end": 311,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ", and it gives the same ranking as squared error",
+      "start": 360,
+      "end": 364,
+      "ids": [
+        "E4"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E4"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states best score 1.0 and can be negative because model can be arbitrarily worse."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says constant model predicting y_null gets score 0.0."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 lists 'r2' mapping to metrics.r2_score."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 footnote 3 states R² gives same ranking as squared error."
+    }
+  ],
+  "calls": [
+    "primary-S24-edit-0",
+    "primary-S24-audit-1-4-0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E1/E3 confirm FeatureUnion fits independently and concatenates outputs, and E2 confirms cv_results_ can be converted to a pandas DataFrame.",
+  "calls": [
+    "judge-904eb39570977e23c575c43e0bb49addb7ebe4a41f869a556f441bcffd59cff0-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

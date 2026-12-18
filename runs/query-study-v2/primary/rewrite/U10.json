@@ -1,0 +1,67 @@
+{
+  "id": "U10",
+  "question": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?",
+  "queries": [
+    "calibration curve bins fraction of positives number of samples per bin scikit-learn"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L985-L1016",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "calibration.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+      "body": "It plots the frequency of the positive label (to be more precise, an estimation of the\n*conditional event probability* :math:`P(Y=1|\\text{predict_proba})`) on the y-axis\nagainst the predicted probability :term:`predict_proba` of a model on the x-axis.\nThe tricky part is to get values for the y-axis.\nIn scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).\n\nThe top calibration curve plot is created with\n:func:`CalibrationDisplay.from_estimator`, which uses :func:`calibration_curve` to\ncalculate the per bin average predicted probabilities and fraction of positives.\n:func:`CalibrationDisplay.from_estimator`\ntakes as input a fitted classifier, which is used to calculate the predicted\nprobabilities. The classifier thus must have :term:`predict_proba` method. For\nthe few classifiers that do not have a :term:`predict_proba` method, it is\npossible to use :class:`CalibratedClassifierCV` to calibrate the classifier\noutputs to probabilities.\n\nThe bottom histogram gives some insight into the behavior of each classifier\nby showing the number of samples in each predicted probability bin.\n\n.. figure:: ../auto_examples/calibration/images/sphx_glr_plot_compare_calibration_001.png\n   :target: ../auto_examples/calibration/plot_compare_calibration.html\n   :align: center\n\n.. currentmodule:: sklearn.linear_model\n\n:class:`LogisticRegression` is more likely to return well calibrated predictions by itself as it has a\ncanonical link function for its loss, i.e. the logit-link for the :ref:`log_loss`.\nIn the unpenalized case, this leads to the so-called **balance property**, see [8]_ and :ref:`Logistic_regression`.\nIn the plot above, data is generated according to a linear mechanism, which is",
+      "label": "E1"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+      "body": "0.8, approximately 80% actually belong to the positive class.\n\nBefore we show how to re-calibrate a classifier, we first need a way to detect how\ngood a classifier is calibrated.\n\n.. note::\n    Strictly proper scoring rules for probabilistic predictions like\n    :func:`sklearn.metrics.brier_score_loss` and\n    :func:`sklearn.metrics.log_loss` assess calibration (reliability) and\n    discriminative power (resolution) of a model, as well as the randomness of the data\n    (uncertainty) at the same time. This follows from the well-known Brier score\n    decomposition of Murphy [1]_. As it is not clear which term dominates, the score is\n    of limited use for assessing calibration alone (unless one computes each term of\n    the decomposition). A lower Brier loss, for instance, does not necessarily\n    mean a better calibrated model, it could also mean a worse calibrated model with much\n    more discriminatory power, e.g. using many more features.\n\n.. _calibration_curve:\n\nCalibration curves\n------------------\n\nCalibration curves, also referred to as *reliability diagrams* (Wilks 1995 [2]_),\ncompare how well the probabilistic predictions of a binary classifier are calibrated.\nIt plots the frequency of the positive label (to be more precise, an estimation of the\n*conditional event probability* :math:`P(Y=1|\\text{predict_proba})`) on the y-axis\nagainst the predicted probability :term:`predict_proba` of a model on the x-axis.\nThe tricky part is to get values for the y-axis.\nIn scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+      "body": "\n.. _histogram_based_gradient_boosting:\n\nHistogram-Based Gradient Boosting\n----------------------------------\n\nScikit-learn 0.21 introduced two new implementations of\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`\nand :class:`HistGradientBoostingRegressor`, inspired by\n`LightGBM <https://github.com/Microsoft/LightGBM>`__ (See [LightGBM]_).\n\nThese histogram-based estimators can be **orders of magnitude faster**\nthan :class:`GradientBoostingClassifier` and\n:class:`GradientBoostingRegressor` when the number of samples is larger\nthan tens of thousands of samples.\n\nThey also have built-in support for missing values, which avoids the need\nfor an imputer.\n\nThese fast estimators first bin the input samples ``X`` into\ninteger-valued bins (typically 256 bins) which tremendously reduces the\nnumber of splitting points to consider, and allows the algorithm to\nleverage integer-based data structures (histograms) instead of relying on\nsorted continuous values when building the trees. The API of these\nestimators is slightly different, and some of the features from\n:class:`GradientBoostingClassifier` and :class:`GradientBoostingRegressor`\nare not yet supported, for instance some loss functions.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_inspection_plot_partial_dependence.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_hist_grad_boosting_comparison.py`",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 985,
+      "end": 1016,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L985-L1016",
+      "body": "   several splittings and evaluations of candidate splits. Boosting models\n   build shallow trees (that underfit individually) which are faster to fit\n   and predict.\n\n-  Sequential boosting: In HGBT, the decision trees are built sequentially,\n   where each tree is trained to correct the errors made by the previous ones.\n   This allows them to iteratively improve the model's performance using\n   relatively few trees. In contrast, random forests use a majority vote to\n   predict the outcome, which can require a larger number of trees to achieve\n   the same level of accuracy.\n\n-  Efficient binning: HGBT uses an efficient binning algorithm that can handle\n   large datasets with a high number of features. The binning algorithm can\n   pre-process the data to speed up the subsequent tree construction (see\n   :ref:`Why it's faster <Why_it's_faster>`). In contrast, the scikit-learn\n   implementation of random forests does not use binning and relies on exact\n   splitting, which can be computationally expensive.\n\nOverall, the computational cost of HGBT versus RF depends on the specific\ncharacteristics of the dataset and the modeling task. It's a good idea\nto try both models and compare their performance and computational efficiency\non your specific problem to determine which model is the best fit.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_hist_grad_boosting_comparison.py`\n\nExtremely Randomized Trees\n--------------------------\n\nIn extremely randomized trees (see :class:`ExtraTreesClassifier`\nand :class:`ExtraTreesRegressor` classes), randomness goes one step",
+      "label": "E4"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+      "body": "  >>> clf = HistGradientBoostingClassifier(max_iter=100).fit(X_train, y_train)\n  >>> clf.score(X_test, y_test)\n  0.8965\n\nAvailable losses for **regression** are:\n\n- 'squared_error', which is the default loss;\n- 'absolute_error', which is less sensitive to outliers than the squared error;\n- 'gamma', which is well suited to model strictly positive outcomes;\n- 'poisson', which is well suited to model counts and frequencies;\n- 'quantile', which allows for estimating a conditional quantile that can later\n  be used to obtain prediction intervals.\n\nFor **classification**, 'log_loss' is the only option. For binary classification\nit uses the binary log loss, also known as binomial deviance or binary\ncross-entropy. For `n_classes >= 3`, it uses the multi-class log loss function,\nwith multinomial deviance and categorical cross-entropy as alternative names.\nThe appropriate loss version is selected based on :term:`y` passed to\n:term:`fit`.\n\nThe size of the trees can be controlled through the ``max_leaf_nodes``,\n``max_depth``, and ``min_samples_leaf`` parameters.\n\nThe number of bins used to bin the data is controlled with the ``max_bins``\nparameter. Using less bins acts as a form of regularization. It is generally\nrecommended to use as many bins as possible (255), which is the default.\n\nThe ``l2_regularization`` parameter acts as a regularizer for the loss function,\nand corresponds to :math:`\\lambda` in the following expression (see equation (2)\nin [XGBoost]_):\n\n.. math::",
+      "label": "E5"
+    }
+  ],
+  "answer": "The number of positive cases in bin three cannot be determined from the given information.\n\nThe documentation states that the y-axis is the \"fraction of positives\" in each bin, i.e., \"the proportion of samples whose class is the positive class (in each bin)\" [E1][E2]. A fraction of 0.6 means positives are 60% of that bin's samples, but the total number of samples in the bin is not provided. Without the bin's sample count (or the number of negatives), the positive count cannot be computed. The documentation notes that a histogram shows \"the number of samples in each predicted probability bin\" [E1], but no such count for bin three is supplied here.",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-U10-plan-0",
+    "primary-rewrite-U10-answer-0"
+  ],
+  "evidence_tokens": 1961,
+  "online_ms": 2176.42
+}

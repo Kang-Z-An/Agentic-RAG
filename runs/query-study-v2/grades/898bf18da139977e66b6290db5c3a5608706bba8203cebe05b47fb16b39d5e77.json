@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1 for the train-subset consequence and E4 for stratified preservation, and appropriately notes the test-subset consequence is truncated.",
+  "calls": [
+    "judge-898bf18da139977e66b6290db5c3a5608706bba8203cebe05b47fb16b39d5e77-0"
+  ]
+}

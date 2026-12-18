@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that the documentation does not provide a way to determine the missing-value routing for a specific node, and the cited excerpts support the general rules but not node-specific inspection.",
+  "calls": [
+    "judge-9e87dd31daa1a50eae825c7e82e67625aa7e5cbfb4675dd035bb055680452906-0"
+  ]
+}

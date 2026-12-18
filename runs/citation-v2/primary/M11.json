@@ -1,0 +1,178 @@
+{
+  "id": "M11",
+  "question": "I want to compare a categorical histogram boosting model to one-hot inputs. How does the default one-hot representation expand one field, and why might the native tree use fewer levels?",
+  "before": "The documentation does not specify how many columns the default one-hot representation creates for a single field. It only states that one-hot encoding \"requires more tree depth to achieve equivalent splits\" than native categorical support [E1][E2]. The native tree can use fewer levels because it \"can consider splits on non-ordered, categorical data\" directly [E1], avoiding the extra depth needed by one-hot encoding [E1][E2].\n\nWhat cannot be determined from the excerpts: the exact expansion size (e.g., one column per category) for a one-hot field, and any specific level-count comparison. The missing information is a description of `OneHotEncoder`'s output shape and a concrete depth/level example.",
+  "after": "The documentation does not specify how many columns the default one-hot representation creates for a single field. It only states that one-hot encoding \"requires more tree depth to achieve equivalent splits\" than native categorical support [E1][E2]. The native tree can use fewer levels because it \"can consider splits on non-ordered, categorical data\" directly [E1], avoiding the extra depth needed by one-hot encoding [E1][E2].\n\nWhat cannot be determined from the excerpts: the exact expansion size (e.g., one column per category) for a one-hot field, and any specific level-count comparison. The missing information is a description of `OneHotEncoder`'s output shape and a concrete depth/level example.",
+  "body_sha256": "39c60b710bef394a134bc8eee5a08fc8b15bb050ab4caaae9cdd6f280f55afa1",
+  "context_sha256": "1a4cae81c145fafcba49729f61541720c5dddcc91abf9496dca11d817beea8bc",
+  "units": [
+    {
+      "u": 1,
+      "text": "The documentation does not specify how many columns the default one-hot representation creates for a single field.",
+      "start": 113,
+      "end": 113,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "It only states that one-hot encoding \"requires more tree depth to achieve equivalent splits\" than native categorical support",
+      "start": 240,
+      "end": 248,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "The native tree can use fewer levels because it \"can consider splits on non-ordered, categorical data\" directly",
+      "start": 362,
+      "end": 366,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ", avoiding the extra depth needed by one-hot encoding",
+      "start": 420,
+      "end": 428,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "What cannot be determined from the excerpts: the exact expansion size (e.g., one column per category) for a one-hot field, and any specific level-count comparison.",
+      "start": 593,
+      "end": 593,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "The missing information is a description of `OneHotEncoder`'s output shape and a concrete depth/level example.",
+      "start": 704,
+      "end": 704,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E2"
+    ],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts discuss one-hot vs native but never specify column count."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E2 both state one-hot encoding requires more tree depth."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says native support can consider splits on non-ordered categorical data."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [
+        3
+      ],
+      "why": "E1/E2 state one-hot requires more depth; native support avoids that."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E2 lack expansion size and level-count comparison."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E2 omit OneHotEncoder output shape and depth example."
+    }
+  ],
+  "calls": [
+    "primary-M11-edit-0",
+    "primary-M11-audit-1-6-0",
+    "primary-M11-audit-1-6-1",
+    "primary-M11-audit-1-3-0",
+    "primary-M11-audit-1-3-1",
+    "primary-M11-audit-1-1-0",
+    "primary-M11-audit-2-3-0",
+    "primary-M11-audit-4-6-0"
+  ]
+}

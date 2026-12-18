@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to estimate runtime and identifies missing hardware, workload, and timing information, which matches the reference criterion.",
+  "calls": [
+    "judge-36f94ff0aa212bfdad965b28d4fbcc5dbe2f426932b1b1e2264f1d0b036ce395-0"
+  ],
+  "reused_verdict": false
+}

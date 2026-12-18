@@ -1,0 +1,14 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": true,
+  "citations_support": false,
+  "reason": "The candidate answer incorrectly states that stronger smoothing shifts encoding toward the category mean, contradicting the formula where larger lambda increases weight on the category mean but the answer says away from global mean; also the pipeline comparison is not addressed.",
+  "calls": [
+    "judge-bc1b2c1bd6f3ab78a97217c92231fa988eded63b067b96a9f5c3d57967926206-0"
+  ],
+  "receipt_dir": "runs/review-v1/calls"
+}

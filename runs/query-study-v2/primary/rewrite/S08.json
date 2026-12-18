@@ -1,0 +1,67 @@
+{
+  "id": "S08",
+  "question": "For a partly observed KNNImputer training column, what happens if a row has no defined distance to any training neighbor for that column?",
+  "queries": [
+    "KNNImputer behavior row no defined distance to any training neighbor for partly observed column"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "impute.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224",
+      "body": "The :class:`KNNImputer` class provides imputation for filling in missing values\nusing the k-Nearest Neighbors approach. By default, a euclidean distance metric\nthat supports missing values,\n:func:`~sklearn.metrics.pairwise.nan_euclidean_distances`, is used to find the\nnearest neighbors. Each missing feature is imputed using values from\n``n_neighbors`` nearest neighbors that have a value for the feature. The\nfeature of the neighbors are averaged uniformly or weighted by distance to each\nneighbor. If a sample has more than one feature missing, then the neighbors for\nthat sample can be different depending on the particular feature being imputed.\nWhen the number of available neighbors is less than `n_neighbors` and there are\nno defined distances to the training set, the training set average for that\nfeature is used during imputation. If there is at least one neighbor with a\ndefined distance, the weighted or unweighted average of the remaining neighbors\nwill be used during imputation. If a feature is always missing in training, it\nis removed during `transform`. For more information on the methodology, see\nref. [OL2001]_.\n\nThe following snippet demonstrates how to replace missing values,\nencoded as ``np.nan``, using the mean feature value of the two nearest\nneighbors of samples with missing values::\n\n    >>> import numpy as np\n    >>> from sklearn.impute import KNNImputer\n    >>> nan = np.nan\n    >>> X = [[1, 2, nan], [3, 4, 3], [nan, 6, 5], [8, 8, 7]]\n    >>> imputer = KNNImputer(n_neighbors=2, weights=\"uniform\")\n    >>> imputer.fit_transform(X)\n    array([[1. , 2. , 4. ],\n           [3. , 4. , 3. ],\n           [5.5, 6. , 5. ],\n           [8. , 8. , 7. ]])\n",
+      "label": "E1"
+    },
+    {
+      "file": "impute.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+      "body": "\nIt is still an open problem as to how useful single vs. multiple imputation is\nin the context of prediction and classification when the user is not\ninterested in measuring uncertainty due to missing values.\n\nNote that a call to the ``transform`` method of :class:`IterativeImputer` is\nnot allowed to change the number of samples. Therefore multiple imputations\ncannot be achieved by a single call to ``transform``.\n\nReferences\n----------\n\n.. [1] `Stef van Buuren, Karin Groothuis-Oudshoorn (2011). \"mice: Multivariate\n   Imputation by Chained Equations in R\". Journal of Statistical Software 45:\n   1-67. <https://www.jstatsoft.org/article/view/v045i03>`_\n\n.. [2] Roderick J A Little and Donald B Rubin (1986). \"Statistical Analysis\n   with Missing Data\". John Wiley & Sons, Inc., New York, NY, USA.\n\n.. _knnimpute:\n\nNearest neighbors imputation\n============================\n\nThe :class:`KNNImputer` class provides imputation for filling in missing values\nusing the k-Nearest Neighbors approach. By default, a euclidean distance metric\nthat supports missing values,\n:func:`~sklearn.metrics.pairwise.nan_euclidean_distances`, is used to find the\nnearest neighbors. Each missing feature is imputed using values from\n``n_neighbors`` nearest neighbors that have a value for the feature. The\nfeature of the neighbors are averaged uniformly or weighted by distance to each\nneighbor. If a sample has more than one feature missing, then the neighbors for",
+      "label": "E2"
+    },
+    {
+      "file": "impute.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248",
+      "body": "    >>> X = [[1, 2, nan], [3, 4, 3], [nan, 6, 5], [8, 8, 7]]\n    >>> imputer = KNNImputer(n_neighbors=2, weights=\"uniform\")\n    >>> imputer.fit_transform(X)\n    array([[1. , 2. , 4. ],\n           [3. , 4. , 3. ],\n           [5.5, 6. , 5. ],\n           [8. , 8. , 7. ]])\n\nFor another example on usage, see :ref:`sphx_glr_auto_examples_impute_plot_missing_values.py`.\n\n.. rubric:: References\n\n.. [OL2001] `Olga Troyanskaya, Michael Cantor, Gavin Sherlock, Pat Brown,\n    Trevor Hastie, Robert Tibshirani, David Botstein and Russ B. Altman,\n    Missing value estimation methods for DNA microarrays, BIOINFORMATICS\n    Vol. 17 no. 6, 2001 Pages 520-525.\n    <https://academic.oup.com/bioinformatics/article/17/6/520/272365>`_\n\nKeeping the number of features constant\n=======================================\n\nBy default, the scikit-learn imputers will drop fully empty features, i.e.\ncolumns containing only missing values. For instance::\n\n  >>> imputer = SimpleImputer()\n  >>> X = np.array([[np.nan, 1], [np.nan, 2], [np.nan, 3]])\n  >>> imputer.fit_transform(X)\n  array([[1.],\n         [2.],\n         [3.]])\n\nThe first feature in `X` containing only `np.nan` was dropped after the",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+      "body": ":class:`MaxAbsScaler` was specifically designed for scaling\nsparse data, and is the recommended way to go about this.\nHowever, :class:`StandardScaler` can accept ``scipy.sparse``\nmatrices  as input, as long as ``with_mean=False`` is explicitly passed\nto the constructor. Otherwise a ``ValueError`` will be raised as\nsilently centering would break the sparsity and would often crash the\nexecution by allocating excessive amounts of memory unintentionally.\n:class:`RobustScaler` cannot be fitted to sparse inputs, but you can use\nthe ``transform`` method on sparse inputs.\n\nNote that the scalers accept both Compressed Sparse Rows and Compressed\nSparse Columns format (see ``scipy.sparse.csr_matrix`` and\n``scipy.sparse.csc_matrix``). Any other sparse input will be **converted to\nthe Compressed Sparse Rows representation**.  To avoid unnecessary memory\ncopies, it is recommended to choose the CSR or CSC representation upstream.\n\nFinally, if the centered data is expected to be small enough, explicitly\nconverting the input to an array using the ``toarray`` method of sparse matrices\nis another option.\n\n\nScaling data with outliers\n--------------------------\n\nIf your data contains many outliers, scaling using the mean and variance\nof the data is likely to not work very well. In these cases, you can use\n:class:`RobustScaler` as a drop-in replacement instead. It uses\nmore robust estimates for the center and range of your data.\n\n\n.. dropdown:: References\n",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56",
+      "body": "of the prediction. It is useful to distinguish two steps:\n\n* Predicting\n* Decision making\n\n**Predicting:**\nUsually, the response variable :math:`Y` is a random variable, in the sense that there\nis *no deterministic* function :math:`Y = g(X)` of the features :math:`X`.\nInstead, there is a probability distribution :math:`F` of :math:`Y`.\nOne can aim to predict the whole distribution, known as *probabilistic prediction*,\nor---more the focus of scikit-learn---issue a *point prediction* (or point forecast)\nby choosing a property or functional of that distribution :math:`F`.\nTypical examples are the mean (expected value), the median or a quantile of the\nresponse variable :math:`Y` (conditionally on :math:`X`).\n\nOnce that is settled, use a **strictly consistent** scoring function for that\n(target) functional, see [Gneiting2009]_.\nThis means using a scoring function that is aligned with *measuring the distance\nbetween predictions* `y_pred` *and the true target functional using observations of*\n:math:`Y`, i.e. `y_true`.\nFor classification **strictly proper scoring rules**, see\n`Wikipedia entry for Scoring rule <https://en.wikipedia.org/wiki/Scoring_rule>`_\nand [Gneiting2007]_, coincide with strictly consistent scoring functions.\nThe table further below provides examples.\nOne could say that consistent scoring functions act as *truth serum* in that\nthey guarantee *\"that truth telling [. . .] is an optimal strategy in\nexpectation\"* [Gneiting2014]_.\n\nOnce a strictly consistent scoring function is chosen, it is best used for both: as\nloss function for model training and as metric/score in model evaluation and model\ncomparison.\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "If a row has no defined distance to any training neighbor for the feature being imputed, the training set average for that feature is used during imputation [E1]. If at least one neighbor has a defined distance, the weighted or unweighted average of the remaining neighbors is used instead [E1].",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-S08-plan-0",
+    "primary-rewrite-S08-answer-0"
+  ],
+  "evidence_tokens": 1956,
+  "online_ms": 1807.3
+}

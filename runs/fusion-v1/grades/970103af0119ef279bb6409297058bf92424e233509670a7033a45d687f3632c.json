@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt explicitly shows keep_empty_features=True and the retained column filled with zeros.",
+  "calls": [
+    "judge-970103af0119ef279bb6409297058bf92424e233509670a7033a45d687f3632c-0"
+  ],
+  "reused_verdict": false
+}

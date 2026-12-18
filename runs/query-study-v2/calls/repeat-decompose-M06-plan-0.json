@@ -1,0 +1,44 @@
+{
+  "tag": "repeat-decompose-M06-plan-0",
+  "sent": "2026-11-19T11:15:44.602599+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. If separate information needs could require different passages, produce two self-contained focused queries, one per need. Otherwise produce one. Include shared context only where useful. Output {\"queries\": [\"query text\", ...]}."
+      },
+      {
+        "role": "user",
+        "content": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003988,
+  "text": "{\"queries\": [\"MaxAbsScaler sparse data scale without centering\", \"SelectKBest univariate feature selection fixed number of features\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 153,
+    "completion_tokens": 30,
+    "total_tokens": 183,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 153
+  },
+  "response_id": "20e01dfe-52c6-46ff-9217-348943396200",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000546,
+  "latency_ms": 1074.28
+}

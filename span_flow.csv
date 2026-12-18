@@ -1,0 +1,7 @@
+configuration,qa_S24,qa_M24,qa_U12,facts_in_context_of_76,facts_in_cited_docs_of_76,full_M24,cited_M24,full_but_uncited
+Direct BM25,22,10,12,42,42,2,2,
+Whole rewrite,23,10,12,49,49,6,6,
+Decomposition,23,17,12,56,53,11,9,M02 M06
+Decomp. + fusion,23,15,12,54,52,9,8,M02
+Decomp. + review,24,18,12,56,55,11,10,M06
+Review + citation edit,24,18,12,56,55,11,10,M06

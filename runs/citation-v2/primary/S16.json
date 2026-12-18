@@ -1,0 +1,69 @@
+{
+  "id": "S16",
+  "question": "How do ExtraTrees choose a numeric split threshold when growing a node?",
+  "before": "ExtraTrees draws thresholds at random for each candidate feature and then picks the best of those randomly generated thresholds as the splitting rule [E1]. The documentation does not specify the exact numeric distribution or procedure used to generate those random threshold values, so that detail cannot be determined from the supplied excerpts.",
+  "after": "ExtraTrees draws thresholds at random for each candidate feature and then picks the best of those randomly generated thresholds as the splitting rule [E1]. The documentation does not specify the exact numeric distribution or procedure used to generate those random threshold values, so that detail cannot be determined from the supplied excerpts.",
+  "body_sha256": "e027b0c5ce40bedd3051b1b5b6ce4282e7519400c4eeb44bae3ddf97ba2512b1",
+  "context_sha256": "6f5aec494c2c80c2b24dcf3bd236b63a56edb49c31d32dfe12226f87eb7d94b9",
+  "units": [
+    {
+      "u": 1,
+      "text": "ExtraTrees draws thresholds at random for each candidate feature and then picks the best of those randomly generated thresholds as the splitting rule",
+      "start": 150,
+      "end": 154,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "The documentation does not specify the exact numeric distribution or procedure used to generate those random threshold values, so that detail cannot be determined from the supplied excerpts.",
+      "start": 345,
+      "end": 345,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 both state thresholds drawn at random and best picked."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E3 describe random thresholds but omit exact distribution."
+    }
+  ],
+  "calls": [
+    "primary-S16-edit-0",
+    "primary-S16-audit-1-2-0"
+  ]
+}

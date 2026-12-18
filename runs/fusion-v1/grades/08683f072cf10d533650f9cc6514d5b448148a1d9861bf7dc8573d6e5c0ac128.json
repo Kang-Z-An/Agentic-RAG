@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly identifies cross_validate and its outputs, but the documentation does not state why MSE is negated.",
+  "calls": [
+    "judge-08683f072cf10d533650f9cc6514d5b448148a1d9861bf7dc8573d6e5c0ac128-0"
+  ],
+  "reused_verdict": false
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly reports RMSE and cites E1, but the second criterion is not met because the candidate explicitly states the evaluation protocol is missing rather than affirming held-out samples.",
+  "calls": [
+    "judge-378b9ddc2c45b9e71b0006cbe49d7b9f138ebc5fb356891ae28951ef038ba28f-0"
+  ]
+}

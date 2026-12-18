@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states that MSE cannot be determined from R-squared alone and identifies the missing variance, which is supported by the cited documentation.",
+  "calls": [
+    "judge-3bc61cb54178808f209aa4cbc02d8aa3caac93a337c60b61e8516b600f344c42-0"
+  ]
+}

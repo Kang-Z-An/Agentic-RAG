@@ -1,0 +1,298 @@
+{
+  "id": "U02",
+  "question": "My deployed text model encodes the merchant field with OneHotEncoder. Give the exact output column index for merchant QX-917.",
+  "queries": [
+    "OneHotEncoder get_feature_names_out output column order categories index",
+    "OneHotEncoder handle_unknown infrequent categories feature names output columns"
+  ],
+  "rankings": [
+    {
+      "query": "OneHotEncoder get_feature_names_out output column order categories index",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L649-L680",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L697-L728",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.5184041261672974
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+          0.4878140091896057
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+          0.4808789789676666
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+          0.46671062707901
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+          0.4639776349067688
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+          0.4521786868572235
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          0.44695502519607544
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+          0.4456501007080078
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+          0.4443710148334503
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          0.44409000873565674
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+          0.4361259341239929
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+          0.42083650827407837
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+          0.4120812714099884
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+          0.40717822313308716
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+          0.4053746163845062
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+          0.3791161775588989
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.3698367476463318
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          0.36919519305229187
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+          0.34543609619140625
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L649-L680",
+          0.3327764868736267
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+          0.031754032258064516
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+          0.031024531024531024
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+          0.031009615384615385
+        ]
+      ]
+    },
+    {
+      "query": "OneHotEncoder handle_unknown infrequent categories feature names output columns",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L649-L680",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L697-L728",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+          0.5795725584030151
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+          0.5598351359367371
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          0.5573427677154541
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+          0.5046840906143188
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.47641676664352417
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+          0.4660736322402954
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+          0.44793370366096497
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          0.44144105911254883
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+          0.43229132890701294
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+          0.42956244945526123
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          0.42650890350341797
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+          0.4242269992828369
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+          0.4196789264678955
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+          0.4120011329650879
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+          0.40236538648605347
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+          0.40181341767311096
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+          0.3997453451156616
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+          0.39794644713401794
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.37937602400779724
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+          0.3571271002292633
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+          0.03252247488101534
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+      "body": "\nThe ``remainder`` parameter can be set to an estimator to transform the\nremaining rating columns. The transformed values are appended to the end of\nthe transformation::\n\n  >>> from sklearn.preprocessing import MinMaxScaler\n  >>> column_trans = ColumnTransformer(\n  ...     [('city_category', OneHotEncoder(), ['city']),\n  ...      ('title_bow', CountVectorizer(), 'title')],\n  ...     remainder=MinMaxScaler())\n\n  >>> column_trans.fit_transform(X)[:, -2:]\n  array([[1. , 0.5],\n         [0. , 1. ],\n         [0.5, 0.5],\n         [1. , 0. ]])\n\n.. _make_column_transformer:\n\nThe :func:`~sklearn.compose.make_column_transformer` function is available\nto more easily create a :class:`~sklearn.compose.ColumnTransformer` object.\nSpecifically, the names will be given automatically. The equivalent for the\nabove example would be::\n\n  >>> from sklearn.compose import make_column_transformer\n  >>> column_trans = make_column_transformer(\n  ...     (OneHotEncoder(), ['city']),\n  ...     (CountVectorizer(), 'title'),\n  ...     remainder=MinMaxScaler())\n  >>> column_trans\n  ColumnTransformer(remainder=MinMaxScaler(),\n                    transformers=[('onehotencoder', OneHotEncoder(), ['city']),",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 793,
+      "end": 824,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+      "body": "         [1.],\n         [2.],\n         [3.],\n         [4.]])\n\nSimilarity, :class:`OneHotEncoder` can be configured to group together infrequent\ncategories::\n\n   >>> enc = preprocessing.OneHotEncoder(min_frequency=6, sparse_output=False).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['dog', 'snake'], dtype=object)]\n   >>> enc.transform(np.array([['dog'], ['cat'], ['rabbit'], ['snake']]))\n   array([[0., 0., 1.],\n          [1., 0., 0.],\n          [0., 1., 0.],\n          [0., 0., 1.]])\n\nBy setting handle_unknown to `'infrequent_if_exist'`, unknown categories will\nbe considered infrequent::\n\n   >>> enc = preprocessing.OneHotEncoder(\n   ...    handle_unknown='infrequent_if_exist', sparse_output=False, min_frequency=6)\n   >>> enc = enc.fit(X)\n   >>> enc.transform(np.array([['dragon']]))\n   array([[0., 0., 1.]])\n\n:meth:`OneHotEncoder.get_feature_names_out` uses 'infrequent' as the infrequent\nfeature name::\n\n   >>> enc.get_feature_names_out()\n   array(['x0_cat', 'x0_rabbit', 'x0_infrequent_sklearn'], dtype=object)\n",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 457,
+      "end": 488,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+      "body": "each transformer a unique name, say ``'city_category'`` and ``'title_bow'``.\nBy default, the remaining rating columns are ignored (``remainder='drop'``)::\n\n  >>> from sklearn.compose import ColumnTransformer\n  >>> from sklearn.feature_extraction.text import CountVectorizer\n  >>> from sklearn.preprocessing import OneHotEncoder\n  >>> column_trans = ColumnTransformer(\n  ...     [('categories', OneHotEncoder(dtype='int'), ['city']),\n  ...      ('title_bow', CountVectorizer(), 'title')],\n  ...     remainder='drop', verbose_feature_names_out=False)\n\n  >>> column_trans.fit(X)\n  ColumnTransformer(transformers=[('categories', OneHotEncoder(dtype='int'),\n                                   ['city']),\n                                  ('title_bow', CountVectorizer(), 'title')],\n                    verbose_feature_names_out=False)\n\n  >>> column_trans.get_feature_names_out()\n  array(['city_London', 'city_Paris', 'city_Sallisaw', 'bow', 'feast',\n  'grapes', 'his', 'how', 'last', 'learned', 'moveable', 'of', 'the',\n   'trick', 'watson', 'wrath'], ...)\n\n  >>> column_trans.transform(X).toarray()\n  array([[1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0],\n         [1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0],\n         [0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],\n         [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1]]...)\n\nIn the above example, the\n:class:`~sklearn.feature_extraction.text.CountVectorizer` expects a 1D array as\ninput and therefore the columns were specified as a string (``'title'``).\nHowever, :class:`~sklearn.preprocessing.OneHotEncoder`",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 817,
+      "end": 848,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+      "body": "   array([[0., 0., 1.]])\n\n:meth:`OneHotEncoder.get_feature_names_out` uses 'infrequent' as the infrequent\nfeature name::\n\n   >>> enc.get_feature_names_out()\n   array(['x0_cat', 'x0_rabbit', 'x0_infrequent_sklearn'], dtype=object)\n\nWhen `'handle_unknown'` is set to `'infrequent_if_exist'` and an unknown\ncategory is encountered in transform:\n\n1. If infrequent category support was not configured or there was no\n   infrequent category during training, the resulting one-hot encoded columns\n   for this feature will be all zeros. In the inverse transform, an unknown\n   category will be denoted as `None`.\n\n2. If there is an infrequent category during training, the unknown category\n   will be considered infrequent. In the inverse transform, 'infrequent_sklearn'\n   will be used to represent the infrequent category.\n\nInfrequent categories can also be configured using `max_categories`. In the\nfollowing example, we set `max_categories=2` to limit the number of features in\nthe output. This will result in all but the `'cat'` category to be considered\ninfrequent, leading to two features, one for `'cat'` and one for infrequent\ncategories - which are all the others::\n\n   >>> enc = preprocessing.OneHotEncoder(max_categories=2, sparse_output=False)\n   >>> enc = enc.fit(X)\n   >>> enc.transform([['dog'], ['cat'], ['rabbit'], ['snake']])\n   array([[0., 1.],\n          [1., 0.],\n          [0., 1.],",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 433,
+      "end": 464,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+      "body": "   :ref:`parameter search <grid_search>`.\n\nThe :class:`~sklearn.compose.ColumnTransformer` helps performing different\ntransformations for different columns of the data, within a\n:class:`~sklearn.pipeline.Pipeline` that is safe from data leakage and that can\nbe parametrized. :class:`~sklearn.compose.ColumnTransformer` works on\narrays, sparse matrices, and\n`pandas DataFrames <https://pandas.pydata.org/pandas-docs/stable/>`__.\n\nTo each column, a different transformation can be applied, such as\npreprocessing or a specific feature extraction method::\n\n  >>> import pandas as pd\n  >>> X = pd.DataFrame(\n  ...     {'city': ['London', 'London', 'Paris', 'Sallisaw'],\n  ...      'title': [\"His Last Bow\", \"How Watson Learned the Trick\",\n  ...                \"A Moveable Feast\", \"The Grapes of Wrath\"],\n  ...      'expert_rating': [5, 3, 4, 5],\n  ...      'user_rating': [4, 5, 4, 3]})\n\nFor this data, we might want to encode the ``'city'`` column as a categorical\nvariable using :class:`~sklearn.preprocessing.OneHotEncoder` but apply a\n:class:`~sklearn.feature_extraction.text.CountVectorizer` to the ``'title'`` column.\nAs we might use multiple feature extraction methods on the same column, we give\neach transformer a unique name, say ``'city_category'`` and ``'title_bow'``.\nBy default, the remaining rating columns are ignored (``remainder='drop'``)::\n\n  >>> from sklearn.compose import ColumnTransformer\n  >>> from sklearn.feature_extraction.text import CountVectorizer\n  >>> from sklearn.preprocessing import OneHotEncoder\n  >>> column_trans = ColumnTransformer(\n  ...     [('categories', OneHotEncoder(dtype='int'), ['city']),",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1999,
+  "retrieval_ms": 5.696749780327082,
+  "reused": false,
+  "answer": "The exact output column index for merchant QX-917 cannot be determined from the supplied documentation.\n\nWhat is missing:\n- The fitted categories of the merchant field (the order in which OneHotEncoder assigns columns) are not provided.\n- The position of the merchant field within the overall ColumnTransformer output (i.e., which transformer comes before it and how many columns each preceding transformer produces) is not provided.\n- Whether any options affecting column layout are used (e.g., `min_frequency`, `max_categories`, `handle_unknown='infrequent_if_exist'`, `drop`, or `remainder`) is not specified for this deployed model.\n\nThe excerpts only show general OneHotEncoder behavior and examples with other categories (e.g., city names in [E3], animal categories in [E2]/[E4]); none mention \"QX-917\" or the merchant field's category ordering. Therefore no exact index can be derived.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-U02-answer-0"
+  ]
+}

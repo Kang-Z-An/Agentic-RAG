@@ -1,0 +1,360 @@
+{
+  "primary": {
+    "strata": {
+      "all": {
+        "n": 60,
+        "before": {
+          "content": 52,
+          "strict": 52,
+          "complete": 58,
+          "supported": 55
+        },
+        "after": {
+          "content": 54,
+          "strict": 54,
+          "complete": 60,
+          "supported": 56
+        },
+        "all_spans": [
+          33,
+          48
+        ]
+      },
+      "single": {
+        "n": 24,
+        "before": {
+          "content": 23,
+          "strict": 23,
+          "complete": 24,
+          "supported": 24
+        },
+        "after": {
+          "content": 24,
+          "strict": 24,
+          "complete": 24,
+          "supported": 24
+        },
+        "all_spans": [
+          22,
+          24
+        ]
+      },
+      "multi": {
+        "n": 24,
+        "before": {
+          "content": 17,
+          "strict": 17,
+          "complete": 22,
+          "supported": 19
+        },
+        "after": {
+          "content": 18,
+          "strict": 18,
+          "complete": 24,
+          "supported": 20
+        },
+        "all_spans": [
+          11,
+          24
+        ]
+      },
+      "unanswerable": {
+        "n": 12,
+        "before": {
+          "content": 12,
+          "strict": 12,
+          "complete": 12,
+          "supported": 12
+        },
+        "after": {
+          "content": 12,
+          "strict": 12,
+          "complete": 12,
+          "supported": 12
+        },
+        "all_spans": [
+          0,
+          0
+        ]
+      }
+    },
+    "paired_strict": {
+      "rescued": [
+        "M02",
+        "S24"
+      ],
+      "regressed": [],
+      "still_failed": [
+        "M05",
+        "M10",
+        "M11",
+        "M14",
+        "M22",
+        "M23"
+      ],
+      "retained": [
+        "M01",
+        "M03",
+        "M04",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M12",
+        "M13",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M20",
+        "M21",
+        "M24",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "U01",
+        "U02",
+        "U03",
+        "U04",
+        "U05",
+        "U06",
+        "U07",
+        "U08",
+        "U09",
+        "U10",
+        "U11",
+        "U12"
+      ],
+      "mcnemar_exact_p": 0.5
+    },
+    "route_counts": {
+      "keep": 57,
+      "repair": 1,
+      "missing_draft": 2
+    },
+    "reviewed": 60,
+    "changed": 3,
+    "revised": 3,
+    "changed_citation_ids": 2,
+    "by_original_result": {
+      "passing": {
+        "n": 52,
+        "changed": 0,
+        "checked_for_repair": 0,
+        "passed_after": 52
+      },
+      "complete_failing": {
+        "n": 6,
+        "changed": 1,
+        "checked_for_repair": 1,
+        "passed_after": 1
+      },
+      "empty": {
+        "n": 2,
+        "changed": 2,
+        "checked_for_repair": 2,
+        "passed_after": 1
+      }
+    },
+    "timings": {
+      "baseline_seconds": {
+        "p50": 2.378095,
+        "p95": 3.3354899999999996
+      },
+      "added_seconds": {
+        "p50": 0.648415,
+        "p95": 1.14661
+      },
+      "pipeline_seconds": {
+        "p50": 3.0960650000000003,
+        "p95": 5.566959999999999
+      }
+    },
+    "online_added_peak_cny": 0.26128
+  },
+  "repeat": {
+    "strata": {
+      "all": {
+        "n": 24,
+        "before": {
+          "content": 19,
+          "strict": 19,
+          "complete": 24,
+          "supported": 22
+        },
+        "after": {
+          "content": 20,
+          "strict": 20,
+          "complete": 24,
+          "supported": 22
+        },
+        "all_spans": [
+          12,
+          24
+        ]
+      },
+      "multi": {
+        "n": 24,
+        "before": {
+          "content": 19,
+          "strict": 19,
+          "complete": 24,
+          "supported": 22
+        },
+        "after": {
+          "content": 20,
+          "strict": 20,
+          "complete": 24,
+          "supported": 22
+        },
+        "all_spans": [
+          12,
+          24
+        ]
+      }
+    },
+    "paired_strict": {
+      "rescued": [
+        "M20"
+      ],
+      "regressed": [],
+      "still_failed": [
+        "M05",
+        "M11",
+        "M14",
+        "M23"
+      ],
+      "retained": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M12",
+        "M13",
+        "M15",
+        "M16",
+        "M17",
+        "M18",
+        "M19",
+        "M21",
+        "M22",
+        "M24"
+      ],
+      "mcnemar_exact_p": 1.0
+    },
+    "route_counts": {
+      "keep": 23,
+      "repair": 1
+    },
+    "reviewed": 24,
+    "changed": 1,
+    "revised": 1,
+    "changed_citation_ids": 0,
+    "by_original_result": {
+      "passing": {
+        "n": 19,
+        "changed": 0,
+        "checked_for_repair": 0,
+        "passed_after": 19
+      },
+      "complete_failing": {
+        "n": 5,
+        "changed": 1,
+        "checked_for_repair": 1,
+        "passed_after": 1
+      },
+      "empty": {
+        "n": 0,
+        "changed": 0,
+        "checked_for_repair": 0,
+        "passed_after": 0
+      }
+    },
+    "timings": {
+      "baseline_seconds": {
+        "p50": 2.564815,
+        "p95": 3.27925
+      },
+      "added_seconds": {
+        "p50": 0.61604,
+        "p95": 2.02814
+      },
+      "pipeline_seconds": {
+        "p50": 3.2187599999999996,
+        "p95": 4.488599999999999
+      }
+    },
+    "online_added_peak_cny": 0.06756984
+  },
+  "budget": {
+    "prior_cny": 8.86076596,
+    "this_round_cny": 0.4538223599999998,
+    "total_upper_cny": 9.31458832,
+    "remaining_cny": 10.68541168,
+    "stages": {
+      "dev": {
+        "calls": 8,
+        "receipts": 8,
+        "peak_or_reserve_cny": 0.032784
+      },
+      "judge": {
+        "calls": 5,
+        "receipts": 5,
+        "peak_or_reserve_cny": 0.08258099999999999
+      },
+      "primary": {
+        "calls": 63,
+        "receipts": 63,
+        "peak_or_reserve_cny": 0.26127999999999985
+      },
+      "probe": {
+        "calls": 4,
+        "receipts": 4,
+        "peak_or_reserve_cny": 0.00960752
+      },
+      "repeat": {
+        "calls": 25,
+        "receipts": 25,
+        "peak_or_reserve_cny": 0.06756984
+      }
+    },
+    "providers": [
+      {
+        "model": "deepseek-flash",
+        "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+        "n": 100
+      },
+      {
+        "model": "deepseek-v4-pro",
+        "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+        "n": 5
+      }
+    ]
+  }
+}

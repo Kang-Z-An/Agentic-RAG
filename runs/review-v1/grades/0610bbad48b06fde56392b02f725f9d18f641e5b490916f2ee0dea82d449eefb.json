@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt E1 explicitly states both error_score='raise' and the default np.nan score.",
+  "calls": [
+    "judge-0610bbad48b06fde56392b02f725f9d18f641e5b490916f2ee0dea82d449eefb-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "M04",
+  "question": "My median-imputed dataset hides which measurements were absent. How can I expose this to a linear model, and how could histogram boosting instead learn from NaNs directly?",
+  "baseline": "runs/query-study-v2/primary/decompose/M04.json",
+  "passages_sha256": "ba95de1d3bb41c28bc20eb687d74228c3f54cdad2d1426fc5ae492464f9fb97e",
+  "context_sha256": "7ca72ea231f656a420de2f14c987f2d43533bcaec211f6b4287213a15f02c05e",
+  "evidence_tokens": 1731,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M04-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "To expose which values were imputed to a linear model, use `MissingIndicator` to build a binary matrix marking missing values; this is described as useful in conjunction with imputation because preserving information about which values were missing can be informative [E5]. Both `SimpleImputer` and `IterativeImputer` have an `add_indicator` boolean parameter (default `False`) that, when `True`, stacks the `MissingIndicator` output with the imputer output [E5]. In a pipeline, use `FeatureUnion` or `ColumnTransformer` to add the indicator features to the regular features [E3].\n\nFor histogram boosting, `HistGradientBoostingClassifier` and `HistGradientBoostingRegressor` have built-in support for missing values (NaNs) [E2]. During training, the tree grower learns at each split point whether samples with missing values should go to the left or right child based on potential gain; at prediction, missing-value samples are assigned accordingly [E2]. When the missingness pattern is predictive, splits can be performed on whether the feature value is missing or not [E4]. If no missing values were encountered for a feature during training, samples with missing values are mapped to whichever child has the most samples [E4].",
+  "complete": true
+}

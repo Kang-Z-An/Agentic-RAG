@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies the shuffled variable and the meaning of a low p-value, with both claims directly supported by the cited excerpts.",
+  "calls": [
+    "judge-bee5c567da251d8dbd7989fdf48a71d45bd097b1d0c404041c43813d2efae6e1-0"
+  ]
+}

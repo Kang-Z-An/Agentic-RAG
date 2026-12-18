@@ -1,0 +1,20 @@
+{
+  "id": "M15",
+  "question": "I want one CV call to report fit time and negative MSE as well as another score. Which function returns those results and why does it negate MSE?",
+  "baseline": "runs/query-study-v2/primary/decompose/M15.json",
+  "passages_sha256": "c48a7c25bdec412c331b8d0b9caf44eb318e982d57ee2e8ae3e11f61d2734c55",
+  "context_sha256": "969f23aea5281584b0b58f1816403bad23dc59889c860015e4d787fb8cc429c7",
+  "evidence_tokens": 1626,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M15-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use `cross_validate`: it allows specifying multiple metrics and returns a dict containing fit-times and score-times in addition to the test scores [E1]. For multiple metric evaluation, the returned dict has keys like `['test_<scorer1_name>', 'test_<scorer2_name>', ..., 'fit_time', 'score_time']` [E1][E3]. So you can request `neg_mean_squared_error` plus another scorer and get fit time and both scores in one call [E1][E3].\n\nMSE is negated because all scorer objects follow the convention that higher return values are better than lower return values; metrics measuring distance between model and data, like `mean_squared_error`, are therefore available as `'neg_mean_squared_error'`, which returns the negated value [E2].",
+  "complete": true
+}

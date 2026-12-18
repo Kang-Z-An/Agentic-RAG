@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer declines to answer both parts, citing missing information, but the documentation excerpts do not contain the specific default degree-two columns or the exact naming method, so the refusal is appropriate.",
+  "calls": [
+    "judge-6a49f663d07182e166f233990ecb0dad04da878c131974715c53ee1f848f3155-0"
+  ]
+}

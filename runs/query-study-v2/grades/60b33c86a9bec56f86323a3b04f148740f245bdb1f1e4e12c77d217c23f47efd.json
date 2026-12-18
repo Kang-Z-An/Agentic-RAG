@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and ensemble averaging of probabilities, both supported by the cited excerpts.",
+  "calls": [
+    "judge-60b33c86a9bec56f86323a3b04f148740f245bdb1f1e4e12c77d217c23f47efd-0"
+  ]
+}

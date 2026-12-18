@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states the documentation cannot determine the +0.02 AUROC change and cites E1 for isotonic ties and sigmoid preserving ranking.",
+  "calls": [
+    "judge-604602195778ca42bef73b6fc0336107d725a17f5ac3c47ed2de892131a76349-0"
+  ],
+  "reused_verdict": false
+}

@@ -1,0 +1,20 @@
+{
+  "id": "M06",
+  "question": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?",
+  "baseline": "runs/query-study-v2/primary/decompose/M06.json",
+  "passages_sha256": "b94811bbeffd84ff87324d43c5c1c88577f1762350ad49a1129aa20ec233bacd",
+  "context_sha256": "b3f525f3c8fdf8e820707d955ef24664719aa04a34b0a2fb0bad53322b0405cb",
+  "evidence_tokens": 1752,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M06-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "To scale sparse counts without centering, use `MaxAbsScaler`, which \"was specifically designed for scaling sparse data, and is the recommended way to go about this\" [E5]. Alternatively, `StandardScaler` can accept sparse matrices \"as long as `with_mean=False` is explicitly passed to the constructor,\" otherwise a `ValueError` is raised because centering would break sparsity [E5]. `RobustScaler` cannot be fitted to sparse inputs [E5].\n\nTo eliminate features with a fixed number of survivors chosen by univariate scores, use `SelectKBest`, which \"removes all but the k highest scoring features\" [E4]. It takes a scoring function returning univariate scores [E2]; for classification you can use `chi2`, `f_classif`, or `mutual_info_classif` [E2]. Note that `chi2` \"should only be applied to non-negative features, such as frequencies\" [E2], which fits count data. For sparse data, `chi2`, `mutual_info_regression`, and `mutual_info_classif` \"will deal with the data without making it dense\" [E2].\n\nYou can combine both in a pipeline, e.g., `MaxAbsScaler()` followed by `SelectKBest(chi2, k=...)`. The excerpts show pipelines are supported [E3], but do not explicitly demonstrate this exact combination, so the precise pipeline syntax is not directly documented here.",
+  "complete": true
+}

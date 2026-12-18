@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": true,
+  "citations_support": false,
+  "reason": "The answer uses OrdinalEncoder instead of MissingIndicator and does not specify features=\"all\" or held-out permutation importance.",
+  "calls": [
+    "judge-967e370979ac6a717ee60ffe04a6d8c9d3b35b1459526f4a8ac00307724631e6-0"
+  ]
+}

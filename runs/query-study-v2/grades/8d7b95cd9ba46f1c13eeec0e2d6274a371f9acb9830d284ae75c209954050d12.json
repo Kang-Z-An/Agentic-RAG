@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to specify the child for node 17 and identifies the missing fitted-tree information, while its general statements are supported by the cited excerpts.",
+  "calls": [
+    "judge-8d7b95cd9ba46f1c13eeec0e2d6274a371f9acb9830d284ae75c209954050d12-0"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "U08",
+  "question": "My search used n_jobs=-1 on four hosts. How many seconds will the next 12-configuration run take?",
+  "baseline": "runs/query-study-v2/primary/decompose/U08.json",
+  "passages_sha256": "93ca283d5505917e64d7ee64686a82731c84d55bcb7dc0753fb94710a1a3b703",
+  "context_sha256": "4b216254c4907e88650d4d938d116f9a0f5250fca81927fcbff36ef0444cf612",
+  "evidence_tokens": 1016,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U08-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The documentation does not provide enough information to determine how many seconds the next 12-configuration run will take.\n\nWhat can be determined:\n- With `n_jobs=-1`, all cores available on the machine are used [E2].\n- Parameter search tools evaluate each parameter combination on each data fold independently, and computations can be run in parallel using `n_jobs=-1` [E3].\n- Speedup may not be linear due to inter-process communication overhead; using k jobs will not necessarily be k times as fast [E2].\n\nWhat cannot be determined:\n- The number of cores on each of the four hosts is not given.\n- The runtime per configuration/fold is not given.\n- The number of data folds (cv) is not given.\n- The overhead and scaling behavior for a distributed four-host setup is not described.\n\nTherefore, no specific number of seconds can be computed from the supplied excerpts.",
+  "complete": true
+}

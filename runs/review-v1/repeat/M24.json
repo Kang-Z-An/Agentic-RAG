@@ -1,0 +1,20 @@
+{
+  "id": "M24",
+  "question": "For a class-probability service with limited memory, how can I keep a single calibrated model and use CV predictions to fit its calibrator? What makes shuffled validation risky for timestamped articles?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M24.json",
+  "passages_sha256": "0ea28388ca52f09830f71feb8eb5607bb4e5df336a897e226a7a64558052eff0",
+  "context_sha256": "95a5f796c18e637fde55b2ea3069a4b44af2045231e582c6afc9bd1ebf5ce50a",
+  "evidence_tokens": 2030,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M24-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "To keep a single calibrated model and use CV predictions to fit its calibrator, use `ensemble=False`: cross-validation obtains \"unbiased\" predictions for all the data via `cross_val_predict`, and those predictions train the calibrator; `calibrated_classifiers_` then contains only one `(classifier, calibrator)` couple, with the classifier trained on all the data [E1]. This reduces fit time, decreases final model size, and increases prediction speed [E1].\n\nShuffled validation is risky for timestamped articles because time series data has autocorrelation, while classical CV techniques such as `KFold` and `ShuffleSplit` assume samples are independent and identically distributed; this can produce unreasonable correlation between training and testing instances and poor generalization-error estimates [E4]. Time-series evaluation should instead use \"future\" observations least like the training data, e.g., `TimeSeriesSplit` [E4][E2].",
+  "complete": true
+}

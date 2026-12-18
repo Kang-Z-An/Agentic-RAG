@@ -1,0 +1,67 @@
+{
+  "id": "dev01",
+  "question": "Why does enabling Pipeline caching leave my original PCA object unfitted, and where can I inspect the fitted transformer?",
+  "queries": [
+    "Pipeline memory caching unfitted original transformer inspect fitted steps PCA"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+      "body": "      >>> pca1 = PCA(n_components=10)\n      >>> svm1 = SVC()\n      >>> pipe = Pipeline([('reduce_dim', pca1), ('clf', svm1)])\n      >>> pipe.fit(X_digits, y_digits)\n      Pipeline(steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> # The pca instance can be inspected directly\n      >>> pca1.components_.shape\n      (10, 64)\n\n  Enabling caching triggers a clone of the transformers before fitting.\n  Therefore, the transformer instance given to the pipeline cannot be\n  inspected directly.\n  In following example, accessing the :class:`~sklearn.decomposition.PCA`\n  instance ``pca2`` will raise an ``AttributeError`` since ``pca2`` will be an\n  unfitted transformer.\n  Instead, use the attribute ``named_steps`` to inspect estimators within\n  the pipeline::\n\n      >>> cachedir = mkdtemp()\n      >>> pca2 = PCA(n_components=10)\n      >>> svm2 = SVC()\n      >>> cached_pipe = Pipeline([('reduce_dim', pca2), ('clf', svm2)],\n      ...                        memory=cachedir)\n      >>> cached_pipe.fit(X_digits, y_digits)\n      Pipeline(memory=...,\n               steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> cached_pipe.named_steps['reduce_dim'].components_.shape\n      (10, 64)\n      >>> # Remove the cache directory\n      >>> rmtree(cachedir)\n\n",
+      "label": "E1"
+    },
+    {
+      "file": "compose.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+      "body": "object::\n\n    >>> from tempfile import mkdtemp\n    >>> from shutil import rmtree\n    >>> from sklearn.decomposition import PCA\n    >>> from sklearn.svm import SVC\n    >>> from sklearn.pipeline import Pipeline\n    >>> estimators = [('reduce_dim', PCA()), ('clf', SVC())]\n    >>> cachedir = mkdtemp()\n    >>> pipe = Pipeline(estimators, memory=cachedir)\n    >>> pipe\n    Pipeline(memory=...,\n             steps=[('reduce_dim', PCA()), ('clf', SVC())])\n    >>> # Clear the cache directory when you don't need it anymore\n    >>> rmtree(cachedir)\n\n.. dropdown:: Side effect of caching transformers\n  :color: warning\n\n  Using a :class:`Pipeline` without cache enabled, it is possible to\n  inspect the original instance such as::\n\n      >>> from sklearn.datasets import load_digits\n      >>> X_digits, y_digits = load_digits(return_X_y=True)\n      >>> pca1 = PCA(n_components=10)\n      >>> svm1 = SVC()\n      >>> pipe = Pipeline([('reduce_dim', pca1), ('clf', svm1)])\n      >>> pipe.fit(X_digits, y_digits)\n      Pipeline(steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> # The pca instance can be inspected directly\n      >>> pca1.components_.shape\n      (10, 64)",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+      "body": "* :ref:`sphx_glr_auto_examples_miscellaneous_plot_kernel_approximation.py`\n* :ref:`sphx_glr_auto_examples_svm_plot_svm_anova.py`\n* :ref:`sphx_glr_auto_examples_compose_plot_compare_reduction.py`\n* :ref:`sphx_glr_auto_examples_miscellaneous_plot_pipeline_display.py`\n\n\n.. _pipeline_cache:\n\nCaching transformers: avoid repeated computation\n-------------------------------------------------\n\n.. currentmodule:: sklearn.pipeline\n\nFitting transformers may be computationally expensive. With its\n``memory`` parameter set, :class:`Pipeline` will cache each transformer\nafter calling ``fit``.\nThis feature is used to avoid computing the fit transformers within a pipeline\nif the parameters and input data are identical. A typical example is the case of\na grid search in which the transformers can be fitted only once and reused for\neach configuration. The last step will never be cached, even if it is a transformer.\n\nThe parameter ``memory`` is needed in order to cache the transformers.\n``memory`` can be either a string containing the directory where to cache the\ntransformers or a `joblib.Memory <https://joblib.readthedocs.io/en/latest/memory.html>`_\nobject::\n\n    >>> from tempfile import mkdtemp\n    >>> from shutil import rmtree\n    >>> from sklearn.decomposition import PCA\n    >>> from sklearn.svm import SVC\n    >>> from sklearn.pipeline import Pipeline\n    >>> estimators = [('reduce_dim', PCA()), ('clf', SVC())]",
+      "label": "E3"
+    },
+    {
+      "file": "compose.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+      "body": "      Pipeline(memory=...,\n               steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> cached_pipe.named_steps['reduce_dim'].components_.shape\n      (10, 64)\n      >>> # Remove the cache directory\n      >>> rmtree(cachedir)\n\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_compare_reduction.py`\n\n.. _transformed_target_regressor:\n\nTransforming target in regression\n=================================\n\n:class:`~sklearn.compose.TransformedTargetRegressor` transforms the\ntargets ``y`` before fitting a regression model. The predictions are mapped\nback to the original space via an inverse transform. It takes as an argument\nthe regressor that will be used for prediction, and the transformer that will\nbe applied to the target variable::\n\n  >>> import numpy as np\n  >>> from sklearn.datasets import fetch_california_housing\n  >>> from sklearn.compose import TransformedTargetRegressor\n  >>> from sklearn.preprocessing import QuantileTransformer\n  >>> from sklearn.linear_model import LinearRegression\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = fetch_california_housing(return_X_y=True)\n  >>> X, y = X[:2000, :], y[:2000]  # select a subset of data\n  >>> transformer = QuantileTransformer(output_distribution='normal')",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+      "body": "A sub-pipeline can be extracted using the slicing notation commonly used\nfor Python Sequences such as lists or strings (although only a step of 1 is\npermitted). This is convenient for performing only some of the transformations\n(or their inverse):\n\n    >>> pipe[:1]\n    Pipeline(steps=[('reduce_dim', PCA())])\n    >>> pipe[-1:]\n    Pipeline(steps=[('clf', SVC())])\n\n.. dropdown:: Accessing a step by name or position\n\n  A specific step can also be accessed by index or name by indexing (with ``[idx]``) the\n  pipeline::\n\n      >>> pipe.steps[0]\n      ('reduce_dim', PCA())\n      >>> pipe[0]\n      PCA()\n      >>> pipe['reduce_dim']\n      PCA()\n\n  `Pipeline`'s `named_steps` attribute allows accessing steps by name with tab\n  completion in interactive environments::\n\n      >>> pipe.named_steps.reduce_dim is pipe['reduce_dim']\n      True\n\nTracking feature names in a pipeline\n....................................\n\nTo enable model inspection, :class:`~sklearn.pipeline.Pipeline` has a",
+      "label": "E5"
+    }
+  ],
+  "answer": "Enabling caching triggers a clone of the transformers before fitting, so the transformer instance you passed to the pipeline is not the one that gets fitted—leaving your original PCA object unfitted [E1]. Accessing it (e.g., `pca2.components_`) will raise an `AttributeError` because `pca2` remains an unfitted transformer [E1].\n\nTo inspect the fitted transformer, use the pipeline's `named_steps` attribute, e.g. `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1][E4].",
+  "complete": true,
+  "calls": [
+    "dev-rewrite-dev01-plan-0",
+    "dev-rewrite-dev01-answer-0"
+  ],
+  "evidence_tokens": 1641,
+  "online_ms": 2047.41
+}

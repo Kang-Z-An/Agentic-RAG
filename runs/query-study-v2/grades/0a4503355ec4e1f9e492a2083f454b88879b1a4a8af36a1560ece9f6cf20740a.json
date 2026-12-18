@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states that StratifiedKFold only approximately preserves class proportions and that missing classes cause zero probability in training or missing calibrator in testing, with the test-subset consequence explicitly noted as truncated.",
+  "calls": [
+    "judge-0a4503355ec4e1f9e492a2083f454b88879b1a4a8af36a1560ece9f6cf20740a-0"
+  ]
+}

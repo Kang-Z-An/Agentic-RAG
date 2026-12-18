@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1 for disjoint calibration data and E3 for weighted soft voting, and appropriately notes the missing integration details.",
+  "calls": [
+    "judge-a4c40b30bdf88005c5942aa04a0acb221be6e16badd33df80a10a5e80851706b-0"
+  ]
+}

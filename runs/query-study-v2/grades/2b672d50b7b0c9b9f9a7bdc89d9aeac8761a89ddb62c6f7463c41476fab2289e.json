@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines the calibration data question as missing from the excerpts and accurately cites E3 for weighted soft voting.",
+  "calls": [
+    "judge-2b672d50b7b0c9b9f9a7bdc89d9aeac8761a89ddb62c6f7463c41476fab2289e-0"
+  ]
+}

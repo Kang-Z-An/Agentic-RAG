@@ -1,0 +1,67 @@
+{
+  "id": "S05",
+  "question": "If I specify seven input features out of ten, how many greedy selection rounds do forward and backward SFS take, and must they agree?",
+  "before": "Forward SFS would need 7 iterations, while backward SFS would need 3 [E1]. They are not required to agree: \"In general, forward and backward selection do not yield equivalent results\" [E1].",
+  "after": "Forward SFS would need 7 iterations, while backward SFS would need 3 [E1]. They are not required to agree: \"In general, forward and backward selection do not yield equivalent results\" [E1].",
+  "body_sha256": "a59b74659f48d53891e76480898b56f0e349465232060d022f4a5f8983398bb2",
+  "context_sha256": "856d05e4757f758e85e24260389195fdf09151f6202d1d2f58cae4dacb65c534",
+  "units": [
+    {
+      "u": 1,
+      "text": "Forward SFS would need 7 iterations, while backward SFS would need 3",
+      "start": 69,
+      "end": 73,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "They are not required to agree: \"In general, forward and backward selection do not yield equivalent results\"",
+      "start": 184,
+      "end": 188,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 explicitly states forward needs 7 iterations and backward 3 for 10 features selecting 7."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 contains the quoted statement that forward and backward selection do not yield equivalent results."
+    }
+  ],
+  "calls": [
+    "primary-S05-edit-0",
+    "primary-S05-audit-1-2-0"
+  ]
+}

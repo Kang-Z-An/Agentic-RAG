@@ -1,0 +1,70 @@
+{
+  "id": "dev06",
+  "question": "I standardize measurements collected at multiple visits per person. How do I keep patients separate across folds and prevent the scaler from learning on validation rows?",
+  "queries": [
+    "sklearn cross-validation groups preprocessing scaler fit inside pipeline prevent data leakage",
+    "sklearn StandardScaler fit on training folds only GroupKFold patient groups"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "common_pitfalls.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+      "body": "be the average of the train subset, **not** the average of all the data. If the\ntest subset is included in the average calculation, information from the test\nsubset is influencing the model.\n\nHow to avoid data leakage\n-------------------------\n\nBelow are some tips on avoiding data leakage:\n\n* Always split the data into train and test subsets first, particularly\n  before any preprocessing steps.\n* Never include test data when using the `fit` and `fit_transform`\n  methods. Using all the data, e.g., `fit(X)`, can result in overly optimistic\n  scores.\n\n  Conversely, the `transform` method should be used on both train and test\n  subsets as the same preprocessing should be applied to all the data.\n  This can be achieved by using `fit_transform` on the train subset and\n  `transform` on the test subset.\n* The scikit-learn :ref:`pipeline <pipeline>` is a great way to prevent data\n  leakage as it ensures that the appropriate method is performed on the\n  correct data subset. The pipeline is ideal for use in cross-validation\n  and hyper-parameter tuning functions.\n\nAn example of data leakage during preprocessing is detailed below.\n\nData leakage during pre-processing\n----------------------------------\n\n.. note::\n    We here choose to illustrate data leakage with a feature selection step.\n    This risk of leakage is however relevant with almost all transformations",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "body": "e.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.\n\n.. _group_cv:\n\nCross-validation iterators for grouped data\n-------------------------------------------\n\nThe i.i.d. assumption is broken if the underlying generative process yields\ngroups of dependent samples.\n\nSuch a grouping of data is domain specific. An example would be when there is\nmedical data collected from multiple patients, with multiple samples taken from\neach patient. And such data is likely to be dependent on the individual group.\nIn our example, the patient id for each sample will be its group identifier.\n\nIn this case we would like to know if a model trained on a particular set of\ngroups generalizes well to the unseen groups. To measure this, we need to\nensure that all the samples in the validation fold come from groups that are\nnot represented at all in the paired training fold.\n\nThe following cross-validation splitters can be used to do that.\nThe grouping identifier for the samples is specified via the ``groups``\nparameter.\n\n.. _group_k_fold:\n\nGroup k-fold\n^^^^^^^^^^^^\n",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 409,
+      "end": 440,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+      "body": "    FeatureUnion(transformer_list=[('linear_pca', PCA()),\n                                   ('kernel_pca', 'drop')])\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_feature_union.py`\n\n\n.. _column_transformer:\n\nColumnTransformer for heterogeneous data\n========================================\n\nMany datasets contain features of different types, say text, floats, and dates,\nwhere each type of feature requires separate preprocessing or feature\nextraction steps.  Often it is easiest to preprocess data before applying\nscikit-learn methods, for example using `pandas <https://pandas.pydata.org/>`__.\nProcessing your data before passing it to scikit-learn might be problematic for\none of the following reasons:\n\n1. Incorporating statistics from test data into the preprocessors makes\n   cross-validation scores unreliable (known as *data leakage*),\n   for example in the case of scalers or imputing missing values.\n2. You may want to include the parameters of the preprocessors in a\n   :ref:`parameter search <grid_search>`.\n\nThe :class:`~sklearn.compose.ColumnTransformer` helps performing different\ntransformations for different columns of the data, within a\n:class:`~sklearn.pipeline.Pipeline` that is safe from data leakage and that can\nbe parametrized. :class:`~sklearn.compose.ColumnTransformer` works on\narrays, sparse matrices, and\n`pandas DataFrames <https://pandas.pydata.org/pandas-docs/stable/>`__.",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 625,
+      "end": 656,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656",
+      "body": "The grouping identifier for the samples is specified via the ``groups``\nparameter.\n\n.. _group_k_fold:\n\nGroup k-fold\n^^^^^^^^^^^^\n\n:class:`GroupKFold` is a variation of k-fold which ensures that the same group is\nnot represented in both testing and training sets. For example if the data is\nobtained from different subjects with several samples per-subject and if the\nmodel is flexible enough to learn from highly person specific features it\ncould fail to generalize to new subjects. :class:`GroupKFold` makes it possible\nto detect this kind of overfitting situations.\n\nImagine you have three subjects, each with an associated number from 1 to 3::\n\n  >>> from sklearn.model_selection import GroupKFold\n\n  >>> X = [0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 8.8, 9, 10]\n  >>> y = [\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"d\", \"d\", \"d\"]\n  >>> groups = [1, 1, 1, 2, 2, 2, 3, 3, 3, 3]\n\n  >>> gkf = GroupKFold(n_splits=3)\n  >>> for train, test in gkf.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))\n  [0 1 2 3 4 5] [6 7 8 9]\n  [0 1 2 6 7 8 9] [3 4 5]\n  [3 4 5 6 7 8 9] [0 1 2]\n\nEach subject is in a different testing fold, and the same subject is never in\nboth testing and training. Notice that the folds do not have exactly the same",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+      "body": "  >>> custom_cv = custom_cv_2folds(X)\n  >>> cross_val_score(clf, X, y, cv=custom_cv)\n  array([1.        , 0.973...])\n\n.. dropdown:: Data transformation with held-out data\n\n  Just as it is important to test a predictor on data held-out from\n  training, preprocessing (such as standardization, feature selection, etc.)\n  and similar :ref:`data transformations <data-transforms>` similarly should\n  be learnt from a training set and applied to held-out data for prediction::\n\n    >>> from sklearn import preprocessing\n    >>> X_train, X_test, y_train, y_test = train_test_split(\n    ...     X, y, test_size=0.4, random_state=0)\n    >>> scaler = preprocessing.StandardScaler().fit(X_train)\n    >>> X_train_transformed = scaler.transform(X_train)\n    >>> clf = svm.SVC(C=1).fit(X_train_transformed, y_train)\n    >>> X_test_transformed = scaler.transform(X_test)\n    >>> clf.score(X_test_transformed, y_test)\n    0.9333...\n\n  A :class:`Pipeline <sklearn.pipeline.Pipeline>` makes it easier to compose\n  estimators, providing this behavior under cross-validation::\n\n    >>> from sklearn.pipeline import make_pipeline\n    >>> clf = make_pipeline(preprocessing.StandardScaler(), svm.SVC(C=1))\n    >>> cross_val_score(clf, X, y, cv=cv)\n    array([0.977..., 0.933..., 0.955..., 0.933..., 0.977...])\n\n  See :ref:`combining_estimators`.\n\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "Use **grouped cross-validation** with the patient ID as the group, and put the scaler inside a **Pipeline** so it is fit only on each training fold.\n\n- Keep patients separate across folds: use a grouped splitter such as `GroupKFold`, passing the patient identifier via the `groups` parameter. `GroupKFold` ensures the same group is not represented in both testing and training sets, and the docs describe exactly the case of medical data with multiple samples per patient [E2][E4].\n- Prevent the scaler from learning on validation rows: split first, then fit preprocessing only on the training subset. Never include test data in `fit`/`fit_transform`; use `fit_transform` on train and `transform` on test [E1]. A `Pipeline` is recommended because it ensures the appropriate method is applied to the correct data subset and is ideal for cross-validation [E1]. The docs also show `StandardScaler().fit(X_train)` then `transform` on both train and test, and note that a `Pipeline` provides this behavior under cross-validation [E5].\n- Incorporating statistics from test data into scalers causes data leakage and unreliable CV scores [E3].\n\nSo: `Pipeline(StandardScaler(), estimator)` + `GroupKFold`/grouped CV with `groups=patient_id`.\n\nNot determinable from the excerpts: the exact grouped CV class names beyond `GroupKFold`, and whether `cross_val_score` accepts `groups` in your specific version (the excerpts show `groups` for splitters but do not show a grouped `cross_val_score` call).",
+  "complete": true,
+  "calls": [
+    "dev-decompose-dev06-plan-0",
+    "dev-decompose-dev06-answer-0"
+  ],
+  "evidence_tokens": 1729,
+  "online_ms": 3215.22
+}

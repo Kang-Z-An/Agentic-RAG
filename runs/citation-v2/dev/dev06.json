@@ -1,0 +1,191 @@
+{
+  "id": "dev06",
+  "question": "I standardize measurements collected at multiple visits per person. How do I keep patients separate across folds and prevent the scaler from learning on validation rows?",
+  "before": "To keep patients separate across folds, use group-wise cross-validation: specify the grouping identifier via the `groups` parameter [E1]. `GroupKFold` ensures the same group is not represented in both testing and training sets, so the same subject is never in both [E1]. This is recommended when samples come from different subjects with several samples per subject [E1][E5]. If class proportions must be balanced across folds, `StratifiedGroupKFold` is a better option [E3].\n\nTo prevent the scaler from learning on validation rows, split the data first, then fit preprocessing only on the training subset: never include test data in `fit`/`fit_transform`; use `fit_transform` on train and `transform` on test [E2]. A `Pipeline` is recommended because it ensures the appropriate method is applied to the correct data subset and is ideal for cross-validation [E2][E4].\n\nWhat cannot be determined from the excerpts: the exact code for combining `GroupKFold` with a `Pipeline`/`StandardScaler` in cross-validation is not shown, though the excerpts state the pipeline is ideal for cross-validation [E2].",
+  "after": "To keep patients separate across folds, use group-wise cross-validation: specify the grouping identifier via the `groups` parameter [E1]. `GroupKFold` ensures the same group is not represented in both testing and training sets, so the same subject is never in both [E1]. This is recommended when samples come from different subjects with several samples per subject [E1][E5]. If class proportions must be balanced across folds, `StratifiedGroupKFold` is a better option [E3].\n\nTo prevent the scaler from learning on validation rows, split the data first, then fit preprocessing only on the training subset: never include test data in `fit`/`fit_transform`; use `fit_transform` on train and `transform` on test [E2]. A `Pipeline` is recommended because it ensures the appropriate method is applied to the correct data subset and is ideal for cross-validation [E2][E4].\n\nWhat cannot be determined from the excerpts: the exact code for combining `GroupKFold` with a `Pipeline`/`StandardScaler` in cross-validation is not shown, though the excerpts state the pipeline is ideal for cross-validation [E2].",
+  "body_sha256": "59a6743fb7f86ef01502cd333f6081633589b2f9b64fc31f157600d2533a16e8",
+  "context_sha256": "c83b73dfe3112afb30833b80b1ec5d317854005813ab98a0c3bbd148cf32725c",
+  "units": [
+    {
+      "u": 1,
+      "text": "To keep patients separate across folds, use group-wise cross-validation: specify the grouping identifier via the `groups` parameter",
+      "start": 132,
+      "end": 136,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "`GroupKFold` ensures the same group is not represented in both testing and training sets, so the same subject is never in both",
+      "start": 265,
+      "end": 269,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "This is recommended when samples come from different subjects with several samples per subject",
+      "start": 366,
+      "end": 374,
+      "ids": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "If class proportions must be balanced across folds, `StratifiedGroupKFold` is a better option",
+      "start": 470,
+      "end": 474,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "To prevent the scaler from learning on validation rows, split the data first, then fit preprocessing only on the training subset: never include test data in `fit`/`fit_transform`; use `fit_transform` on train and `transform` on test",
+      "start": 710,
+      "end": 714,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "A `Pipeline` is recommended because it ensures the appropriate method is applied to the correct data subset and is ideal for cross-validation",
+      "start": 858,
+      "end": 866,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "u": 7,
+      "text": "What cannot be determined from the excerpts: the exact code for combining `GroupKFold` with a `Pipeline`/`StandardScaler` in cross-validation is not shown, though the excerpts state the pipeline is ideal for cross-validation",
+      "start": 1094,
+      "end": 1098,
+      "ids": [
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E5"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2",
+      "E4"
+    ],
+    [
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states grouping identifier specified via groups parameter."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says GroupKFold ensures same group not in both testing and training."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 mentions data from different subjects with several samples per subject."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states StratifiedGroupKFold is better if class proportions must be balanced."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 advises split first, never include test in fit/fit_transform, use fit_transform on train and transform on test."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says pipeline ensures appropriate method on correct subset and is ideal for cross-validation."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states pipeline is ideal for cross-validation; exact code not shown."
+    }
+  ],
+  "calls": [
+    "dev-dev06-edit-0",
+    "dev-dev06-audit-1-7-0"
+  ]
+}

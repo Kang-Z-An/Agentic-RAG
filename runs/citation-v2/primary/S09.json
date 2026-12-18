@@ -1,0 +1,114 @@
+{
+  "id": "S09",
+  "question": "Which flag keeps an entirely empty training column in the output of the default SimpleImputer, and what value does the documented example use?",
+  "before": "The flag is `keep_empty_features` [E1]. The documented example sets it with `imputer.set_params(keep_empty_features=True)` [E1], and the empty feature is imputed with a constant value, which \"in most of the cases ... is zero\" [E1].",
+  "after": "The flag is `keep_empty_features` [E1]. The documented example sets it with `imputer.set_params(keep_empty_features=True)` [E1], and the empty feature is imputed with a constant value, which \"in most of the cases ... is zero\" [E1].",
+  "body_sha256": "038b7ebd9a791663445f35b2807a42aebc4bda7d519c907a5def3d694569bd3f",
+  "context_sha256": "ca2b84d02b0b619f6250a653264dfaeb26ac8809e609f1511f606bc5e215c520",
+  "units": [
+    {
+      "u": 1,
+      "text": "The flag is `keep_empty_features`",
+      "start": 34,
+      "end": 38,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "The documented example sets it with `imputer.set_params(keep_empty_features=True)`",
+      "start": 123,
+      "end": 127,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": ", and the empty feature is imputed with a constant value, which \"in most of the cases ...",
+      "start": 215,
+      "end": 215,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "is zero\"",
+      "start": 226,
+      "end": 230,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E2 both mention keep_empty_features as the parameter."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 shows imputer.set_params(keep_empty_features=True)."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states empty features are imputed with a constant value."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says in most cases this constant value is zero."
+    }
+  ],
+  "calls": [
+    "primary-S09-edit-0",
+    "primary-S09-audit-1-4-0"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states R² can be negative because the model can be arbitrarily worse and that a constant model predicting the evaluation target mean scores zero, both supported by E2.",
+  "calls": [
+    "judge-75486a561b7bc807f00b5be632ed07c1f8bc393363ef772216b1ce8e6fc87f25-0",
+    "judge-75486a561b7bc807f00b5be632ed07c1f8bc393363ef772216b1ce8e6fc87f25-1"
+  ],
+  "receipt_dir": "runs/review-v1/calls",
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-75486a561b7bc807f00b5be632ed07c1f8bc393363ef772216b1ce8e6fc87f25-0"
+}

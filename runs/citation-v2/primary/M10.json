@@ -1,0 +1,148 @@
+{
+  "id": "M10",
+  "question": "I can afford exactly 14 sampled settings for a pipeline step named clf. How do I limit the randomized search and refer to that step's C parameter?",
+  "before": "To refer to the `C` parameter of the pipeline step named `clf`, use the nested parameter syntax `<estimator>__<parameter>`, i.e. `clf__C` [E1][E3].\n\nTo limit a randomized search to exactly 14 sampled settings, you would set `n_iter=14` on `RandomizedSearchCV`. However, the supplied excerpts do not document `RandomizedSearchCV`'s `n_iter` parameter or show a `RandomizedSearchCV` example — they only show `GridSearchCV` usage [E1][E2] and state that `RandomizedSearchCV` supports the `<estimator>__<parameter>` syntax for composite/nested estimators [E3]. So the exact `n_iter` argument name/value cannot be confirmed from these excerpts; that information is missing.",
+  "after": "To refer to the `C` parameter of the pipeline step named `clf`, use the nested parameter syntax `<estimator>__<parameter>`, i.e. `clf__C` [E1][E3].\n\nTo limit a randomized search to exactly 14 sampled settings, you would set `n_iter=14` on `RandomizedSearchCV`. However, the supplied excerpts do not document `RandomizedSearchCV`'s `n_iter` parameter or show a `RandomizedSearchCV` example — they only show `GridSearchCV` usage [E1][E2] and state that `RandomizedSearchCV` supports the `<estimator>__<parameter>` syntax for composite/nested estimators [E3]. So the exact `n_iter` argument name/value cannot be confirmed from these excerpts; that information is missing.",
+  "body_sha256": "335d6cffeb4c9045db46d12c1d36014da2bc5f894e71792287748683843781b9",
+  "context_sha256": "ee887965240b34cbe800dd9c5862867d73b6e7548cb0f4f9f0ccdb6848ea81e0",
+  "units": [
+    {
+      "u": 1,
+      "text": "To refer to the `C` parameter of the pipeline step named `clf`, use the nested parameter syntax `<estimator>__<parameter>`, i.e. `clf__C`",
+      "start": 138,
+      "end": 146,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "To limit a randomized search to exactly 14 sampled settings, you would set `n_iter=14` on `RandomizedSearchCV`.",
+      "start": 259,
+      "end": 259,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "However, the supplied excerpts do not document `RandomizedSearchCV`'s `n_iter` parameter or show a `RandomizedSearchCV` example — they only show `GridSearchCV` usage",
+      "start": 427,
+      "end": 435,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "and state that `RandomizedSearchCV` supports the `<estimator>__<parameter>` syntax for composite/nested estimators",
+      "start": 551,
+      "end": 555,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "So the exact `n_iter` argument name/value cannot be confirmed from these excerpts; that information is missing.",
+      "start": 667,
+      "end": 667,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E3"
+    ],
+    [],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E3"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [],
+      "why": "E1 and E3 both state the <estimator>__<parameter> syntax; E2 shows clf__C usage."
+    },
+    {
+      "u": 2,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt mentions n_iter or RandomizedSearchCV's iteration count."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts show GridSearchCV examples and no RandomizedSearchCV n_iter documentation."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 explicitly states RandomizedSearchCV supports the <estimator>__<parameter> syntax."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides n_iter; absence of evidence supports the claim."
+    }
+  ],
+  "calls": [
+    "primary-M10-edit-0",
+    "primary-M10-audit-1-5-0"
+  ]
+}

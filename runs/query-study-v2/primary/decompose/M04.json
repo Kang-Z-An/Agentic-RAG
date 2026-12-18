@@ -1,0 +1,71 @@
+{
+  "id": "M04",
+  "question": "My median-imputed dataset hides which measurements were absent. How can I expose this to a linear model, and how could histogram boosting instead learn from NaNs directly?",
+  "queries": [
+    "missing indicator imputer add_indicator linear model scikit-learn",
+    "HistGradientBoostingClassifier native support missing values NaN"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L265-L296"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L193-L224"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "impute.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "body": "  >>> imputer = SimpleImputer()\n  >>> X = np.array([[np.nan, 1], [np.nan, 2], [np.nan, 3]])\n  >>> imputer.fit_transform(X)\n  array([[1.],\n         [2.],\n         [3.]])\n\nThe first feature in `X` containing only `np.nan` was dropped after the\nimputation. While this feature will not help in predictive setting, dropping\nthe columns will change the shape of `X` which could be problematic when using\nimputers in a more complex machine-learning pipeline. The parameter\n`keep_empty_features` offers the option to keep the empty features by imputing\nwith a constant values. In most of the cases, this constant value is zero::\n\n  >>> imputer.set_params(keep_empty_features=True)\n  SimpleImputer(keep_empty_features=True)\n  >>> imputer.fit_transform(X)\n  array([[0., 1.],\n         [0., 2.],\n         [0., 3.]])\n\n.. _missing_indicator:\n\nMarking imputed values\n======================\n\nThe :class:`MissingIndicator` transformer is useful to transform a dataset into\ncorresponding binary matrix indicating the presence of missing values in the\ndataset. This transformation is useful in conjunction with imputation. When\nusing imputation, preserving the information about which values had been\nmissing can be informative. Note that both the :class:`SimpleImputer` and\n:class:`IterativeImputer` have the boolean parameter ``add_indicator``",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200",
+      "body": "``early_stopping``, ``scoring``, ``validation_fraction``,\n``n_iter_no_change``, and ``tol`` parameters. It is possible to early-stop\nusing an arbitrary :term:`scorer`, or just the training or validation loss.\nNote that for technical reasons, using a callable as a scorer is significantly slower\nthan using the loss. By default, early-stopping is performed if there are at least\n10,000 samples in the training set, using the validation loss.\n\n.. _nan_support_hgbt:\n\nMissing values support\n^^^^^^^^^^^^^^^^^^^^^^\n\n:class:`HistGradientBoostingClassifier` and\n:class:`HistGradientBoostingRegressor` have built-in support for missing\nvalues (NaNs).\n\nDuring training, the tree grower learns at each split point whether samples\nwith missing values should go to the left or right child, based on the\npotential gain. When predicting, samples with missing values are assigned to\nthe left or right child consequently::\n\n  >>> from sklearn.ensemble import HistGradientBoostingClassifier\n  >>> import numpy as np\n\n  >>> X = np.array([0, 1, 2, np.nan]).reshape(-1, 1)\n  >>> y = [0, 0, 1, 1]\n\n  >>> gbdt = HistGradientBoostingClassifier(min_samples_leaf=1).fit(X, y)\n  >>> gbdt.predict(X)\n  array([0, 0, 1, 1])\n\nWhen the missingness pattern is predictive, the splits can be performed on",
+      "label": "E2"
+    },
+    {
+      "file": "impute.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+      "body": "  array([[ True,  True, False],\n         [False,  True,  True],\n         [False,  True, False]])\n\nThe ``features`` parameter is used to choose the features for which the mask is\nconstructed. By default, it is ``'missing-only'`` which returns the imputer\nmask of the features containing missing values at ``fit`` time::\n\n  >>> indicator.features_\n  array([0, 1, 3])\n\nThe ``features`` parameter can be set to ``'all'`` to return all features\nwhether or not they contain missing values::\n\n  >>> indicator = MissingIndicator(missing_values=-1, features=\"all\")\n  >>> mask_all = indicator.fit_transform(X)\n  >>> mask_all\n  array([[ True,  True, False, False],\n         [False,  True, False,  True],\n         [False,  True, False, False]])\n  >>> indicator.features_\n  array([0, 1, 2, 3])\n\nWhen using the :class:`MissingIndicator` in a\n:class:`~sklearn.pipeline.Pipeline`, be sure to use the\n:class:`~sklearn.pipeline.FeatureUnion` or\n:class:`~sklearn.compose.ColumnTransformer` to add the indicator features to\nthe regular features. First we obtain the `iris` dataset, and add some missing\nvalues to it.\n\n  >>> from sklearn.datasets import load_iris\n  >>> from sklearn.impute import SimpleImputer, MissingIndicator",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L193-L224",
+      "body": "  >>> X = np.array([0, 1, 2, np.nan]).reshape(-1, 1)\n  >>> y = [0, 0, 1, 1]\n\n  >>> gbdt = HistGradientBoostingClassifier(min_samples_leaf=1).fit(X, y)\n  >>> gbdt.predict(X)\n  array([0, 0, 1, 1])\n\nWhen the missingness pattern is predictive, the splits can be performed on\nwhether the feature value is missing or not::\n\n  >>> X = np.array([0, np.nan, 1, 2, np.nan]).reshape(-1, 1)\n  >>> y = [0, 1, 0, 0, 1]\n  >>> gbdt = HistGradientBoostingClassifier(min_samples_leaf=1,\n  ...                                       max_depth=2,\n  ...                                       learning_rate=1,\n  ...                                       max_iter=1).fit(X, y)\n  >>> gbdt.predict(X)\n  array([0, 1, 0, 0, 1])\n\nIf no missing values were encountered for a given feature during training,\nthen samples with missing values are mapped to whichever child has the most\nsamples.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_hgbt_regression.py`\n\n.. _sw_hgbdt:\n\nSample weight support\n^^^^^^^^^^^^^^^^^^^^^\n",
+      "label": "E4"
+    },
+    {
+      "file": "impute.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L265-L296",
+      "body": "======================\n\nThe :class:`MissingIndicator` transformer is useful to transform a dataset into\ncorresponding binary matrix indicating the presence of missing values in the\ndataset. This transformation is useful in conjunction with imputation. When\nusing imputation, preserving the information about which values had been\nmissing can be informative. Note that both the :class:`SimpleImputer` and\n:class:`IterativeImputer` have the boolean parameter ``add_indicator``\n(``False`` by default) which when set to ``True`` provides a convenient way of\nstacking the output of the :class:`MissingIndicator` transformer with the\noutput of the imputer.\n\n``NaN`` is usually used as the placeholder for missing values. However, it\nenforces the data type to be float. The parameter ``missing_values`` allows to\nspecify other placeholder such as integer. In the following example, we will\nuse ``-1`` as missing values::\n\n  >>> from sklearn.impute import MissingIndicator\n  >>> X = np.array([[-1, -1, 1, 3],\n  ...               [4, -1, 0, -1],\n  ...               [8, -1, 1, 0]])\n  >>> indicator = MissingIndicator(missing_values=-1)\n  >>> mask_missing_values_only = indicator.fit_transform(X)\n  >>> mask_missing_values_only\n  array([[ True,  True, False],\n         [False,  True,  True],\n         [False,  True, False]])\n\nThe ``features`` parameter is used to choose the features for which the mask is\nconstructed. By default, it is ``'missing-only'`` which returns the imputer\nmask of the features containing missing values at ``fit`` time::\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "To expose which values were imputed to a linear model, use `MissingIndicator` to build a binary matrix marking missing values; this is described as useful in conjunction with imputation because preserving information about which values were missing can be informative [E5]. Both `SimpleImputer` and `IterativeImputer` have an `add_indicator` boolean parameter (default `False`) that, when `True`, stacks the `MissingIndicator` output with the imputer output [E5]. In a pipeline, use `FeatureUnion` or `ColumnTransformer` to add the indicator features to the regular features [E3].\n\nFor histogram boosting, `HistGradientBoostingClassifier` and `HistGradientBoostingRegressor` have built-in support for missing values (NaNs) [E2]. During training, the tree grower learns at each split point whether samples with missing values should go to the left or right child based on potential gain; at prediction, missing-value samples are assigned accordingly [E2]. When the missingness pattern is predictive, splits can be performed on whether the feature value is missing or not [E4]. If no missing values were encountered for a feature during training, samples with missing values are mapped to whichever child has the most samples [E4].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M04-plan-0",
+    "primary-decompose-M04-answer-0",
+    "primary-decompose-M04-answer-1"
+  ],
+  "evidence_tokens": 1731,
+  "online_ms": 5093.69
+}

@@ -1,0 +1,20 @@
+{
+  "id": "S01",
+  "question": "On a binary reliability diagram, what do the two coordinates of a point represent?",
+  "baseline": "runs/query-study-v2/primary/decompose/S01.json",
+  "passages_sha256": "288b1dd33cbda97e3bb07d15672833a3a4177c7a8b633a2fcc296af460824a46",
+  "context_sha256": "b1f74a2e9ac21db5c1e2497b73df40626a98ae3bf203c31854158cd9fce968b8",
+  "evidence_tokens": 2075,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S01-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "On a binary reliability diagram (calibration curve), the two coordinates of a point represent:\n\n- **x-axis:** the predicted probability (`predict_proba`) of the model; in scikit-learn this is computed by binning predictions so that the x-axis represents the average predicted probability in each bin [E1][E2].\n- **y-axis:** the frequency of the positive label — more precisely, an estimate of the conditional event probability \\(P(Y=1|\\text{predict_proba})\\) — i.e., the fraction of positives (proportion of samples whose class is the positive class) in that bin [E1][E2].",
+  "complete": true
+}

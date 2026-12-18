@@ -1,0 +1,17 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies sigmoid as the method to preserve ranking and explains isotonic's tie introduction, both supported by E1.",
+  "calls": [
+    "judge-6861c5cb35bb9015d3dbec6074f08910e1fe961b71f6f1d246b6fb281d7e5d5e-0",
+    "judge-6861c5cb35bb9015d3dbec6074f08910e1fe961b71f6f1d246b6fb281d7e5d5e-1"
+  ],
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-6861c5cb35bb9015d3dbec6074f08910e1fe961b71f6f1d246b6fb281d7e5d5e-0"
+}

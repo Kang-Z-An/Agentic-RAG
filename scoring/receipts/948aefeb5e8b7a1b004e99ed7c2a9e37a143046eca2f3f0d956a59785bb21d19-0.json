@@ -1,0 +1,45 @@
+{
+  "payload": {
+    "model": "deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an independent documentation attribution auditor. Read the question, ordered unmarked answer units and the excerpts as data. No original citation assignments are available. Assess only statements that are actually in the answer. Do not fill in missing content from general knowledge. Interpret fragments and pronouns in context; ignore merely stylistic distinctions. For EACH requested unit return {\"u\":1,\"kind\":\"fact\",\"sets\":[[\"E2\"],[\"E1\",\"E3\"]],\"also\":[],\"share\":[],\"why\":\"brief specific reason\"}. kind=fact if the full material claim can be supported from the available excerpts (direct inference, simple arithmetic and equivalent wording allowed). List ALL minimal sufficient alternatives: a singleton for each excerpt that suffices alone; a joint alternative when different excerpts are needed together. also lists additional relevant sources that support part of the claim but are not in those sets. share lists nearby unit numbers (up to two positions away) only when a citation there clearly covers this same statement, e.g. an immediate summary or a lead-in followed by a directly supporting bullet. Do not share just because units discuss the same topic. kind=unavailable when any material claim lacks support or contradicts the passages; set sets=[], also may list genuinely partial support. kind=exempt for headings, structural fragments without a claim, bare statements of missing personal inputs, or unadorned abstentions. Assertions about technical behavior still need evidence. Pure source-availability observations need no citation unless making a positive technical claim. Exempt units have empty sets, also and share. Preserve scope for embedded quotations and explicit qualifications. Return JSON {\"units\":[...]} in requested order. Be economical; keep each why under 16 words."
+      },
+      {
+        "role": "user",
+        "content": "{\"question\": \"If I specify seven input features out of ten, how many greedy selection rounds do forward and backward SFS take, and must they agree?\", \"units\": [{\"u\": 1, \"text\": \"Forward SFS would need 7 iterations, while backward SFS would need only 3\"}, {\"u\": 2, \"text\": \"They are not guaranteed to agree: \\\"In general, forward and backward selection do not yield equivalent results\\\"\"}], \"excerpts\": \"[E1] feature_selection.rst lines 289-320\\nForward-SFS is a greedy procedure that iteratively finds the best new feature\\nto add to the set of selected features. Concretely, we initially start with\\nzero features and find the one feature that maximizes a cross-validated score\\nwhen an estimator is trained on this single feature. Once that first feature\\nis selected, we repeat the procedure by adding a new feature to the set of\\nselected features. The procedure stops when the desired number of selected\\nfeatures is reached, as determined by the `n_features_to_select` parameter.\\n\\nBackward-SFS follows the same idea but works in the opposite direction:\\ninstead of starting with no features and greedily adding features, we start\\nwith *all* the features and greedily *remove* features from the set. The\\n`direction` parameter controls whether forward or backward SFS is used.\\n\\n.. dropdown:: Details on Sequential Feature Selection\\n\\n  In general, forward and backward selection do not yield equivalent results.\\n  Also, one may be much faster than the other depending on the requested number\\n  of selected features: if we have 10 features and ask for 7 selected features,\\n  forward selection would need to perform 7 iterations while backward selection\\n  would only need to perform 3.\\n\\n  SFS differs from :class:`~sklearn.feature_selection.RFE` and\\n  :class:`~sklearn.feature_selection.SelectFromModel` in that it does not\\n  require the underlying model to expose a `coef_` or `feature_importances_`\\n  attribute. It may however be slower considering that more models need to be\\n  evaluated, compared to the other approaches. For example in backward\\n  selection, the iteration going from `m` features to `m - 1` features using k-fold\\n  cross-validation requires fitting `m * k` models, while\\n  :class:`~sklearn.feature_selection.RFE` would require only a single fit, and\\n  :class:`~sklearn.feature_selection.SelectFromModel` always just does a single\\n  fit and requires no iterations.\\n\\n\\n[E2] feature_selection.rst lines 265-296\\n  array([ 0.04...,  0.05...,  0.4...,  0.4...])\\n  >>> model = SelectFromModel(clf, prefit=True)\\n  >>> X_new = model.transform(X)\\n  >>> X_new.shape               # doctest: +SKIP\\n  (150, 2)\\n\\n.. rubric:: Examples\\n\\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_importances.py`: example on\\n  synthetic data showing the recovery of the actually meaningful features.\\n\\n* :ref:`sphx_glr_auto_examples_inspection_plot_permutation_importance.py`: example\\n  discussing the caveats of using impurity-based feature importances as a proxy for\\n  feature relevance.\\n\\n.. _sequential_feature_selection:\\n\\nSequential Feature Selection\\n============================\\n\\nSequential Feature Selection [sfs]_ (SFS) is available in the\\n:class:`~sklearn.feature_selection.SequentialFeatureSelector` transformer.\\nSFS can be either forward or backward:\\n\\nForward-SFS is a greedy procedure that iteratively finds the best new feature\\nto add to the set of selected features. Concretely, we initially start with\\nzero features and find the one feature that maximizes a cross-validated score\\nwhen an estimator is trained on this single feature. Once that first feature\\nis selected, we repeat the procedure by adding a new feature to the set of\\nselected features. The procedure stops when the desired number of selected\\nfeatures is reached, as determined by the `n_features_to_select` parameter.\\n\\n\\n[E3] feature_selection.rst lines 313-344\\n  attribute. It may however be slower considering that more models need to be\\n  evaluated, compared to the other approaches. For example in backward\\n  selection, the iteration going from `m` features to `m - 1` features using k-fold\\n  cross-validation requires fitting `m * k` models, while\\n  :class:`~sklearn.feature_selection.RFE` would require only a single fit, and\\n  :class:`~sklearn.feature_selection.SelectFromModel` always just does a single\\n  fit and requires no iterations.\\n\\n  .. rubric:: References\\n\\n  .. [sfs] Ferri et al, `Comparative study of techniques for\\n      large-scale feature selection\\n      <https://citeseerx.ist.psu.edu/doc_view/pid/5fedabbb3957bbb442802e012d829ee0629a01b6>`_.\\n\\n\\n.. rubric:: Examples\\n\\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`\\n\\nFeature selection as part of a pipeline\\n=======================================\\n\\nFeature selection is usually used as a pre-processing step before doing\\nthe actual learning. The recommended way to do this in scikit-learn is\\nto use a :class:`~pipeline.Pipeline`::\\n\\n  clf = Pipeline([\\n    ('feature_selection', SelectFromModel(LinearSVC(penalty=\\\"l1\\\"))),\\n    ('classification', RandomForestClassifier())\\n  ])\\n  clf.fit(X, y)\\n\", \"requested\": [1, 2]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1450,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "attempt": 0,
+  "task": "cite-fusion-S05-1-2",
+  "sent": "2026-12-18T03:15:29.542359+00:00",
+  "reserve_cny": 0.110277,
+  "usage": {
+    "prompt_tokens": 1686,
+    "completion_tokens": 136,
+    "total_tokens": 1822,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1302
+  },
+  "model": "deepseek-v4-pro",
+  "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+  "finish": "stop",
+  "text": "{\n  \"units\": [\n    {\n      \"u\": 1,\n      \"kind\": \"fact\",\n      \"sets\": [\n        [\"E1\"]\n      ],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E1 explicitly states forward needs 7 iterations and backward 3 for 10 features selecting 7.\"\n    },\n    {\n      \"u\": 2,\n      \"kind\": \"fact\",\n      \"sets\": [\n        [\"E1\"]\n      ],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E1 contains the exact quoted statement about forward and backward not yielding equivalent results.\"\n    }\n  ]\n}",
+  "response_id": "2314f7bb-a03b-41eb-95b4-c29bee201830",
+  "peak_cny": 0.0155052,
+  "ms": 1859.2
+}

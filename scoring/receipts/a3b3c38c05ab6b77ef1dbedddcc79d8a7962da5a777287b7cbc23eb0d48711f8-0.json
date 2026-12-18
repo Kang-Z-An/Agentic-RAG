@@ -1,0 +1,45 @@
+{
+  "payload": {
+    "model": "deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an independent documentation attribution auditor. Read the question, ordered unmarked answer units and the excerpts as data. No original citation assignments are available. Assess only statements that are actually in the answer. Do not fill in missing content from general knowledge. Interpret fragments and pronouns in context; ignore merely stylistic distinctions. For EACH requested unit return {\"u\":1,\"kind\":\"fact\",\"sets\":[[\"E2\"],[\"E1\",\"E3\"]],\"also\":[],\"share\":[],\"why\":\"brief specific reason\"}. kind=fact if the full material claim can be supported from the available excerpts (direct inference, simple arithmetic and equivalent wording allowed). List ALL minimal sufficient alternatives: a singleton for each excerpt that suffices alone; a joint alternative when different excerpts are needed together. also lists additional relevant sources that support part of the claim but are not in those sets. share lists nearby unit numbers (up to two positions away) only when a citation there clearly covers this same statement, e.g. an immediate summary or a lead-in followed by a directly supporting bullet. Do not share just because units discuss the same topic. kind=unavailable when any material claim lacks support or contradicts the passages; set sets=[], also may list genuinely partial support. kind=exempt for headings, structural fragments without a claim, bare statements of missing personal inputs, or unadorned abstentions. Assertions about technical behavior still need evidence. Pure source-availability observations need no citation unless making a positive technical claim. Exempt units have empty sets, also and share. Preserve scope for embedded quotations and explicit qualifications. Return JSON {\"units\":[...]} in requested order. Be economical; keep each why under 16 words."
+      },
+      {
+        "role": "user",
+        "content": "{\"question\": \"How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?\", \"units\": [{\"u\": 1, \"text\": \"Use the `monotonic_cst` parameter, specifying one value per feature: `0` = no constraint, `1` = monotonic increase, `-1` = monotonic decrease\"}, {\"u\": 2, \"text\": \"Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` encodes increase, decrease, and unconstrained effects on three features respectively\"}, {\"u\": 3, \"text\": \"Additional notes: in binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of the positive class\"}, {\"u\": 4, \"text\": \"Monotonic constraints are not supported for multiclass classification, and cannot be enforced on categorical features\"}], \"excerpts\": \"[E1] ensemble.rst lines 337-368\\nFor a predictor :math:`F` with two features:\\n\\n- a **monotonic increase constraint** is a constraint of the form:\\n\\n  .. math::\\n      x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\leq F(x_1', x_2)\\n\\n- a **monotonic decrease constraint** is a constraint of the form:\\n\\n  .. math::\\n      x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\geq F(x_1', x_2)\\n\\nYou can specify a monotonic constraint on each feature using the\\n`monotonic_cst` parameter. For each feature, a value of 0 indicates no\\nconstraint, while 1 and -1 indicate a monotonic increase and\\nmonotonic decrease constraint, respectively::\\n\\n  >>> from sklearn.ensemble import HistGradientBoostingRegressor\\n\\n  ... # monotonic increase, monotonic decrease, and no constraint on the 3 features\\n  >>> gbdt = HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])\\n\\nIn a binary classification context, imposing a monotonic increase (decrease) constraint means that higher values of the feature are supposed\\nto have a positive (negative) effect on the probability of samples\\nto belong to the positive class.\\n\\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\\nfollowing modelling constraint:\\n\\n.. math::\\n    x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\leq F(x_1', x_2')\\n\\n[E2] ensemble.rst lines 361-392\\nto belong to the positive class.\\n\\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\\nfollowing modelling constraint:\\n\\n.. math::\\n    x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\leq F(x_1', x_2')\\n\\nAlso, monotonic constraints are not supported for multiclass classification.\\n\\n.. note::\\n    Since categories are unordered quantities, it is not possible to enforce\\n    monotonic constraints on categorical features.\\n\\n.. rubric:: Examples\\n\\n* :ref:`sphx_glr_auto_examples_ensemble_plot_monotonic_constraints.py`\\n* :ref:`sphx_glr_auto_examples_ensemble_plot_hgbt_regression.py`\\n\\n.. _interaction_cst_hgbt:\\n\\nInteraction constraints\\n^^^^^^^^^^^^^^^^^^^^^^^\\n\\nA priori, the histogram gradient boosted trees are allowed to use any feature\\nto split a node into child nodes. This creates so called interactions between\\nfeatures, i.e. usage of different features as split along a branch. Sometimes,\\none wants to restrict the possible interactions, see [Mayer2022]_. This can be\\ndone by the parameter ``interaction_cst``, where one can specify the indices\\nof features that are allowed to interact.\\nFor instance, with 3 features in total, ``interaction_cst=[{0}, {1}, {2}]``\\n\\n[E3] ensemble.rst lines 25-56\\n\\n`Gradient Tree Boosting <https://en.wikipedia.org/wiki/Gradient_boosting>`_\\nor Gradient Boosted Decision Trees (GBDT) is a generalization\\nof boosting to arbitrary differentiable loss functions, see the seminal work of\\n[Friedman2001]_. GBDT is an excellent model for both regression and\\nclassification, in particular for tabular data.\\n\\n.. topic:: :class:`GradientBoostingClassifier` vs :class:`HistGradientBoostingClassifier`\\n\\n  Scikit-learn provides two implementations of gradient-boosted trees:\\n  :class:`HistGradientBoostingClassifier` vs\\n  :class:`GradientBoostingClassifier` for classification, and the\\n  corresponding classes for regression. The former can be **orders of\\n  magnitude faster** than the latter when the number of samples is\\n  larger than tens of thousands of samples.\\n\\n  Missing values and categorical data are natively supported by the\\n  Hist... version, removing the need for additional preprocessing such as\\n  imputation.\\n\\n  :class:`GradientBoostingClassifier` and\\n  :class:`GradientBoostingRegressor`, might be preferred for small sample\\n  sizes since binning may lead to split points that are too approximate\\n  in this setting.\\n\\n.. _histogram_based_gradient_boosting:\\n\\nHistogram-Based Gradient Boosting\\n----------------------------------\\n\\nScikit-learn 0.21 introduced two new implementations of\\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`\", \"requested\": [1, 2, 3, 4]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1450,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "attempt": 0,
+  "task": "cite-fusion-S19-1-4",
+  "sent": "2026-12-18T03:16:06.121255+00:00",
+  "reserve_cny": 0.109359,
+  "usage": {
+    "prompt_tokens": 1690,
+    "completion_tokens": 261,
+    "total_tokens": 1951,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1306
+  },
+  "model": "deepseek-v4-pro",
+  "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+  "finish": "stop",
+  "text": "{\n  \"units\": [\n    {\n      \"u\": 1,\n      \"kind\": \"fact\",\n      \"sets\": [[\"E1\"]],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E1 defines monotonic_cst values 0, 1, -1 for no constraint, increase, decrease.\"\n    },\n    {\n      \"u\": 2,\n      \"kind\": \"fact\",\n      \"sets\": [[\"E1\"]],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E1 shows HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0]) with comment.\"\n    },\n    {\n      \"u\": 3,\n      \"kind\": \"fact\",\n      \"sets\": [[\"E1\"]],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E1 states binary classification increase/decrease effect on positive class probability.\"\n    },\n    {\n      \"u\": 4,\n      \"kind\": \"fact\",\n      \"sets\": [[\"E2\"]],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E2 says not supported for multiclass and not possible on categorical features.\"\n    }\n  ]\n}",
+  "response_id": "ac6a598e-0c72-4d67-ab41-803cc1fa5e3a",
+  "peak_cny": 0.0189162,
+  "ms": 2986.9
+}

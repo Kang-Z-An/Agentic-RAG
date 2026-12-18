@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": true,
+  "citations_support": false,
+  "reason": "The candidate uses OrdinalEncoder instead of MissingIndicator and admits the importance check is missing.",
+  "calls": [
+    "judge-4941a9e570a052d4334d2396756fd6c2a043ff9d844a9227d45713b46d1eb252-0"
+  ]
+}

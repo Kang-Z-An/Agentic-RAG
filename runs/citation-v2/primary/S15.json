@@ -1,0 +1,143 @@
+{
+  "id": "S15",
+  "question": "How do I express a grid where gamma varies for an RBF SVM but is never searched for the linear kernel?",
+  "before": "Use a list of separate grid dictionaries: one for the linear kernel that omits `gamma`, and one for the RBF kernel that includes `gamma`. The documentation's example does exactly this:\n\n```\nparam_grid = [\n  {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n  {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n]\n```\n\nThis specifies two grids: one with a linear kernel and C values in [1, 10, 100, 1000], and a second with an RBF kernel and the cross-product of C values and gamma values in [0.001, 0.0001] [E1]. Because `gamma` appears only in the RBF dictionary, it is varied for RBF but never searched for the linear kernel [E1].",
+  "after": "Use a list of separate grid dictionaries: one for the linear kernel that omits `gamma`, and one for the RBF kernel that includes `gamma`[E1]. The documentation's example does exactly this:[E1]\n\n```\nparam_grid = [\n  {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n  {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n]\n```\n[E1]\nThis specifies two grids: one with a linear kernel and C values in [1, 10, 100, 1000], and a second with an RBF kernel and the cross-product of C values and gamma values in [0.001, 0.0001] [E1]. Because `gamma` appears only in the RBF dictionary, it is varied for RBF but never searched for the linear kernel [E1].",
+  "body_sha256": "f3af7e6cd86257086578517d034d81e8fa255ebea6413d1c88d403814891c2ac",
+  "context_sha256": "791e181fc07a53c39231edeffd182e340c74b10cb3cab0107288a65cc9b3501f",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use a list of separate grid dictionaries: one for the linear kernel that omits `gamma`, and one for the RBF kernel that includes `gamma`.",
+      "start": 136,
+      "end": 136,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "The documentation's example does exactly this:",
+      "start": 184,
+      "end": 184,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "```\nparam_grid = [\n  {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n  {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n]\n```",
+      "start": 336,
+      "end": 336,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "This specifies two grids: one with a linear kernel and C values in [1, 10, 100, 1000], and a second with an RBF kernel and the cross-product of C values and gamma values in [0.001, 0.0001]",
+      "start": 526,
+      "end": 530,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "Because `gamma` appears only in the RBF dictionary, it is varied for RBF but never searched for the linear kernel",
+      "start": 646,
+      "end": 650,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 shows a list of two dicts, one linear without gamma, one rbf with gamma."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        3
+      ],
+      "why": "E1 contains the example param_grid exactly as described."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        2,
+        4
+      ],
+      "why": "E1 includes the identical code block."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        3,
+        5
+      ],
+      "why": "E1 explicitly states the two grids and their parameter values."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        4
+      ],
+      "why": "E1 shows gamma only in the rbf dict, so not searched for linear."
+    }
+  ],
+  "calls": [
+    "primary-S15-edit-0",
+    "primary-S15-audit-1-5-0"
+  ]
+}

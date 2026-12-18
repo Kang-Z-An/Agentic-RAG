@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E3/E5 for top-k not covering multilabel and E2 for Hamming loss penalizing individual labels.",
+  "calls": [
+    "judge-5c870cd4f4388f29ab95d1af6ac3676f4319bf1c74f52e429c800c66212a8288-0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly uses ensemble=False with cross_val_predict and cites E3, and correctly explains the timestamped shuffle risk citing E4.",
+  "calls": [
+    "judge-b53a31a220934ed924cbfdca9a187739587e299f1fa9759aab3c098ce86d55df-0"
+  ],
+  "reused_verdict": false
+}

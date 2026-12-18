@@ -1,0 +1,20 @@
+{
+  "id": "M21",
+  "question": "A regression pipeline is judged by squared loss but my report needs a number in the same units as y. What metric should I report and which samples should be used after selecting hyperparameters?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M21.json",
+  "passages_sha256": "871e29bfc834079a4ce1c42118d84ffae89cbcdb0a9b80f80782f9ccc2c021dd",
+  "context_sha256": "27f2cf1b19480a65b01723bc2cb215d6784f9318a63f0d7cfad5cfa9f2e4a907",
+  "evidence_tokens": 1844,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M21-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Report **root mean squared error (RMSE)**: taking the square root of MSE gives a measure in the same units as the target variable, and it is available via `root_mean_squared_error` [E1].\n\nFor the samples: after selecting hyperparameters, evaluate on **held-out samples not seen during the grid search** — split data into a development set fed to `GridSearchCV` and an evaluation set for computing performance metrics [E4].",
+  "complete": true
+}

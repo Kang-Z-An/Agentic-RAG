@@ -1,0 +1,67 @@
+{
+  "id": "M07",
+  "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?",
+  "queries": [
+    "scikit-learn TransformedTargetRegressor inverse transform predictions original units metric"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L145-L176"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+      "body": "      Pipeline(memory=...,\n               steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> cached_pipe.named_steps['reduce_dim'].components_.shape\n      (10, 64)\n      >>> # Remove the cache directory\n      >>> rmtree(cachedir)\n\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_compare_reduction.py`\n\n.. _transformed_target_regressor:\n\nTransforming target in regression\n=================================\n\n:class:`~sklearn.compose.TransformedTargetRegressor` transforms the\ntargets ``y`` before fitting a regression model. The predictions are mapped\nback to the original space via an inverse transform. It takes as an argument\nthe regressor that will be used for prediction, and the transformer that will\nbe applied to the target variable::\n\n  >>> import numpy as np\n  >>> from sklearn.datasets import fetch_california_housing\n  >>> from sklearn.compose import TransformedTargetRegressor\n  >>> from sklearn.preprocessing import QuantileTransformer\n  >>> from sklearn.linear_model import LinearRegression\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = fetch_california_housing(return_X_y=True)\n  >>> X, y = X[:2000, :], y[:2000]  # select a subset of data\n  >>> transformer = QuantileTransformer(output_distribution='normal')",
+      "label": "E1"
+    },
+    {
+      "file": "compose.rst",
+      "start": 313,
+      "end": 344,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+      "body": "  ...     return np.log(x)\n  >>> def inverse_func(x):\n  ...     return np.exp(x)\n\nSubsequently, the object is created as::\n\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   func=func,\n  ...                                   inverse_func=inverse_func)\n  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: 0.51\n\nBy default, the provided functions are checked at each fit to be the inverse of\neach other. However, it is possible to bypass this checking by setting\n``check_inverse`` to ``False``::\n\n  >>> def inverse_func(x):\n  ...     return x\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   func=func,\n  ...                                   inverse_func=inverse_func,\n  ...                                   check_inverse=False)\n  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: -1.57\n\n.. note::\n\n   The transformation can be triggered by setting either ``transformer`` or the",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+      "body": "  >>> from sklearn.datasets import fetch_california_housing\n  >>> from sklearn.compose import TransformedTargetRegressor\n  >>> from sklearn.preprocessing import QuantileTransformer\n  >>> from sklearn.linear_model import LinearRegression\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = fetch_california_housing(return_X_y=True)\n  >>> X, y = X[:2000, :], y[:2000]  # select a subset of data\n  >>> transformer = QuantileTransformer(output_distribution='normal')\n  >>> regressor = LinearRegression()\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   transformer=transformer)\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0)\n  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: 0.61\n  >>> raw_target_regr = LinearRegression().fit(X_train, y_train)\n  >>> print('R2 score: {0:.2f}'.format(raw_target_regr.score(X_test, y_test)))\n  R2 score: 0.59\n\nFor simple transformations, instead of a Transformer object, a pair of\nfunctions can be passed, defining the transformation and its inverse mapping::\n\n  >>> def func(x):\n  ...     return np.log(x)\n  >>> def inverse_func(x):\n  ...     return np.exp(x)\n\nSubsequently, the object is created as::\n\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   func=func,",
+      "label": "E3"
+    },
+    {
+      "file": "compose.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+      "body": "  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: -1.57\n\n.. note::\n\n   The transformation can be triggered by setting either ``transformer`` or the\n   pair of functions ``func`` and ``inverse_func``. However, setting both\n   options will raise an error.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_transformed_target.py`\n\n\n.. _feature_union:\n\nFeatureUnion: composite feature spaces\n======================================\n\n.. currentmodule:: sklearn.pipeline\n\n:class:`FeatureUnion` combines several transformer objects into a new\ntransformer that combines their output. A :class:`FeatureUnion` takes\na list of transformer objects. During fitting, each of these\nis fit to the data independently. The transformers are applied in parallel,\nand the feature matrices they output are concatenated side-by-side into a\nlarger matrix.\n\nWhen you want to apply different transformations to each field of the data,\nsee the related class :class:`~sklearn.compose.ColumnTransformer`",
+      "label": "E4"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L145-L176",
+      "body": "  is a vector of length :math:`T_k`, which contains the leaf values of the form `w\n  = -sum_gradient / (sum_hessian + l2_regularization)` (see equation (5) in\n  [XGBoost]_).\n\n  The leaf values :math:`w_k` are derived by dividing the sum of the gradients of\n  the loss function by the combined sum of hessians. Adding the regularization to\n  the denominator penalizes the leaves with small hessians (flat regions),\n  resulting in smaller updates. Those :math:`w_k` values contribute then to the\n  model's prediction for a given input that ends up in the corresponding leaf. The\n  final prediction is the sum of the base prediction and the contributions from\n  each tree. The result of that sum is then transformed by the inverse link\n  function depending on the choice of the loss function (see\n  :ref:`gradient_boosting_formulation`).\n\n  Notice that the original paper [XGBoost]_ introduces a term :math:`\\gamma\\sum_k\n  T_k` that penalizes the number of leaves (making it a smooth version of\n  `max_leaf_nodes`) not presented here as it is not implemented in scikit-learn;\n  whereas :math:`\\lambda` penalizes the magnitude of the individual tree\n  predictions before being rescaled by the learning rate, see\n  :ref:`gradient_boosting_shrinkage`.\n\n\nNote that **early-stopping is enabled by default if the number of samples is\nlarger than 10,000**. The early-stopping behaviour is controlled via the\n``early_stopping``, ``scoring``, ``validation_fraction``,\n``n_iter_no_change``, and ``tol`` parameters. It is possible to early-stop\nusing an arbitrary :term:`scorer`, or just the training or validation loss.\nNote that for technical reasons, using a callable as a scorer is significantly slower\nthan using the loss. By default, early-stopping is performed if there are at least\n10,000 samples in the training set, using the validation loss.\n\n.. _nan_support_hgbt:",
+      "label": "E5"
+    }
+  ],
+  "answer": "**Wrapper:** `TransformedTargetRegressor` — it transforms targets `y` before fitting and maps predictions back to the original space via an inverse transform [E1]. It can be configured with either a `transformer` object [E3] or a `func`/`inverse_func` pair [E2][E4].\n\n**Metric:** The documentation does not identify a specific \"worst-case error\" metric (e.g., max absolute error) or any metric that reports worst-case error in original units. The excerpts only show `score` (R²) usage [E2][E3], and R² is not a worst-case error metric.\n\n**What cannot be determined:** Which specific metric satisfies the \"worst-case error in original units\" requirement. The supplied excerpts contain no information about a max-error / worst-case metric, nor about how such a metric would interact with `TransformedTargetRegressor`'s inverse transform. That information is missing.",
+  "complete": true,
+  "calls": [
+    "repeat-rewrite-M07-plan-0",
+    "repeat-rewrite-M07-answer-0"
+  ],
+  "evidence_tokens": 1774,
+  "online_ms": 2770.46
+}

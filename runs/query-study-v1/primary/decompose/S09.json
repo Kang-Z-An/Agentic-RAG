@@ -1,0 +1,54 @@
+{
+  "id": "S09",
+  "question": "Which flag keeps an entirely empty training column in the output of the default SimpleImputer, and what value does the documented example use?",
+  "queries": [
+    "SimpleImputer keep_empty_features parameter default behavior empty column",
+    "SimpleImputer keep_empty_features example value"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "impute.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "body": "  >>> imputer = SimpleImputer()\n  >>> X = np.array([[np.nan, 1], [np.nan, 2], [np.nan, 3]])\n  >>> imputer.fit_transform(X)\n  array([[1.],\n         [2.],\n         [3.]])\n\nThe first feature in `X` containing only `np.nan` was dropped after the\nimputation. While this feature will not help in predictive setting, dropping\nthe columns will change the shape of `X` which could be problematic when using\nimputers in a more complex machine-learning pipeline. The parameter\n`keep_empty_features` offers the option to keep the empty features by imputing\nwith a constant values. In most of the cases, this constant value is zero::\n\n  >>> imputer.set_params(keep_empty_features=True)\n  SimpleImputer(keep_empty_features=True)\n  >>> imputer.fit_transform(X)\n  array([[0., 1.],\n         [0., 2.],\n         [0., 3.]])\n\n.. _missing_indicator:\n\nMarking imputed values\n======================\n\nThe :class:`MissingIndicator` transformer is useful to transform a dataset into\ncorresponding binary matrix indicating the presence of missing values in the\ndataset. This transformation is useful in conjunction with imputation. When\nusing imputation, preserving the information about which values had been\nmissing can be informative. Note that both the :class:`SimpleImputer` and\n:class:`IterativeImputer` have the boolean parameter ``add_indicator``",
+      "label": "E1"
+    },
+    {
+      "file": "impute.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L217-L248",
+      "body": "    >>> X = [[1, 2, nan], [3, 4, 3], [nan, 6, 5], [8, 8, 7]]\n    >>> imputer = KNNImputer(n_neighbors=2, weights=\"uniform\")\n    >>> imputer.fit_transform(X)\n    array([[1. , 2. , 4. ],\n           [3. , 4. , 3. ],\n           [5.5, 6. , 5. ],\n           [8. , 8. , 7. ]])\n\nFor another example on usage, see :ref:`sphx_glr_auto_examples_impute_plot_missing_values.py`.\n\n.. rubric:: References\n\n.. [OL2001] `Olga Troyanskaya, Michael Cantor, Gavin Sherlock, Pat Brown,\n    Trevor Hastie, Robert Tibshirani, David Botstein and Russ B. Altman,\n    Missing value estimation methods for DNA microarrays, BIOINFORMATICS\n    Vol. 17 no. 6, 2001 Pages 520-525.\n    <https://academic.oup.com/bioinformatics/article/17/6/520/272365>`_\n\nKeeping the number of features constant\n=======================================\n\nBy default, the scikit-learn imputers will drop fully empty features, i.e.\ncolumns containing only missing values. For instance::\n\n  >>> imputer = SimpleImputer()\n  >>> X = np.array([[np.nan, 1], [np.nan, 2], [np.nan, 3]])\n  >>> imputer.fit_transform(X)\n  array([[1.],\n         [2.],\n         [3.]])\n\nThe first feature in `X` containing only `np.nan` was dropped after the",
+      "label": "E2"
+    },
+    {
+      "file": "impute.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+      "body": "(e.g. :class:`SimpleImputer`). By contrast, multivariate imputation\nalgorithms use the entire set of available feature dimensions to estimate the\nmissing values (e.g. :class:`IterativeImputer`).\n\n\n.. _single_imputer:\n\nUnivariate feature imputation\n=============================\n\nThe :class:`SimpleImputer` class provides basic strategies for imputing missing\nvalues. Missing values can be imputed with a provided constant value, or using\nthe statistics (mean, median or most frequent) of each column in which the\nmissing values are located. This class also allows for different missing values\nencodings.\n\nThe following snippet demonstrates how to replace missing values,\nencoded as ``np.nan``, using the mean value of the columns (axis 0)\nthat contain the missing values::\n\n    >>> import numpy as np\n    >>> from sklearn.impute import SimpleImputer\n    >>> imp = SimpleImputer(missing_values=np.nan, strategy='mean')\n    >>> imp.fit([[1, 2], [np.nan, 3], [7, 6]])\n    SimpleImputer()\n    >>> X = [[np.nan, 2], [6, np.nan], [7, 6]]\n    >>> print(imp.transform(X))\n    [[4.          2.        ]\n     [6.          3.666...]\n     [7.          6.        ]]\n\nThe :class:`SimpleImputer` class also supports sparse matrices::",
+      "label": "E3"
+    }
+  ],
+  "answer": "The flag is `keep_empty_features` [E1]. In the documented example, setting `keep_empty_features=True` keeps the empty feature by imputing it with a constant value, which \"in most of the cases... is zero\" [E1]; the example output shows the empty column filled with `0.` [E1].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-S09-plan-0",
+    "primary-decompose-S09-answer-0"
+  ],
+  "evidence_tokens": 1062,
+  "online_ms": 1626.55
+}

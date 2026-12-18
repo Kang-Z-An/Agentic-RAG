@@ -1,0 +1,206 @@
+{
+  "id": "U09",
+  "question": "Which scikit-learn release after 1.6.1 first changed the default for the account-tier encoder in our internal fork?",
+  "before": "The supplied documentation does not contain any information about an \"account-tier encoder,\" an internal fork, or release histories after scikit-learn 1.6.1. The excerpts cover `TargetEncoder` cross-fitting [E1], precision/recall/F-measure [E2], general preprocessing [E3], and `OrdinalEncoder` [E4] — none mention account-tier encoding or version-specific default changes.\n\nTherefore, the release that first changed that default cannot be determined from these excerpts. Missing information: any documentation of the internal fork, the account-tier encoder, its default parameter, and scikit-learn release notes/changelogs after 1.6.1.",
+  "after": "The supplied documentation does not contain any information about an \"account-tier encoder,\" an internal fork, or release histories after scikit-learn 1.6.1. The excerpts cover `TargetEncoder` cross-fitting [E1], precision/recall/F-measure [E2], general preprocessing [E3], and `OrdinalEncoder` [E4] — none mention account-tier encoding or version-specific default changes.\n\nTherefore, the release that first changed that default cannot be determined from these excerpts. Missing information: any documentation of the internal fork, the account-tier encoder, its default parameter, and scikit-learn release notes/changelogs after 1.6.1.",
+  "body_sha256": "29577644ebd8767f0c52261f8f1716d9d839b6c95e8daceaad8f8c43338bf4df",
+  "context_sha256": "e442d4cd9e53632d1c5706fda64452ecda26bdbe699f88a6313e47ca076b9038",
+  "units": [
+    {
+      "u": 1,
+      "text": "The supplied documentation does not contain any information about an \"account-tier encoder,\" an internal fork, or release histories after scikit-learn 1.6.1.",
+      "start": 156,
+      "end": 156,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "The excerpts cover `TargetEncoder` cross-fitting",
+      "start": 207,
+      "end": 211,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": ", precision/recall/F-measure",
+      "start": 240,
+      "end": 244,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ", general preprocessing",
+      "start": 268,
+      "end": 272,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", and `OrdinalEncoder`",
+      "start": 295,
+      "end": 299,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "— none mention account-tier encoding or version-specific default changes.",
+      "start": 372,
+      "end": 372,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "Therefore, the release that first changed that default cannot be determined from these excerpts.",
+      "start": 470,
+      "end": 470,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "Missing information: any documentation of the internal fork, the account-tier encoder, its default parameter, and scikit-learn release notes/changelogs after 1.6.1.",
+      "start": 635,
+      "end": 635,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E4"
+    ],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Bare statement of missing information; no technical claim."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 discusses TargetEncoder cross-fitting."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 defines precision, recall, F-measure."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 introduces general preprocessing."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 shows OrdinalEncoder usage."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "None of the excerpts mention account-tier encoding or version-specific default changes."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts lack release history or account-tier encoder info."
+    },
+    {
+      "u": 8,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "List of missing information; no technical claim."
+    }
+  ],
+  "calls": [
+    "primary-U09-edit-0",
+    "primary-U09-audit-1-8-0",
+    "primary-U09-audit-1-8-1"
+  ]
+}

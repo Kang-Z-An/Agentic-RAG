@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the difference and supports it with E1 and E5.",
+  "calls": [
+    "judge-45e4c6a8c746091fde9656f74a32a90d6fea834e11e256b757e5705588b8a4cf-0"
+  ]
+}

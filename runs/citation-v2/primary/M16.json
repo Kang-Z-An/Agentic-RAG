@@ -1,0 +1,211 @@
+{
+  "id": "M16",
+  "question": "For an imbalanced multilabel tagger, can I replace exact-set accuracy with top-k accuracy to give partial credit? What alternative counts individual label mistakes?",
+  "before": "**Can top-k accuracy replace exact-set accuracy for a multilabel tagger?** No. The documentation states that `top_k_accuracy_score` \"covers the binary and multiclass classification cases but not the multilabel case\" [E1][E5]. So it cannot be used as a multilabel metric here.\n\n**What alternative counts individual label mistakes?** Hamming loss. The docs note that \"while zero-one loss penalizes prediction sets that do not strictly match true sets, the Hamming loss penalizes individual labels\" [E4]. Hamming loss is listed among metrics that work in the multilabel case [E3], and a multilabel example is given [E4].\n\n**What cannot be determined:** The excerpts do not state whether any other metric (e.g., Jaccard score, F1) provides partial credit in a top-k sense for multilabel problems; only that top-k accuracy itself is not supported for multilabel [E1][E5].",
+  "after": "**Can top-k accuracy replace exact-set accuracy for a multilabel tagger?** No. The documentation states that `top_k_accuracy_score` \"covers the binary and multiclass classification cases but not the multilabel case\" [E1][E5]. So it cannot be used as a multilabel metric here.\n\n**What alternative counts individual label mistakes?** Hamming loss. The docs note that \"while zero-one loss penalizes prediction sets that do not strictly match true sets, the Hamming loss penalizes individual labels\" [E4]. Hamming loss is listed among metrics that work in the multilabel case [E3], and a multilabel example is given [E4].\n\n**What cannot be determined:** The excerpts do not state whether any other metric (e.g., Jaccard score, F1) provides partial credit in a top-k sense for multilabel problems; only that top-k accuracy itself is not supported for multilabel [E1][E5].",
+  "body_sha256": "13350e5f7df81f0a03f0fd7c357145c1ae336367114370ed5f8fc80d21f3576c",
+  "context_sha256": "bc82330fc46fc057dc45ce9515488c12e97e28a0a4c784f8084d6feba002b039",
+  "units": [
+    {
+      "u": 1,
+      "text": "**Can top-k accuracy replace exact-set accuracy for a multilabel tagger?** No.",
+      "start": 77,
+      "end": 77,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "The documentation states that `top_k_accuracy_score` \"covers the binary and multiclass classification cases but not the multilabel case\"",
+      "start": 216,
+      "end": 224,
+      "ids": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "So it cannot be used as a multilabel metric here.",
+      "start": 274,
+      "end": 274,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "**What alternative counts individual label mistakes?** Hamming loss.",
+      "start": 344,
+      "end": 344,
+      "ids": []
+    },
+    {
+      "u": 5,
+      "text": "The docs note that \"while zero-one loss penalizes prediction sets that do not strictly match true sets, the Hamming loss penalizes individual labels\"",
+      "start": 496,
+      "end": 500,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "Hamming loss is listed among metrics that work in the multilabel case",
+      "start": 572,
+      "end": 576,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 7,
+      "text": ", and a multilabel example is given",
+      "start": 612,
+      "end": 616,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 8,
+      "text": "**What cannot be determined:** The excerpts do not state whether any other metric (e.g., Jaccard score, F1) provides partial credit in a top-k sense for multilabel problems; only that top-k accuracy itself is not supported for multilabel",
+      "start": 857,
+      "end": 865,
+      "ids": [
+        "E1",
+        "E5"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1",
+      "E5"
+    ],
+    [],
+    [],
+    [
+      "E4"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E1",
+      "E5"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E5 state top_k_accuracy_score does not cover multilabel case."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both excerpts contain the exact quoted sentence."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Inference from E1/E5 that top-k accuracy is not for multilabel."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 note says Hamming loss penalizes individual labels."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 contains the exact quoted sentence."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 and E3 list hamming_loss among multilabel metrics."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 shows a multilabel example with hamming_loss."
+    },
+    {
+      "u": 8,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Excerpts do not discuss other metrics providing top-k partial credit."
+    }
+  ],
+  "calls": [
+    "primary-M16-edit-0",
+    "primary-M16-audit-1-8-0"
+  ]
+}

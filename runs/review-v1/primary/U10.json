@@ -1,0 +1,20 @@
+{
+  "id": "U10",
+  "question": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?",
+  "baseline": "runs/query-study-v2/primary/decompose/U10.json",
+  "passages_sha256": "5fb1aaf2a674a3e5ed3392fdf7e6ec162d921db220806b0c828e8086e831fae4",
+  "context_sha256": "c40f28874fef63d34f7636c96635fa4c09f7cd1f50f2e160cfd78b1fcd247a21",
+  "evidence_tokens": 1214,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U10-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The number of positive cases in bin three cannot be determined from the given information.\n\nThe documentation states that the y-axis is the \"fraction of positives\" in each bin, defined as \"the proportion of samples whose class is the positive class (in each bin)\" [E1][E2]. A fraction of 0.6 means 60% of the samples in that bin are positive, but the total number of samples in the bin is not provided. Without the bin's sample count, the absolute number of positive cases cannot be computed.\n\nThe documentation notes that a histogram shows \"the number of samples in each predicted probability bin\" [E1], but no such counts are included in the excerpts. That missing sample count per bin is the information needed.",
+  "complete": true
+}

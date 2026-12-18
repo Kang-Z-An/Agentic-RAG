@@ -1,0 +1,206 @@
+{
+  "id": "M09",
+  "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?",
+  "before": "Checking class presence in every fold is necessary because a class-aware splitter only approximately preserves class frequencies; it does not guarantee that every class appears in both train and test subsets of every split. For calibrated models, the documentation warns that all classes should be present in both train and test subsets for every split [E3]. If a class is absent from the train subset, its predicted probability defaults to 0 for that split's (classifier, calibrator) couple, skewing the averaged predict_proba [E3]. If a class is absent from the test subset, the calibrator for that class within that split is affected (the excerpt is truncated) [E3].\n\nStratified splitters such as StratifiedKFold and StratifiedShuffleSplit only ensure that relative class frequencies are approximately preserved in each train and validation fold [E2][E5]. With very rare classes, this approximation can still leave a class missing from a fold, so presence should be verified explicitly.\n\nWhat cannot be determined from the excerpts: the exact consequence when a class is absent from the test subset, since the passage is cut off [E3]; and any specific recommended method for checking class presence per fold.",
+  "after": "Checking class presence in every fold is necessary because a class-aware splitter only approximately preserves class frequencies; it does not guarantee that every class appears in both train and test subsets of every split[E2][E3]. For calibrated models, the documentation warns that all classes should be present in both train and test subsets for every split [E3]. If a class is absent from the train subset, its predicted probability defaults to 0 for that split's (classifier, calibrator) couple, skewing the averaged predict_proba [E3]. If a class is absent from the test subset, the calibrator for that class within that split is affected (the excerpt is truncated) [E3].\n\nStratified splitters such as StratifiedKFold and StratifiedShuffleSplit only ensure that relative class frequencies are approximately preserved in each train and validation fold [E2]. With very rare classes, this approximation can still leave a class missing from a fold, so presence should be verified explicitly[E2].\n\nWhat cannot be determined from the excerpts: the exact consequence when a class is absent from the test subset, since the passage is cut off [E3]; and any specific recommended method for checking class presence per fold.",
+  "body_sha256": "2c56c9d050a908731744dfd4a600de532567d0c74af3c6c8c0539abb7b40bfef",
+  "context_sha256": "5c7948b127684deee1a55e87f7d19e5a78af000318b170feae58178884a19ba7",
+  "units": [
+    {
+      "u": 1,
+      "text": "Checking class presence in every fold is necessary because a class-aware splitter only approximately preserves class frequencies; it does not guarantee that every class appears in both train and test subsets of every split.",
+      "start": 222,
+      "end": 222,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "For calibrated models, the documentation warns that all classes should be present in both train and test subsets for every split",
+      "start": 353,
+      "end": 357,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "If a class is absent from the train subset, its predicted probability defaults to 0 for that split's (classifier, calibrator) couple, skewing the averaged predict_proba",
+      "start": 528,
+      "end": 532,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "If a class is absent from the test subset, the calibrator for that class within that split is affected (the excerpt is truncated)",
+      "start": 664,
+      "end": 668,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "Stratified splitters such as StratifiedKFold and StratifiedShuffleSplit only ensure that relative class frequencies are approximately preserved in each train and validation fold",
+      "start": 849,
+      "end": 857,
+      "ids": [
+        "E2",
+        "E5"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "With very rare classes, this approximation can still leave a class missing from a fold, so presence should be verified explicitly.",
+      "start": 988,
+      "end": 988,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "What cannot be determined from the excerpts: the exact consequence when a class is absent from the test subset, since the passage is cut off",
+      "start": 1132,
+      "end": 1136,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 8,
+      "text": "; and any specific recommended method for checking class presence per fold.",
+      "start": 1210,
+      "end": 1210,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E2",
+      "E3"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E3"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says stratified splitters only approximately preserve frequencies; E3 warns all classes must be present."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 explicitly states all classes should be present in both train and test subsets."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states absent train class leads to predicted probability defaulting to 0."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 begins describing effect on calibrator when class absent in test subset."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 and E5 both state stratified splitters approximately preserve relative class frequencies."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2",
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows approximation can leave class missing; E3 warns to ensure presence."
+    },
+    {
+      "u": 7,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E3 is truncated before stating exact consequence for absent test class."
+    },
+    {
+      "u": 8,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt recommends a specific method for checking class presence."
+    }
+  ],
+  "calls": [
+    "primary-M09-edit-0",
+    "primary-M09-audit-1-8-0"
+  ]
+}

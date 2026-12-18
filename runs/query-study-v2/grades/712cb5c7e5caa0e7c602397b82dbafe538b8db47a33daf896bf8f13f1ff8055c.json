@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies balanced accuracy and refit setting, and the cited excerpts support the claims.",
+  "calls": [
+    "judge-712cb5c7e5caa0e7c602397b82dbafe538b8db47a33daf896bf8f13f1ff8055c-0"
+  ]
+}

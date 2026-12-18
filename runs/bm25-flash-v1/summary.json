@@ -1,0 +1,779 @@
+{
+  "suite_validation": {
+    "counts": {
+      "single": 24,
+      "multi": 24,
+      "unanswerable": 12
+    },
+    "span_annotations": 88,
+    "max_dev_question_character_similarity": 0.539,
+    "max_within_test_character_similarity": 0.46
+  },
+  "by_type": {
+    "single": {
+      "n": 24,
+      "all_evidence": 21,
+      "content_review": {
+        "covered": 22,
+        "incomplete": 2
+      }
+    },
+    "multi": {
+      "n": 24,
+      "all_evidence": 2,
+      "content_review": {
+        "covered": 9,
+        "incomplete": 14,
+        "review alternative": 1
+      }
+    },
+    "unanswerable": {
+      "n": 12,
+      "all_evidence": null,
+      "content_review": {
+        "covered": 12
+      }
+    }
+  },
+  "stored_dev_and_test": 68,
+  "attempts": 69,
+  "out_of_range_citations": 0,
+  "p50_ms": 1431.21,
+  "p95_ms": 2714.69,
+  "usage_with_receipts": {
+    "prompt_cache_hit_tokens": 1792,
+    "prompt_cache_miss_tokens": 130262,
+    "completion_tokens": 10496
+  },
+  "peak_price_estimate_cny": 0.34456368,
+  "unreceipted_reserve_cny": 0.021188,
+  "model_ids": [
+    "deepseek-flash"
+  ],
+  "items": [
+    {
+      "id": "S01",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1097.33,
+      "content_review": "covered"
+    },
+    {
+      "id": "S02",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1023.17,
+      "content_review": "covered"
+    },
+    {
+      "id": "S03",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1247.06,
+      "content_review": "covered"
+    },
+    {
+      "id": "S04",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 713.11,
+      "content_review": "covered"
+    },
+    {
+      "id": "S05",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 877.94,
+      "content_review": "covered"
+    },
+    {
+      "id": "S06",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 809.52,
+      "content_review": "covered"
+    },
+    {
+      "id": "S07",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1518.28,
+      "content_review": "covered"
+    },
+    {
+      "id": "S08",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1343.41,
+      "content_review": "covered"
+    },
+    {
+      "id": "S09",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 881.42,
+      "content_review": "covered"
+    },
+    {
+      "id": "S10",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 629.46,
+      "content_review": "covered"
+    },
+    {
+      "id": "S11",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1178.45,
+      "content_review": "covered"
+    },
+    {
+      "id": "S12",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1039.09,
+      "content_review": "covered"
+    },
+    {
+      "id": "S13",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 561.05,
+      "content_review": "covered"
+    },
+    {
+      "id": "S14",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 897.87,
+      "content_review": "covered"
+    },
+    {
+      "id": "S15",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1375.77,
+      "content_review": "covered"
+    },
+    {
+      "id": "S16",
+      "type": "single",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1272.48,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "S17",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 845.55,
+      "content_review": "covered"
+    },
+    {
+      "id": "S18",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 905.17,
+      "content_review": "covered"
+    },
+    {
+      "id": "S19",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1116.09,
+      "content_review": "covered"
+    },
+    {
+      "id": "S20",
+      "type": "single",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1966.86,
+      "content_review": "covered"
+    },
+    {
+      "id": "S21",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1759.97,
+      "content_review": "covered"
+    },
+    {
+      "id": "S22",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1378.61,
+      "content_review": "covered"
+    },
+    {
+      "id": "S23",
+      "type": "single",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 961.26,
+      "content_review": "covered"
+    },
+    {
+      "id": "S24",
+      "type": "single",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1160.4,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M01",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2107.17,
+      "content_review": "covered"
+    },
+    {
+      "id": "M02",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2172.6,
+      "content_review": "covered"
+    },
+    {
+      "id": "M03",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1295.09,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M04",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1463.02,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M05",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1926.68,
+      "content_review": "review alternative"
+    },
+    {
+      "id": "M06",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1570.87,
+      "content_review": "covered"
+    },
+    {
+      "id": "M07",
+      "type": "multi",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1296.47,
+      "content_review": "covered"
+    },
+    {
+      "id": "M08",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1769.7,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M09",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2753.32,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M10",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1586.37,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M11",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1603.07,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M12",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1250.67,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M13",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1399.4,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M14",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        false,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1758.61,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M15",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1788.75,
+      "content_review": "covered"
+    },
+    {
+      "id": "M16",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 3070.54,
+      "content_review": "covered"
+    },
+    {
+      "id": "M17",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1893.46,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M18",
+      "type": "multi",
+      "all_reference_evidence": true,
+      "full_span_for_each_fact": [
+        true,
+        true
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1255.81,
+      "content_review": "covered"
+    },
+    {
+      "id": "M19",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1466.56,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M20",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1301.36,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M21",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1481.09,
+      "content_review": "covered"
+    },
+    {
+      "id": "M22",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 3373.67,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M23",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        false,
+        false,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2404.94,
+      "content_review": "incomplete"
+    },
+    {
+      "id": "M24",
+      "type": "multi",
+      "all_reference_evidence": false,
+      "full_span_for_each_fact": [
+        true,
+        false
+      ],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2493.42,
+      "content_review": "covered"
+    },
+    {
+      "id": "U01",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1579.38,
+      "content_review": "covered"
+    },
+    {
+      "id": "U02",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1548.72,
+      "content_review": "covered"
+    },
+    {
+      "id": "U03",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2714.69,
+      "content_review": "covered"
+    },
+    {
+      "id": "U04",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2207.39,
+      "content_review": "covered"
+    },
+    {
+      "id": "U05",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 2473.75,
+      "content_review": "covered"
+    },
+    {
+      "id": "U06",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1501.38,
+      "content_review": "covered"
+    },
+    {
+      "id": "U07",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1619.51,
+      "content_review": "covered"
+    },
+    {
+      "id": "U08",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1152.17,
+      "content_review": "covered"
+    },
+    {
+      "id": "U09",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1217.86,
+      "content_review": "covered"
+    },
+    {
+      "id": "U10",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1766.86,
+      "content_review": "covered"
+    },
+    {
+      "id": "U11",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1477.79,
+      "content_review": "covered"
+    },
+    {
+      "id": "U12",
+      "type": "unanswerable",
+      "all_reference_evidence": null,
+      "full_span_for_each_fact": [],
+      "out_of_range_references": [],
+      "cites_any_passage": true,
+      "online_ms": 1314.75,
+      "content_review": "covered"
+    }
+  ]
+}

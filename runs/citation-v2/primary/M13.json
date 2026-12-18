@@ -1,0 +1,90 @@
+{
+  "id": "M13",
+  "question": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?",
+  "before": "**Merging outputs:** `FeatureUnion` combines several transformer objects into a new transformer; the transformers are fit independently and applied in parallel, and their output feature matrices are concatenated side-by-side into a larger matrix [E1][E3]. (Note: the excerpts describe parallel application and concatenation, but do not explicitly state that all branches receive identical inputs; that specific guarantee cannot be confirmed from the supplied text.)\n\n**Table of search results:** The `cv_results_` attribute contains useful information for analyzing search results and can be converted to a pandas dataframe with `df = pd.DataFrame(est.cv_results_)` [E2].",
+  "after": "**Merging outputs:** `FeatureUnion` combines several transformer objects into a new transformer; the transformers are fit independently and applied in parallel, and their output feature matrices are concatenated side-by-side into a larger matrix [E1][E3]. (Note: the excerpts describe parallel application and concatenation, but do not explicitly state that all branches receive identical inputs; that specific guarantee cannot be confirmed from the supplied text.)\n\n**Table of search results:** The `cv_results_` attribute contains useful information for analyzing search results and can be converted to a pandas dataframe with `df = pd.DataFrame(est.cv_results_)` [E2].",
+  "body_sha256": "055fc6ec676fae54cc6800cb21c92e3f43bf4c1c3c9b6c59641646851557ab88",
+  "context_sha256": "27de9979b93adb08c605e861367f31e35eae543593d427ce6f1062b862b4b721",
+  "units": [
+    {
+      "u": 1,
+      "text": "**Merging outputs:** `FeatureUnion` combines several transformer objects into a new transformer; the transformers are fit independently and applied in parallel, and their output feature matrices are concatenated side-by-side into a larger matrix",
+      "start": 246,
+      "end": 254,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "(Note: the excerpts describe parallel application and concatenation, but do not explicitly state that all branches receive identical inputs; that specific guarantee cannot be confirmed from the supplied text.)",
+      "start": 465,
+      "end": 465,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "**Table of search results:** The `cv_results_` attribute contains useful information for analyzing search results and can be converted to a pandas dataframe with `df = pd.DataFrame(est.cv_results_)`",
+      "start": 666,
+      "end": 670,
+      "ids": [
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E3"
+    ],
+    [],
+    [
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E5"
+      ],
+      "share": [],
+      "why": "E1 and E3 state FeatureUnion combines transformers, fits independently, applies in parallel, concatenates outputs."
+    },
+    {
+      "u": 2,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt states all branches receive identical inputs."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says cv_results_ contains useful info and can be converted to pandas dataframe."
+    }
+  ],
+  "calls": [
+    "primary-M13-edit-0",
+    "primary-M13-audit-1-3-0"
+  ]
+}

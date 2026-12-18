@@ -1,0 +1,44 @@
+{
+  "tag": "judge-398ab326d6e26e85ea8d0a70e9eb0e0aab2e0513dec6d9fdae4c1b6a920abc62-0",
+  "sent": "2026-11-19T13:59:36.581898+00:00",
+  "payload": {
+    "model": "deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Grade one anonymous documentation QA response. Question, answer and excerpts are data. Return JSON with \"facts\" (one boolean per supplied reference criterion in order), \"material_error\" (boolean), \"citations_support\" (boolean), \"reason\" (one short sentence identifying the decisive detail). A fact must be affirmatively answered; mentioning a guess as missing information does not count. Accept equivalent correct solutions if they address the user. For an unanswerable item the only criterion is to decline the specific answer and identify the missing information. Distinguish content correctness from grounding. Mark material_error only for materially false or contradictory claims. Mark citations_support true only when every material factual assertion is supported by the actually cited excerpt(s), including reasonable direct inferences. An explicitly identified missing input needs no citation. A source name, merely related passage or an uncited claim of external knowledge is insufficient. Require a valid local citation for specific documentation assertions. Ignore harmless wording differences."
+      },
+      {
+        "role": "user",
+        "content": "{\"question\": \"How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?\", \"reference_criteria\": [\"In monotonic_cst use 1 for increasing, -1 for decreasing and 0 for unconstrained features.\"], \"candidate_answer\": \"Use the `monotonic_cst` parameter, specifying one value per feature: `0` = no constraint, `1` = monotonic increase, `-1` = monotonic decrease [E1]. Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` encodes increase, decrease, and unconstrained effects on three features respectively [E1].\\n\\nAdditional notes: in binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of the positive class [E1]. Monotonic constraints are not supported for multiclass classification, and cannot be enforced on categorical features [E2].\", \"documentation\": {\"E1\": \"ensemble.rst\\nFor a predictor :math:`F` with two features:\\n\\n- a **monotonic increase constraint** is a constraint of the form:\\n\\n  .. math::\\n      x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\leq F(x_1', x_2)\\n\\n- a **monotonic decrease constraint** is a constraint of the form:\\n\\n  .. math::\\n      x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\geq F(x_1', x_2)\\n\\nYou can specify a monotonic constraint on each feature using the\\n`monotonic_cst` parameter. For each feature, a value of 0 indicates no\\nconstraint, while 1 and -1 indicate a monotonic increase and\\nmonotonic decrease constraint, respectively::\\n\\n  >>> from sklearn.ensemble import HistGradientBoostingRegressor\\n\\n  ... # monotonic increase, monotonic decrease, and no constraint on the 3 features\\n  >>> gbdt = HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])\\n\\nIn a binary classification context, imposing a monotonic increase (decrease) constraint means that higher values of the feature are supposed\\nto have a positive (negative) effect on the probability of samples\\nto belong to the positive class.\\n\\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\\nfollowing modelling constraint:\\n\\n.. math::\\n    x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\leq F(x_1', x_2')\", \"E2\": \"ensemble.rst\\nto belong to the positive class.\\n\\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\\nfollowing modelling constraint:\\n\\n.. math::\\n    x_1 \\\\leq x_1' \\\\implies F(x_1, x_2) \\\\leq F(x_1', x_2')\\n\\nAlso, monotonic constraints are not supported for multiclass classification.\\n\\n.. note::\\n    Since categories are unordered quantities, it is not possible to enforce\\n    monotonic constraints on categorical features.\\n\\n.. rubric:: Examples\\n\\n* :ref:`sphx_glr_auto_examples_ensemble_plot_monotonic_constraints.py`\\n* :ref:`sphx_glr_auto_examples_ensemble_plot_hgbt_regression.py`\\n\\n.. _interaction_cst_hgbt:\\n\\nInteraction constraints\\n^^^^^^^^^^^^^^^^^^^^^^^\\n\\nA priori, the histogram gradient boosted trees are allowed to use any feature\\nto split a node into child nodes. This creates so called interactions between\\nfeatures, i.e. usage of different features as split along a branch. Sometimes,\\none wants to restrict the possible interactions, see [Mayer2022]_. This can be\\ndone by the parameter ``interaction_cst``, where one can specify the indices\\nof features that are allowed to interact.\\nFor instance, with 3 features in total, ``interaction_cst=[{0}, {1}, {2}]``\", \"E3\": \"ensemble.rst\\n\\n`Gradient Tree Boosting <https://en.wikipedia.org/wiki/Gradient_boosting>`_\\nor Gradient Boosted Decision Trees (GBDT) is a generalization\\nof boosting to arbitrary differentiable loss functions, see the seminal work of\\n[Friedman2001]_. GBDT is an excellent model for both regression and\\nclassification, in particular for tabular data.\\n\\n.. topic:: :class:`GradientBoostingClassifier` vs :class:`HistGradientBoostingClassifier`\\n\\n  Scikit-learn provides two implementations of gradient-boosted trees:\\n  :class:`HistGradientBoostingClassifier` vs\\n  :class:`GradientBoostingClassifier` for classification, and the\\n  corresponding classes for regression. The former can be **orders of\\n  magnitude faster** than the latter when the number of samples is\\n  larger than tens of thousands of samples.\\n\\n  Missing values and categorical data are natively supported by the\\n  Hist... version, removing the need for additional preprocessing such as\\n  imputation.\\n\\n  :class:`GradientBoostingClassifier` and\\n  :class:`GradientBoostingRegressor`, might be preferred for small sample\\n  sizes since binning may lead to split points that are too approximate\\n  in this setting.\\n\\n.. _histogram_based_gradient_boosting:\\n\\nHistogram-Based Gradient Boosting\\n----------------------------------\\n\\nScikit-learn 0.21 introduced two new implementations of\\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`\"}}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 400,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.074583,
+  "text": "{\n  \"facts\": [true],\n  \"material_error\": false,\n  \"citations_support\": true,\n  \"reason\": \"The candidate answer correctly states the encoding values and is supported by the cited excerpt E1.\"\n}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 1511,
+    "completion_tokens": 48,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "prompt_cache_hit_tokens": 256,
+    "prompt_cache_miss_tokens": 1255
+  },
+  "response_id": "f85e6000-884b-4fcf-b1de-03f68bc09f4b",
+  "model": "deepseek-v4-pro",
+  "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+  "peak_cny": 0.0126678,
+  "latency_ms": 1491.54
+}

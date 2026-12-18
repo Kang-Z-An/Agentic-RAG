@@ -1,0 +1,188 @@
+{
+  "id": "S04",
+  "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?",
+  "queries": [
+    "VarianceThreshold default threshold remove features with zero variance constant features"
+  ],
+  "rankings": [
+    {
+      "query": "VarianceThreshold default threshold remove features with zero variance constant features",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2761-L2792",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1081-L1112",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2449-L2480",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1873-L1904",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+          0.5250380039215088
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+          0.4500974416732788
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.39435920119285583
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.3550996482372284
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.35435962677001953
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2761-L2792",
+          0.3228398561477661
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+          0.31613120436668396
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1849-L1880",
+          0.31150174140930176
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1873-L1904",
+          0.30263522267341614
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          0.2923058271408081
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L193-L224",
+          0.28975045680999756
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.2864023745059967
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+          0.28492826223373413
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          0.28098002076148987
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+          0.2806684374809265
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3049-L3080",
+          0.279316246509552
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          0.27922379970550537
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L217-L248",
+          0.27471473813056946
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2713-L2744",
+          0.2727282643318176
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+          0.2690129578113556
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.03149801587301587
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.031024531024531024
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2761-L2792",
+          0.029857397504456328
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+      "body": ".. currentmodule:: sklearn.feature_selection\n\n.. _feature_selection:\n\n=================\nFeature selection\n=================\n\n\nThe classes in the :mod:`sklearn.feature_selection` module can be used\nfor feature selection/dimensionality reduction on sample sets, either to\nimprove estimators' accuracy scores or to boost their performance on very\nhigh-dimensional datasets.\n\n\n.. _variance_threshold:\n\nRemoving features with low variance\n===================================\n\n:class:`VarianceThreshold` is a simple baseline approach to feature selection.\nIt removes all features whose variance doesn't meet some threshold.\nBy default, it removes all zero-variance features,\ni.e. features that have the same value in all samples.\n\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)",
+      "label": "E1"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+      "body": "\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)\n\nso we can select using the threshold ``.8 * (1 - .8)``::\n\n  >>> from sklearn.feature_selection import VarianceThreshold\n  >>> X = [[0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1]]\n  >>> sel = VarianceThreshold(threshold=(.8 * (1 - .8)))\n  >>> sel.fit_transform(X)\n  array([[0, 1],\n         [1, 0],\n         [0, 0],\n         [1, 1],\n         [1, 0],\n         [1, 1]])\n\nAs expected, ``VarianceThreshold`` has removed the first column,\nwhich has a probability :math:`p = 5/6 > .8` of containing a zero.\n\n.. _univariate_feature_selection:\n\nUnivariate feature selection\n============================\n\nUnivariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "body": "\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each\nfeature, then scale it by dividing non-constant features by their\nstandard deviation.\n\nFor instance, many elements used in the objective function of\na learning algorithm (such as the RBF kernel of Support Vector\nMachines or the l1 and l2 regularizers of linear models) may assume that\nall features are centered around zero or have variance in the same\norder. If a feature has a variance that is orders of magnitude larger\nthan others, it might dominate the objective function and make the\nestimator unable to learn from other features correctly as expected.\n\n\nThe :mod:`~sklearn.preprocessing` module provides the\n:class:`StandardScaler` utility class, which is a quick and\neasy way to perform the following operation on an array-like\ndataset::\n\n  >>> from sklearn import preprocessing\n  >>> import numpy as np\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  >>> scaler = preprocessing.StandardScaler().fit(X_train)\n  >>> scaler",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2737,
+      "end": 2768,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+      "body": "Explained variance score\n-------------------------\n\nThe :func:`explained_variance_score` computes the `explained variance\nregression score <https://en.wikipedia.org/wiki/Explained_variation>`_.\n\nIf :math:`\\hat{y}` is the estimated target output, :math:`y` the corresponding\n(correct) target output, and :math:`Var` is `Variance\n<https://en.wikipedia.org/wiki/Variance>`_, the square of the standard deviation,\nthen the explained variance is estimated as follow:\n\n.. math::\n\n  explained\\_{}variance(y, \\hat{y}) = 1 - \\frac{Var\\{ y - \\hat{y}\\}}{Var\\{y\\}}\n\nThe best possible score is 1.0, lower values are worse.\n\n.. topic:: Link to :ref:`r2_score`\n\n    The difference between the explained variance score and the :ref:`r2_score`\n    is that the explained variance score does not account for\n    systematic offset in the prediction. For this reason, the\n    :ref:`r2_score` should be preferred in general.\n\nIn the particular case where the true target is constant, the Explained\nVariance score is not finite: it is either ``NaN`` (perfect predictions) or\n``-Inf`` (imperfect predictions). Such non-finite scores may prevent correct\nmodel optimization such as grid-search cross-validation to be performed\ncorrectly. For this reason the default behaviour of\n:func:`explained_variance_score` is to replace them with 1.0 (perfect\npredictions) or 0.0 (imperfect predictions). You can set the ``force_finite``\nparameter to ``False`` to prevent this fix from happening and fallback on the",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2761,
+      "end": 2792,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2761-L2792",
+      "body": "In the particular case where the true target is constant, the Explained\nVariance score is not finite: it is either ``NaN`` (perfect predictions) or\n``-Inf`` (imperfect predictions). Such non-finite scores may prevent correct\nmodel optimization such as grid-search cross-validation to be performed\ncorrectly. For this reason the default behaviour of\n:func:`explained_variance_score` is to replace them with 1.0 (perfect\npredictions) or 0.0 (imperfect predictions). You can set the ``force_finite``\nparameter to ``False`` to prevent this fix from happening and fallback on the\noriginal Explained Variance score.\n\nHere is a small example of usage of the :func:`explained_variance_score`\nfunction::\n\n    >>> from sklearn.metrics import explained_variance_score\n    >>> y_true = [3, -0.5, 2, 7]\n    >>> y_pred = [2.5, 0.0, 2, 8]\n    >>> explained_variance_score(y_true, y_pred)\n    0.957...\n    >>> y_true = [[0.5, 1], [-1, 1], [7, -6]]\n    >>> y_pred = [[0, 2], [-1, 2], [8, -5]]\n    >>> explained_variance_score(y_true, y_pred, multioutput='raw_values')\n    array([0.967..., 1.        ])\n    >>> explained_variance_score(y_true, y_pred, multioutput=[0.3, 0.7])\n    0.990...\n    >>> y_true = [-2, -2, -2]\n    >>> y_pred = [-2, -2, -2]\n    >>> explained_variance_score(y_true, y_pred)\n    1.0\n    >>> explained_variance_score(y_true, y_pred, force_finite=False)\n    nan\n    >>> y_true = [-2, -2, -2]\n    >>> y_pred = [-2, -2, -2 + 1e-8]",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1737,
+  "retrieval_ms": 5.079207941889763,
+  "reused": false,
+  "answer": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples [E1]. Therefore, constant sensor channels (same value in every sample) will be removed [E1].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S04-answer-0"
+  ]
+}

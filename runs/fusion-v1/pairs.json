@@ -1,0 +1,4807 @@
+[
+  {
+    "id": "S01",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S01.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S01.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that x is the average predicted probability in each bin and y is the fraction of positives, matching the reference criterion and supported by E1/E2.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2075,
+      "passage_count": 5,
+      "online_ms": 2008.54
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that x is the average predicted probability within each bin and y is the fraction of positives, matching the reference criterion and supported by E1/E2.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1958,
+      "passage_count": 5,
+      "online_ms": 1915.2422503967584
+    }
+  },
+  {
+    "id": "S02",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S02.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S02.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt E1 explicitly states sigmoid is strictly monotonic and keeps ranking, while isotonic introduces ties and may change AUC.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1517,
+      "passage_count": 4,
+      "online_ms": 1978.5
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly identifies sigmoid as strictly monotonic and isotonic as introducing ties, both supported by E1.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1919,
+      "passage_count": 5,
+      "online_ms": 2040.3339162372054
+    }
+  },
+  {
+    "id": "S03",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S03.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S03.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer accurately reflects the documentation's description of one-vs-rest calibration followed by normalization.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1237,
+      "passage_count": 3,
+      "online_ms": 2073.4
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that CalibratedClassifierCV calibrates each class separately in a one-vs-rest fashion and normalizes the probabilities, which is supported by E1.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1519,
+      "passage_count": 4,
+      "online_ms": 2121.8429589666425
+    }
+  },
+  {
+    "id": "S04",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S04.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S04.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that an unconfigured VarianceThreshold removes zero-variance features, which is directly supported by E1.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1541,
+      "passage_count": 5,
+      "online_ms": 1727.64
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that an unconfigured VarianceThreshold removes zero-variance features, and E1 explicitly supports this.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1737,
+      "passage_count": 5,
+      "online_ms": 1255.2392079418898
+    }
+  },
+  {
+    "id": "S05",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S05.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S05.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt explicitly states forward needs 7 iterations and backward needs 3, and that they do not yield equivalent results.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1185,
+      "passage_count": 3,
+      "online_ms": 1563.34
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt explicitly states forward needs 7 iterations and backward needs 3, and that they do not yield equivalent results.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1135,
+      "passage_count": 3,
+      "online_ms": 1730.4415413063766
+    }
+  },
+  {
+    "id": "S06",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S06.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S06.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer accurately describes RFECV's selection of the feature count maximizing the cross-validation score, as supported by E1.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1876,
+      "passage_count": 5,
+      "online_ms": 1825.81
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer accurately describes RFECV's selection of the feature count maximizing the cross-validation score, as supported by E1 and E4.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1726,
+      "passage_count": 5,
+      "online_ms": 1512.4425831046701
+    }
+  },
+  {
+    "id": "S07",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S07.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S07.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the difference and cites E1, E2, and E4, which support the claims.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1778,
+      "passage_count": 5,
+      "online_ms": 2837.55
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly distinguishes univariate and multivariate imputation, and all material claims are supported by the cited excerpts.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1490,
+      "passage_count": 4,
+      "online_ms": 2362.556916080117
+    }
+  },
+  {
+    "id": "S08",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": true,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S08.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S08.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the training-set average is used when no defined distances exist, and E1 explicitly supports this.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1209,
+      "passage_count": 3,
+      "online_ms": 1805.12
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the training-set average is used when no defined distances exist, and E1 explicitly supports this.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1209,
+      "passage_count": 3,
+      "online_ms": 1801.415124801248
+    }
+  },
+  {
+    "id": "S09",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S09.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S09.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly identifies keep_empty_features=True and the example's zero imputation, supported by E1.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1083,
+      "passage_count": 3,
+      "online_ms": 1766.07
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt explicitly shows keep_empty_features=True and the retained column filled with zeros.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1053,
+      "passage_count": 3,
+      "online_ms": 1669.9209165763855
+    }
+  },
+  {
+    "id": "S10",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S10.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S10.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer matches the documented instruction to set test_fold to 0 for validation samples and -1 for all other samples.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1541,
+      "passage_count": 4,
+      "online_ms": 1763.94
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer matches the reference criterion and is directly supported by E1.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1107,
+      "passage_count": 3,
+      "online_ms": 1711.782416945845
+    }
+  },
+  {
+    "id": "S11",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S11.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S11.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states 19 fits and 18 examples per training set, supported by E2's n fits and n-1 training samples.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1040,
+      "passage_count": 3,
+      "online_ms": 1815.77
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states 19 fits and 18 examples per training set, supported by E1 and E2.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1232,
+      "passage_count": 3,
+      "online_ms": 1780.8447079378366
+    }
+  },
+  {
+    "id": "S12",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S12.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S12.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that labels are shuffled and a low p-value indicates real feature-label dependency, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1070,
+      "passage_count": 3,
+      "online_ms": 2181.33
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that labels are shuffled and a low p-value indicates real feature-label dependency, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 968,
+      "passage_count": 3,
+      "online_ms": 1845.3557919475436
+    }
+  },
+  {
+    "id": "S13",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S13.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S13.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt E1 explicitly states both error_score='raise' and the default np.nan score.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1174,
+      "passage_count": 4,
+      "online_ms": 1257.62
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "E2 explicitly states error_score='raise' raises an exception and default failed-fit score is np.nan.",
+      "cited_labels": [
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1675,
+      "passage_count": 5,
+      "online_ms": 1310.6123751737177
+    }
+  },
+  {
+    "id": "S14",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S14.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S14.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that factor=3 multiplies resources per candidate by 3 and divides candidate count by 3, which is supported by E1 and E5.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E5"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1883,
+      "passage_count": 5,
+      "online_ms": 2761.76
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states that factor=3 multiplies resources by 3 and divides candidates by 3 with integer division, and the cited excerpts E1 and E5 support this.",
+      "cited_labels": [
+        "E1",
+        "E5"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1996,
+      "passage_count": 5,
+      "online_ms": 2194.6489579197764
+    }
+  },
+  {
+    "id": "S15",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S15.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S15.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly uses a list of two dictionaries with gamma only in the RBF dictionary, and E1 explicitly supports this.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1727,
+      "passage_count": 5,
+      "online_ms": 1969.36
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes the list-of-dictionaries pattern and cites E1, which contains the exact example with gamma only in the RBF dictionary.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1789,
+      "passage_count": 5,
+      "online_ms": 1799.518834168166
+    }
+  },
+  {
+    "id": "S16",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S16.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S16.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that ExtraTrees draws random thresholds and picks the best, and the cited excerpt E1 directly supports this.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1585,
+      "passage_count": 5,
+      "online_ms": 1950.51
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the random threshold selection and best split choice, and the cited excerpt E1 directly supports this.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1627,
+      "passage_count": 5,
+      "online_ms": 1778.3948746356368
+    }
+  },
+  {
+    "id": "S17",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": true,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S17.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S17.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt E1 explicitly states that bootstrap and bootstrap_features control whether samples and features are drawn with or without replacement.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1983,
+      "passage_count": 5,
+      "online_ms": 2121.92
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt E1 explicitly states that bootstrap and bootstrap_features control whether samples and features are drawn with or without replacement.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1983,
+      "passage_count": 5,
+      "online_ms": 2109.7861669920385
+    }
+  },
+  {
+    "id": "S18",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S18.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S18.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the tie-breaking rule and cites E1/E3, which explicitly describe ascending sort order selection.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 995,
+      "passage_count": 3,
+      "online_ms": 1756.59
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The cited excerpt explicitly states that ties are broken by ascending sort order and gives the example where class 1 is selected.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1005,
+      "passage_count": 3,
+      "online_ms": 1664.2913753288985
+    }
+  },
+  {
+    "id": "S19",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S19.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S19.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the monotonic_cst encoding and is supported by E2.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1067,
+      "passage_count": 3,
+      "online_ms": 2371.18
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the encoding values and is supported by the cited excerpt E1.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1015,
+      "passage_count": 3,
+      "online_ms": 2090.440332968086
+    }
+  },
+  {
+    "id": "S20",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": true,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S20.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S20.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states L2 normalization scales each row to unit norm and is supported by E1 and E4.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1350,
+      "passage_count": 4,
+      "online_ms": 2224.61
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states L2 normalization scales each row to unit norm and is supported by E1 and E4.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1350,
+      "passage_count": 4,
+      "online_ms": 2218.5877918806673
+    }
+  },
+  {
+    "id": "S21",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S21.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S21.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states both behaviors and cites E1 for all-zeros and E2 for mapping to infrequent when enabled.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1227,
+      "passage_count": 3,
+      "online_ms": 2823.37
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes both cases and is supported by the cited documentation excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1162,
+      "passage_count": 3,
+      "online_ms": 1804.1610834266246
+    }
+  },
+  {
+    "id": "S22",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S22.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S22.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2",
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that non-final steps must have transform and the last step can be any estimator, supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 929,
+      "passage_count": 3,
+      "online_ms": 2170.76
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1",
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that non-final steps must have transform and the last step can be any estimator, supported by E1 and E3.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 929,
+      "passage_count": 3,
+      "online_ms": 1776.681292104423
+    }
+  },
+  {
+    "id": "S23",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S23.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S23.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E5"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that entry [2,0] counts true class 2 predicted as class 0, and the cited E5 explicitly defines entry i,j as observations actually in group i predicted as group j.",
+      "cited_labels": [
+        "E1",
+        "E5"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1710,
+      "passage_count": 5,
+      "online_ms": 1745.48
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that entry [2,0] counts true class 2 predicted as class 0, and the cited excerpt E1 explicitly defines rows as true classes and entry i,j as observations actually in group i predicted as group j.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1790,
+      "passage_count": 5,
+      "online_ms": 1570.2516666392983
+    }
+  },
+  {
+    "id": "S24",
+    "phase": "primary",
+    "type": "single",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/S24.json",
+    "hybrid_trace": "runs/fusion-v1/primary/S24.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate declines to answer due to missing information, so the reference criteria are not affirmatively addressed.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1749,
+      "passage_count": 4,
+      "online_ms": 2876.12
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines to answer because the provided excerpts lack the R² formula and any statement about the mean-prediction score.",
+      "cited_labels": [
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1999,
+      "passage_count": 5,
+      "online_ms": 2226.8034157741067
+    }
+  },
+  {
+    "id": "M01",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M01.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M01.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies balanced accuracy and refit setting, supported by E1 and E4.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1490,
+      "passage_count": 4,
+      "online_ms": 2758.32
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies balanced accuracy and refit to its scoring key, supported by E2 and E1.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1575,
+      "passage_count": 4,
+      "online_ms": 2100.410042213649
+    }
+  },
+  {
+    "id": "M02",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M02.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M02.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ],
+        [
+          "E1"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": false,
+      "reason": "Both criteria are directly supported by the cited excerpts: E2 states calibrators should be fit on data independent of training data, and E1 describes weighted averaging of probabilities with argmax.",
+      "cited_labels": [],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1519,
+      "passage_count": 4,
+      "online_ms": 6390.44
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": false,
+      "reason": "E1 states calibrator should be fit on data independent of training data, and E2 describes weighted averaging of probabilities for soft voting.",
+      "cited_labels": [],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1805,
+      "passage_count": 5,
+      "online_ms": 5250.241708668768
+    }
+  },
+  {
+    "id": "M03",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M03.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M03.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E5"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the splitter restriction and final estimator input, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1783,
+      "passage_count": 5,
+      "online_ms": 1836.62
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "Both criteria are directly supported by the cited excerpts E1 and E4.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1783,
+      "passage_count": 5,
+      "online_ms": 1693.8254997931422
+    }
+  },
+  {
+    "id": "M04",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M04.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M04.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E5"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes add_indicator and histogram boosting's native NaN handling, with all material claims supported by the cited excerpts.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1731,
+      "passage_count": 5,
+      "online_ms": 5093.69
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes add_indicator and histogram boosting's native NaN handling, with all material claims supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1729,
+      "passage_count": 5,
+      "online_ms": 3000.1806251336634
+    }
+  },
+  {
+    "id": "M05",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M05.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M05.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate answer does not name RobustScaler or median absolute error; it only suggests generic robust scalers and Huber/absolute error.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        false,
+        false
+      ],
+      "citation_support": false,
+      "evidence_tokens": 1741,
+      "passage_count": 5,
+      "online_ms": 2403.17
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate answer does not name RobustScaler or median absolute error, instead offering generic robust scaler and absolute_error/Huber loss.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        false,
+        false
+      ],
+      "citation_support": false,
+      "evidence_tokens": 1761,
+      "passage_count": 5,
+      "online_ms": 2350.816750040948
+    }
+  },
+  {
+    "id": "M06",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M06.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M06.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly cites E5 for MaxAbsScaler/StandardScaler(with_mean=False) and E4 for SelectKBest, and all material claims are supported by the provided excerpts.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1752,
+      "passage_count": 5,
+      "online_ms": 2965.89
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly recommends MaxAbsScaler and SelectKBest, and all material claims are supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1735,
+      "passage_count": 5,
+      "online_ms": 2672.3437910358607
+    }
+  },
+  {
+    "id": "M07",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M07.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M07.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies TransformedTargetRegressor and max_error, and the cited excerpts support both claims.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1878,
+      "passage_count": 5,
+      "online_ms": 2185.21
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies TransformedTargetRegressor and max_error, and the cited excerpts support both claims.",
+      "cited_labels": [
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1878,
+      "passage_count": 5,
+      "online_ms": 2034.961832804233
+    }
+  },
+  {
+    "id": "M08",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M08.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M08.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies SelectFromModel and the high-cardinality bias, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1802,
+      "passage_count": 5,
+      "online_ms": 2678.78
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies SelectFromModel and the high-cardinality bias, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1923,
+      "passage_count": 5,
+      "online_ms": 2662.930416909754
+    }
+  },
+  {
+    "id": "M09",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M09.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M09.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly cites E2/E5 for approximate preservation and E3 for the zero-probability and missing-test consequences, with no material errors.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1850,
+      "passage_count": 5,
+      "online_ms": 2509.56
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states that stratified splitters only approximately preserve class frequencies and that missing classes in train/test cause zero probability or ineffective calibration, supported by E2 and E5.",
+      "cited_labels": [
+        "E2",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2080,
+      "passage_count": 5,
+      "online_ms": 2057.07254188329
+    }
+  },
+  {
+    "id": "M10",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M10.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M10.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly cites clf__C but explicitly states n_iter cannot be confirmed from the excerpts, so the first criterion is not affirmatively answered.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        false,
+        true
+      ],
+      "citation_support": false,
+      "evidence_tokens": 1079,
+      "passage_count": 3,
+      "online_ms": 2323.73
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E4"
+        ],
+        [
+          "E1"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly cites E4 for n_iter and E1/E2 for clf__C, and both claims are supported by the excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1390,
+      "passage_count": 4,
+      "online_ms": 2838.118416739553
+    }
+  },
+  {
+    "id": "M11",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": true,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M11.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M11.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines the unsupported expansion size and cites the documented depth advantage for native categorical splits.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 986,
+      "passage_count": 3,
+      "online_ms": 3335.49
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines the unsupported expansion size and cites the documented depth advantage for native categorical splits.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 986,
+      "passage_count": 3,
+      "online_ms": 3330.578166389614
+    }
+  },
+  {
+    "id": "M12",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M12.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M12.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and accurately states that ensemble-mode CalibratedClassifierCV averages fold probabilities, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2028,
+      "passage_count": 5,
+      "online_ms": 2628.43
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and states that ensemble-mode CalibratedClassifierCV averages probabilities, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2022,
+      "passage_count": 5,
+      "online_ms": 2395.1455001884697
+    }
+  },
+  {
+    "id": "M13",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M13.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M13.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly identifies FeatureUnion and cv_results_ with supporting excerpts, and explicitly notes the unconfirmed input-sharing guarantee.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1600,
+      "passage_count": 5,
+      "online_ms": 2697.23
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly cites FeatureUnion's independent fitting and concatenation, but explicitly states the results table detail cannot be determined from the supplied documentation, failing the second criterion.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1589,
+      "passage_count": 5,
+      "online_ms": 2413.682584038973
+    }
+  },
+  {
+    "id": "M14",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M14.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M14.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": false,
+      "reason": "The answer correctly states the smoothing effect, uses the nested parameter name enc__smooth, and supplies candidate values in GridSearchCV's param_grid.",
+      "cited_labels": [],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1704,
+      "passage_count": 5,
+      "online_ms": 7412.97
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": false,
+      "reason": "The answer correctly states that stronger smoothing increases weight on the global mean, uses the nested parameter name enc__smooth, and supplies candidate values in GridSearchCV's param_grid.",
+      "cited_labels": [],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1704,
+      "passage_count": 5,
+      "online_ms": 6351.064999555796
+    }
+  },
+  {
+    "id": "M15",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M15.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M15.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly identifies cross_validate for multiple metrics and fit time, and explains the negation convention, with both claims supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1626,
+      "passage_count": 4,
+      "online_ms": 2258.92
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly identifies cross_validate and its outputs, but the rationale for negating MSE is not supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1573,
+      "passage_count": 4,
+      "online_ms": 2713.3988331227006
+    }
+  },
+  {
+    "id": "M16",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M16.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M16.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly cites E1/E5 for top-k not supporting multilabel and E4 for Hamming loss penalizing individual labels.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1442,
+      "passage_count": 5,
+      "online_ms": 2532.87
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that top-k accuracy excludes multilabel, subset accuracy requires exact match, and Hamming loss penalizes individual labels, all supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1346,
+      "passage_count": 5,
+      "online_ms": 2543.676083129197
+    }
+  },
+  {
+    "id": "M17",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M17.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M17.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly lists the six columns and the pipeline slicing method, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1652,
+      "passage_count": 5,
+      "online_ms": 3019.25
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly lists the six columns and the pipeline slicing method, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1330,
+      "passage_count": 4,
+      "online_ms": 3307.91645904094
+    }
+  },
+  {
+    "id": "M18",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M18.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M18.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly cites E1/E3 for DummyClassifier(strategy='prior') and E2/E4 for return_estimator and return_indices.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1828,
+      "passage_count": 5,
+      "online_ms": 2615.08
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "E5 confirms DummyClassifier(strategy='prior') predicts the majority class and returns class priors, and E4 confirms return_estimator and return_indices retain fitted estimators and indices.",
+      "cited_labels": [
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1904,
+      "passage_count": 5,
+      "online_ms": 1810.58883286193
+    }
+  },
+  {
+    "id": "M19",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M19.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M19.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E5"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly describes halving's tournament allocation and cites warm_start=True for adding estimators.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1785,
+      "passage_count": 5,
+      "online_ms": 2515.08
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E5"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The answer correctly describes halving resource allocation but fails to identify warm_start=True as the setting for adding weak learners later.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1886,
+      "passage_count": 5,
+      "online_ms": 2189.5499581602216
+    }
+  },
+  {
+    "id": "M20",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M20.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M20.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "Both claims are directly supported by the cited excerpts E1 and E4.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2010,
+      "passage_count": 5,
+      "online_ms": 2207.99
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly cites E1 for differing neighbors and E4 for using a fixed random_state with KFold to reproduce folds.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2019,
+      "passage_count": 5,
+      "online_ms": 2588.7684578463436
+    }
+  },
+  {
+    "id": "M21",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M21.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M21.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly reports RMSE and uses held-out test set after validation, supported by E1 and E2.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1830,
+      "passage_count": 5,
+      "online_ms": 3047.52
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly reports RMSE and held-out test set, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1719,
+      "passage_count": 5,
+      "online_ms": 2922.101416825205
+    }
+  },
+  {
+    "id": "M22",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M22.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M22.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The answer correctly cites SFS for coefficient-free selection, but uses RepeatedKFold instead of the required ShuffleSplit for shuffled train/test draws.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1866,
+      "passage_count": 5,
+      "online_ms": 2744.83
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The answer correctly cites E3 for SFS not requiring coef_/feature_importances_, but the second criterion is not met because the answer does not affirmatively state using ShuffleSplit with an explicit random_state seed; it only discusses RandomState behavior and says the repeatability mechanism cannot be fully determined.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1789,
+      "passage_count": 5,
+      "online_ms": 2716.5991671305896
+    }
+  },
+  {
+    "id": "M23",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M23.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M23.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        [
+          "E2"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate uses OrdinalEncoder instead of MissingIndicator and does not specify features='all', so the first two criteria are not met.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        false,
+        false,
+        true
+      ],
+      "citation_support": false,
+      "evidence_tokens": 2016,
+      "passage_count": 5,
+      "online_ms": 2948.0
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        [
+          "E2"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines the encoding question due to missing OneHotEncoder documentation, and the permutation importance claim is supported by E2.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        false,
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1978,
+      "passage_count": 5,
+      "online_ms": 3666.0633749864996
+    }
+  },
+  {
+    "id": "M24",
+    "phase": "primary",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/M24.json",
+    "hybrid_trace": "runs/fusion-v1/primary/M24.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly uses ensemble=False for a single calibrated model and cites E1; it also correctly explains shuffled validation risk for timestamped data and cites E4.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2100,
+      "passage_count": 5,
+      "online_ms": 2133.11
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly describes ensemble=False using cross_val_predict and a single classifier-calibrator pair, and the timestamped article risk is directly supported by E4.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1907,
+      "passage_count": 5,
+      "online_ms": 2178.67766711548
+    }
+  },
+  {
+    "id": "U01",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U01.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U01.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly declines to identify the winning parameters and cites E3 for exhaustive evaluation and E2 for cv_results_, while noting the missing best_params_ attribute and run-specific data.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1434,
+      "passage_count": 4,
+      "online_ms": 2961.01
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the winning parameters cannot be determined from the documentation and identifies the missing information.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1422,
+      "passage_count": 4,
+      "online_ms": 2385.5219582547247
+    }
+  },
+  {
+    "id": "U02",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U02.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U02.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly declines to provide the index and identifies the missing fitted categories and configuration, which is supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1246,
+      "passage_count": 3,
+      "online_ms": 2385.01
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly declines to provide an exact index and identifies the missing fitted categories, column position, and configuration details.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1999,
+      "passage_count": 5,
+      "online_ms": 2794.346749780327
+    }
+  },
+  {
+    "id": "U03",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U03.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U03.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly declines to provide a specific value and identifies the missing data and configuration, which is supported by the cited documentation.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1199,
+      "passage_count": 3,
+      "online_ms": 2869.86
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly declines to provide a specific value and identifies the missing inputs, which is supported by the documentation's general method description.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1541,
+      "passage_count": 4,
+      "online_ms": 2200.1085420668123
+    }
+  },
+  {
+    "id": "U04",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U04.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U04.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states the documentation cannot determine a ≥0.02 AUROC increase and cites the relevant note about isotonic ties affecting AUC.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2098,
+      "passage_count": 5,
+      "online_ms": 3309.67
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states the documentation cannot determine the +0.02 AUROC change and cites E1 for isotonic ties and sigmoid preserving ranking.",
+      "cited_labels": [
+        "E1"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2017,
+      "passage_count": 5,
+      "online_ms": 2656.1880829919874
+    }
+  },
+  {
+    "id": "U05",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U05.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U05.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that FP cannot be determined from balanced accuracy alone and cites the definition showing it depends on multiple counts.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1754,
+      "passage_count": 5,
+      "online_ms": 2279.7
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that FP cannot be determined from balanced accuracy alone and cites the definition showing it is an aggregate of sensitivity and specificity.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1823,
+      "passage_count": 5,
+      "online_ms": 2234.556042033732
+    }
+  },
+  {
+    "id": "U06",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U06.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U06.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that MSE cannot be determined from R-squared alone and identifies the missing variance, which is supported by the cited documentation.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1975,
+      "passage_count": 5,
+      "online_ms": 2539.31
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states that MSE cannot be determined from R-squared alone and identifies the missing target variance and sample size.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1869,
+      "passage_count": 5,
+      "online_ms": 2609.4780411118268
+    }
+  },
+  {
+    "id": "U07",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U07.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U07.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states the documentation does not specify the child for node 17 and explains the learned routing, supported by E1-E3.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1956,
+      "passage_count": 5,
+      "online_ms": 2654.89
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly states that the documentation lacks an API to inspect node-level missing-value routing, and the cited excerpts support the general training-time behavior without providing node 17 specifics.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1818,
+      "passage_count": 5,
+      "online_ms": 2380.772999745607
+    }
+  },
+  {
+    "id": "U08",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U08.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U08.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly declines to compute a runtime and identifies the missing information, with cited excerpts supporting the general parallelization claims.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1016,
+      "passage_count": 3,
+      "online_ms": 3122.96
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly declines to estimate runtime and identifies missing hardware, workload, and timing information, which matches the reference criterion.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1397,
+      "passage_count": 4,
+      "online_ms": 2646.0775840610268
+    }
+  },
+  {
+    "id": "U09",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U09.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U09.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly declines to answer due to missing information, and the cited excerpts do not contain any relevant release history or internal fork details.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1389,
+      "passage_count": 4,
+      "online_ms": 2232.07
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly declines to answer due to missing information, matching the reference criterion.",
+      "cited_labels": [],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1041,
+      "passage_count": 3,
+      "online_ms": 1433.0056668809057
+    }
+  },
+  {
+    "id": "U10",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U10.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U10.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states the count cannot be determined because the bin's total sample count is missing, and the cited excerpts define the y-axis as a fraction of positives without providing per-bin counts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1214,
+      "passage_count": 3,
+      "online_ms": 2198.85
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly states the fraction alone is insufficient and cites the documentation's definition of the y-axis as a proportion, while noting the missing total bin count.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1256,
+      "passage_count": 3,
+      "online_ms": 2058.130249611735
+    }
+  },
+  {
+    "id": "U11",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U11.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U11.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly declines to provide the names and identifies the missing fitted selector and input feature names, matching the reference criterion.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1479,
+      "passage_count": 4,
+      "online_ms": 1944.67
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly declines to answer due to missing specific selector and dataset information, matching the reference criterion.",
+      "cited_labels": [
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2104,
+      "passage_count": 5,
+      "online_ms": 2568.6764167767765
+    }
+  },
+  {
+    "id": "U12",
+    "phase": "primary",
+    "type": "unanswerable",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/primary/decompose/U12.json",
+    "hybrid_trace": "runs/fusion-v1/primary/U12.json",
+    "bm25": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly declines to identify the actual sentinel and notes the missing ingestion configuration, matching the reference criterion.",
+      "cited_labels": [
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1343,
+      "passage_count": 4,
+      "online_ms": 2467.22
+    },
+    "hybrid": {
+      "evidence": null,
+      "evidence_by_fact": [],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly declines to identify the actual sentinel and notes the missing ingestion configuration, matching the reference criterion.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1072,
+      "passage_count": 3,
+      "online_ms": 2143.753707861453
+    }
+  },
+  {
+    "id": "M01",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M01.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M01.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies balanced accuracy as the metric and refit to its scoring key, supported by E1 and E2/E4.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1399,
+      "passage_count": 4,
+      "online_ms": 2360.0
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E4"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies balanced accuracy as the metric and refit to its scoring key, with the caveat about the exact string name not being confirmed.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1398,
+      "passage_count": 4,
+      "online_ms": 2236.0319159172477
+    }
+  },
+  {
+    "id": "M02",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M02.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M02.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly declines the calibration data question as missing from the excerpts and accurately cites E3 for weighted soft voting.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1370,
+      "passage_count": 4,
+      "online_ms": 3279.25
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": false,
+      "reason": "E3 states calibrators should be fit on data independent of training data, and E2 describes weighted averaging of probabilities with argmax.",
+      "cited_labels": [],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1336,
+      "passage_count": 4,
+      "online_ms": 5191.177958077788
+    }
+  },
+  {
+    "id": "M03",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M03.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M03.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly identifies the splitter restriction from E3 and the final estimator input from E4/E2, with no material errors.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1700,
+      "passage_count": 5,
+      "online_ms": 2572.45
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "E1 states the splitter must assign all elements to a test set exactly once, and E4 states the final estimator uses the estimators' predictions as input.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1726,
+      "passage_count": 5,
+      "online_ms": 2774.992957918048
+    }
+  },
+  {
+    "id": "M04",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M04.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M04.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E5"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes add_indicator and histogram boosting's native NaN handling, with supporting excerpts for both.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1731,
+      "passage_count": 5,
+      "online_ms": 2786.36
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes add_indicator and histogram boosting's native NaN handling, with all material claims supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1729,
+      "passage_count": 5,
+      "online_ms": 3214.9634163074197
+    }
+  },
+  {
+    "id": "M05",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M05.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M05.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate answer does not name RobustScaler or median absolute error, and the cited excerpts do not support those specific choices.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        false,
+        false
+      ],
+      "citation_support": false,
+      "evidence_tokens": 1741,
+      "passage_count": 5,
+      "online_ms": 2519.55
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate answer does not name RobustScaler or median absolute error, and the cited excerpts only mention generic robust scalers and absolute_error/Huber losses.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        false,
+        false
+      ],
+      "citation_support": false,
+      "evidence_tokens": 1712,
+      "passage_count": 5,
+      "online_ms": 2346.4207502530517
+    }
+  },
+  {
+    "id": "M06",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M06.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M06.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly recommends MaxAbsScaler or StandardScaler(with_mean=False) and SelectKBest with k, and all material claims are supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1752,
+      "passage_count": 5,
+      "online_ms": 3022.22
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly recommends MaxAbsScaler and SelectKBest, and the cited excerpts support both claims.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1729,
+      "passage_count": 5,
+      "online_ms": 2794.6910832974318
+    }
+  },
+  {
+    "id": "M07",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M07.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M07.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies TransformedTargetRegressor and max_error, and the cited excerpts support the wrapper's inverse mapping and the metric's worst-case definition.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1672,
+      "passage_count": 5,
+      "online_ms": 2304.27
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly identifies TransformedTargetRegressor and max_error, and the cited excerpts support both claims.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1607,
+      "passage_count": 5,
+      "online_ms": 2020.4146251583102
+    }
+  },
+  {
+    "id": "M08",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M08.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M08.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies SelectFromModel and the high-cardinality bias, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1773,
+      "passage_count": 5,
+      "online_ms": 2632.45
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly identifies SelectFromModel and the high-cardinality bias, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1894,
+      "passage_count": 5,
+      "online_ms": 2590.7536251549427
+    }
+  },
+  {
+    "id": "M09",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M09.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M09.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly cites E2 for approximate class preservation and E3 for the zero-probability and missing-test consequences, with the truncated test consequence appropriately noted.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1860,
+      "passage_count": 5,
+      "online_ms": 2151.64
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E2"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states that stratified splitters only approximately preserve class frequencies and that missing classes in train/test cause zero probability or ineffective calibration, supported by E2 and E5.",
+      "cited_labels": [
+        "E2",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2080,
+      "passage_count": 5,
+      "online_ms": 2111.380332979411
+    }
+  },
+  {
+    "id": "M10",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M10.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M10.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "E3 documents n_iter as the computation budget, and E2 documents clf__C syntax.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1855,
+      "passage_count": 5,
+      "online_ms": 2496.7
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly states n_iter=14 and clf__C, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1881,
+      "passage_count": 5,
+      "online_ms": 2178.166875049025
+    }
+  },
+  {
+    "id": "M11",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": true,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M11.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M11.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines the unsupported one-hot expansion detail and cites the documentation for the depth comparison.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1012,
+      "passage_count": 3,
+      "online_ms": 2682.5
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines the unsupported one-hot expansion detail and cites the documentation for the depth comparison.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1012,
+      "passage_count": 3,
+      "online_ms": 2681.855750199109
+    }
+  },
+  {
+    "id": "M12",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M12.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M12.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and ensemble averaging of probabilities, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2028,
+      "passage_count": 5,
+      "online_ms": 3126.08
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and accurately describes ensemble averaging from the cited calibration documentation.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2004,
+      "passage_count": 5,
+      "online_ms": 2239.400667028427
+    }
+  },
+  {
+    "id": "M13",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M13.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M13.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "E1/E3 confirm FeatureUnion fits independently and concatenates outputs, and E2 confirms cv_results_ can be converted to a pandas DataFrame.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1541,
+      "passage_count": 5,
+      "online_ms": 2557.18
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly cites FeatureUnion's independent fitting and concatenation, but fails to provide the cv_results_ attribute for the search results table.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1534,
+      "passage_count": 5,
+      "online_ms": 2340.853291952461
+    }
+  },
+  {
+    "id": "M14",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M14.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M14.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate answer explicitly declines to answer all three criteria, stating the information is missing from the excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2"
+      ],
+      "judge_facts": [
+        false,
+        false,
+        false
+      ],
+      "citation_support": false,
+      "evidence_tokens": 1704,
+      "passage_count": 5,
+      "online_ms": 3595.18
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": false,
+      "reason": "The answer correctly states that stronger smoothing increases weight on the global mean, uses the nested parameter name enc__smooth, and supplies candidate values in GridSearchCV's param_grid.",
+      "cited_labels": [],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1704,
+      "passage_count": 5,
+      "online_ms": 5722.79795818895
+    }
+  },
+  {
+    "id": "M15",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M15.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M15.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly identifies cross_validate and the higher-is-better convention, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1193,
+      "passage_count": 3,
+      "online_ms": 2111.16
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly identifies cross_validate and its outputs, but the documentation does not state why MSE is negated.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1928,
+      "passage_count": 5,
+      "online_ms": 2245.8413753519953
+    }
+  },
+  {
+    "id": "M16",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M16.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M16.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly cites E5/E1 for top-k not covering multilabel and E2 for Hamming loss penalizing individual labels.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1442,
+      "passage_count": 5,
+      "online_ms": 2161.05
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly cites E1 for top-k not supporting multilabel, E2 for Hamming loss penalizing individual labels, and E3 for subset accuracy.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1346,
+      "passage_count": 5,
+      "online_ms": 2177.070874839425
+    }
+  },
+  {
+    "id": "M17",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M17.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M17.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly lists the six polynomial features and the pipeline slicing method, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1652,
+      "passage_count": 5,
+      "online_ms": 2525.42
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly lists the six columns and the pipeline slicing method, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1330,
+      "passage_count": 4,
+      "online_ms": 2648.325041793436
+    }
+  },
+  {
+    "id": "M18",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M18.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M18.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly cites E1/E3 for DummyClassifier(strategy='prior') and E2/E4 for return_estimator and return_indices, and appropriately notes the missing key names.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1828,
+      "passage_count": 5,
+      "online_ms": 2323.5
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "E5 confirms DummyClassifier(strategy='prior') predicts the majority class and returns class priors, and E4 confirms return_estimator and return_indices retain fitted estimators and indices.",
+      "cited_labels": [
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1904,
+      "passage_count": 5,
+      "online_ms": 1644.4207920658587
+    }
+  },
+  {
+    "id": "M19",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M19.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M19.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E2"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly describes halving resource allocation and warm_start for adding estimators, with both claims supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1815,
+      "passage_count": 5,
+      "online_ms": 2952.51
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly describes halving resource allocation and warm_start for adding estimators, with supporting citations.",
+      "cited_labels": [
+        "E1",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2134,
+      "passage_count": 5,
+      "online_ms": 2547.1655830995737
+    }
+  },
+  {
+    "id": "M20",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M20.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M20.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The second criterion is not affirmatively answered because the candidate explicitly states the integer random_state guarantee is not documented in the supplied passages.",
+      "cited_labels": [
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2019,
+      "passage_count": 5,
+      "online_ms": 2981.54
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly cites E3 for differing neighbors, but fails to provide the required random_state solution for reproducible folds, instead claiming missing information.",
+      "cited_labels": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        false
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2000,
+      "passage_count": 5,
+      "online_ms": 2338.2545416437088
+    }
+  },
+  {
+    "id": "M21",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M21.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M21.json",
+    "bm25": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate correctly reports RMSE and held-out evaluation, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1844,
+      "passage_count": 5,
+      "online_ms": 1617.68
+    },
+    "hybrid": {
+      "evidence": true,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly reports RMSE and held-out evaluation, both supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1839,
+      "passage_count": 5,
+      "online_ms": 1836.9213747692106
+    }
+  },
+  {
+    "id": "M22",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M22.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M22.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly cites E1 for SFS not requiring coef_/feature_importances_ and E2 for setting random_state to an integer for identical splits.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1770,
+      "passage_count": 5,
+      "online_ms": 2876.06
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly cites E1 for SFS not requiring coef_/feature_importances_ and E2/E4 for repeatable randomness via random_state.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1857,
+      "passage_count": 5,
+      "online_ms": 3161.040875079483
+    }
+  },
+  {
+    "id": "M23",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M23.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M23.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        [
+          "E2"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate correctly declines the encoding part due to missing documentation and cites permutation importance for the independent check.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        false,
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2016,
+      "passage_count": 5,
+      "online_ms": 2676.37
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [],
+        [],
+        [
+          "E2"
+        ]
+      ],
+      "content": false,
+      "strict": false,
+      "complete": true,
+      "reason": "The candidate declines the encoding answer due to missing documentation, so the first two criteria are not affirmatively answered; the permutation importance criterion is supported by E2.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E3",
+        "E5"
+      ],
+      "judge_facts": [
+        false,
+        false,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1978,
+      "passage_count": 5,
+      "online_ms": 3001.0198330202697
+    }
+  },
+  {
+    "id": "M24",
+    "phase": "repeat",
+    "type": "multi",
+    "reused_prompt": false,
+    "bm25_trace": "runs/query-study-v2/repeat/decompose/M24.json",
+    "hybrid_trace": "runs/fusion-v1/repeat/M24.json",
+    "bm25": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E1"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The answer correctly uses ensemble=False for a single calibrated model and correctly explains the risk of shuffled validation for timestamped articles, with both claims supported by the cited excerpts.",
+      "cited_labels": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 2030,
+      "passage_count": 5,
+      "online_ms": 2554.33
+    },
+    "hybrid": {
+      "evidence": false,
+      "evidence_by_fact": [
+        [
+          "E3"
+        ],
+        []
+      ],
+      "content": true,
+      "strict": true,
+      "complete": true,
+      "reason": "The candidate answer correctly uses ensemble=False with cross_val_predict and cites E3, and correctly explains the timestamped shuffle risk citing E4.",
+      "cited_labels": [
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "judge_facts": [
+        true,
+        true
+      ],
+      "citation_support": true,
+      "evidence_tokens": 1906,
+      "passage_count": 5,
+      "online_ms": 2213.671250343919
+    }
+  }
+]

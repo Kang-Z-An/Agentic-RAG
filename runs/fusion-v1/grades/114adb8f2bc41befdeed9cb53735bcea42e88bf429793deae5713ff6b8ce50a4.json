@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that CalibratedClassifierCV calibrates each class separately in a one-vs-rest fashion and normalizes the probabilities, which is supported by E1.",
+  "calls": [
+    "judge-114adb8f2bc41befdeed9cb53735bcea42e88bf429793deae5713ff6b8ce50a4-0"
+  ],
+  "reused_verdict": false
+}

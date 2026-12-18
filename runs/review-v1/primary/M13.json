@@ -1,0 +1,20 @@
+{
+  "id": "M13",
+  "question": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?",
+  "baseline": "runs/query-study-v2/primary/decompose/M13.json",
+  "passages_sha256": "fc62e69ee6bded0c2e48abfaf45a71de276b2b09a90c7f98d49f1a04e6d81c9c",
+  "context_sha256": "27de9979b93adb08c605e861367f31e35eae543593d427ce6f1062b862b4b721",
+  "evidence_tokens": 1600,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M13-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**Merging outputs:** `FeatureUnion` combines several transformer objects into a new transformer; the transformers are fit independently and applied in parallel, and their output feature matrices are concatenated side-by-side into a larger matrix [E1][E3]. (Note: the excerpts describe parallel application and concatenation, but do not explicitly state that all branches receive identical inputs; that specific guarantee cannot be confirmed from the supplied text.)\n\n**Table of search results:** The `cv_results_` attribute contains useful information for analyzing search results and can be converted to a pandas dataframe with `df = pd.DataFrame(est.cv_results_)` [E2].",
+  "complete": true
+}

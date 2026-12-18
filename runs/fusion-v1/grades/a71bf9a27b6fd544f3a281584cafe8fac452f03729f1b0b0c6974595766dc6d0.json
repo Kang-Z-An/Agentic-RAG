@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states that factor=3 multiplies resources by 3 and divides candidates by 3 with integer division, and the cited excerpts E1 and E5 support this.",
+  "calls": [
+    "judge-a71bf9a27b6fd544f3a281584cafe8fac452f03729f1b0b0c6974595766dc6d0-0"
+  ],
+  "reused_verdict": false
+}

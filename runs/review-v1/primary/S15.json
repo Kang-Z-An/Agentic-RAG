@@ -1,0 +1,20 @@
+{
+  "id": "S15",
+  "question": "How do I express a grid where gamma varies for an RBF SVM but is never searched for the linear kernel?",
+  "baseline": "runs/query-study-v2/primary/decompose/S15.json",
+  "passages_sha256": "000c162d08cfcefdf4c0ffb56864370c89cf8b5f8361cffa8c192845f478e0f5",
+  "context_sha256": "791e181fc07a53c39231edeffd182e340c74b10cb3cab0107288a65cc9b3501f",
+  "evidence_tokens": 1727,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S15-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use a list of separate grid dictionaries: one for the linear kernel that omits `gamma`, and one for the RBF kernel that includes `gamma`. The documentation's example does exactly this:\n\n```\nparam_grid = [\n  {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n  {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n]\n```\n\nThis specifies two grids: one with a linear kernel and C values in [1, 10, 100, 1000], and a second with an RBF kernel and the cross-product of C values and gamma values in [0.001, 0.0001] [E1]. Because `gamma` appears only in the RBF dictionary, it is varied for RBF but never searched for the linear kernel [E1].",
+  "complete": true
+}

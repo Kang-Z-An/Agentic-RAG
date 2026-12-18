@@ -1,0 +1,188 @@
+{
+  "id": "S14",
+  "question": "In successive halving, how does factor=3 affect the nominal resource and candidate counts from one round to the next?",
+  "queries": [
+    "successive halving factor parameter nominal resource candidates per round reduction"
+  ],
+  "rankings": [
+    {
+      "query": "successive halving factor parameter nominal resource candidates per round reduction",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L889-L920"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.577603816986084
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          0.5481677055358887
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+          0.5239353775978088
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          0.49121925234794617
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L265-L296",
+          0.48538461327552795
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+          0.4820205867290497
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L409-L440",
+          0.4669873118400574
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+          0.4388654828071594
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L433-L464",
+          0.43504852056503296
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+          0.408446341753006
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L457-L488",
+          0.4010412395000458
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.39248520135879517
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          0.3779590129852295
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.3281635046005249
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L649-L680",
+          0.3251408338546753
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368",
+          0.317111611366272
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.31693798303604126
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+          0.31377077102661133
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+          0.3136904239654541
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L169-L200",
+          0.3008267879486084
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+          0.03149801587301587
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          0.030776515151515152
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+          0.02964426877470356
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "grid_search.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+      "body": "iteration, which will be allocated more resources. For parameter tuning, the\nresource is typically the number of training samples, but it can also be an\narbitrary numeric parameter such as `n_estimators` in a random forest.\n\n.. note:: \n\n    The resource increase chosen should be large enough so that a large improvement\n    in scores is obtained when taking into account statistical significance.\n\nAs illustrated in the figure below, only a subset of candidates\n'survive' until the last iteration. These are the candidates that have\nconsistently ranked among the top-scoring candidates across all iterations.\nEach iteration is allocated an increasing amount of resources per candidate,\nhere the number of samples.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_successive_halving_iterations_001.png\n   :target: ../auto_examples/model_selection/plot_successive_halving_iterations.html\n   :align: center\n\nWe here briefly describe the main parameters, but each parameter and their\ninteractions are described more in detail in the dropdown section below. The\n``factor`` (> 1) parameter controls the rate at which the resources grow, and\nthe rate at which the number of candidates decreases. In each iteration, the\nnumber of resources per candidate is multiplied by ``factor`` and the number\nof candidates is divided by the same factor. Along with ``resource`` and\n``min_resources``, ``factor`` is the most important parameter to control the\nsearch in our implementation, though a value of 3 usually works well.\n``factor`` effectively controls the number of iterations in\n:class:`HalvingGridSearchCV` and the number of candidates (by default) and\niterations in :class:`HalvingRandomSearchCV`. ``aggressive_elimination=True``\ncan also be used if the number of available resources is small. More control\nis available through tuning the ``min_resources`` parameter.",
+      "label": "E1"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+      "body": "of candidates is divided by the same factor. Along with ``resource`` and\n``min_resources``, ``factor`` is the most important parameter to control the\nsearch in our implementation, though a value of 3 usually works well.\n``factor`` effectively controls the number of iterations in\n:class:`HalvingGridSearchCV` and the number of candidates (by default) and\niterations in :class:`HalvingRandomSearchCV`. ``aggressive_elimination=True``\ncan also be used if the number of available resources is small. More control\nis available through tuning the ``min_resources`` parameter.\n\nThese estimators are still **experimental**: their predictions\nand their API might change without any deprecation cycle. To use them, you\nneed to explicitly import ``enable_halving_search_cv``::\n\n  >>> from sklearn.experimental import enable_halving_search_cv  # noqa\n  >>> from sklearn.model_selection import HalvingGridSearchCV\n  >>> from sklearn.model_selection import HalvingRandomSearchCV\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_successive_halving_heatmap.py`\n* :ref:`sphx_glr_auto_examples_model_selection_plot_successive_halving_iterations.py`\n\nThe sections below dive into technical aspects of successive halving.\n\n.. dropdown:: Choosing ``min_resources`` and the number of candidates\n\n  Beside ``factor``, the two main parameters that influence the behaviour of a\n  successive halving search are the ``min_resources`` parameter, and the\n  number of candidates (or parameter combinations) that are evaluated.\n  ``min_resources`` is the amount of resources allocated at the first\n  iteration for each candidate. The number of candidates is specified directly\n  in :class:`HalvingRandomSearchCV`, and is determined from the ``param_grid``",
+      "label": "E2"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+      "body": "\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_randomized_search.py` compares the usage and efficiency\n  of randomized search and grid search.\n\n.. rubric:: References\n\n* Bergstra, J. and Bengio, Y.,\n  Random search for hyper-parameter optimization,\n  The Journal of Machine Learning Research (2012)\n\n.. _successive_halving_user_guide:\n\nSearching for optimal parameters with successive halving\n========================================================\n\nScikit-learn also provides the :class:`HalvingGridSearchCV` and\n:class:`HalvingRandomSearchCV` estimators that can be used to\nsearch a parameter space using successive halving [1]_ [2]_. Successive\nhalving (SH) is like a tournament among candidate parameter combinations.\nSH is an iterative selection process where all candidates (the\nparameter combinations) are evaluated with a small amount of resources at\nthe first iteration. Only some of these candidates are selected for the next\niteration, which will be allocated more resources. For parameter tuning, the\nresource is typically the number of training samples, but it can also be an\narbitrary numeric parameter such as `n_estimators` in a random forest.\n\n.. note:: \n\n    The resource increase chosen should be large enough so that a large improvement\n    in scores is obtained when taking into account statistical significance.",
+      "label": "E3"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+      "body": ".. dropdown:: Choosing ``min_resources`` and the number of candidates\n\n  Beside ``factor``, the two main parameters that influence the behaviour of a\n  successive halving search are the ``min_resources`` parameter, and the\n  number of candidates (or parameter combinations) that are evaluated.\n  ``min_resources`` is the amount of resources allocated at the first\n  iteration for each candidate. The number of candidates is specified directly\n  in :class:`HalvingRandomSearchCV`, and is determined from the ``param_grid``\n  parameter of :class:`HalvingGridSearchCV`.\n\n  Consider a case where the resource is the number of samples, and where we\n  have 1000 samples. In theory, with ``min_resources=10`` and ``factor=2``, we\n  are able to run **at most** 7 iterations with the following number of\n  samples: ``[10, 20, 40, 80, 160, 320, 640]``.\n\n  But depending on the number of candidates, we might run less than 7\n  iterations: if we start with a **small** number of candidates, the last\n  iteration might use less than 640 samples, which means not using all the\n  available resources (samples). For example if we start with 5 candidates, we\n  only need 2 iterations: 5 candidates for the first iteration, then\n  `5 // 2 = 2` candidates at the second iteration, after which we know which\n  candidate performs the best (so we don't need a third one). We would only be\n  using at most 20 samples which is a waste since we have 1000 samples at our\n  disposal. On the other hand, if we start with a **high** number of\n  candidates, we might end up with a lot of candidates at the last iteration,\n  which may not always be ideal: it means that many candidates will run with\n  the full resources, basically reducing the procedure to standard search.\n\n  In the case of :class:`HalvingRandomSearchCV`, the number of candidates is set\n  by default such that the last iteration uses as much of the available\n  resources as possible. For :class:`HalvingGridSearchCV`, the number of\n  candidates is determined by the `param_grid` parameter. Changing the value of",
+      "label": "E4"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+      "body": "  multiple of both `min_resources` and `factor` (this constraint will be clear\n  in the next section). :class:`HalvingRandomSearchCV` achieves this by\n  sampling the right amount of candidates, while :class:`HalvingGridSearchCV`\n  achieves this by properly setting `min_resources`.\n\n\n.. dropdown:: Amount of resource and number of candidates at each iteration\n\n  At any iteration `i`, each candidate is allocated a given amount of resources\n  which we denote `n_resources_i`. This quantity is controlled by the\n  parameters ``factor`` and ``min_resources`` as follows (`factor` is strictly\n  greater than 1)::\n\n      n_resources_i = factor**i * min_resources,\n\n  or equivalently::\n\n      n_resources_{i+1} = n_resources_i * factor\n\n  where ``min_resources == n_resources_0`` is the amount of resources used at\n  the first iteration. ``factor`` also defines the proportions of candidates\n  that will be selected for the next iteration::\n\n      n_candidates_i = n_candidates // (factor ** i)\n\n  or equivalently::\n\n      n_candidates_0 = n_candidates\n      n_candidates_{i+1} = n_candidates_i // factor\n\n  So in the first iteration, we use ``min_resources`` resources\n  ``n_candidates`` times. In the second iteration, we use ``min_resources *",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1996,
+  "retrieval_ms": 5.87895791977644,
+  "reused": false,
+  "answer": "With `factor=3`, from one round to the next the nominal resource per candidate is multiplied by 3, and the number of candidates is divided by 3 (integer division). [E1][E5]\n\nSpecifically:\n- Resources: `n_resources_{i+1} = n_resources_i * factor`, i.e. ×3. [E5]\n- Candidates: `n_candidates_{i+1} = n_candidates_i // factor`, i.e. floor-divided by 3. [E5]\n\nThe documentation notes that `factor` controls both the rate at which resources grow and the rate at which candidates decrease, and that a value of 3 usually works well. [E1]",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S14-answer-0"
+  ]
+}

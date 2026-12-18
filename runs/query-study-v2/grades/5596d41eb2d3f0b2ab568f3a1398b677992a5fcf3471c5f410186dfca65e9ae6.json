@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly identifies TransformedTargetRegressor but fails to specify max_error, instead claiming the metric cannot be determined.",
+  "calls": [
+    "judge-5596d41eb2d3f0b2ab568f3a1398b677992a5fcf3471c5f410186dfca65e9ae6-0"
+  ]
+}

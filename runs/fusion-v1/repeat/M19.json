@@ -1,0 +1,298 @@
+{
+  "id": "M19",
+  "question": "After halving tunes a gradient booster, I want to extend its fitted sequence of trees. How does halving allocate resources across candidates and which setting permits additional weak learners later?",
+  "queries": [
+    "HalvingGridSearchCV successive halving resource allocation n_candidates min_resources parameter",
+    "incremental learning gradient boosting warm_start add more estimators extend fitted trees"
+  ],
+  "rankings": [
+    {
+      "query": "HalvingGridSearchCV successive halving resource allocation n_candidates min_resources parameter",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1033-L1064",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L649-L680"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          0.666711151599884
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L409-L440",
+          0.661045253276825
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L265-L296",
+          0.6574600338935852
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+          0.5918556451797485
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          0.577885627746582
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.5573192238807678
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+          0.551943302154541
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+          0.48851388692855835
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L433-L464",
+          0.47793591022491455
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L457-L488",
+          0.45965516567230225
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.4593694806098938
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+          0.4397420883178711
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+          0.3890039920806885
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          0.32551687955856323
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L577-L608",
+          0.3066338300704956
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L337-L368",
+          0.3061008155345917
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.27661582827568054
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L673-L704",
+          0.26798534393310547
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L313-L344",
+          0.2653067111968994
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L649-L680",
+          0.255159854888916
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.03128054740957967
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+          0.03076923076923077
+        ]
+      ]
+    },
+    {
+      "query": "incremental learning gradient boosting warm_start add more estimators extend fitted trees",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1201-L1232",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L913-L944",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L649-L680"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+          0.4554303288459778
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+          0.4155324399471283
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.41529029607772827
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+          0.4092709720134735
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L505-L536",
+          0.4078124761581421
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          0.4058840870857239
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1201-L1232",
+          0.40019774436950684
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          0.39990225434303284
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+          0.39944761991500854
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+          0.3940280079841614
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L481-L512",
+          0.3861505389213562
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+          0.38480058312416077
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          0.37118762731552124
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.3593088984489441
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L793-L824",
+          0.3556734323501587
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+          0.35514533519744873
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.353206992149353
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1-L32",
+          0.35112833976745605
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.3387452960014343
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          0.3324113190174103
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+          0.032018442622950824
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+          0.032018442622950824
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "grid_search.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L217-L248",
+      "body": "of candidates is divided by the same factor. Along with ``resource`` and\n``min_resources``, ``factor`` is the most important parameter to control the\nsearch in our implementation, though a value of 3 usually works well.\n``factor`` effectively controls the number of iterations in\n:class:`HalvingGridSearchCV` and the number of candidates (by default) and\niterations in :class:`HalvingRandomSearchCV`. ``aggressive_elimination=True``\ncan also be used if the number of available resources is small. More control\nis available through tuning the ``min_resources`` parameter.\n\nThese estimators are still **experimental**: their predictions\nand their API might change without any deprecation cycle. To use them, you\nneed to explicitly import ``enable_halving_search_cv``::\n\n  >>> from sklearn.experimental import enable_halving_search_cv  # noqa\n  >>> from sklearn.model_selection import HalvingGridSearchCV\n  >>> from sklearn.model_selection import HalvingRandomSearchCV\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_successive_halving_heatmap.py`\n* :ref:`sphx_glr_auto_examples_model_selection_plot_successive_halving_iterations.py`\n\nThe sections below dive into technical aspects of successive halving.\n\n.. dropdown:: Choosing ``min_resources`` and the number of candidates\n\n  Beside ``factor``, the two main parameters that influence the behaviour of a\n  successive halving search are the ``min_resources`` parameter, and the\n  number of candidates (or parameter combinations) that are evaluated.\n  ``min_resources`` is the amount of resources allocated at the first\n  iteration for each candidate. The number of candidates is specified directly\n  in :class:`HalvingRandomSearchCV`, and is determined from the ``param_grid``",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 553,
+      "end": 584,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+      "body": "      >>> y_train, y_test = y[:200], y[200:]\n      >>> est = GradientBoostingRegressor(\n      ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n      ...     loss='squared_error'\n      ... ).fit(X_train, y_train)\n      >>> mean_squared_error(y_test, est.predict(X_test))\n      5.00...\n\n  The figure below shows the results of applying :class:`GradientBoostingRegressor`\n  with least squares loss and 500 base learners to the diabetes dataset\n  (:func:`sklearn.datasets.load_diabetes`).\n  The plot shows the train and test error at each iteration.\n  The train error at each iteration is stored in the\n  `train_score_` attribute of the gradient boosting model.\n  The test error at each iterations can be obtained\n  via the :meth:`~GradientBoostingRegressor.staged_predict` method which returns a\n  generator that yields the predictions at each stage. Plots like these can be used\n  to determine the optimal number of trees (i.e. ``n_estimators``) by early stopping.\n\n  .. figure:: ../auto_examples/ensemble/images/sphx_glr_plot_gradient_boosting_regression_001.png\n    :target: ../auto_examples/ensemble/plot_gradient_boosting_regression.html\n    :align: center\n    :scale: 75\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_oob.py`\n\n.. _gradient_boosting_warm_start:\n\nFitting additional weak-learners",
+      "label": "E2"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+      "body": "iteration, which will be allocated more resources. For parameter tuning, the\nresource is typically the number of training samples, but it can also be an\narbitrary numeric parameter such as `n_estimators` in a random forest.\n\n.. note:: \n\n    The resource increase chosen should be large enough so that a large improvement\n    in scores is obtained when taking into account statistical significance.\n\nAs illustrated in the figure below, only a subset of candidates\n'survive' until the last iteration. These are the candidates that have\nconsistently ranked among the top-scoring candidates across all iterations.\nEach iteration is allocated an increasing amount of resources per candidate,\nhere the number of samples.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_successive_halving_iterations_001.png\n   :target: ../auto_examples/model_selection/plot_successive_halving_iterations.html\n   :align: center\n\nWe here briefly describe the main parameters, but each parameter and their\ninteractions are described more in detail in the dropdown section below. The\n``factor`` (> 1) parameter controls the rate at which the resources grow, and\nthe rate at which the number of candidates decreases. In each iteration, the\nnumber of resources per candidate is multiplied by ``factor`` and the number\nof candidates is divided by the same factor. Along with ``resource`` and\n``min_resources``, ``factor`` is the most important parameter to control the\nsearch in our implementation, though a value of 3 usually works well.\n``factor`` effectively controls the number of iterations in\n:class:`HalvingGridSearchCV` and the number of candidates (by default) and\niterations in :class:`HalvingRandomSearchCV`. ``aggressive_elimination=True``\ncan also be used if the number of available resources is small. More control\nis available through tuning the ``min_resources`` parameter.",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 577,
+      "end": 608,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+      "body": ".. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_oob.py`\n\n.. _gradient_boosting_warm_start:\n\nFitting additional weak-learners\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nBoth :class:`GradientBoostingRegressor` and :class:`GradientBoostingClassifier`\nsupport ``warm_start=True`` which allows you to add more estimators to an already\nfitted model.\n\n::\n\n  >>> import numpy as np\n  >>> from sklearn.metrics import mean_squared_error\n  >>> from sklearn.datasets import make_friedman1\n  >>> from sklearn.ensemble import GradientBoostingRegressor\n\n  >>> X, y = make_friedman1(n_samples=1200, random_state=0, noise=1.0)\n  >>> X_train, X_test = X[:200], X[200:]\n  >>> y_train, y_test = y[:200], y[200:]\n  >>> est = GradientBoostingRegressor(\n  ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n  ...     loss='squared_error'\n  ... )\n  >>> est = est.fit(X_train, y_train)  # fit with 100 trees\n  >>> mean_squared_error(y_test, est.predict(X_test))\n  5.00...\n  >>> _ = est.set_params(n_estimators=200, warm_start=True)  # set warm_start and increase num of trees",
+      "label": "E4"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L241-L272",
+      "body": ".. dropdown:: Choosing ``min_resources`` and the number of candidates\n\n  Beside ``factor``, the two main parameters that influence the behaviour of a\n  successive halving search are the ``min_resources`` parameter, and the\n  number of candidates (or parameter combinations) that are evaluated.\n  ``min_resources`` is the amount of resources allocated at the first\n  iteration for each candidate. The number of candidates is specified directly\n  in :class:`HalvingRandomSearchCV`, and is determined from the ``param_grid``\n  parameter of :class:`HalvingGridSearchCV`.\n\n  Consider a case where the resource is the number of samples, and where we\n  have 1000 samples. In theory, with ``min_resources=10`` and ``factor=2``, we\n  are able to run **at most** 7 iterations with the following number of\n  samples: ``[10, 20, 40, 80, 160, 320, 640]``.\n\n  But depending on the number of candidates, we might run less than 7\n  iterations: if we start with a **small** number of candidates, the last\n  iteration might use less than 640 samples, which means not using all the\n  available resources (samples). For example if we start with 5 candidates, we\n  only need 2 iterations: 5 candidates for the first iteration, then\n  `5 // 2 = 2` candidates at the second iteration, after which we know which\n  candidate performs the best (so we don't need a third one). We would only be\n  using at most 20 samples which is a waste since we have 1000 samples at our\n  disposal. On the other hand, if we start with a **high** number of\n  candidates, we might end up with a lot of candidates at the last iteration,\n  which may not always be ideal: it means that many candidates will run with\n  the full resources, basically reducing the procedure to standard search.\n\n  In the case of :class:`HalvingRandomSearchCV`, the number of candidates is set\n  by default such that the last iteration uses as much of the available\n  resources as possible. For :class:`HalvingGridSearchCV`, the number of\n  candidates is determined by the `param_grid` parameter. Changing the value of",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 2134,
+  "retrieval_ms": 6.525583099573851,
+  "reused": false,
+  "answer": "Halving allocates resources by multiplying the resources per candidate by `factor` each iteration while dividing the number of candidates by the same factor; only top-scoring candidates survive to later iterations [E3]. `min_resources` sets the resources allocated at the first iteration for each candidate [E1][E5], and `factor` controls both the resource growth rate and candidate decrease rate [E3]. For `HalvingRandomSearchCV`, the number of candidates is specified directly, while for `HalvingGridSearchCV` it is determined from `param_grid` [E5].\n\nTo extend a fitted gradient booster’s sequence of trees later, use `warm_start=True`; both `GradientBoostingRegressor` and `GradientBoostingClassifier` support it to add more estimators to an already fitted model [E4]. The example sets `warm_start=True` and increases `n_estimators` to add trees [E4].",
+  "complete": true,
+  "answer_receipts": [
+    "repeat-M19-answer-0"
+  ]
+}

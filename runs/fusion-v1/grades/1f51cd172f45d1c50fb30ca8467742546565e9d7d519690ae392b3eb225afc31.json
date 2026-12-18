@@ -1,0 +1,14 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly cites E1 for top-k not supporting multilabel, E2 for Hamming loss penalizing individual labels, and E3 for subset accuracy.",
+  "calls": [
+    "judge-1f51cd172f45d1c50fb30ca8467742546565e9d7d519690ae392b3eb225afc31-0"
+  ],
+  "reused_verdict": false
+}

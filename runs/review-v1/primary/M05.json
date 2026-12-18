@@ -1,0 +1,20 @@
+{
+  "id": "M05",
+  "question": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?",
+  "baseline": "runs/query-study-v2/primary/decompose/M05.json",
+  "passages_sha256": "083b19bacde70f54174327cba2fe4d13315d31633386be91ddfc2e9de1e65cbb",
+  "context_sha256": "e432a6803efae12499873f2c311c2e45382efb890781f3cbf58694cf56c41d72",
+  "evidence_tokens": 1741,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M05-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "For outlier-resistant preprocessing, use a **robust scaler**: the docs state that \"If some outliers are present in the set, robust scalers or other transformers can be more appropriate\" [E1].\n\nFor outlier-resistant regression loss, use **Huber** or **absolute error**:\n- Absolute error is described as \"A robust loss function for regression\" [E2].\n- Huber is \"Another robust loss function that combines least squares and least absolute deviation; use `alpha` to control the sensitivity with regards to outliers\" [E2][E4].\n\nSo a suitable pair is a robust scaler (e.g., as recommended in [E1]) with either `'absolute_error'` or `'huber'` regression loss [E2][E4].\n\nNote: The excerpts do not name a specific robust scaler class (e.g., `RobustScaler`) or give its parameters; they only say robust scalers are more appropriate when outliers are present [E1]. That specific class name cannot be confirmed from the supplied documentation.",
+  "complete": true
+}

@@ -1,0 +1,298 @@
+{
+  "id": "M07",
+  "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?",
+  "queries": [
+    "TransformedTargetRegressor inverse transform predictions original units",
+    "regression scoring metric worst-case error original target units"
+  ],
+  "rankings": [
+    {
+      "query": "TransformedTargetRegressor inverse transform predictions original units",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1297-L1309",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1273-L1304",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L697-L728",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+          0.5241343379020691
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+          0.47531846165657043
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          0.44776707887649536
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          0.42721593379974365
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1489-L1520",
+          0.37078025937080383
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.35232987999916077
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          0.349082887172699
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1273-L1304",
+          0.3414784371852875
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.32158803939819336
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+          0.32025599479675293
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+          0.3177720904350281
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+          0.3177541196346283
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L313-L344",
+          0.3127589821815491
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          0.3088180124759674
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+          0.3050813674926758
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          0.30394965410232544
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.300200492143631
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.296980619430542
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+          0.2940658628940582
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L337-L361",
+          0.2918608784675598
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+          0.03200204813108039
+        ]
+      ]
+    },
+    {
+      "query": "regression scoring metric worst-case error original target units",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3001-L3032",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2713-L2744",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2377-L2408",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2785-L2816",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2761-L2792",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2449-L2480",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.5377082228660583
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+          0.5074249505996704
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          0.4755154252052307
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.47329187393188477
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56",
+          0.4639261066913605
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2377-L2408",
+          0.46080446243286133
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2713-L2744",
+          0.45228758454322815
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2641-L2672",
+          0.4469000995159149
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464",
+          0.4450613856315613
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          0.437043696641922
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+          0.4288477301597595
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+          0.4277132749557495
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+          0.4262982904911041
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+          0.4188021421432495
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+          0.41695940494537354
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.41627246141433716
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.4158207178115845
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.4124460816383362
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+          0.4089912176132202
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          0.40874233841896057
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2713-L2744",
+          0.03055037313432836
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 313,
+      "end": 344,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+      "body": "  ...     return np.log(x)\n  >>> def inverse_func(x):\n  ...     return np.exp(x)\n\nSubsequently, the object is created as::\n\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   func=func,\n  ...                                   inverse_func=inverse_func)\n  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: 0.51\n\nBy default, the provided functions are checked at each fit to be the inverse of\neach other. However, it is possible to bypass this checking by setting\n``check_inverse`` to ``False``::\n\n  >>> def inverse_func(x):\n  ...     return x\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   func=func,\n  ...                                   inverse_func=inverse_func,\n  ...                                   check_inverse=False)\n  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: -1.57\n\n.. note::\n\n   The transformation can be triggered by setting either ``transformer`` or the",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2689,
+      "end": 2720,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2689-L2720",
+      "body": "\nThe :func:`median_absolute_error` does not support multioutput.\n\nHere is a small example of usage of the :func:`median_absolute_error`\nfunction::\n\n  >>> from sklearn.metrics import median_absolute_error\n  >>> y_true = [3, -0.5, 2, 7]\n  >>> y_pred = [2.5, 0.0, 2, 8]\n  >>> median_absolute_error(y_true, y_pred)\n  0.5\n\n\n\n.. _max_error:\n\nMax error\n-------------------\n\nThe :func:`max_error` function computes the maximum `residual error\n<https://en.wikipedia.org/wiki/Errors_and_residuals>`_ , a metric\nthat captures the worst case error between the predicted value and\nthe true value. In a perfectly fitted single output regression\nmodel, ``max_error`` would be ``0`` on the training set and though this\nwould be highly unlikely in the real world, this metric shows the\nextent of error that the model had when it was fitted.\n\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample,\nand :math:`y_i` is the corresponding true value, then the max error is\ndefined as\n",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+      "body": "      Pipeline(memory=...,\n               steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> cached_pipe.named_steps['reduce_dim'].components_.shape\n      (10, 64)\n      >>> # Remove the cache directory\n      >>> rmtree(cachedir)\n\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_compare_reduction.py`\n\n.. _transformed_target_regressor:\n\nTransforming target in regression\n=================================\n\n:class:`~sklearn.compose.TransformedTargetRegressor` transforms the\ntargets ``y`` before fitting a regression model. The predictions are mapped\nback to the original space via an inverse transform. It takes as an argument\nthe regressor that will be used for prediction, and the transformer that will\nbe applied to the target variable::\n\n  >>> import numpy as np\n  >>> from sklearn.datasets import fetch_california_housing\n  >>> from sklearn.compose import TransformedTargetRegressor\n  >>> from sklearn.preprocessing import QuantileTransformer\n  >>> from sklearn.linear_model import LinearRegression\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = fetch_california_housing(return_X_y=True)\n  >>> X, y = X[:2000, :], y[:2000]  # select a subset of data\n  >>> transformer = QuantileTransformer(output_distribution='normal')",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2713,
+      "end": 2744,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2713-L2744",
+      "body": "would be highly unlikely in the real world, this metric shows the\nextent of error that the model had when it was fitted.\n\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample,\nand :math:`y_i` is the corresponding true value, then the max error is\ndefined as\n\n.. math::\n\n  \\text{Max Error}(y, \\hat{y}) = \\max(| y_i - \\hat{y}_i |)\n\nHere is a small example of usage of the :func:`max_error` function::\n\n  >>> from sklearn.metrics import max_error\n  >>> y_true = [3, 2, 7, 1]\n  >>> y_pred = [9, 2, 7, 1]\n  >>> max_error(y_true, y_pred)\n  6\n\nThe :func:`max_error` does not support multioutput.\n\n.. _explained_variance_score:\n\nExplained variance score\n-------------------------\n\nThe :func:`explained_variance_score` computes the `explained variance\nregression score <https://en.wikipedia.org/wiki/Explained_variation>`_.\n\nIf :math:`\\hat{y}` is the estimated target output, :math:`y` the corresponding\n(correct) target output, and :math:`Var` is `Variance",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+      "body": "  >>> from sklearn.datasets import fetch_california_housing\n  >>> from sklearn.compose import TransformedTargetRegressor\n  >>> from sklearn.preprocessing import QuantileTransformer\n  >>> from sklearn.linear_model import LinearRegression\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = fetch_california_housing(return_X_y=True)\n  >>> X, y = X[:2000, :], y[:2000]  # select a subset of data\n  >>> transformer = QuantileTransformer(output_distribution='normal')\n  >>> regressor = LinearRegression()\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   transformer=transformer)\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0)\n  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: 0.61\n  >>> raw_target_regr = LinearRegression().fit(X_train, y_train)\n  >>> print('R2 score: {0:.2f}'.format(raw_target_regr.score(X_test, y_test)))\n  R2 score: 0.59\n\nFor simple transformations, instead of a Transformer object, a pair of\nfunctions can be passed, defining the transformation and its inverse mapping::\n\n  >>> def func(x):\n  ...     return np.log(x)\n  >>> def inverse_func(x):\n  ...     return np.exp(x)\n\nSubsequently, the object is created as::\n\n  >>> regr = TransformedTargetRegressor(regressor=regressor,\n  ...                                   func=func,",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1607,
+  "retrieval_ms": 4.9246251583099365,
+  "reused": false,
+  "answer": "Use **`TransformedTargetRegressor`** as the wrapper and **`max_error`** as the metric.\n\n- `TransformedTargetRegressor` transforms the target `y` before fitting and maps predictions back to the original space via an inverse transform [E3][E5]. This supports reporting in the target’s original units.\n- `max_error` computes the maximum residual error, capturing the worst-case error between predicted and true values [E2][E4].\n\nNote: `max_error` does not support multioutput [E4], so this combination fits single-output regression.",
+  "complete": true,
+  "answer_receipts": [
+    "repeat-M07-answer-0"
+  ]
+}

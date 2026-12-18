@@ -1,0 +1,111 @@
+{
+  "id": "M01",
+  "question": "In a multi-metric search for an imbalanced classifier, I want the winning model selected by equal weight per class. Which metric and refit setting accomplish that?",
+  "before": "Use **balanced accuracy** as the metric, and set **`refit=\"balanced_accuracy\"`** (the metric string) so the best parameters are selected by that metric and used to build `best_estimator_`.\n\n- Balanced accuracy \"avoids inflated performance estimates on imbalanced datasets\" and is the macro-average of per-class recall / accuracy weighted by inverse class prevalence [E1].\n- With multiple metrics, `refit` must be set to the metric string for which `best_params_` is found and `best_estimator_` is built [E4].\n\nNote: the excerpts do not show the exact scorer name string to pass in `scoring`; only the metric concept and the `refit` requirement are documented.",
+  "after": "Use **balanced accuracy** as the metric, and set **`refit=\"balanced_accuracy\"`** (the metric string) so the best parameters are selected by that metric and used to build `best_estimator_`[E1][E4].\n\n- Balanced accuracy \"avoids inflated performance estimates on imbalanced datasets\" and is the macro-average of per-class recall / accuracy weighted by inverse class prevalence [E1].\n- With multiple metrics, `refit` must be set to the metric string for which `best_params_` is found and `best_estimator_` is built [E4].\n\nNote: the excerpts do not show the exact scorer name string to pass in `scoring`; only the metric concept and the `refit` requirement are documented.",
+  "body_sha256": "43a6d934fdf17e08a28b2947d2b3905769fbce2e4628955dc3fb945c242b6004",
+  "context_sha256": "959968170e3c230acc8fd41f93caeb5a2d8bcedee8dbe76c5be92246fc908bda",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use **balanced accuracy** as the metric, and set **`refit=\"balanced_accuracy\"`** (the metric string) so the best parameters are selected by that metric and used to build `best_estimator_`.",
+      "start": 187,
+      "end": 187,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "- Balanced accuracy \"avoids inflated performance estimates on imbalanced datasets\" and is the macro-average of per-class recall / accuracy weighted by inverse class prevalence",
+      "start": 366,
+      "end": 370,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "- With multiple metrics, `refit` must be set to the metric string for which `best_params_` is found and `best_estimator_` is built",
+      "start": 503,
+      "end": 507,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "Note: the excerpts do not show the exact scorer name string to pass in `scoring`; only the metric concept and the `refit` requirement are documented.",
+      "start": 658,
+      "end": 658,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E4"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E4"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 defines balanced accuracy; E4 says refit must be metric string for best_estimator_."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states avoids inflated performance and macro-average of recall/inverse prevalence weighting."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 explicitly says refit must be set to metric string for best_params_ and best_estimator_."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 mentions metric string but not exact scorer name; note is accurate."
+    }
+  ],
+  "calls": [
+    "primary-M01-edit-0",
+    "primary-M01-audit-1-4-0"
+  ]
+}

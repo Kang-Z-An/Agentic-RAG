@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The first criterion is directly supported by E2; the second criterion is not addressed in the provided excerpts, so the candidate correctly declines to answer it.",
+  "calls": [
+    "judge-bfa2eda64bb31146086a86199b0504cc4375966dcf1dc41c354c498865a98093-0"
+  ]
+}

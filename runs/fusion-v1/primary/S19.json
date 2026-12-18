@@ -1,0 +1,282 @@
+{
+  "id": "S19",
+  "question": "How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?",
+  "queries": [
+    "histogram gradient boosting monotonic constraints increasing decreasing features",
+    "HistGradientBoostingRegressor monotonic_cst parameter specify monotonic constraints"
+  ],
+  "rankings": [
+    {
+      "query": "histogram gradient boosting monotonic constraints increasing decreasing features",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1657-L1688",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          0.5054678916931152
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+          0.49594080448150635
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+          0.47645121812820435
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+          0.435879647731781
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+          0.37975579500198364
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L481-L512",
+          0.35376882553100586
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+          0.34647127985954285
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+          0.3349471688270569
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+          0.3256743252277374
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+          0.32312634587287903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344",
+          0.3156869411468506
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.2872437834739685
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L505-L536",
+          0.28552719950675964
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L841-L872",
+          0.28426072001457214
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L73-L104",
+          0.27053385972976685
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+          0.2558547556400299
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+          0.2534559369087219
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1-L32",
+          0.2454877346754074
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          0.24148902297019958
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L145-L176",
+          0.23865975439548492
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+          0.032018442622950824
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          0.03131881575727918
+        ]
+      ]
+    },
+    {
+      "query": "HistGradientBoostingRegressor monotonic_cst parameter specify monotonic constraints",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+          0.6265099048614502
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+          0.4694695472717285
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+          0.3816419243812561
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L73-L104",
+          0.3508642315864563
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          0.3495248556137085
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L457-L488",
+          0.3487390875816345
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344",
+          0.3260444402694702
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L217-L248",
+          0.2877124547958374
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+          0.2870480418205261
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1681-L1712",
+          0.28622308373451233
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200",
+          0.2857891321182251
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.2824578881263733
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1489-L1520",
+          0.2808097004890442
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+          0.27967172861099243
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1705-L1736",
+          0.2738037407398224
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+          0.27131783962249756
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1657-L1688",
+          0.26848524808883667
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L505-L536",
+          0.26657336950302124
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+          0.26386746764183044
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L409-L440",
+          0.2629278898239136
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+          0.03225806451612903
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "ensemble.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+      "body": "For a predictor :math:`F` with two features:\n\n- a **monotonic increase constraint** is a constraint of the form:\n\n  .. math::\n      x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2)\n\n- a **monotonic decrease constraint** is a constraint of the form:\n\n  .. math::\n      x_1 \\leq x_1' \\implies F(x_1, x_2) \\geq F(x_1', x_2)\n\nYou can specify a monotonic constraint on each feature using the\n`monotonic_cst` parameter. For each feature, a value of 0 indicates no\nconstraint, while 1 and -1 indicate a monotonic increase and\nmonotonic decrease constraint, respectively::\n\n  >>> from sklearn.ensemble import HistGradientBoostingRegressor\n\n  ... # monotonic increase, monotonic decrease, and no constraint on the 3 features\n  >>> gbdt = HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])\n\nIn a binary classification context, imposing a monotonic increase (decrease) constraint means that higher values of the feature are supposed\nto have a positive (negative) effect on the probability of samples\nto belong to the positive class.\n\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\nfollowing modelling constraint:\n\n.. math::\n    x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2')",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+      "body": "to belong to the positive class.\n\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\nfollowing modelling constraint:\n\n.. math::\n    x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2')\n\nAlso, monotonic constraints are not supported for multiclass classification.\n\n.. note::\n    Since categories are unordered quantities, it is not possible to enforce\n    monotonic constraints on categorical features.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_monotonic_constraints.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_hgbt_regression.py`\n\n.. _interaction_cst_hgbt:\n\nInteraction constraints\n^^^^^^^^^^^^^^^^^^^^^^^\n\nA priori, the histogram gradient boosted trees are allowed to use any feature\nto split a node into child nodes. This creates so called interactions between\nfeatures, i.e. usage of different features as split along a branch. Sometimes,\none wants to restrict the possible interactions, see [Mayer2022]_. This can be\ndone by the parameter ``interaction_cst``, where one can specify the indices\nof features that are allowed to interact.\nFor instance, with 3 features in total, ``interaction_cst=[{0}, {1}, {2}]``",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+      "body": "\n`Gradient Tree Boosting <https://en.wikipedia.org/wiki/Gradient_boosting>`_\nor Gradient Boosted Decision Trees (GBDT) is a generalization\nof boosting to arbitrary differentiable loss functions, see the seminal work of\n[Friedman2001]_. GBDT is an excellent model for both regression and\nclassification, in particular for tabular data.\n\n.. topic:: :class:`GradientBoostingClassifier` vs :class:`HistGradientBoostingClassifier`\n\n  Scikit-learn provides two implementations of gradient-boosted trees:\n  :class:`HistGradientBoostingClassifier` vs\n  :class:`GradientBoostingClassifier` for classification, and the\n  corresponding classes for regression. The former can be **orders of\n  magnitude faster** than the latter when the number of samples is\n  larger than tens of thousands of samples.\n\n  Missing values and categorical data are natively supported by the\n  Hist... version, removing the need for additional preprocessing such as\n  imputation.\n\n  :class:`GradientBoostingClassifier` and\n  :class:`GradientBoostingRegressor`, might be preferred for small sample\n  sizes since binning may lead to split points that are too approximate\n  in this setting.\n\n.. _histogram_based_gradient_boosting:\n\nHistogram-Based Gradient Boosting\n----------------------------------\n\nScikit-learn 0.21 introduced two new implementations of\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`",
+      "label": "E3"
+    }
+  ],
+  "evidence_tokens": 1015,
+  "retrieval_ms": 2.5103329680860043,
+  "reused": false,
+  "answer": "Use the `monotonic_cst` parameter, specifying one value per feature: `0` = no constraint, `1` = monotonic increase, `-1` = monotonic decrease [E1]. Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` encodes increase, decrease, and unconstrained effects on three features respectively [E1].\n\nAdditional notes: in binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of the positive class [E1]. Monotonic constraints are not supported for multiclass classification, and cannot be enforced on categorical features [E2].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S19-answer-0"
+  ]
+}

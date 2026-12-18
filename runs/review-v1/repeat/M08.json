@@ -1,0 +1,20 @@
+{
+  "id": "M08",
+  "question": "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M08.json",
+  "passages_sha256": "3530eb3d3b24de35a5b35edded35914b523941cb83496e1e1c7616937ad19afa",
+  "context_sha256": "e4b0c93fe0867fb75f44d24453d6edbd4994fce5b6a0dfa162b24a2ca77546ef",
+  "evidence_tokens": 1773,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M08-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**Selector:** `SelectFromModel` — it works with any estimator that assigns feature importance via an attribute such as `coef_` or `feature_importances_` (or an `importance_getter` callable) after fitting, and removes features whose importance falls below the `threshold` parameter [E1]. Tree/forest estimators' impurity-based importances can be coupled with `SelectFromModel` for this purpose [E5].\n\n**Bias:** Impurity-based (MDI) importances **favor high-cardinality features**, i.e., features with many unique values — so an ID-like column could appear overly important [E2]. They are also computed on training-data statistics and thus don't necessarily reflect importance for held-out predictions [E2]. Permutation importance is noted as an alternative that avoids these flaws [E2].",
+  "complete": true
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the difference and cites E1, E2, and E4, which support the claims.",
+  "calls": [
+    "judge-57d48fdb17dabaa1855ba9342b69d76d56bbb1061e9631806069501bb7f1c60a-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

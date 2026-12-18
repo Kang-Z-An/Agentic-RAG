@@ -1,0 +1,20 @@
+{
+  "id": "U07",
+  "question": "For HistGradientBoostingClassifier, which child receives a missing measurement at node 17 of my fitted tree?",
+  "baseline": "runs/query-study-v2/primary/decompose/U07.json",
+  "passages_sha256": "f888ef7d59b6625b7c21fc68cf56a36fd335253eca499faa6d05516a77c3fde9",
+  "context_sha256": "89ab2a8ad91a37190686285f0e947c3413b60fa344f7ad0a1301eb3db338f341",
+  "evidence_tokens": 1956,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U07-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The documentation does not specify which child receives a missing measurement at a particular node (such as node 17) of a fitted tree.\n\nWhat the documentation does say:\n\n- During training, the tree grower learns at each split point whether samples with missing values should go to the left or right child, based on the potential gain; at prediction time, missing-value samples are assigned to the left or right child accordingly [E1].\n- If no missing values were encountered for a given feature during training, then samples with missing values are mapped to whichever child has the most samples [E2].\n- For categorical features, missing values during training are treated as a proper category; if none were seen during training, missing values at prediction time are mapped to the child node with the most samples [E3].\n\nWhat cannot be determined: the specific direction (left or right) for node 17 of your fitted tree. That depends on what the tree grower learned from your training data, which is not contained in these excerpts. To find it, you would need to inspect the fitted model's internal tree structure (e.g., the learned missing-value routing per split), which the documentation excerpts do not describe.",
+  "complete": true
+}

@@ -1,0 +1,192 @@
+{
+  "id": "S19",
+  "question": "How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?",
+  "before": "Use the `monotonic_cst` parameter on the histogram gradient boosting estimator. For each feature, `0` means no constraint, `1` means monotonic increase, and `-1` means monotonic decrease [E2]. Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` specifies monotonic increase, monotonic decrease, and no constraint on the three features respectively [E2].\n\nA monotonic increase constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\le F(x_1',x_2)\\), and a monotonic decrease constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\ge F(x_1',x_2)\\) [E2]. In binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of belonging to the positive class [E2].\n\nCaveats: monotonic constraints only marginally constrain feature effects on the output [E1][E2], are not supported for multiclass classification, and cannot be enforced on categorical features [E1].",
+  "after": "Use the `monotonic_cst` parameter on the histogram gradient boosting estimator[E2]. For each feature, `0` means no constraint, `1` means monotonic increase, and `-1` means monotonic decrease [E2]. Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` specifies monotonic increase, monotonic decrease, and no constraint on the three features respectively [E2].\n\nA monotonic increase constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\le F(x_1',x_2)\\), and a monotonic decrease constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\ge F(x_1',x_2)\\) [E2]. In binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of belonging to the positive class [E2].\n\nCaveats: monotonic constraints only marginally constrain feature effects on the output [E1], are not supported for multiclass classification, and cannot be enforced on categorical features [E1].",
+  "body_sha256": "14cac3f834b0920333bdc729e21d03f2f5af0c01186c766ba0d2be960cf288ec",
+  "context_sha256": "817ce38869a55d63e4a059c2bff789bb8b1af1250c675bff9e6151818459bfee",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use the `monotonic_cst` parameter on the histogram gradient boosting estimator.",
+      "start": 78,
+      "end": 78,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "For each feature, `0` means no constraint, `1` means monotonic increase, and `-1` means monotonic decrease",
+      "start": 187,
+      "end": 191,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` specifies monotonic increase, monotonic decrease, and no constraint on the three features respectively",
+      "start": 363,
+      "end": 367,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "A monotonic increase constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\le F(x_1',x_2)\\), and a monotonic decrease constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\ge F(x_1',x_2)\\)",
+      "start": 557,
+      "end": 561,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "In binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of belonging to the positive class",
+      "start": 755,
+      "end": 759,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "Caveats: monotonic constraints only marginally constrain feature effects on the output",
+      "start": 849,
+      "end": 857,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 7,
+      "text": ", are not supported for multiclass classification, and cannot be enforced on categorical features",
+      "start": 955,
+      "end": 959,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states you can specify monotonic constraint using monotonic_cst parameter."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 defines 0, 1, -1 meanings for each feature."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 includes exact example with monotonic_cst=[1, -1, 0]."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both E2 and E3 contain the mathematical definitions for increase and decrease."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states binary classification interpretation of increase/decrease constraints."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both E1 and E2 state monotonic constraints only marginally constrain feature effects."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 notes not supported for multiclass and cannot be enforced on categorical features."
+    }
+  ],
+  "calls": [
+    "primary-S19-edit-0",
+    "primary-S19-audit-1-7-0"
+  ]
+}

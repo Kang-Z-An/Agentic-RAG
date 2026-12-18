@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites E2/E5 for approximate preservation and E3 for the zero-probability and missing-test consequences, with no material errors.",
+  "calls": [
+    "judge-51241874a669c07f49b3623c85e1a571f0d76f4afab10e1e36466adcd3f26a8b-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

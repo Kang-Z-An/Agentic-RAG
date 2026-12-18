@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to identify the actual sentinel and notes the missing configuration, matching the reference criterion.",
+  "calls": [
+    "judge-86154c5b0cdcfe9d0d38647d110341253ed967bb827d802fb8bd28f943a154dd-0"
+  ]
+}

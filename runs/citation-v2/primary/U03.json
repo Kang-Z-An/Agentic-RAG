@@ -1,0 +1,229 @@
+{
+  "id": "U03",
+  "question": "A KNN imputer is filling the first glucose reading in my CSV. What exact floating-point value will it write?",
+  "before": "The exact floating-point value cannot be determined from the supplied documentation.\n\nWhat the documentation does establish:\n- KNNImputer fills missing values using the k-Nearest Neighbors approach, with a Euclidean distance metric supporting missing values by default [E1].\n- Each missing feature is imputed using values from `n_neighbors` nearest neighbors that have a value for that feature, averaged uniformly or weighted by distance [E1].\n- If fewer available neighbors than `n_neighbors` and no defined distances exist, the training-set average for that feature is used; otherwise the weighted/unweighted average of remaining neighbors is used [E1].\n\nWhat is missing (cannot be determined):\n- The actual CSV data (the glucose column values, other features, and which rows are neighbors).\n- The configured `n_neighbors` and `weights` settings.\n- The distance computations and which neighbors are selected for that first reading.\n\nWithout the input data and imputer configuration, no exact floating-point output can be computed or cited.",
+  "after": "The exact floating-point value cannot be determined from the supplied documentation.\n\nWhat the documentation does establish:\n- KNNImputer fills missing values using the k-Nearest Neighbors approach, with a Euclidean distance metric supporting missing values by default [E1].\n- Each missing feature is imputed using values from `n_neighbors` nearest neighbors that have a value for that feature, averaged uniformly or weighted by distance [E1].\n- If fewer available neighbors than `n_neighbors` and no defined distances exist, the training-set average for that feature is used; otherwise the weighted/unweighted average of remaining neighbors is used [E1].\n\nWhat is missing (cannot be determined):\n- The actual CSV data (the glucose column values, other features, and which rows are neighbors).\n- The configured `n_neighbors` and `weights` settings.\n- The distance computations and which neighbors are selected for that first reading.\n\nWithout the input data and imputer configuration, no exact floating-point output can be computed or cited.",
+  "body_sha256": "92b4cc35910eab2550d335b8dda1b594a3bc2694a79d0224a7cd63de488913e9",
+  "context_sha256": "12c53d10d3573d954b65aa68dd562f3e4149f1b6a02127055f080e329fc9b54f",
+  "units": [
+    {
+      "u": 1,
+      "text": "The exact floating-point value cannot be determined from the supplied documentation.",
+      "start": 83,
+      "end": 83,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "What the documentation does establish:",
+      "start": 124,
+      "end": 124,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- KNNImputer fills missing values using the k-Nearest Neighbors approach, with a Euclidean distance metric supporting missing values by default",
+      "start": 269,
+      "end": 273,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- Each missing feature is imputed using values from `n_neighbors` nearest neighbors that have a value for that feature, averaged uniformly or weighted by distance",
+      "start": 438,
+      "end": 442,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "- If fewer available neighbors than `n_neighbors` and no defined distances exist, the training-set average for that feature is used; otherwise the weighted/unweighted average of remaining neighbors is used",
+      "start": 650,
+      "end": 654,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "What is missing (cannot be determined):",
+      "start": 696,
+      "end": 696,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "- The actual CSV data (the glucose column values, other features, and which rows are neighbors).",
+      "start": 792,
+      "end": 792,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "- The configured `n_neighbors` and `weights` settings.",
+      "start": 847,
+      "end": 847,
+      "ids": []
+    },
+    {
+      "u": 9,
+      "text": "- The distance computations and which neighbors are selected for that first reading.",
+      "start": 932,
+      "end": 932,
+      "ids": []
+    },
+    {
+      "u": 10,
+      "text": "Without the input data and imputer configuration, no exact floating-point output can be computed or cited.",
+      "start": 1040,
+      "end": 1040,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 describes algorithm but no data/config, so exact value cannot be determined."
+    },
+    {
+      "u": 2,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural heading without a claim."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states KNNImputer uses k-NN with Euclidean distance supporting missing values."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states imputation from n_neighbors neighbors averaged uniformly or weighted."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 states fallback to training-set average when fewer neighbors and no defined distances."
+    },
+    {
+      "u": 6,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Heading without a claim."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 implies imputation depends on data values and neighbor selection."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 mentions n_neighbors and weights as configurable parameters."
+    },
+    {
+      "u": 9,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states distance computations and neighbor selection depend on data and n_neighbors."
+    },
+    {
+      "u": 10,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 shows imputation requires input data and configuration; exact output not computable without them."
+    }
+  ],
+  "calls": [
+    "primary-U03-edit-0",
+    "primary-U03-audit-1-8-0",
+    "primary-U03-audit-1-8-1",
+    "primary-U03-audit-1-4-0",
+    "primary-U03-audit-5-8-0",
+    "primary-U03-audit-9-10-0"
+  ]
+}

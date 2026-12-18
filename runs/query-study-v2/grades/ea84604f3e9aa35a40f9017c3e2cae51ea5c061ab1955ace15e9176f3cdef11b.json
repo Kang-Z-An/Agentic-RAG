@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate explicitly declines to state the one-hot expansion count because the excerpt is truncated, so the first criterion is not affirmatively answered.",
+  "calls": [
+    "judge-ea84604f3e9aa35a40f9017c3e2cae51ea5c061ab1955ace15e9176f3cdef11b-0"
+  ]
+}

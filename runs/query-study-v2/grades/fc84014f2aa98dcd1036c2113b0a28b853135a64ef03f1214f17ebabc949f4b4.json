@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "Both criteria are directly supported by the cited excerpts: E2 states calibrators should be fit on data independent of training data, and E1 describes weighted averaging of probabilities with argmax.",
+  "calls": [
+    "judge-fc84014f2aa98dcd1036c2113b0a28b853135a64ef03f1214f17ebabc949f4b4-0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly declines to identify the actual sentinel and notes the missing ingestion configuration, matching the reference criterion.",
+  "calls": [
+    "judge-9412d472a23ef6e5e6948ef600c72830d4af993c6cbd0bfbe6becd12203c358a-0"
+  ],
+  "reused_verdict": false
+}

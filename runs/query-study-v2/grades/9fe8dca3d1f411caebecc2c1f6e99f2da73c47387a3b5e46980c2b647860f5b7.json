@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines the encoding part due to missing documentation and cites permutation importance for the independent check.",
+  "calls": [
+    "judge-9fe8dca3d1f411caebecc2c1f6e99f2da73c47387a3b5e46980c2b647860f5b7-0"
+  ]
+}

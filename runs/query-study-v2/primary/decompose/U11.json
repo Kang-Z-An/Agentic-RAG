@@ -1,0 +1,62 @@
+{
+  "id": "U11",
+  "question": "The deployed selector kept four input columns. What were their original names in yesterday's lab result?",
+  "queries": [
+    "feature selection get_support original feature names input columns",
+    "SelectKBest get_support indices original feature names"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L97-L128"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 457,
+      "end": 488,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+      "body": "each transformer a unique name, say ``'city_category'`` and ``'title_bow'``.\nBy default, the remaining rating columns are ignored (``remainder='drop'``)::\n\n  >>> from sklearn.compose import ColumnTransformer\n  >>> from sklearn.feature_extraction.text import CountVectorizer\n  >>> from sklearn.preprocessing import OneHotEncoder\n  >>> column_trans = ColumnTransformer(\n  ...     [('categories', OneHotEncoder(dtype='int'), ['city']),\n  ...      ('title_bow', CountVectorizer(), 'title')],\n  ...     remainder='drop', verbose_feature_names_out=False)\n\n  >>> column_trans.fit(X)\n  ColumnTransformer(transformers=[('categories', OneHotEncoder(dtype='int'),\n                                   ['city']),\n                                  ('title_bow', CountVectorizer(), 'title')],\n                    verbose_feature_names_out=False)\n\n  >>> column_trans.get_feature_names_out()\n  array(['city_London', 'city_Paris', 'city_Sallisaw', 'bow', 'feast',\n  'grapes', 'his', 'how', 'last', 'learned', 'moveable', 'of', 'the',\n   'trick', 'watson', 'wrath'], ...)\n\n  >>> column_trans.transform(X).toarray()\n  array([[1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0],\n         [1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0],\n         [0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],\n         [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1]]...)\n\nIn the above example, the\n:class:`~sklearn.feature_extraction.text.CountVectorizer` expects a 1D array as\ninput and therefore the columns were specified as a string (``'title'``).\nHowever, :class:`~sklearn.preprocessing.OneHotEncoder`",
+      "label": "E1"
+    },
+    {
+      "file": "compose.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+      "body": "\n      >>> pipe.named_steps.reduce_dim is pipe['reduce_dim']\n      True\n\nTracking feature names in a pipeline\n....................................\n\nTo enable model inspection, :class:`~sklearn.pipeline.Pipeline` has a\n``get_feature_names_out()`` method, just like all transformers. You can use\npipeline slicing to get the feature names going into each step::\n\n    >>> from sklearn.datasets import load_iris\n    >>> from sklearn.linear_model import LogisticRegression\n    >>> from sklearn.feature_selection import SelectKBest\n    >>> iris = load_iris()\n    >>> pipe = Pipeline(steps=[\n    ...    ('select', SelectKBest(k=2)),\n    ...    ('clf', LogisticRegression())])\n    >>> pipe.fit(iris.data, iris.target)\n    Pipeline(steps=[('select', SelectKBest(...)), ('clf', LogisticRegression(...))])\n    >>> pipe[:-1].get_feature_names_out()\n    array(['x2', 'x3'], ...)\n\n.. dropdown:: Customize feature names\n\n  You can also provide custom feature names for the input data using\n  ``get_feature_names_out``::\n\n      >>> pipe[:-1].get_feature_names_out(iris.feature_names)\n      array(['petal length (cm)', 'petal width (cm)'], ...)\n\n.. _pipeline_nested_parameters:",
+      "label": "E2"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L97-L128",
+      "body": "samples for accurate estimation. Note that the :math:`\\chi^2`-test should only be\napplied to non-negative features, such as frequencies.\n\n.. topic:: Feature selection with sparse data\n\n   If you use sparse data (i.e. data represented as sparse matrices),\n   :func:`chi2`, :func:`mutual_info_regression`, :func:`mutual_info_classif`\n   will deal with the data without making it dense.\n\n.. warning::\n\n    Beware not to use a regression scoring function with a classification\n    problem, you will get useless results.\n\n.. note::\n\n    The :class:`SelectPercentile` and :class:`SelectKBest` support unsupervised\n    feature selection as well. One needs to provide a `score_func` where `y=None`.\n    The `score_func` should use internally `X` to compute the scores.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_feature_selection.py`\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_f_test_vs_mi.py`\n\n.. _rfe:\n\nRecursive feature elimination\n=============================\n\nGiven an external estimator that assigns weights to features (e.g., the",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+      "body": "(:class:`~sklearn.preprocessing.OneHotEncoder`), because one-hot encoding\nrequires more tree depth to achieve equivalent splits. It is also usually\nbetter to rely on the native categorical support rather than to treat\ncategorical features as continuous (ordinal), which happens for ordinal-encoded\ncategorical data, since categories are nominal quantities where order does not\nmatter.\n\nTo enable categorical support, a boolean mask can be passed to the\n`categorical_features` parameter, indicating which feature is categorical. In\nthe following, the first feature will be treated as categorical and the\nsecond feature as numerical::\n\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[True, False])\n\nEquivalently, one can pass a list of integers indicating the indices of the\ncategorical features::\n\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[0])\n\nWhen the input is a DataFrame, it is also possible to pass a list of column\nnames::\n\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[\"site\", \"manufacturer\"])\n\nFinally, when the input is a DataFrame we can use\n`categorical_features=\"from_dtype\"` in which case all columns with a categorical\n`dtype` will be treated as categorical features.\n\nThe cardinality of each categorical feature must be less than the `max_bins`\nparameter. For an example using histogram-based gradient boosting on categorical\nfeatures, see\n:ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py`.",
+      "label": "E4"
+    }
+  ],
+  "answer": "The supplied documentation does not contain any information about a deployed selector, the number of input columns it kept, or \"yesterday's lab result.\" Therefore the original names of the four retained columns cannot be determined from these excerpts.\n\nWhat is missing: a record of the selector's configuration/output (e.g., `get_feature_names_out()` results) and the original feature/column names from the lab dataset. The excerpts only show generic examples of feature-name tracking (e.g., `SelectKBest(k=2)` yielding `['x2', 'x3']` [E2]) and unrelated column-transformer examples [E1], none of which identify the four columns in question.",
+  "complete": true,
+  "calls": [
+    "primary-decompose-U11-plan-0",
+    "primary-decompose-U11-answer-0"
+  ],
+  "evidence_tokens": 1479,
+  "online_ms": 1944.67
+}

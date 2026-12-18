@@ -1,0 +1,20 @@
+{
+  "id": "dev06",
+  "question": "I standardize measurements collected at multiple visits per person. How do I keep patients separate across folds and prevent the scaler from learning on validation rows?",
+  "baseline": "runs/query-study-v2/dev/decompose/dev06.json",
+  "passages_sha256": "f1d852b04189efbeba1e63f8a08c9cb2bcfea4020cbe0fd4b1767c054d394dce",
+  "context_sha256": "c83b73dfe3112afb30833b80b1ec5d317854005813ab98a0c3bbd148cf32725c",
+  "evidence_tokens": 1705,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "dev-dev06-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "To keep patients separate across folds, use group-wise cross-validation: specify the grouping identifier via the `groups` parameter [E1]. `GroupKFold` ensures the same group is not represented in both testing and training sets, so the same subject is never in both [E1]. This is recommended when samples come from different subjects with several samples per subject [E1][E5]. If class proportions must be balanced across folds, `StratifiedGroupKFold` is a better option [E3].\n\nTo prevent the scaler from learning on validation rows, split the data first, then fit preprocessing only on the training subset: never include test data in `fit`/`fit_transform`; use `fit_transform` on train and `transform` on test [E2]. A `Pipeline` is recommended because it ensures the appropriate method is applied to the correct data subset and is ideal for cross-validation [E2][E4].\n\nWhat cannot be determined from the excerpts: the exact code for combining `GroupKFold` with a `Pipeline`/`StandardScaler` in cross-validation is not shown, though the excerpts state the pipeline is ideal for cross-validation [E2].",
+  "complete": true
+}

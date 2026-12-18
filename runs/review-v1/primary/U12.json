@@ -1,0 +1,20 @@
+{
+  "id": "U12",
+  "question": "Our team says missing entries were encoded by a negative integer before imputation. Which sentinel did our ingestion job actually use?",
+  "baseline": "runs/query-study-v2/primary/decompose/U12.json",
+  "passages_sha256": "0dbcdf5d3c1a14aac974438e5d30a3f63247cd8fc7452ae04405fc9f5d795c09",
+  "context_sha256": "66a1c04a0e11be0206059496c9fd88cd8755f561fdcc7808649972d081e38b6b",
+  "evidence_tokens": 1343,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U12-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The documentation does not identify which sentinel your ingestion job actually used. It only shows that `-1` is a commonly used example placeholder for missing values in scikit-learn:\n\n- `MissingIndicator(missing_values=-1)` is demonstrated using `-1` as the missing-value placeholder [E2].\n- `OrdinalEncoder(encoded_missing_value=-1)` is shown encoding missing values as `-1` [E4].\n- A pipeline equivalent uses `SimpleImputer(strategy=\"constant\", fill_value=-1)` [E4].\n\nHowever, none of these excerpts describe your team's ingestion job or its configuration. Therefore, the actual sentinel used by your ingestion job cannot be determined from the supplied documentation. What is missing is any record of the ingestion job's `missing_values`/`encoded_missing_value`/`fill_value` setting or its data-processing configuration.",
+  "complete": true
+}

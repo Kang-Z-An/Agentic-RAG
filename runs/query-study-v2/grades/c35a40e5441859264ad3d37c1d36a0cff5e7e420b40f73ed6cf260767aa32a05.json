@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the ExtraTrees split selection process and cites E2, which explicitly describes drawing random thresholds and picking the best.",
+  "calls": [
+    "judge-c35a40e5441859264ad3d37c1d36a0cff5e7e420b40f73ed6cf260767aa32a05-0"
+  ]
+}

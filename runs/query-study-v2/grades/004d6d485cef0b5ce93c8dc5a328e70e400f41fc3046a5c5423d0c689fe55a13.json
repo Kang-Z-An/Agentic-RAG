@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer declines the encoding part and only cites a reference to permutation importance without procedural details, so none of the three criteria are affirmatively supported.",
+  "calls": [
+    "judge-004d6d485cef0b5ce93c8dc5a328e70e400f41fc3046a5c5423d0c689fe55a13-0"
+  ]
+}

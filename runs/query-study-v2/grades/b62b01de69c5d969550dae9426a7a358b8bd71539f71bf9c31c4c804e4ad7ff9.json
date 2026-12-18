@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly describes using a list of two dictionaries and cites E1, which contains the exact example.",
+  "calls": [
+    "judge-b62b01de69c5d969550dae9426a7a358b8bd71539f71bf9c31c4c804e4ad7ff9-0"
+  ]
+}

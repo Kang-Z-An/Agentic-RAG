@@ -1,0 +1,70 @@
+{
+  "id": "M23",
+  "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?",
+  "queries": [
+    "OrdinalEncoder handle_unknown use_encoded_value unknown_value missing values encode -1",
+    "permutation importance feature importance random forest scikit-learn"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 769,
+      "end": 800,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+      "body": "   array([[2.],\n          [0.],\n          [1.],\n          [2.]])\n\n:class:`OrdinalEncoder`'s `max_categories` do **not** take into account missing\nor unknown categories. Setting `unknown_value` or `encoded_missing_value` to an\ninteger will increase the number of unique integer codes by one each. This can\nresult in up to `max_categories + 2` integer codes. In the following example,\n\"a\" and \"d\" are considered infrequent and grouped together into a single\ncategory, \"b\" and \"c\" are their own categories, unknown values are encoded as 3\nand missing values are encoded as 4.\n\n  >>> X_train = np.array(\n  ...     [[\"a\"] * 5 + [\"b\"] * 20 + [\"c\"] * 10 + [\"d\"] * 3 + [np.nan]],\n  ...     dtype=object).T\n  >>> enc = preprocessing.OrdinalEncoder(\n  ...     handle_unknown=\"use_encoded_value\", unknown_value=3,\n  ...     max_categories=3, encoded_missing_value=4)\n  >>> _ = enc.fit(X_train)\n  >>> X_test = np.array([[\"a\"], [\"b\"], [\"c\"], [\"d\"], [\"e\"], [np.nan]], dtype=object)\n  >>> enc.transform(X_test)\n  array([[2.],\n         [0.],\n         [1.],\n         [2.],\n         [3.],\n         [4.]])\n\nSimilarity, :class:`OneHotEncoder` can be configured to group together infrequent\ncategories::\n",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1129,
+      "end": 1160,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+      "body": "the top of the tree contribute to the final prediction decision of a\nlarger fraction of the input samples. The **expected fraction of the\nsamples** they contribute to can thus be used as an estimate of the\n**relative importance of the features**. In scikit-learn, the fraction of\nsamples a feature contributes to is combined with the decrease in impurity\nfrom splitting them to create a normalized estimate of the predictive power\nof that feature.\n\nBy **averaging** the estimates of predictive ability over several randomized\ntrees one can **reduce the variance** of such an estimate and use it\nfor feature selection. This is known as the mean decrease in impurity, or MDI.\nRefer to [L2014]_ for more information on MDI and feature importance\nevaluation with Random Forests.\n\n.. warning::\n\n  The impurity-based feature importances computed on tree-based models suffer\n  from two flaws that can lead to misleading conclusions. First they are\n  computed on statistics derived from the training dataset and therefore **do\n  not necessarily inform us on which features are most important to make good\n  predictions on held-out dataset**. Secondly, **they favor high cardinality\n  features**, that is features with many unique values.\n  :ref:`permutation_importance` is an alternative to impurity-based feature\n  importance that does not suffer from these flaws. These two methods of\n  obtaining feature importance are explored in:\n  :ref:`sphx_glr_auto_examples_inspection_plot_permutation_importance.py`.\n\nIn practice those estimates are stored as an attribute named\n``feature_importances_`` on the fitted model. This is an array with shape\n``(n_features,)`` whose values are positive and sum to 1.0. The higher\nthe value, the more important is the contribution of the matching feature\nto the prediction function.",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 673,
+      "end": 704,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+      "body": "           [0., 0., 1., 0., 0., 1., 0.],\n           [0., 1., 0., 0., 1., 0., 0.]])\n\nIn the transformed `X`, the first column is the encoding of the feature with\ncategories \"male\"/\"female\", while the remaining 6 columns is the encoding of\nthe 2 features with respectively 3 categories each.\n\nWhen `handle_unknown='ignore'` and `drop` is not None, unknown categories will\nbe encoded as all zeros::\n\n    >>> drop_enc = preprocessing.OneHotEncoder(drop='first',\n    ...                                        handle_unknown='ignore').fit(X)\n    >>> X_test = [['unknown', 'America', 'IE']]\n    >>> drop_enc.transform(X_test).toarray()\n    array([[0., 0., 0., 0., 0.]])\n\nAll the categories in `X_test` are unknown during transform and will be mapped\nto all zeros. This means that unknown categories will have the same mapping as\nthe dropped category. :meth:`OneHotEncoder.inverse_transform` will map all zeros\nto the dropped category if a category is dropped and `None` if a category is\nnot dropped::\n\n    >>> drop_enc = preprocessing.OneHotEncoder(drop='if_binary', sparse_output=False,\n    ...                                        handle_unknown='ignore').fit(X)\n    >>> X_test = [['unknown', 'America', 'IE']]\n    >>> X_trans = drop_enc.transform(X_test)\n    >>> X_trans\n    array([[0., 0., 0., 0., 0., 0., 0.]])\n    >>> drop_enc.inverse_transform(X_trans)\n    array([['female', None, None]], dtype=object)\n\n.. dropdown:: Support of categorical features with missing values",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 889,
+      "end": 920,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+      "body": "feature is. This notion of importance can be extended to decision tree\nensembles by simply averaging the impurity-based feature importance of each tree (see\n:ref:`random_forest_feature_importance` for more details).\n\nThe feature importance scores of a fit gradient boosting model can be\naccessed via the ``feature_importances_`` property::\n\n    >>> from sklearn.datasets import make_hastie_10_2\n    >>> from sklearn.ensemble import GradientBoostingClassifier\n\n    >>> X, y = make_hastie_10_2(random_state=0)\n    >>> clf = GradientBoostingClassifier(n_estimators=100, learning_rate=1.0,\n    ...     max_depth=1, random_state=0).fit(X, y)\n    >>> clf.feature_importances_\n    array([0.10..., 0.10..., 0.11..., ...\n\nNote that this computation of feature importance is based on entropy, and it\nis distinct from :func:`sklearn.inspection.permutation_importance` which is\nbased on permutation of the features.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n\n.. rubric:: References\n\n.. [Friedman2001] Friedman, J.H. (2001). :doi:`Greedy function approximation: A gradient\n   boosting machine <10.1214/aos/1013203451>`.\n   Annals of Statistics, 29, 1189-1232.\n\n.. [Friedman2002] Friedman, J.H. (2002). `Stochastic gradient boosting.\n   <https://statweb.stanford.edu/~jhf/ftp/stobst.pdf>`_.",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 745,
+      "end": 776,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+      "body": "enable the gathering of infrequent categories are `min_frequency` and\n`max_categories`.\n\n1. `min_frequency` is either an  integer greater or equal to 1, or a float in\n   the interval `(0.0, 1.0)`. If `min_frequency` is an integer, categories with\n   a cardinality smaller than `min_frequency`  will be considered infrequent.\n   If `min_frequency` is a float, categories with a cardinality smaller than\n   this fraction of the total number of samples will be considered infrequent.\n   The default value is 1, which means every category is encoded separately.\n\n2. `max_categories` is either `None` or any integer greater than 1. This\n   parameter sets an upper limit to the number of output features for each\n   input feature. `max_categories` includes the feature that combines\n   infrequent categories.\n\nIn the following example with :class:`OrdinalEncoder`, the categories `'dog' and\n'snake'` are considered infrequent::\n\n   >>> X = np.array([['dog'] * 5 + ['cat'] * 20 + ['rabbit'] * 10 +\n   ...               ['snake'] * 3], dtype=object).T\n   >>> enc = preprocessing.OrdinalEncoder(min_frequency=6).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['dog', 'snake'], dtype=object)]\n   >>> enc.transform(np.array([['dog'], ['cat'], ['rabbit'], ['snake']]))\n   array([[2.],\n          [0.],\n          [1.],\n          [2.]])\n\n:class:`OrdinalEncoder`'s `max_categories` do **not** take into account missing\nor unknown categories. Setting `unknown_value` or `encoded_missing_value` to an\ninteger will increase the number of unique integer codes by one each. This can",
+      "label": "E5"
+    }
+  ],
+  "answer": "**Encoding -1 while keeping every indicator:** The excerpts do not show a configuration that encodes missing values as -1 while retaining all one-hot indicators. [E1] only demonstrates `OrdinalEncoder` with `encoded_missing_value=4` (and `unknown_value=3`), noting that setting these to integers increases the number of unique integer codes by one each [E1]. [E3] discusses `OneHotEncoder` with `handle_unknown='ignore'` and `drop`, where unknown categories map to all zeros [E3], but it does not cover encoding missing values as -1 or preserving every indicator. Therefore the specific `OneHotEncoder` settings for \"-1 and keep every indicator\" cannot be determined from the supplied documentation; the missing information is a passage describing `OneHotEncoder`'s missing-value encoding (e.g., `encoded_missing_value`) and its interaction with `drop`.\n\n**Independent importance check:** The guide suggests `permutation_importance` as an alternative to impurity-based feature importance, stating it does not suffer from the flaws of MDI (computed on training statistics and favoring high-cardinality features) [E2]. It also notes permutation importance is based on permuting features, distinct from entropy-based importance [E4].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M23-plan-0",
+    "primary-decompose-M23-answer-0"
+  ],
+  "evidence_tokens": 1980,
+  "online_ms": 3230.26
+}

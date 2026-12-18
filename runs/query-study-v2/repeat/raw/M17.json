@@ -1,0 +1,66 @@
+{
+  "id": "M17",
+  "question": "For a polynomial regression with two numeric inputs, what six columns do default degree-two features generate, and how can I name the transformed features going into the pipeline's regressor?",
+  "queries": [
+    "For a polynomial regression with two numeric inputs, what six columns do default degree-two features generate, and how can I name the transformed features going into the pipeline's regressor?"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1201-L1232",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1225-L1256",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1177-L1208",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 1201,
+      "end": 1232,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1201-L1232",
+      "body": "------------------\n\nAnother way to add nonlinear terms instead of pure polynomials of features is\nto generate spline basis functions for each feature with the\n:class:`SplineTransformer`. Splines are piecewise polynomials, parametrized by\ntheir polynomial degree and the positions of the knots. The\n:class:`SplineTransformer` implements a B-spline basis, cf. the references\nbelow.\n\n.. note::\n\n    The :class:`SplineTransformer` treats each feature separately, i.e. it\n    won't give you interaction terms.\n\nSome of the advantages of splines over polynomials are:\n\n- B-splines are very flexible and robust if you keep a fixed low degree,\n  usually 3, and parsimoniously adapt the number of knots. Polynomials\n  would need a higher degree, which leads to the next point.\n- B-splines do not have oscillatory behaviour at the boundaries as have\n  polynomials (the higher the degree, the worse). This is known as `Runge's\n  phenomenon <https://en.wikipedia.org/wiki/Runge%27s_phenomenon>`_.\n- B-splines provide good options for extrapolation beyond the boundaries,\n  i.e. beyond the range of fitted values. Have a look at the option\n  ``extrapolation``.\n- B-splines generate a feature matrix with a banded structure. For a single\n  feature, every row contains only ``degree + 1`` non-zero elements, which\n  occur consecutively and are even positive. This results in a matrix with\n  good numerical properties, e.g. a low condition number, in sharp contrast\n  to a matrix of polynomials, which goes under the name\n  `Vandermonde matrix <https://en.wikipedia.org/wiki/Vandermonde_matrix>`_.\n  A low condition number is important for stable algorithms of linear",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 1225,
+      "end": 1256,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1225-L1256",
+      "body": "  ``extrapolation``.\n- B-splines generate a feature matrix with a banded structure. For a single\n  feature, every row contains only ``degree + 1`` non-zero elements, which\n  occur consecutively and are even positive. This results in a matrix with\n  good numerical properties, e.g. a low condition number, in sharp contrast\n  to a matrix of polynomials, which goes under the name\n  `Vandermonde matrix <https://en.wikipedia.org/wiki/Vandermonde_matrix>`_.\n  A low condition number is important for stable algorithms of linear\n  models.\n\nThe following code snippet shows splines in action::\n\n    >>> import numpy as np\n    >>> from sklearn.preprocessing import SplineTransformer\n    >>> X = np.arange(5).reshape(5, 1)\n    >>> X\n    array([[0],\n           [1],\n           [2],\n           [3],\n           [4]])\n    >>> spline = SplineTransformer(degree=2, n_knots=3)\n    >>> spline.fit_transform(X)\n    array([[0.5  , 0.5  , 0.   , 0.   ],\n           [0.125, 0.75 , 0.125, 0.   ],\n           [0.   , 0.5  , 0.5  , 0.   ],\n           [0.   , 0.125, 0.75 , 0.125],\n           [0.   , 0.   , 0.5  , 0.5  ]])\n\nAs the ``X`` is sorted, one can easily see the banded matrix output. Only the\nthree middle diagonals are non-zero for ``degree=2``. The higher the degree,\nthe more overlapping of the splines.",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+      "body": "\n      >>> pipe.named_steps.reduce_dim is pipe['reduce_dim']\n      True\n\nTracking feature names in a pipeline\n....................................\n\nTo enable model inspection, :class:`~sklearn.pipeline.Pipeline` has a\n``get_feature_names_out()`` method, just like all transformers. You can use\npipeline slicing to get the feature names going into each step::\n\n    >>> from sklearn.datasets import load_iris\n    >>> from sklearn.linear_model import LogisticRegression\n    >>> from sklearn.feature_selection import SelectKBest\n    >>> iris = load_iris()\n    >>> pipe = Pipeline(steps=[\n    ...    ('select', SelectKBest(k=2)),\n    ...    ('clf', LogisticRegression())])\n    >>> pipe.fit(iris.data, iris.target)\n    Pipeline(steps=[('select', SelectKBest(...)), ('clf', LogisticRegression(...))])\n    >>> pipe[:-1].get_feature_names_out()\n    array(['x2', 'x3'], ...)\n\n.. dropdown:: Customize feature names\n\n  You can also provide custom feature names for the input data using\n  ``get_feature_names_out``::\n\n      >>> pipe[:-1].get_feature_names_out(iris.feature_names)\n      array(['petal length (cm)', 'petal width (cm)'], ...)\n\n.. _pipeline_nested_parameters:",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 1177,
+      "end": 1208,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1177-L1208",
+      "body": "    >>> X = np.arange(9).reshape(3, 3)\n    >>> X\n    array([[0, 1, 2],\n           [3, 4, 5],\n           [6, 7, 8]])\n    >>> poly = PolynomialFeatures(degree=3, interaction_only=True)\n    >>> poly.fit_transform(X)\n    array([[  1.,   0.,   1.,   2.,   0.,   0.,   2.,   0.],\n           [  1.,   3.,   4.,   5.,  12.,  15.,  20.,  60.],\n           [  1.,   6.,   7.,   8.,  42.,  48.,  56., 336.]])\n\nThe features of X have been transformed from :math:`(X_1, X_2, X_3)` to\n:math:`(1, X_1, X_2, X_3, X_1X_2, X_1X_3, X_2X_3, X_1X_2X_3)`.\n\nNote that polynomial features are used implicitly in `kernel methods\n<https://en.wikipedia.org/wiki/Kernel_method>`_ (e.g., :class:`~sklearn.svm.SVC`,\n:class:`~sklearn.decomposition.KernelPCA`) when using polynomial :ref:`svm_kernels`.\n\nSee :ref:`sphx_glr_auto_examples_linear_model_plot_polynomial_interpolation.py`\nfor Ridge regression using created polynomial features.\n\n.. _spline_transformer:\n\nSpline transformer\n------------------\n\nAnother way to add nonlinear terms instead of pure polynomials of features is\nto generate spline basis functions for each feature with the\n:class:`SplineTransformer`. Splines are piecewise polynomials, parametrized by\ntheir polynomial degree and the positions of the knots. The\n:class:`SplineTransformer` implements a B-spline basis, cf. the references\nbelow.",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 1129,
+      "end": 1160,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1129-L1160",
+      "body": "  To avoid unnecessary memory copies, it is recommended to choose the CSR\n  representation upstream.\n\n.. _imputation:\n\nImputation of missing values\n============================\n\nTools for imputing missing values are discussed at :ref:`impute`.\n\n.. _generating_polynomial_features:\n\nGenerating polynomial features\n==============================\n\nOften it's useful to add complexity to a model by considering nonlinear\nfeatures of the input data. We show two possibilities that are both based on\npolynomials: The first one uses pure polynomials, the second one uses splines,\ni.e. piecewise polynomials.\n\n.. _polynomial_features:\n\nPolynomial features\n-------------------\n\nA simple and common method to use is polynomial features, which can get\nfeatures' high-order and interaction terms. It is implemented in\n:class:`PolynomialFeatures`::\n\n    >>> import numpy as np\n    >>> from sklearn.preprocessing import PolynomialFeatures\n    >>> X = np.arange(6).reshape(3, 2)",
+      "label": "E5"
+    }
+  ],
+  "answer": "The supplied excerpts do not contain enough information to answer this question.\n\n- The six default degree-two columns for two numeric inputs are not listed anywhere in the excerpts. [E4] shows only an `interaction_only=True, degree=3` example with three inputs, and [E5] begins a `PolynomialFeatures` example but is truncated before any output.\n- How to name transformed features going into a pipeline's regressor is not specified for `PolynomialFeatures`. [E3] only shows `Pipeline.get_feature_names_out()` and custom input names for a `SelectKBest` example, not for polynomial features.\n\nMissing information: the `PolynomialFeatures` output for two inputs at degree 2 (including whether the bias column is included), and documentation of `PolynomialFeatures.get_feature_names_out` or pipeline feature-name handling for that transformer.",
+  "complete": true,
+  "calls": [
+    "repeat-raw-M17-answer-0"
+  ],
+  "evidence_tokens": 1758,
+  "online_ms": 1607.28
+}

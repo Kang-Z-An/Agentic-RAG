@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer accurately reflects the cited documentation, which states that RFECV averages scores across folds and selects the number of features maximizing the cross-validation score.",
+  "calls": [
+    "judge-edf4ca2112a96f1ac5f5fc07d93bdef027f6d167adf2d2dc62b34d8926f5b249-0"
+  ]
+}

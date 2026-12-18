@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies balanced accuracy and refit setting, with citations supporting the metric's equal class weighting and the refit requirement.",
+  "calls": [
+    "judge-ef9517a281ee5c4867820cedfad349529b185ce23ff898b5587849cca39090b2-0"
+  ]
+}

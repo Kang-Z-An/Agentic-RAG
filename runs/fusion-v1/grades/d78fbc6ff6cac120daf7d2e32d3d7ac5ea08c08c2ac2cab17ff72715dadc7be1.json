@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that labels are shuffled and a low p-value indicates real feature-label dependency, both supported by the cited excerpts.",
+  "calls": [
+    "judge-d78fbc6ff6cac120daf7d2e32d3d7ac5ea08c08c2ac2cab17ff72715dadc7be1-0"
+  ],
+  "reused_verdict": false
+}

@@ -1,0 +1,152 @@
+{
+  "id": "S14",
+  "question": "In successive halving, how does factor=3 affect the nominal resource and candidate counts from one round to the next?",
+  "before": "With factor=3, the nominal resource per candidate is multiplied by 3 each round, and the number of candidates is divided by 3 each round [E1][E5]. Formally, n_candidates_{i+1} = n_candidates_i // factor, and resources go from min_resources to min_resources * factor in the second iteration, then multiply again each round [E5]. The documentation states factor controls the rate at which resources grow and candidates decrease, and that a value of 3 usually works well [E1][E2].\n\nThe excerpts give a worked example only for factor=2, not factor=3 [E5], so exact factor=3 counts for a specific starting candidate number cannot be determined from the supplied documentation.",
+  "after": "With factor=3, the nominal resource per candidate is multiplied by 3 each round, and the number of candidates is divided by 3 each round [E1][E5]. Formally, n_candidates_{i+1} = n_candidates_i // factor, and resources go from min_resources to min_resources * factor in the second iteration, then multiply again each round [E5]. The documentation states factor controls the rate at which resources grow and candidates decrease, and that a value of 3 usually works well [E1][E2].\n\nThe excerpts give a worked example only for factor=2, not factor=3 [E5], so exact factor=3 counts for a specific starting candidate number cannot be determined from the supplied documentation.",
+  "body_sha256": "48713c1fbaff8024ec9185dc31f59ca5fe5974be7481b291c43119bc97549f47",
+  "context_sha256": "11b74e02c2975ff3663ced053597ce39b986c1edd3b71fc886084aefca694021",
+  "units": [
+    {
+      "u": 1,
+      "text": "With factor=3, the nominal resource per candidate is multiplied by 3 each round, and the number of candidates is divided by 3 each round",
+      "start": 137,
+      "end": 145,
+      "ids": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "Formally, n_candidates_{i+1} = n_candidates_i // factor, and resources go from min_resources to min_resources * factor in the second iteration, then multiply again each round",
+      "start": 322,
+      "end": 326,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "The documentation states factor controls the rate at which resources grow and candidates decrease, and that a value of 3 usually works well",
+      "start": 468,
+      "end": 476,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "The excerpts give a worked example only for factor=2, not factor=3",
+      "start": 546,
+      "end": 550,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", so exact factor=3 counts for a specific starting candidate number cannot be determined from the supplied documentation.",
+      "start": 670,
+      "end": 670,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E5"
+    ],
+    [
+      "E5"
+    ],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E5"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E5"
+      ],
+      "share": [],
+      "why": "E1/E2 state resources multiplied by factor and candidates divided by factor each iteration."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [
+        "E1",
+        "E2"
+      ],
+      "share": [],
+      "why": "E5 gives recurrence n_candidates_{i+1}=n_candidates_i//factor and resource progression."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E2 state factor controls resource growth and candidate decrease; value 3 usually works well."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E5 example uses factor=2; E3 also factor=2."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5 only provides factor=2 example; no factor=3 counts."
+    }
+  ],
+  "calls": [
+    "primary-S14-edit-0",
+    "primary-S14-audit-1-5-0"
+  ]
+}

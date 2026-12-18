@@ -1,0 +1,20 @@
+{
+  "id": "M19",
+  "question": "After halving tunes a gradient booster, I want to extend its fitted sequence of trees. How does halving allocate resources across candidates and which setting permits additional weak learners later?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M19.json",
+  "passages_sha256": "dffefe8fe5ab83a88de0110aef1bfbeb701fa3bc25a6d8d0be3582dbb8e7095d",
+  "context_sha256": "5a76d3109445e5cd3dfd6a3fc4505b669aa860d7bbed341166674d8b93b7c0b7",
+  "evidence_tokens": 1815,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M19-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Halving allocates resources by multiplying the resources per candidate by `factor` each iteration while dividing the number of candidates by the same factor [E3][E1]. The `factor` parameter controls this rate of resource growth and candidate decrease [E3]. `min_resources` sets the amount of resources allocated at the first iteration for each candidate [E1]. For example, with `factor=2`, `max_resources=40`, and `aggressive_elimination=True`, the documented example shows `n_resources_ = [20, 20, 40]` and `n_candidates_ = [6, 3, 2]` [E5].\n\nTo extend a fitted gradient booster's sequence of trees later, use `warm_start=True`; both `GradientBoostingRegressor` and `GradientBoostingClassifier` support it, allowing you to add more estimators to an already fitted model [E2]. The example sets `n_estimators=200, warm_start=True` after fitting with 100 trees [E2].\n\nThe excerpts do not specify how halving interacts with a gradient booster's `warm_start` or whether halving itself can extend a fitted sequence; that cannot be determined from the supplied documentation.",
+  "complete": true
+}

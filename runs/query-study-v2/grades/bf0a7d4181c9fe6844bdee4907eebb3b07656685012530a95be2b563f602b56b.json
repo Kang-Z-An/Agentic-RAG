@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly cites E1/E3 for DummyClassifier(strategy='prior') and E2 for return_estimator and return_indices.",
+  "calls": [
+    "judge-bf0a7d4181c9fe6844bdee4907eebb3b07656685012530a95be2b563f602b56b-0"
+  ]
+}

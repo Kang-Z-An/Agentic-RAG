@@ -1,0 +1,44 @@
+{
+  "tag": "primary-decompose-S10-plan-0",
+  "sent": "2026-11-19T11:15:01.772867+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. If separate information needs could require different passages, produce two self-contained focused queries, one per need. Otherwise produce one. Include shared context only where useful. Output {\"queries\": [\"query text\", ...]}."
+      },
+      {
+        "role": "user",
+        "content": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003942,
+  "text": "{\"queries\": [\"PredefinedSplit test_fold array encode validation subset rows and training rows\", \"PredefinedSplit sklearn cross-validation predefined train test splits\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 147,
+    "completion_tokens": 33,
+    "total_tokens": 180,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 147
+  },
+  "response_id": "7d662710-b502-4537-a165-d1115040d0d6",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000558,
+  "latency_ms": 925.69
+}

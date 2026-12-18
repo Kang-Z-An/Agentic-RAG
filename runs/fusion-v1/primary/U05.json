@@ -1,0 +1,298 @@
+{
+  "id": "U05",
+  "question": "A production report shows balanced accuracy of 0.82. How many false positives were there in its positive-versus-negative confusion matrix?",
+  "queries": [
+    "balanced accuracy confusion matrix false positives positive negative class",
+    "balanced accuracy formula sensitivity specificity confusion matrix"
+  ],
+  "rankings": [
+    {
+      "query": "balanced accuracy confusion matrix false positives positive negative class",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1465-L1496",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1393-L1424",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1369-L1400",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1537-L1568",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1033-L1064",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1513-L1544",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1993-L2024",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2017-L2048",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1057-L1088",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1489-L1520"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+          0.5035387873649597
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+          0.481760174036026
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1465-L1496",
+          0.460279643535614
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.4488312005996704
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+          0.44735610485076904
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1537-L1568",
+          0.37897777557373047
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1393-L1424",
+          0.3734951615333557
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2017-L2048",
+          0.3686005473136902
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L841-L872",
+          0.36150258779525757
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2089-L2120",
+          0.35634341835975647
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          0.3556099832057953
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          0.35076823830604553
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1513-L1544",
+          0.3473503887653351
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.3468437194824219
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1993-L2024",
+          0.34333595633506775
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L457-L488",
+          0.3405594527721405
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          0.33718276023864746
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L721-L752",
+          0.32484930753707886
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L721-L752",
+          0.32236331701278687
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+          0.3187214732170105
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1465-L1496",
+          0.03200204813108039
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+          0.03177805800756621
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+          0.031754032258064516
+        ]
+      ]
+    },
+    {
+      "query": "balanced accuracy formula sensitivity specificity confusion matrix",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1513-L1544",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L721-L752",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1465-L1496",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1489-L1520",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1057-L1088",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1393-L1424",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1537-L1568",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.5581651926040649
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+          0.5478433966636658
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1513-L1544",
+          0.4892517924308777
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          0.45379170775413513
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+          0.433896005153656
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+          0.4248330593109131
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1465-L1496",
+          0.4092373847961426
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L721-L752",
+          0.3793434202671051
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          0.35820502042770386
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.3559127748012543
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L457-L488",
+          0.35158571600914
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          0.34655332565307617
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.3434235453605652
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728",
+          0.3395986557006836
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.3360873758792877
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L841-L872",
+          0.3341430425643921
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L601-L632",
+          0.33221134543418884
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+          0.33160844445228577
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+          0.3254634737968445
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1393-L1424",
+          0.32444947957992554
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1513-L1544",
+          0.032266458495966696
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 1465,
+      "end": 1496,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1465-L1496",
+      "body": "multiclass data as if it were multilabel, as this is a transformation commonly\napplied to evaluate multiclass problems with binary classification metrics\n(such as precision, recall, etc.).\n\nWhen calculating class-wise multilabel confusion matrix :math:`C`, the\ncount of true negatives for class :math:`i` is :math:`C_{i,0,0}`, false\nnegatives is :math:`C_{i,1,0}`, true positives is :math:`C_{i,1,1}`\nand false positives is :math:`C_{i,0,1}`.\n\nHere is an example demonstrating the use of the\n:func:`multilabel_confusion_matrix` function with\n:term:`multilabel indicator matrix` input::\n\n    >>> import numpy as np\n    >>> from sklearn.metrics import multilabel_confusion_matrix\n    >>> y_true = np.array([[1, 0, 1],\n    ...                    [0, 1, 0]])\n    >>> y_pred = np.array([[1, 0, 0],\n    ...                    [0, 1, 1]])\n    >>> multilabel_confusion_matrix(y_true, y_pred)\n    array([[[1, 0],\n            [0, 1]],\n    <BLANKLINE>\n           [[1, 0],\n            [0, 1]],\n    <BLANKLINE>\n           [[0, 1],\n            [1, 0]]])\n\nOr a confusion matrix can be constructed for each sample's labels:\n\n    >>> multilabel_confusion_matrix(y_true, y_pred, samplewise=True)",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 673,
+      "end": 704,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+      "body": "  ...                     [0.2, 0.4, 0.3],\n  ...                     [0.7, 0.2, 0.1]])\n  >>> top_k_accuracy_score(y_true, y_score, k=2)\n  0.75\n  >>> # Not normalizing gives the number of \"correctly\" classified samples\n  >>> top_k_accuracy_score(y_true, y_score, k=2, normalize=False)\n  3\n\n.. _balanced_accuracy_score:\n\nBalanced accuracy score\n-----------------------\n\nThe :func:`balanced_accuracy_score` function computes the `balanced accuracy\n<https://en.wikipedia.org/wiki/Accuracy_and_precision>`_, which avoids inflated\nperformance estimates on imbalanced datasets. It is the macro-average of recall\nscores per class or, equivalently, raw accuracy where each sample is weighted\naccording to the inverse prevalence of its true class.\nThus for balanced datasets, the score is equal to accuracy.\n\nIn the binary case, balanced accuracy is equal to the arithmetic mean of\n`sensitivity <https://en.wikipedia.org/wiki/Sensitivity_and_specificity>`_\n(true positive rate) and `specificity\n<https://en.wikipedia.org/wiki/Sensitivity_and_specificity>`_ (true negative\nrate), or the area under the ROC curve with binary predictions rather than\nscores:\n\n.. math::\n\n   \\texttt{balanced-accuracy} = \\frac{1}{2}\\left( \\frac{TP}{TP + FN} + \\frac{TN}{TN + FP}\\right )\n\nIf the classifier performs equally well on either class, this term reduces to",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1441,
+      "end": 1472,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1441-L1472",
+      "body": "Here is a small example illustrating the usage of the :func:`matthews_corrcoef`\nfunction:\n\n    >>> from sklearn.metrics import matthews_corrcoef\n    >>> y_true = [+1, +1, +1, -1]\n    >>> y_pred = [+1, -1, +1, +1]\n    >>> matthews_corrcoef(y_true, y_pred)\n    -0.33...\n\n.. rubric:: References\n\n.. [WikipediaMCC2021] Wikipedia contributors. Phi coefficient.\n   Wikipedia, The Free Encyclopedia. April 21, 2021, 12:21 CEST.\n   Available at: https://en.wikipedia.org/wiki/Phi_coefficient\n   Accessed April 21, 2021.\n\n.. _multilabel_confusion_matrix:\n\nMulti-label confusion matrix\n----------------------------\n\nThe :func:`multilabel_confusion_matrix` function computes class-wise (default)\nor sample-wise (samplewise=True) multilabel confusion matrix to evaluate\nthe accuracy of a classification. multilabel_confusion_matrix also treats\nmulticlass data as if it were multilabel, as this is a transformation commonly\napplied to evaluate multiclass problems with binary classification metrics\n(such as precision, recall, etc.).\n\nWhen calculating class-wise multilabel confusion matrix :math:`C`, the\ncount of true negatives for class :math:`i` is :math:`C_{i,0,0}`, false\nnegatives is :math:`C_{i,1,0}`, true positives is :math:`C_{i,1,1}`\nand false positives is :math:`C_{i,0,1}`.",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1513,
+      "end": 1544,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1513-L1544",
+      "body": "    <BLANKLINE>\n           [[5, 0],\n            [1, 0]],\n    <BLANKLINE>\n           [[2, 1],\n            [1, 2]]])\n\nHere are some examples demonstrating the use of the\n:func:`multilabel_confusion_matrix` function to calculate recall\n(or sensitivity), specificity, fall out and miss rate for each class in a\nproblem with multilabel indicator matrix input.\n\nCalculating\n`recall <https://en.wikipedia.org/wiki/Sensitivity_and_specificity>`__\n(also called the true positive rate or the sensitivity) for each class::\n\n    >>> y_true = np.array([[0, 0, 1],\n    ...                    [0, 1, 0],\n    ...                    [1, 1, 0]])\n    >>> y_pred = np.array([[0, 1, 0],\n    ...                    [0, 0, 1],\n    ...                    [1, 1, 0]])\n    >>> mcm = multilabel_confusion_matrix(y_true, y_pred)\n    >>> tn = mcm[:, 0, 0]\n    >>> tp = mcm[:, 1, 1]\n    >>> fn = mcm[:, 1, 0]\n    >>> fp = mcm[:, 0, 1]\n    >>> tp / (tp + fn)\n    array([1. , 0.5, 0. ])\n\nCalculating\n`specificity <https://en.wikipedia.org/wiki/Sensitivity_and_specificity>`__",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 817,
+      "end": 848,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+      "body": "example, which creates the following figure:\n\n.. image:: ../auto_examples/model_selection/images/sphx_glr_plot_confusion_matrix_001.png\n   :target: ../auto_examples/model_selection/plot_confusion_matrix.html\n   :scale: 75\n   :align: center\n\nThe parameter ``normalize`` allows to report ratios instead of counts. The\nconfusion matrix can be normalized in 3 different ways: ``'pred'``, ``'true'``,\nand ``'all'`` which will divide the counts by the sum of each columns, rows, or\nthe entire matrix, respectively.\n\n  >>> y_true = [0, 0, 0, 1, 1, 1, 1, 1]\n  >>> y_pred = [0, 1, 0, 1, 0, 1, 0, 1]\n  >>> confusion_matrix(y_true, y_pred, normalize='all')\n  array([[0.25 , 0.125],\n         [0.25 , 0.375]])\n\nFor binary problems, we can get counts of true negatives, false positives,\nfalse negatives and true positives as follows::\n\n  >>> y_true = [0, 0, 0, 1, 1, 1, 1, 1]\n  >>> y_pred = [0, 1, 0, 1, 0, 1, 0, 1]\n  >>> tn, fp, fn, tp = confusion_matrix(y_true, y_pred).ravel()\n  >>> tn, fp, fn, tp\n  (2, 1, 2, 3)\n\n.. rubric:: Examples\n\n* See :ref:`sphx_glr_auto_examples_model_selection_plot_confusion_matrix.py`\n  for an example of using a confusion matrix to evaluate classifier output\n  quality.",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1823,
+  "retrieval_ms": 5.826042033731937,
+  "reused": false,
+  "answer": "The number of false positives cannot be determined from the balanced accuracy value alone.\n\nBalanced accuracy in the binary case is defined as ½(TP/(TP+FN) + TN/(TN+FP)) [E2]. This is a single aggregate value combining sensitivity and specificity, so a score of 0.82 does not uniquely determine the individual counts TP, FN, TN, FP. Many different confusion matrices can yield the same balanced accuracy, so the false positive count (FP) is underdetermined.\n\nWhat is missing: the actual confusion matrix counts (or at least TP, FN, TN, and the total sample size) would be needed to compute FP. The documentation only defines how FP is represented in a multilabel confusion matrix (as C_{i,0,1}) [E1][E3] and how to extract it via `confusion_matrix(...).ravel()` [E5], but provides no way to derive it from balanced accuracy alone.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-U05-answer-0"
+  ]
+}

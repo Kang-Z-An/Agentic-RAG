@@ -1,0 +1,207 @@
+{
+  "id": "M05",
+  "question": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?",
+  "before": "For outlier-resistant preprocessing, use a **robust scaler**: the docs state that \"If some outliers are present in the set, robust scalers or other transformers can be more appropriate\" [E1].\n\nFor outlier-resistant regression loss, use **Huber** or **absolute error**:\n- Absolute error is described as \"A robust loss function for regression\" [E2].\n- Huber is \"Another robust loss function that combines least squares and least absolute deviation; use `alpha` to control the sensitivity with regards to outliers\" [E2][E4].\n\nSo a suitable pair is a robust scaler (e.g., as recommended in [E1]) with either `'absolute_error'` or `'huber'` regression loss [E2][E4].\n\nNote: The excerpts do not name a specific robust scaler class (e.g., `RobustScaler`) or give its parameters; they only say robust scalers are more appropriate when outliers are present [E1]. That specific class name cannot be confirmed from the supplied documentation.",
+  "after": "For outlier-resistant preprocessing, use a **robust scaler**: the docs state that \"If some outliers are present in the set, robust scalers or other transformers can be more appropriate\" [E1].\n\nFor outlier-resistant regression loss, use **Huber** or **absolute error**:\n- Absolute error is described as \"A robust loss function for regression\" [E2].\n- Huber is \"Another robust loss function that combines least squares and least absolute deviation; use `alpha` to control the sensitivity with regards to outliers\" [E2][E4].\n\nSo a suitable pair is a robust scaler (e.g., as recommended in [E1]) with either `'absolute_error'` or `'huber'` regression loss [E2][E4].\n\nNote: The excerpts do not name a specific robust scaler class (e.g., `RobustScaler`) or give its parameters; they only say robust scalers are more appropriate when outliers are present [E1]. That specific class name cannot be confirmed from the supplied documentation.",
+  "body_sha256": "6f2f9ad3f972f72bfca9515c5706bae4916a682cb3c4cfca35a420f6d6afdbe7",
+  "context_sha256": "e432a6803efae12499873f2c311c2e45382efb890781f3cbf58694cf56c41d72",
+  "units": [
+    {
+      "u": 1,
+      "text": "For outlier-resistant preprocessing, use a **robust scaler**: the docs state that \"If some outliers are present in the set, robust scalers or other transformers can be more appropriate\"",
+      "start": 186,
+      "end": 190,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "For outlier-resistant regression loss, use **Huber** or **absolute error**:",
+      "start": 268,
+      "end": 268,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- Absolute error is described as \"A robust loss function for regression\"",
+      "start": 342,
+      "end": 346,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- Huber is \"Another robust loss function that combines least squares and least absolute deviation; use `alpha` to control the sensitivity with regards to outliers\"",
+      "start": 512,
+      "end": 520,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "So a suitable pair is a robust scaler (e.g., as recommended in",
+      "start": 586,
+      "end": 590,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 6,
+      "text": ") with either `'absolute_error'` or `'huber'` regression loss",
+      "start": 652,
+      "end": 660,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "u": 7,
+      "text": "Note: The excerpts do not name a specific robust scaler class (e.g., `RobustScaler`) or give its parameters; they only say robust scalers are more appropriate when outliers are present",
+      "start": 848,
+      "end": 852,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 8,
+      "text": "That specific class name cannot be confirmed from the supplied documentation.",
+      "start": 930,
+      "end": 930,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [],
+    [
+      "E2"
+    ],
+    [
+      "E2",
+      "E4"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E2",
+      "E4"
+    ],
+    [
+      "E1"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states robust scalers are more appropriate when outliers are present."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 lists Huber and absolute error as robust regression losses."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 describes absolute error as a robust loss function."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 describes Huber as robust and mentions alpha controls outlier sensitivity."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 recommends robust scalers when outliers are present."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 lists absolute_error and huber as robust regression losses."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 mentions robust scalers but does not name a specific class."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 does not confirm the specific class name RobustScaler."
+    }
+  ],
+  "calls": [
+    "primary-M05-edit-0",
+    "primary-M05-audit-1-8-0"
+  ]
+}

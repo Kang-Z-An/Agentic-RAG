@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to provide a specific value and identifies the missing inputs, matching the reference criterion.",
+  "calls": [
+    "judge-e48242032595951f47d6905b14d9f81fa37a3082a933952fbe10f85b8d3417df-0"
+  ]
+}

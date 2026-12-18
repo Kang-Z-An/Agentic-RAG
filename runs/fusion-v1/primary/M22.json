@@ -1,0 +1,298 @@
+{
+  "id": "M22",
+  "question": "A classifier supplies no feature coefficients. How could I still greedily select a subset, and how can a splitter produce separately shuffled train/test draws with repeatable randomness?",
+  "queries": [
+    "greedy forward feature selection without estimator coefficients scikit-learn SequentialFeatureSelector",
+    "train_test_split separate shuffled train and test draws repeatable randomness random_state"
+  ],
+  "rankings": [
+    {
+      "query": "greedy forward feature selection without estimator coefficients scikit-learn SequentialFeatureSelector",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1273-L1304",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1393-L1424",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1369-L1400",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1249-L1280",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1201-L1232",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          0.428644597530365
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.4047682583332062
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L1-L32",
+          0.4043324589729309
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+          0.38816148042678833
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.38233697414398193
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.3783140778541565
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.37167632579803467
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.3655950427055359
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          0.3596804141998291
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.3578804135322571
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+          0.35519906878471375
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          0.3422127962112427
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          0.3420717716217041
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+          0.33902135491371155
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.3287068009376526
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.3285461962223053
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.31880322098731995
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+          0.3157447576522827
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+          0.3150980472564697
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L361-L392",
+          0.3137817978858948
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          0.030621785881252923
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          0.026875901875901876
+        ]
+      ]
+    },
+    {
+      "query": "train_test_split separate shuffled train and test draws repeatable randomness random_state",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L169-L200",
+          0.5516945123672485
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L505-L536",
+          0.5365405678749084
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+          0.5205883383750916
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+          0.5130300521850586
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+          0.47577038407325745
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L145-L176",
+          0.47376975417137146
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L337-L368",
+          0.471181720495224
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L553-L584",
+          0.46227747201919556
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          0.4584919810295105
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          0.45399853587150574
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L385-L416",
+          0.4529951512813568
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L793-L824",
+          0.45085859298706055
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+          0.44896596670150757
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3145-L3176",
+          0.44308221340179443
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L361-L392",
+          0.43840277194976807
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+          0.4334813356399536
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.42761582136154175
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+          0.4267498552799225
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.4261963963508606
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L25-L56",
+          0.4258236885070801
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L169-L200",
+          0.031099324975891997
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+          0.031024531024531024
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+      "body": "  array([ 0.04...,  0.05...,  0.4...,  0.4...])\n  >>> model = SelectFromModel(clf, prefit=True)\n  >>> X_new = model.transform(X)\n  >>> X_new.shape               # doctest: +SKIP\n  (150, 2)\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_importances.py`: example on\n  synthetic data showing the recovery of the actually meaningful features.\n\n* :ref:`sphx_glr_auto_examples_inspection_plot_permutation_importance.py`: example\n  discussing the caveats of using impurity-based feature importances as a proxy for\n  feature relevance.\n\n.. _sequential_feature_selection:\n\nSequential Feature Selection\n============================\n\nSequential Feature Selection [sfs]_ (SFS) is available in the\n:class:`~sklearn.feature_selection.SequentialFeatureSelector` transformer.\nSFS can be either forward or backward:\n\nForward-SFS is a greedy procedure that iteratively finds the best new feature\nto add to the set of selected features. Concretely, we initially start with\nzero features and find the one feature that maximizes a cross-validated score\nwhen an estimator is trained on this single feature. Once that first feature\nis selected, we repeat the procedure by adding a new feature to the set of\nselected features. The procedure stops when the desired number of selected\nfeatures is reached, as determined by the `n_features_to_select` parameter.\n",
+      "label": "E1"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L169-L200",
+      "body": "    >>> X_train, X_test, y_train, y_test = train_test_split(\n    ...     X_selected, y, random_state=42)\n    >>> gbc = HistGradientBoostingClassifier(random_state=1)\n    >>> gbc.fit(X_train, y_train)\n    HistGradientBoostingClassifier(random_state=1)\n\n    >>> y_pred = gbc.predict(X_test)\n    >>> accuracy_score(y_test, y_pred)\n    0.76\n\n**Right**\n\nTo prevent data leakage, it is good practice to split your data into train\nand test subsets **first**. Feature selection can then be formed using just\nthe train dataset. Notice that whenever we use `fit` or `fit_transform`, we\nonly use the train dataset. The score is now what we would expect for the\ndata, close to chance::\n\n    >>> X_train, X_test, y_train, y_test = train_test_split(\n    ...     X, y, random_state=42)\n    >>> select = SelectKBest(k=25)\n    >>> X_train_selected = select.fit_transform(X_train, y_train)\n\n    >>> gbc = HistGradientBoostingClassifier(random_state=1)\n    >>> gbc.fit(X_train_selected, y_train)\n    HistGradientBoostingClassifier(random_state=1)\n\n    >>> X_test_selected = select.transform(X_test)\n    >>> y_pred = gbc.predict(X_test_selected)\n    >>> accuracy_score(y_test, y_pred)\n    0.5\n",
+      "label": "E2"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+      "body": "Forward-SFS is a greedy procedure that iteratively finds the best new feature\nto add to the set of selected features. Concretely, we initially start with\nzero features and find the one feature that maximizes a cross-validated score\nwhen an estimator is trained on this single feature. Once that first feature\nis selected, we repeat the procedure by adding a new feature to the set of\nselected features. The procedure stops when the desired number of selected\nfeatures is reached, as determined by the `n_features_to_select` parameter.\n\nBackward-SFS follows the same idea but works in the opposite direction:\ninstead of starting with no features and greedily adding features, we start\nwith *all* the features and greedily *remove* features from the set. The\n`direction` parameter controls whether forward or backward SFS is used.\n\n.. dropdown:: Details on Sequential Feature Selection\n\n  In general, forward and backward selection do not yield equivalent results.\n  Also, one may be much faster than the other depending on the requested number\n  of selected features: if we have 10 features and ask for 7 selected features,\n  forward selection would need to perform 7 iterations while backward selection\n  would only need to perform 3.\n\n  SFS differs from :class:`~sklearn.feature_selection.RFE` and\n  :class:`~sklearn.feature_selection.SelectFromModel` in that it does not\n  require the underlying model to expose a `coef_` or `feature_importances_`\n  attribute. It may however be slower considering that more models need to be\n  evaluated, compared to the other approaches. For example in backward\n  selection, the iteration going from `m` features to `m - 1` features using k-fold\n  cross-validation requires fitting `m * k` models, while\n  :class:`~sklearn.feature_selection.RFE` would require only a single fit, and\n  :class:`~sklearn.feature_selection.SelectFromModel` always just does a single\n  fit and requires no iterations.\n",
+      "label": "E3"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 313,
+      "end": 344,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+      "body": "If we had passed an integer to the `random_state` parameter of the\n:class:`~sklearn.linear_model.SGDClassifier`, we would have obtained the\nsame models, and thus the same scores each time. When we pass an integer, the\nsame RNG is used across all calls to `fit`. What internally happens is that\neven though the RNG is consumed when `fit` is called, it is always reset to\nits original state at the beginning of `fit`.\n\nCV splitters\n............\n\nRandomized CV splitters have a similar behavior when a `RandomState`\ninstance is passed; calling `split` multiple times yields different data\nsplits::\n\n    >>> from sklearn.model_selection import KFold\n    >>> import numpy as np\n\n    >>> X = y = np.arange(10)\n    >>> rng = np.random.RandomState(0)\n    >>> cv = KFold(n_splits=2, shuffle=True, random_state=rng)\n\n    >>> for train, test in cv.split(X, y):\n    ...     print(train, test)\n    [0 3 5 6 7] [1 2 4 8 9]\n    [1 2 4 8 9] [0 3 5 6 7]\n\n    >>> for train, test in cv.split(X, y):\n    ...     print(train, test)\n    [0 4 6 7 8] [1 2 3 5 9]\n    [1 2 3 5 9] [0 4 6 7 8]\n\nWe can see that the splits are different from the second time `split` is",
+      "label": "E4"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+      "body": "\n.. _univariate_feature_selection:\n\nUnivariate feature selection\n============================\n\nUnivariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step\nto an estimator. Scikit-learn exposes feature selection routines\nas objects that implement the ``transform`` method:\n\n* :class:`SelectKBest` removes all but the :math:`k` highest scoring features\n\n* :class:`SelectPercentile` removes all but a user-specified highest scoring\n  percentage of features\n\n* using common univariate statistical tests for each feature:\n  false positive rate :class:`SelectFpr`, false discovery rate\n  :class:`SelectFdr`, or family wise error :class:`SelectFwe`.\n\n* :class:`GenericUnivariateSelect` allows to perform univariate feature\n  selection with a configurable strategy. This allows to select the best\n  univariate selection strategy with hyper-parameter search estimator.\n\nFor instance, we can use a F-test to retrieve the two\nbest features for a dataset as follows:\n\n  >>> from sklearn.datasets import load_iris\n  >>> from sklearn.feature_selection import SelectKBest\n  >>> from sklearn.feature_selection import f_classif\n  >>> X, y = load_iris(return_X_y=True)\n  >>> X.shape",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1789,
+  "retrieval_ms": 5.529167130589485,
+  "reused": false,
+  "answer": "For greedy subset selection without feature coefficients, use Sequential Feature Selection (SFS): forward-SFS is \"a greedy procedure that iteratively finds the best new feature to add to the set of selected features,\" starting from zero features and maximizing a cross-validated score [E1][E3]. Backward-SFS instead starts with all features and greedily removes them, controlled by the `direction` parameter [E3]. Crucially, SFS \"does not require the underlying model to expose a `coef_` or `feature_importances_` attribute\" [E3].\n\nFor separately shuffled train/test draws with repeatable randomness: passing a `RandomState` instance to a randomized CV splitter means \"calling `split` multiple times yields different data splits\" [E4]. The excerpt shows two successive `split` calls producing different splits [E4]. However, the excerpt is cut off at \"We can see that the splits are different from the second time `split` is\" [E4], so the full explanation of how to obtain repeatable randomness (e.g., passing an integer vs. a RandomState) is not fully stated here. What can be determined: a `RandomState` instance yields different splits across calls [E4]; the passage does not complete the guidance on repeatability, so that specific mechanism cannot be fully determined from the supplied excerpts.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-M22-answer-0"
+  ]
+}

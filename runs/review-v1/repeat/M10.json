@@ -1,0 +1,20 @@
+{
+  "id": "M10",
+  "question": "I can afford exactly 14 sampled settings for a pipeline step named clf. How do I limit the randomized search and refer to that step's C parameter?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M10.json",
+  "passages_sha256": "e3664499480bd7a09759d592327c5cd37799d3d987af046b1e24d4b0dc89951d",
+  "context_sha256": "84cbb610bfa1270d4209a1dc72fa34d7f696c0363738babab4e2947d3293fce7",
+  "evidence_tokens": 1855,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M10-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "To limit the randomized search to exactly 14 sampled settings, set the `n_iter` parameter to 14: the computation budget (number of sampled candidates or sampling iterations) is specified using `n_iter` [E3].\n\nTo refer to the `C` parameter of the pipeline step named `clf`, use the nested-parameter syntax `<estimator>__<parameter>`, i.e. `clf__C` [E2]. In a pipeline, `<estimator>` refers to the name of the estimator step [E4].\n\nSo the parameter dictionary would include `'clf__C': ...` and the search would use `n_iter=14`.\n\nNote: the excerpts do not show a complete code example combining `RandomizedSearchCV` with `n_iter=14` and `clf__C`; that combination is inferred from the separate documented facts above.",
+  "complete": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "dev04",
+  "question": "In TimeSeriesSplit with default settings, how does the training set change from one split to the next?",
+  "before": "With default settings, successive training sets are supersets of the earlier ones—each new split adds the previous test fold to the training set [E1]. The example shows training indices growing from `[0 1 2]` to `[0 1 2 3]` to `[0 1 2 3 4]` across splits [E2].",
+  "after": "With default settings, successive training sets are supersets of the earlier ones—each new split adds the previous test fold to the training set [E1]. The example shows training indices growing from `[0 1 2]` to `[0 1 2 3]` to `[0 1 2 3 4]` across splits [E2].",
+  "body_sha256": "43c364573f82460f2ed90a0365fa971ae868c3bc022f15605d036c21d31c8b99",
+  "context_sha256": "7acea7d6e23bf28a7f877503e4045d9fdb32875d7645188b2d1ef18944f828b8",
+  "units": [
+    {
+      "u": 1,
+      "text": "With default settings, successive training sets are supersets of the earlier ones—each new split adds the previous test fold to the training set",
+      "start": 145,
+      "end": 149,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "The example shows training indices growing from `[0 1 2]` to `[0 1 2 3]` to `[0 1 2 3 4]` across splits",
+      "start": 255,
+      "end": 259,
+      "ids": [
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 explicitly states successive training sets are supersets."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows the exact training index growth across splits."
+    }
+  ],
+  "calls": [
+    "dev-dev04-edit-0",
+    "dev-dev04-audit-1-2-0"
+  ]
+}

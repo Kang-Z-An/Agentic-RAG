@@ -1,0 +1,20 @@
+{
+  "id": "S10",
+  "question": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?",
+  "baseline": "runs/query-study-v2/primary/decompose/S10.json",
+  "passages_sha256": "31354dd74446b608e4e60f8fcd6ddfc4dde7ed1b65a3245c7458a759bbd33b53",
+  "context_sha256": "b8601b08c36513e3931abc219d17e49338eb3ae17020af732e9bc4ad47d1df10",
+  "evidence_tokens": 1541,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S10-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Set `test_fold` to 0 for all samples in the validation subset and to -1 for all other samples (the training-only rows) [E1].",
+  "complete": true
+}

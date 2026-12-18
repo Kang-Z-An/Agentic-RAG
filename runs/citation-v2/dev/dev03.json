@@ -1,0 +1,114 @@
+{
+  "id": "dev03",
+  "question": "Repeated visits from one patient must stay on one side of each split. Which cross-validation splitter can enforce this across patients?",
+  "before": "Use **GroupKFold** (or, if class proportions must also be balanced across folds, **StratifiedGroupKFold**). The documentation states that with grouped data such as multiple samples per patient, the patient id is the group identifier, and the splitter must ensure that all samples in the validation fold come from groups not represented in the paired training fold; the grouping identifier is passed via the `groups` parameter [E2]. It also states that with `GroupKFold`, “the same subject is never in both testing and training” [E1], and that `StratifiedGroupKFold` combines `StratifiedKFold` and `GroupKFold` and is a better option if class proportions must be balanced across folds [E1].",
+  "after": "Use **GroupKFold** (or, if class proportions must also be balanced across folds, **StratifiedGroupKFold**)[E1][E2]. The documentation states that with grouped data such as multiple samples per patient, the patient id is the group identifier, and the splitter must ensure that all samples in the validation fold come from groups not represented in the paired training fold; the grouping identifier is passed via the `groups` parameter [E2]. It also states that with `GroupKFold`, “the same subject is never in both testing and training” [E1], and that `StratifiedGroupKFold` combines `StratifiedKFold` and `GroupKFold` and is a better option if class proportions must be balanced across folds [E1].",
+  "body_sha256": "4708d7f44e48733341fd633e809010860d835f924023de1027ce113cbc7b5a2b",
+  "context_sha256": "da56910dd385772d1e4fbfa080b16ecd51c610ad15059e816f12cd156f961fef",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use **GroupKFold** (or, if class proportions must also be balanced across folds, **StratifiedGroupKFold**).",
+      "start": 106,
+      "end": 106,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "The documentation states that with grouped data such as multiple samples per patient, the patient id is the group identifier, and the splitter must ensure that all samples in the validation fold come from groups not represented in the paired training fold; the grouping identifier is passed via the `groups` parameter",
+      "start": 426,
+      "end": 430,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "It also states that with `GroupKFold`, “the same subject is never in both testing and training”",
+      "start": 528,
+      "end": 532,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ", and that `StratifiedGroupKFold` combines `StratifiedKFold` and `GroupKFold` and is a better option if class proportions must be balanced across folds",
+      "start": 684,
+      "end": 688,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 mentions GroupKFold and StratifiedGroupKFold as options."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 explains grouped data and groups parameter."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 contains the exact quoted statement."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states StratifiedGroupKFold combines both and is better for balanced class proportions."
+    }
+  ],
+  "calls": [
+    "dev-dev03-edit-0",
+    "dev-dev03-audit-1-4-0"
+  ]
+}

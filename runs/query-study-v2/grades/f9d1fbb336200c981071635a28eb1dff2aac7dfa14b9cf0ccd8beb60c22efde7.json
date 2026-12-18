@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly identifies cross_validate and its returned keys, and correctly explains the higher-is-better convention for negating MSE.",
+  "calls": [
+    "judge-f9d1fbb336200c981071635a28eb1dff2aac7dfa14b9cf0ccd8beb60c22efde7-0"
+  ]
+}

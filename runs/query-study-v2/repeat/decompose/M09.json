@@ -1,0 +1,70 @@
+{
+  "id": "M09",
+  "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?",
+  "queries": [
+    "stratified cross-validation class presence every fold class-aware splitter calibrated classifier",
+    "why check class distribution in each fold after StratifiedKFold class-aware splitter"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 913,
+      "end": 944,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+      "body": "validation result. However, the opposite may be true if the samples are not\nindependently and identically distributed. For example, if samples correspond\nto news articles, and are ordered by their time of publication, then shuffling\nthe data will likely lead to a model that is overfit and an inflated validation\nscore: it will be tested on samples that are artificially similar (close in\ntime) to training samples.\n\nSome cross validation iterators, such as :class:`KFold`, have an inbuilt option\nto shuffle the data indices before splitting them. Note that:\n\n* This consumes less memory than shuffling the data directly.\n* By default no shuffling occurs, including for the (stratified) K fold cross-\n  validation performed by specifying ``cv=some_integer`` to\n  :func:`cross_val_score`, grid search, etc. Keep in mind that\n  :func:`train_test_split` still returns a random split.\n* The ``random_state`` parameter defaults to ``None``, meaning that the\n  shuffling will be different every time ``KFold(..., shuffle=True)`` is\n  iterated. However, ``GridSearchCV`` will use the same shuffling for each set\n  of parameters validated by a single call to its ``fit`` method.\n* To get identical results for each split, set ``random_state`` to an integer.\n\nFor more details on how to control the randomness of cv splitters and avoid\ncommon pitfalls, see :ref:`randomness`.\n\nCross validation and model selection\n====================================\n\nCross validation iterators can also be used to directly perform model\nselection using Grid Search for the optimal hyperparameters of the\nmodel. This is the topic of the next section: :ref:`grid_search`.\n\n.. _permutation_test_score:",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L529-L560",
+      "body": "stratified sampling as implemented in :class:`StratifiedKFold` and\n:class:`StratifiedShuffleSplit` to ensure that relative class frequencies is\napproximately preserved in each train and validation fold.\n\n.. _stratified_k_fold:\n\nStratified k-fold\n^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedKFold` is a variation of *k-fold* which returns *stratified*\nfolds: each set contains approximately the same percentage of samples of each\ntarget class as the complete set.\n\nHere is an example of stratified 3-fold cross-validation on a dataset with 50 samples from\ntwo unbalanced classes.  We show the number of samples in each class and compare with\n:class:`KFold`.\n\n  >>> from sklearn.model_selection import StratifiedKFold, KFold\n  >>> import numpy as np\n  >>> X, y = np.ones((50, 1)), np.hstack(([0] * 45, [1] * 5))\n  >>> skf = StratifiedKFold(n_splits=3)\n  >>> for train, test in skf.split(X, y):\n  ...     print('train -  {}   |   test -  {}'.format(\n  ...         np.bincount(y[train]), np.bincount(y[test])))\n  train -  [30  3]   |   test -  [15  2]\n  train -  [30  3]   |   test -  [15  2]\n  train -  [30  4]   |   test -  [15  1]\n  >>> kf = KFold(n_splits=3)\n  >>> for train, test in kf.split(X, y):\n  ...     print('train -  {}   |   test -  {}'.format(\n  ...         np.bincount(y[train]), np.bincount(y[test])))\n  train -  [28  5]   |   test -  [17]",
+      "label": "E2"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "body": "\nThe :class:`CalibratedClassifierCV` class is used to calibrate a classifier.\n\n:class:`CalibratedClassifierCV` uses a cross-validation approach to ensure\nunbiased data is always used to fit the calibrator. The data is split into k\n`(train_set, test_set)` couples (as determined by `cv`). When `ensemble=True`\n(default), the following procedure is repeated independently for each\ncross-validation split:\n\n1. a clone of `base_estimator` is trained on the train subset\n2. the trained `base_estimator` makes predictions on the test subset\n3. the predictions are used to fit a calibrator (either a sigmoid or isotonic\n   regressor) (when the data is multiclass, a calibrator is fit for every class)\n\nThis results in an\nensemble of k `(classifier, calibrator)` couples where each calibrator maps\nthe output of its corresponding classifier into [0, 1]. Each couple is exposed\nin the `calibrated_classifiers_` attribute, where each entry is a calibrated\nclassifier with a :term:`predict_proba` method that outputs calibrated\nprobabilities. The output of :term:`predict_proba` for the main\n:class:`CalibratedClassifierCV` instance corresponds to the average of the\npredicted probabilities of the `k` estimators in the `calibrated_classifiers_`\nlist. The output of :term:`predict` is the class that has the highest\nprobability.\n\nIt is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 313,
+      "end": 344,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344",
+      "body": "------------------------------------------\n\nAssuming that some data is Independent and Identically Distributed (i.i.d.) is\nmaking the assumption that all samples stem from the same generative process\nand that the generative process is assumed to have no memory of past generated\nsamples.\n\nThe following cross-validators can be used in such cases.\n\n.. note::\n\n  While i.i.d. data is a common assumption in machine learning theory, it rarely\n  holds in practice. If one knows that the samples have been generated using a\n  time-dependent process, it is safer to\n  use a :ref:`time-series aware cross-validation scheme <timeseries_cv>`.\n  Similarly, if we know that the generative process has a group structure\n  (samples collected from different subjects, experiments, measurement\n  devices), it is safer to use :ref:`group-wise cross-validation <group_cv>`.\n\n.. _k_fold:\n\nK-fold\n^^^^^^\n\n:class:`KFold` divides all the samples in :math:`k` groups of samples,\ncalled folds (if :math:`k = n`, this is equivalent to the *Leave One\nOut* strategy), of equal sizes (if possible). The prediction function is\nlearned using :math:`k - 1` folds, and the fold left out is used for test.\n\nExample of 2-fold cross-validation on a dataset with 4 samples::\n\n  >>> import numpy as np",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 577,
+      "end": 608,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+      "body": ".. _stratified_shuffle_split:\n\nStratified Shuffle Split\n^^^^^^^^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedShuffleSplit` is a variation of *ShuffleSplit*, which returns\nstratified splits, *i.e* which creates splits by preserving the same\npercentage for each target class as in the complete set.\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_012.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\n.. _predefined_split:\n\nPredefined fold-splits / Validation-sets\n----------------------------------------\n\nFor some datasets, a pre-defined split of the data into training- and\nvalidation fold or into several cross-validation folds already\nexists. Using :class:`PredefinedSplit` it is possible to use these folds\ne.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.\n\n.. _group_cv:\n\nCross-validation iterators for grouped data",
+      "label": "E5"
+    }
+  ],
+  "answer": "Checking class presence in every fold is necessary because stratification only approximately preserves class frequencies; it does not guarantee that every class appears in both train and test subsets of every split [E2]. For calibrated models using `CalibratedClassifierCV` with `ensemble=True`, all classes should be present in both train and test subsets for every split [E3]. If a class is absent from the train subset, its predicted probability defaults to 0 for that split’s `(classifier, calibrator)` couple, which skews `predict_proba` because it averages across all couples [E3]. The excerpt also begins to describe the problem when a class is absent from the test subset, but the supplied text is truncated and does not state the full consequence [E3].",
+  "complete": true,
+  "calls": [
+    "repeat-decompose-M09-plan-0",
+    "repeat-decompose-M09-answer-0"
+  ],
+  "evidence_tokens": 1860,
+  "online_ms": 2151.64
+}

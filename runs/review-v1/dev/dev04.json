@@ -1,0 +1,20 @@
+{
+  "id": "dev04",
+  "question": "In TimeSeriesSplit with default settings, how does the training set change from one split to the next?",
+  "baseline": "runs/query-study-v2/dev/decompose/dev04.json",
+  "passages_sha256": "84b17c4e282fee82d1304741e5c8ce361b11ee54ef1083f35a7cc03b0384fbab",
+  "context_sha256": "7acea7d6e23bf28a7f877503e4045d9fdb32875d7645188b2d1ef18944f828b8",
+  "evidence_tokens": 2039,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "dev-dev04-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "With default settings, successive training sets are supersets of the earlier ones—each new split adds the previous test fold to the training set [E1]. The example shows training indices growing from `[0 1 2]` to `[0 1 2 3]` to `[0 1 2 3 4]` across splits [E2].",
+  "complete": true
+}

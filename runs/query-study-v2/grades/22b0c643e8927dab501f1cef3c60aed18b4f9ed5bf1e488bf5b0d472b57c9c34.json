@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites FeatureUnion's parallel fitting and concatenation, but it does not provide the requested cv_results_ table because the documentation excerpts lack that information.",
+  "calls": [
+    "judge-22b0c643e8927dab501f1cef3c60aed18b4f9ed5bf1e488bf5b0d472b57c9c34-0"
+  ]
+}

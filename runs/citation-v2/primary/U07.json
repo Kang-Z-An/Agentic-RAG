@@ -1,0 +1,211 @@
+{
+  "id": "U07",
+  "question": "For HistGradientBoostingClassifier, which child receives a missing measurement at node 17 of my fitted tree?",
+  "before": "The documentation does not specify which child receives a missing measurement at a particular node (such as node 17) of a fitted tree.\n\nWhat the documentation does say:\n\n- During training, the tree grower learns at each split point whether samples with missing values should go to the left or right child, based on the potential gain; at prediction time, missing-value samples are assigned to the left or right child accordingly [E1].\n- If no missing values were encountered for a given feature during training, then samples with missing values are mapped to whichever child has the most samples [E2].\n- For categorical features, missing values during training are treated as a proper category; if none were seen during training, missing values at prediction time are mapped to the child node with the most samples [E3].\n\nWhat cannot be determined: the specific direction (left or right) for node 17 of your fitted tree. That depends on what the tree grower learned from your training data, which is not contained in these excerpts. To find it, you would need to inspect the fitted model's internal tree structure (e.g., the learned missing-value routing per split), which the documentation excerpts do not describe.",
+  "after": "The documentation does not specify which child receives a missing measurement at a particular node (such as node 17) of a fitted tree.\n\nWhat the documentation does say:\n\n- During training, the tree grower learns at each split point whether samples with missing values should go to the left or right child, based on the potential gain; at prediction time, missing-value samples are assigned to the left or right child accordingly [E1].\n- If no missing values were encountered for a given feature during training, then samples with missing values are mapped to whichever child has the most samples [E2].\n- For categorical features, missing values during training are treated as a proper category; if none were seen during training, missing values at prediction time are mapped to the child node with the most samples [E3].\n\nWhat cannot be determined: the specific direction (left or right) for node 17 of your fitted tree. That depends on what the tree grower learned from your training data, which is not contained in these excerpts. To find it, you would need to inspect the fitted model's internal tree structure (e.g., the learned missing-value routing per split), which the documentation excerpts do not describe.",
+  "body_sha256": "05d46bceb513461a3a79cb97db46e68438a42a6f2a807fb9992f375a4a5c0fc3",
+  "context_sha256": "89ab2a8ad91a37190686285f0e947c3413b60fa344f7ad0a1301eb3db338f341",
+  "units": [
+    {
+      "u": 1,
+      "text": "The documentation does not specify which child receives a missing measurement at a particular node (such as node 17) of a fitted tree.",
+      "start": 133,
+      "end": 133,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "What the documentation does say:",
+      "start": 168,
+      "end": 168,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- During training, the tree grower learns at each split point whether samples with missing values should go to the left or right child, based on the potential gain; at prediction time, missing-value samples are assigned to the left or right child accordingly",
+      "start": 429,
+      "end": 433,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- If no missing values were encountered for a given feature during training, then samples with missing values are mapped to whichever child has the most samples",
+      "start": 596,
+      "end": 600,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "- For categorical features, missing values during training are treated as a proper category; if none were seen during training, missing values at prediction time are mapped to the child node with the most samples",
+      "start": 815,
+      "end": 819,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "What cannot be determined: the specific direction (left or right) for node 17 of your fitted tree.",
+      "start": 919,
+      "end": 919,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "That depends on what the tree grower learned from your training data, which is not contained in these excerpts.",
+      "start": 1031,
+      "end": 1031,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "To find it, you would need to inspect the fitted model's internal tree structure (e.g., the learned missing-value routing per split), which the documentation excerpts do not describe.",
+      "start": 1215,
+      "end": 1215,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E3"
+    ],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts describe general missing-value routing but do not specify node 17."
+    },
+    {
+      "u": 2,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural lead-in without a claim."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states training learns left/right for missing values based on gain."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states if no missing values during training, map to child with most samples."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states categorical missing values treated as category; if none, map to most samples."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts do not provide node-specific direction."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Direction depends on training data, not in excerpts."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts do not describe internal tree structure inspection."
+    }
+  ],
+  "calls": [
+    "primary-U07-edit-0",
+    "primary-U07-audit-1-8-0"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "M03",
+  "question": "I need an unbiased per-row prediction feature for stacking. What restriction must my splitter satisfy, and what input does the stack's final estimator consume?",
+  "baseline": "runs/query-study-v2/primary/decompose/M03.json",
+  "passages_sha256": "5aae1c444ff0160426ae1dd97b72e44f74d58cd0d6a6c3aae6a6f05c050d357d",
+  "context_sha256": "b10ea69fd8b15ac9246ad002b63eff0deb0e70860ae3360bde4aa6bd4d3cc7ff",
+  "evidence_tokens": 1783,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M03-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The splitter must use a cross-validation strategy that assigns all elements to a test set exactly once; otherwise an exception is raised [E5]. The stack's final estimator consumes the predictions of the base `estimators` as input [E2], and it is trained on out-of-sample predictions generated internally via `cross_val_predict` [E4].",
+  "complete": true
+}

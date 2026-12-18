@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites E4 for n_iter and E1/E2 for clf__C, and both claims are supported by the excerpts.",
+  "calls": [
+    "judge-50a67d2533d47f3fb2c334ef2361cd35edc4843689727e78d2bbe0a911ec87c5-0"
+  ],
+  "reused_verdict": false
+}

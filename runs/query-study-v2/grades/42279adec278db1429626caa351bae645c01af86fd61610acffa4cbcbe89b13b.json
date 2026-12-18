@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and accurately states that ensemble-mode CalibratedClassifierCV averages fold probabilities, both supported by the cited excerpts.",
+  "calls": [
+    "judge-42279adec278db1429626caa351bae645c01af86fd61610acffa4cbcbe89b13b-0"
+  ]
+}

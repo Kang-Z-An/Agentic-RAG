@@ -1,0 +1,298 @@
+{
+  "id": "dev08",
+  "question": "What numerical decision threshold maximizes profit for my bank's unpublished production dataset?",
+  "queries": [
+    "decision threshold maximizing profit custom business metric scikit-learn",
+    "tuned threshold classifier precision recall trade-off scikit-learn"
+  ],
+  "rankings": [
+    {
+      "query": "decision threshold maximizing profit custom business metric scikit-learn",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1753-L1784",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1249-L1280",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1321-L1352",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1273-L1304",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1249-L1280",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.23764660954475403
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.22508013248443604
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464",
+          0.22161825001239777
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+          0.21807017922401428
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L169-L200",
+          0.2162928581237793
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+          0.21396344900131226
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.21387971937656403
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1081-L1112",
+          0.21242907643318176
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L553-L584",
+          0.2111884355545044
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+          0.2079438865184784
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56",
+          0.2071935087442398
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.20247702300548553
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1177-L1208",
+          0.20152932405471802
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          0.19826443493366241
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1105-L1136",
+          0.1966167688369751
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2305-L2336",
+          0.19607013463974
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+          0.19356021285057068
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L529-L560",
+          0.1919848918914795
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2377-L2408",
+          0.1899629384279251
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1897-L1928",
+          0.1847141683101654
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464",
+          0.03149801587301587
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+          0.0304147465437788
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.01639344262295082
+        ]
+      ]
+    },
+    {
+      "query": "tuned threshold classifier precision recall trade-off scikit-learn",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1057-L1088",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1081-L1112",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1009-L1040",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L985-L1016",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1033-L1064",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1129-L1160",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1177-L1208",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+          0.4798537790775299
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L985-L1016",
+          0.4638245701789856
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+          0.4361328184604645
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1009-L1040",
+          0.3725072741508484
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1321-L1352",
+          0.3634137213230133
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1105-L1136",
+          0.35496607422828674
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992",
+          0.3500872254371643
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+          0.3394455909729004
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          0.3119335174560547
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1297-L1328",
+          0.29892781376838684
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.29247719049453735
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+          0.286965548992157
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.28431522846221924
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          0.2778666317462921
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L577-L608",
+          0.2749999761581421
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L745-L776",
+          0.2738007605075836
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1993-L2024",
+          0.2708253264427185
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L25-L56",
+          0.2700902819633484
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+          0.26678431034088135
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          0.26485341787338257
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+          0.03200204813108039
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 433,
+      "end": 464,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L433-L464",
+      "body": "        >>> from custom_scorer_module import custom_scoring_function # doctest: +SKIP\n        >>> cross_val_score(model,\n        ...  X_train,\n        ...  y_train,\n        ...  scoring=make_scorer(custom_scoring_function, greater_is_better=False),\n        ...  cv=5,\n        ...  n_jobs=-1) # doctest: +SKIP\n\n.. _multimetric_scoring:\n\nUsing multiple metric evaluation\n--------------------------------\n\nScikit-learn also permits evaluation of multiple metrics in ``GridSearchCV``,\n``RandomizedSearchCV`` and ``cross_validate``.\n\nThere are three ways to specify multiple scoring metrics for the ``scoring``\nparameter:\n\n- As an iterable of string metrics::\n\n    >>> scoring = ['accuracy', 'precision']\n\n- As a ``dict`` mapping the scorer name to the scoring function::\n\n    >>> from sklearn.metrics import accuracy_score\n    >>> from sklearn.metrics import make_scorer\n    >>> scoring = {'accuracy': make_scorer(accuracy_score),\n    ...            'prec': 'precision'}\n\n  Note that the dict values can either be scorer functions or one of the\n  predefined metric strings.",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 937,
+      "end": 968,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+      "body": "    or superset of the true labels will give a Hamming loss between\n    zero and one, exclusive.\n\n.. _precision_recall_f_measure_metrics:\n\nPrecision, recall and F-measures\n---------------------------------\n\nIntuitively, `precision\n<https://en.wikipedia.org/wiki/Precision_and_recall#Precision>`_ is the ability\nof the classifier not to label as positive a sample that is negative, and\n`recall <https://en.wikipedia.org/wiki/Precision_and_recall#Recall>`_ is the\nability of the classifier to find all the positive samples.\n\nThe  `F-measure <https://en.wikipedia.org/wiki/F1_score>`_\n(:math:`F_\\beta` and :math:`F_1` measures) can be interpreted as a weighted\nharmonic mean of the precision and recall. A\n:math:`F_\\beta` measure reaches its best value at 1 and its worst score at 0.\nWith :math:`\\beta = 1`,  :math:`F_\\beta` and\n:math:`F_1`  are equivalent, and the recall and the precision are equally important.\n\nThe :func:`precision_recall_curve` computes a precision-recall curve\nfrom the ground truth label and a score given by the classifier\nby varying a decision threshold.\n\nThe :func:`average_precision_score` function computes the\n`average precision <https://en.wikipedia.org/w/index.php?title=Information_retrieval&oldid=793358396#Average_precision>`_\n(AP) from prediction scores. The value is between 0 and 1 and higher is better.\nAP is defined as\n\n.. math::\n    \\text{AP} = \\sum_n (R_n - R_{n-1}) P_n",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+      "body": "\n  * for classification metrics only: whether the python function you provided requires\n    continuous decision certainties. If the scoring function only accepts probability\n    estimates (e.g. :func:`metrics.log_loss`), then one needs to set the parameter\n    `response_method=\"predict_proba\"`. Some scoring\n    functions do not necessarily require probability estimates but rather non-thresholded\n    decision values (e.g. :func:`metrics.roc_auc_score`). In this case, one can provide a\n    list (e.g., `response_method=[\"decision_function\", \"predict_proba\"]`),\n    and scorer will use the first available method, in the order given in the list,\n    to compute the scores.\n\n  * any additional parameters of the scoring function, such as ``beta`` or ``labels``.\n\n  Here is an example of building custom scorers, and of using the\n  ``greater_is_better`` parameter::\n\n      >>> import numpy as np\n      >>> def my_custom_loss_func(y_true, y_pred):\n      ...     diff = np.abs(y_true - y_pred).max()\n      ...     return np.log1p(diff)\n      ...\n      >>> # score will negate the return value of my_custom_loss_func,\n      >>> # which will be np.log(2), 0.693, given the values for X\n      >>> # and y defined below.\n      >>> score = make_scorer(my_custom_loss_func, greater_is_better=False)\n      >>> X = [[1], [1]]\n      >>> y = [0, 1]\n      >>> from sklearn.dummy import DummyClassifier\n      >>> clf = DummyClassifier(strategy='most_frequent', random_state=0)\n      >>> clf = clf.fit(X, y)\n      >>> my_custom_loss_func(y, clf.predict(X))\n      0.69...",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 961,
+      "end": 992,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+      "body": "\nThe :func:`average_precision_score` function computes the\n`average precision <https://en.wikipedia.org/w/index.php?title=Information_retrieval&oldid=793358396#Average_precision>`_\n(AP) from prediction scores. The value is between 0 and 1 and higher is better.\nAP is defined as\n\n.. math::\n    \\text{AP} = \\sum_n (R_n - R_{n-1}) P_n\n\nwhere :math:`P_n` and :math:`R_n` are the precision and recall at the\nnth threshold. With random predictions, the AP is the fraction of positive\nsamples.\n\nReferences [Manning2008]_ and [Everingham2010]_ present alternative variants of\nAP that interpolate the precision-recall curve. Currently,\n:func:`average_precision_score` does not implement any interpolated variant.\nReferences [Davis2006]_ and [Flach2015]_ describe why a linear interpolation of\npoints on the precision-recall curve provides an overly-optimistic measure of\nclassifier performance. This linear interpolation is used when computing area\nunder the curve with the trapezoidal rule in :func:`auc`.\n\nSeveral functions allow you to analyze the precision, recall and F-measures\nscore:\n\n.. autosummary::\n\n   average_precision_score\n   f1_score\n   fbeta_score\n   precision_recall_curve\n   precision_recall_fscore_support\n   precision_score",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+      "body": "\nThere are 3 different APIs for evaluating the quality of a model's\npredictions:\n\n* **Estimator score method**: Estimators have a ``score`` method providing a\n  default evaluation criterion for the problem they are designed to solve.\n  Most commonly this is :ref:`accuracy <accuracy_score>` for classifiers and the\n  :ref:`coefficient of determination <r2_score>` (:math:`R^2`) for regressors.\n  Details for each estimator can be found in its documentation.\n\n* **Scoring parameter**: Model-evaluation tools that use\n  :ref:`cross-validation <cross_validation>` (such as\n  :class:`model_selection.GridSearchCV`, :func:`model_selection.validation_curve` and\n  :class:`linear_model.LogisticRegressionCV`) rely on an internal *scoring* strategy.\n  This can be specified using the `scoring` parameter of that tool and is discussed\n  in the section :ref:`scoring_parameter`.\n\n* **Metric functions**: The :mod:`sklearn.metrics` module implements functions\n  assessing prediction error for specific purposes. These metrics are detailed\n  in sections on :ref:`classification_metrics`,\n  :ref:`multilabel_ranking_metrics`, :ref:`regression_metrics` and\n  :ref:`clustering_metrics`.\n\nFinally, :ref:`dummy_estimators` are useful to get a baseline\nvalue of those metrics for random predictions.\n\n.. seealso::\n\n   For \"pairwise\" metrics, between *samples* and not estimators or\n   predictions, see the :ref:`metrics` section.\n\n.. _scoring_parameter:",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1747,
+  "retrieval_ms": 6.364082917571068,
+  "reused": false,
+  "answer": "The supplied documentation does not contain any information about your bank's unpublished production dataset, its class distribution, costs, or profit function, so the numerical decision threshold that maximizes profit cannot be determined from these excerpts. What is missing: the dataset itself, a defined profit/cost metric, and any procedure for optimizing a threshold against that metric.\n\nThe excerpts only establish general background: `precision_recall_curve` computes a precision-recall curve \"by varying a decision threshold\" [E2], and `average_precision_score` summarizes precision/recall across thresholds [E2][E4]. Custom scoring functions can be supplied via `make_scorer` [E1][E3], but no excerpt specifies how to derive a profit-maximizing threshold for a particular dataset.",
+  "complete": true,
+  "answer_receipts": [
+    "dev-dev08-answer-0"
+  ]
+}

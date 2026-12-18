@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly reports RMSE and cites E1, but the second criterion is not met because the candidate explicitly states the documentation does not provide guidance on which samples to use, whereas the reference criterion requires evaluating on held-out samples not used in grid search.",
+  "calls": [
+    "judge-e138d584243f54b6a02f5e919b9f23062ac7ffbc5b72510ffa92fb58bf36a054-0"
+  ]
+}

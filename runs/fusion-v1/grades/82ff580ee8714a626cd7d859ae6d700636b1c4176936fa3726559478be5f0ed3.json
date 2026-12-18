@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that the documentation lacks an API to inspect node-level missing-value routing, and the cited excerpts support the general training-time behavior without providing node 17 specifics.",
+  "calls": [
+    "judge-82ff580ee8714a626cd7d859ae6d700636b1c4176936fa3726559478be5f0ed3-0"
+  ],
+  "reused_verdict": false
+}

@@ -1,0 +1,191 @@
+{
+  "split": "development",
+  "revision": "f159b78dc59f250cdde8fe391a21f0bc871960ad",
+  "sqlite": "3.54.0",
+  "chunks": 427,
+  "k": 5,
+  "all_evidence_hits": 5,
+  "answerable": 7,
+  "questions": [
+    {
+      "id": "dev01",
+      "question": "Why does enabling Pipeline caching leave my original PCA object unfitted, and where can I inspect the fitted transformer?",
+      "gold": [
+        [
+          "compose.rst",
+          250,
+          257
+        ]
+      ],
+      "found": [
+        true
+      ],
+      "all_found": true,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296"
+      ]
+    },
+    {
+      "id": "dev02",
+      "question": "How can ColumnTransformer keep columns omitted from my transformer list, and where are those columns placed?",
+      "gold": [
+        [
+          "compose.rst",
+          515,
+          517
+        ]
+      ],
+      "found": [
+        true
+      ],
+      "all_found": true,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584"
+      ]
+    },
+    {
+      "id": "dev03",
+      "question": "Repeated visits from one patient must stay on one side of each split. Which cross-validation splitter can enforce this across patients?",
+      "gold": [
+        [
+          "cross_validation.rst",
+          633,
+          637
+        ]
+      ],
+      "found": [
+        false
+      ],
+      "all_found": false,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512"
+      ]
+    },
+    {
+      "id": "dev04",
+      "question": "In TimeSeriesSplit with default settings, how does the training set change from one split to the next?",
+      "gold": [
+        [
+          "cross_validation.rst",
+          876,
+          879
+        ]
+      ],
+      "found": [
+        true
+      ],
+      "all_found": true,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L169-L200"
+      ]
+    },
+    {
+      "id": "dev05",
+      "question": "How can IterativeImputer produce several different imputations for the same input matrix?",
+      "gold": [
+        [
+          "impute.rst",
+          164,
+          167
+        ]
+      ],
+      "found": [
+        true
+      ],
+      "all_found": true,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L73-L104"
+      ]
+    },
+    {
+      "id": "dev06",
+      "question": "I standardize measurements collected at multiple visits per person. How do I keep patients separate across folds and prevent the scaler from learning on validation rows?",
+      "gold": [
+        [
+          "cross_validation.rst",
+          633,
+          637
+        ],
+        [
+          "common_pitfalls.rst",
+          108,
+          115
+        ]
+      ],
+      "found": [
+        true,
+        false
+      ],
+      "all_found": false,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32"
+      ]
+    },
+    {
+      "id": "dev07",
+      "question": "With pipeline caching on, how do I inspect the fitted transformer, and which preprocessing method should I call on test observations?",
+      "gold": [
+        [
+          "compose.rst",
+          250,
+          257
+        ],
+        [
+          "common_pitfalls.rst",
+          112,
+          115
+        ]
+      ],
+      "found": [
+        true,
+        true
+      ],
+      "all_found": true,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128"
+      ]
+    },
+    {
+      "id": "dev08",
+      "question": "What numerical decision threshold maximizes profit for my bank's unpublished production dataset?",
+      "gold": [],
+      "found": [],
+      "all_found": null,
+      "hits": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1393-L1424",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1417-L1448",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "M14",
+  "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M14.json",
+  "passages_sha256": "91af1f8f036fa68172da91e1c8bde9462455135e1181110c60151fbe30c44385",
+  "context_sha256": "4b11ae68391925803f0e0d2b9b0c939f5c0232a200cc30b6d89356a296dc89ad",
+  "evidence_tokens": 1704,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M14-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "# Stronger smoothing in binary target encoding, and comparing smoothing values in a named pipeline step\n\n**What stronger smoothing does (binary target):** The documentation gives the binary target-encoding formula as S_i = λ_i·(n_iY/n_i) + (1−λ_i)·(n_Y/n) [E1]. This shows the encoding is a weighted blend of the category's own target rate and the overall target mean. However, the excerpts do **not** state how the smoothing parameter λ_i is computed, nor do they explicitly say what \"stronger smoothing\" does (e.g., whether it increases the weight on the global mean). So the precise effect of stronger smoothing **cannot be determined** from the supplied excerpts; the missing information is the definition/parameterization of λ_i and any explicit statement about the smoothing strength parameter.\n\n**Context relevance:** TargetEncoder is described as useful for high-cardinality categorical features, with zip code/location given as a classical example [E1], which matches your postal-code scenario.\n\n**Comparing several smoothing values within a named pipeline step `enc`:** The excerpts do not describe how to set or grid-search the smoothing parameter, nor do they show a pipeline step named `enc` with TargetEncoder. This **cannot be determined** from the provided documentation. What is missing: the TargetEncoder smoothing parameter name/API, and any example of using it inside a named Pipeline step or comparing multiple values (e.g., via GridSearchCV). The only pipeline example shown uses a step named `\"encoder\"` with OrdinalEncoder/SimpleImputer [E2], not TargetEncoder smoothing.",
+  "complete": true
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1 for add_indicator but does not provide the required routing mechanism for histogram boosting.",
+  "calls": [
+    "judge-f63791eb721c012a8abd892590f6f97b904cece18162efa34dde5f7ab53f155b-0"
+  ]
+}

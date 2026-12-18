@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-S21-plan-0",
+  "sent": "2026-11-19T11:15:02.852877+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "What happens to an unseen category with OneHotEncoder(handle_unknown='infrequent_if_exist') when an infrequent bucket exists, and when it does not?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003752,
+  "text": "{\"query\": \"OneHotEncoder handle_unknown infrequent_if_exist unseen category infrequent bucket exists not exists\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 24,
+    "total_tokens": 161,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 137
+  },
+  "response_id": "107ebde2-aa9f-4ef6-b15a-2cde77c1cd2a",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000466,
+  "latency_ms": 751.95
+}

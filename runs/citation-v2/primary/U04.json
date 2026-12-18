@@ -1,0 +1,285 @@
+{
+  "id": "U04",
+  "question": "Will switching this deployed classifier to isotonic calibration raise its AUROC by at least 0.02 on next month's traffic?",
+  "before": "**No — this cannot be determined from the documentation, and the docs do not support a guarantee of a ≥0.02 AUROC increase.**\n\nWhat the documentation does say:\n\n- Calibration is generally expected **not** to affect ranking metrics such as ROC-AUC [E1].\n- However, with `method=\"isotonic\"`, AUC scores **might differ** after calibration because isotonic regression introduces ties in predicted probabilities [E1].\n- If you strictly want to preserve ranking and AUC, the docs recommend `method=\"sigmoid\"`, which is strictly monotonic and keeps the ranking [E1].\n- Isotonic is more prone to overfitting, especially on small datasets, and performs as well as or better than sigmoid when there is enough data (greater than ~1000 samples) [E1].\n\nWhat cannot be determined:\n\n- Whether switching to isotonic will **raise** AUROC at all, let alone by **at least 0.02**, on next month's traffic. The docs only say AUC \"might differ\" and describe ties as within model-prediction uncertainty [E1]; they give no expected direction or magnitude of change.\n- The size and characteristics of next month's traffic, which would matter for overfitting risk [E1], are not provided.\n\nMissing information: empirical validation on your data (e.g., held-out or time-based evaluation) and the sample size/distribution of next month's traffic.",
+  "after": "**No — this cannot be determined from the documentation, and the docs do not support a guarantee of a ≥0.02 AUROC increase.**\n\nWhat the documentation does say:\n\n- Calibration is generally expected **not** to affect ranking metrics such as ROC-AUC [E1].\n- However, with `method=\"isotonic\"`, AUC scores **might differ** after calibration because isotonic regression introduces ties in predicted probabilities [E1].\n- If you strictly want to preserve ranking and AUC, the docs recommend `method=\"sigmoid\"`, which is strictly monotonic and keeps the ranking [E1].\n- Isotonic is more prone to overfitting, especially on small datasets, and performs as well as or better than sigmoid when there is enough data (greater than ~1000 samples) [E1].\n\nWhat cannot be determined:\n\n- Whether switching to isotonic will **raise** AUROC at all, let alone by **at least 0.02**, on next month's traffic. The docs only say AUC \"might differ\" and describe ties as within model-prediction uncertainty [E1]; they give no expected direction or magnitude of change.\n- The size and characteristics of next month's traffic, which would matter for overfitting risk [E1], are not provided.\n\nMissing information: empirical validation on your data (e.g., held-out or time-based evaluation) and the sample size/distribution of next month's traffic.",
+  "body_sha256": "ab422e77d47fb17ca53d5dfe5fe4a31a4b0d1ba53eaa8f815e56d392711d966f",
+  "context_sha256": "9a298bf255fc53abdb7163969df9bdd4212db3f82178ea96c93ef7e5332df48c",
+  "units": [
+    {
+      "u": 1,
+      "text": "**No — this cannot be determined from the documentation, and the docs do not support a guarantee of a ≥0.02 AUROC increase.**",
+      "start": 125,
+      "end": 125,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "What the documentation does say:",
+      "start": 159,
+      "end": 159,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- Calibration is generally expected **not** to affect ranking metrics such as ROC-AUC",
+      "start": 247,
+      "end": 251,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- However, with `method=\"isotonic\"`, AUC scores **might differ** after calibration because isotonic regression introduces ties in predicted probabilities",
+      "start": 407,
+      "end": 411,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "- If you strictly want to preserve ranking and AUC, the docs recommend `method=\"sigmoid\"`, which is strictly monotonic and keeps the ranking",
+      "start": 554,
+      "end": 558,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "- Isotonic is more prone to overfitting, especially on small datasets, and performs as well as or better than sigmoid when there is enough data (greater than ~1000 samples)",
+      "start": 733,
+      "end": 737,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 7,
+      "text": "What cannot be determined:",
+      "start": 766,
+      "end": 766,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "- Whether switching to isotonic will **raise** AUROC at all, let alone by **at least 0.02**, on next month's traffic.",
+      "start": 884,
+      "end": 884,
+      "ids": []
+    },
+    {
+      "u": 9,
+      "text": "The docs only say AUC \"might differ\" and describe ties as within model-prediction uncertainty",
+      "start": 980,
+      "end": 984,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 10,
+      "text": "; they give no expected direction or magnitude of change.",
+      "start": 1040,
+      "end": 1040,
+      "ids": []
+    },
+    {
+      "u": 11,
+      "text": "- The size and characteristics of next month's traffic, which would matter for overfitting risk",
+      "start": 1138,
+      "end": 1142,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 12,
+      "text": ", are not provided.",
+      "start": 1160,
+      "end": 1160,
+      "ids": []
+    },
+    {
+      "u": 13,
+      "text": "Missing information: empirical validation on your data (e.g., held-out or time-based evaluation) and the sample size/distribution of next month's traffic.",
+      "start": 1316,
+      "end": 1316,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [],
+    [],
+    [
+      "E1"
+    ],
+    [],
+    [
+      "E1"
+    ],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says calibration generally doesn't affect AUC but isotonic might differ; no guarantee of ≥0.02 increase."
+    },
+    {
+      "u": 2,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural heading without a claim."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states calibration generally does not affect ranking metrics such as ROC-AUC."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 notes AUC might differ with isotonic due to ties."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 recommends sigmoid to strictly keep ranking and AUC."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says isotonic more prone to overfitting and performs as well or better with >~1000 samples."
+    },
+    {
+      "u": 7,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural heading without a claim."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 lacks direction/magnitude of AUC change; no support for ≥0.02 increase."
+    },
+    {
+      "u": 9,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states AUC might differ and ties are within model-prediction uncertainty."
+    },
+    {
+      "u": 10,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 gives no direction or magnitude of AUC change."
+    },
+    {
+      "u": 11,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides size or characteristics of next month's traffic."
+    },
+    {
+      "u": 12,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides size or characteristics of next month's traffic."
+    },
+    {
+      "u": 13,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides empirical validation or sample size/distribution."
+    }
+  ],
+  "calls": [
+    "primary-U04-edit-0",
+    "primary-U04-audit-1-8-0",
+    "primary-U04-audit-9-13-0",
+    "primary-U04-audit-9-13-1"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tag": "dev-rewrite-dev06-plan-0",
+  "sent": "2026-11-19T11:13:24.661706+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "I standardize measurements collected at multiple visits per person. How do I keep patients separate across folds and prevent the scaler from learning on validation rows?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003834,
+  "text": "{\"queries\": [\"grouped cross-validation pipeline StandardScaler fit transform train test split groups\", \"prevent data leakage scaling validation folds pipeline cross_val_score groups\", \"GroupKFold pipeline StandardScaler fit on training folds only\", \"cross-validation groups patients repeated measurements scaling leakage\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 136,
+    "completion_tokens": 59,
+    "total_tokens": 195,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 136
+  },
+  "response_id": "650b80b9-36fc-4c5a-923e-34ca765e1d62",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000744,
+  "latency_ms": 1312.61
+}

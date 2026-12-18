@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the factor=3 effect and is supported by E2 and E5.",
+  "calls": [
+    "judge-f79bb5a51e34215387ab615cc267707698a72aee28c75a9b5faf238e908dedf7-0"
+  ]
+}

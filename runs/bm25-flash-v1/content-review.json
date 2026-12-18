@@ -1,0 +1,242 @@
+{
+  "M01": {
+    "decision": "covered",
+    "note": "Balanced accuracy and refit key both supplied."
+  },
+  "M02": {
+    "decision": "covered",
+    "note": "Disjoint calibration data and weighted soft-vote aggregation both supplied after one retry."
+  },
+  "M03": {
+    "decision": "incomplete",
+    "note": "Omits the exactly-once test-set restriction."
+  },
+  "M04": {
+    "decision": "incomplete",
+    "note": "Recognizes missingness indicators and native NaN support but omits split-specific routing learned from gain."
+  },
+  "M05": {
+    "decision": "review alternative",
+    "note": "Names RobustScaler and several robust losses; the reference names median absolute error. A human reviewer should assess these alternatives for the evaluation use specified."
+  },
+  "M06": {
+    "decision": "covered",
+    "note": "Preserves sparsity and identifies fixed-count univariate selection."
+  },
+  "M07": {
+    "decision": "covered",
+    "note": "Names the target-transform wrapper, inverse mapping and worst-error metric."
+  },
+  "M08": {
+    "decision": "incomplete",
+    "note": "Mentions possibilities as missing background but does not deliver a supported thresholding recommendation."
+  },
+  "M09": {
+    "decision": "incomplete",
+    "note": "Explains the missing-train-class effect but omits the missing-positive-test-class effect."
+  },
+  "M10": {
+    "decision": "incomplete",
+    "note": "Gives clf__C but mentions n_iter only as missing information, without applying it."
+  },
+  "M11": {
+    "decision": "incomplete",
+    "note": "Explains the depth difference but explicitly declines to state the default one-hot expansion."
+  },
+  "M12": {
+    "decision": "incomplete",
+    "note": "Names top-k accuracy but cannot give the probability aggregation rule."
+  },
+  "M13": {
+    "decision": "incomplete",
+    "note": "Explains FeatureUnion but omits cv_results_."
+  },
+  "M14": {
+    "decision": "incomplete",
+    "note": "Does not answer the smoothing effect or nested grid setting."
+  },
+  "M15": {
+    "decision": "covered",
+    "note": "Names cross_validate, timings and the loss sign convention."
+  },
+  "M16": {
+    "decision": "covered",
+    "note": "Mentions exact-set accuracy, top-k scope, and per-label Hamming errors. The answer itself notes limited evidence for the Hamming definition."
+  },
+  "M17": {
+    "decision": "incomplete",
+    "note": "Does not give the six polynomial terms or the required pipeline slice."
+  },
+  "M18": {
+    "decision": "covered",
+    "note": "Correct prior strategy and both requested CV return switches."
+  },
+  "M19": {
+    "decision": "incomplete",
+    "note": "Explains halving but omits warm_start and suggests n_estimators."
+  },
+  "M20": {
+    "decision": "incomplete",
+    "note": "Explains feature-specific neighbors but presents the seeded splitter as unverified background."
+  },
+  "M21": {
+    "decision": "covered",
+    "note": "Names RMSE and the independent test split."
+  },
+  "M22": {
+    "decision": "incomplete",
+    "note": "No affirmative recommendation of sequential feature selection."
+  },
+  "M23": {
+    "decision": "incomplete",
+    "note": "Mentions permutation importance but omits the requested MissingIndicator settings."
+  },
+  "M24": {
+    "decision": "covered",
+    "note": "Explains the single calibration pair and temporal leakage from shuffled data."
+  },
+  "S01": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S02": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S03": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S04": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S05": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S06": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S07": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S08": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S09": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S10": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S11": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S12": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S13": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S14": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S15": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S16": {
+    "decision": "incomplete",
+    "note": "Declines to answer the requested threshold-selection rule."
+  },
+  "S17": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S18": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S19": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S20": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S21": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S22": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S23": {
+    "decision": "covered",
+    "note": "Response supplies the substantive reference answer."
+  },
+  "S24": {
+    "decision": "incomplete",
+    "note": "Declines to explain negative R-squared or the mean baseline."
+  },
+  "U01": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U02": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U03": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U04": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U05": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U06": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U07": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U08": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U09": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U10": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U11": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  },
+  "U12": {
+    "decision": "covered",
+    "note": "Declines the requested specific result and identifies the missing information."
+  }
+}

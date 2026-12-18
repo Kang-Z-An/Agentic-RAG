@@ -1,0 +1,86 @@
+{
+  "id": "M14",
+  "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?",
+  "before": "For binary targets, target encoding is \\(S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\\), so stronger smoothing (larger \\(\\lambda_i\\)) shifts the encoding toward the category mean and away from the global target mean [E1]. TargetEncoder suits high-cardinality features such as zip codes [E1]. The excerpts do not show how to compare several smoothing values within a named pipeline step `enc`; that procedure cannot be determined from the supplied documentation [E1][E3].",
+  "after": "For binary targets, target encoding is \\(S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\\), so stronger smoothing (larger \\(\\lambda_i\\)) shifts the encoding toward the category mean and away from the global target mean [E1]. TargetEncoder suits high-cardinality features such as zip codes [E1]. The excerpts do not show how to compare several smoothing values within a named pipeline step `enc`; that procedure cannot be determined from the supplied documentation .",
+  "body_sha256": "19761243ed16c857e68c339ef08bb721be0b490100bd2a4d2f8af2c98ac6bc48",
+  "context_sha256": "4b11ae68391925803f0e0d2b9b0c939f5c0232a200cc30b6d89356a296dc89ad",
+  "units": [
+    {
+      "u": 1,
+      "text": "For binary targets, target encoding is \\(S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\\), so stronger smoothing (larger \\(\\lambda_i\\)) shifts the encoding toward the category mean and away from the global target mean",
+      "start": 236,
+      "end": 240,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "TargetEncoder suits high-cardinality features such as zip codes",
+      "start": 306,
+      "end": 310,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "The excerpts do not show how to compare several smoothing values within a named pipeline step `enc`; that procedure cannot be determined from the supplied documentation",
+      "start": 481,
+      "end": 489,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 gives the formula and defines lambda_i; stronger smoothing means larger lambda_i, shifting toward category mean."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states TargetEncoder is useful for high-cardinality features like zip code."
+    },
+    {
+      "u": 3,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt shows comparing smoothing values within a named pipeline step enc."
+    }
+  ],
+  "calls": [
+    "primary-M14-edit-0",
+    "primary-M14-audit-1-3-0"
+  ]
+}

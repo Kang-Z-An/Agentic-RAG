@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies balanced accuracy and refit to its scoring key, supported by E2 and E1.",
+  "calls": [
+    "judge-afdf0afc91b0ac01188105ab2b9b7e5200f5a1273bec5138808dba223489710d-0"
+  ],
+  "reused_verdict": false
+}

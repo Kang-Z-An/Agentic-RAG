@@ -1,0 +1,164 @@
+{
+  "id": "S11",
+  "question": "If I run LeaveOneOut on 19 examples, how many fits do I need and how many examples are in each training set?",
+  "before": "For 19 examples, LeaveOneOut requires **19 fits** (one per left-out sample), and each training set contains **18 examples**.\n\n- For n samples, LOO produces n different training sets and n different test sets [E2].\n- Each learning set is created by taking all samples except one, so each model is trained on n − 1 samples [E2].\n- The documentation also states that LOO builds n models from n samples, each trained on n − 1 samples [E1].\n\nApplying n = 19: 19 fits, each training set has 18 examples.",
+  "after": "For 19 examples, LeaveOneOut requires **19 fits** (one per left-out sample), and each training set contains **18 examples**[E2][E1].\n\n- For n samples, LOO produces n different training sets and n different test sets [E2].\n- Each learning set is created by taking all samples except one, so each model is trained on n − 1 samples [E2].\n- The documentation also states that LOO builds n models from n samples, each trained on n − 1 samples [E1].\n\nApplying n = 19: 19 fits, each training set has 18 examples[E2][E1].",
+  "body_sha256": "01401001d15a740a54ab35a621497e9b29b57796ea088fe01483d185cc11e266",
+  "context_sha256": "2dbc392d0c6f281a7d1fb5ac074ce09d0dbfdcdbc06aff7e6d4fe3104c9a2bd5",
+  "units": [
+    {
+      "u": 1,
+      "text": "For 19 examples, LeaveOneOut requires **19 fits** (one per left-out sample), and each training set contains **18 examples**.",
+      "start": 123,
+      "end": 123,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "- For n samples, LOO produces n different training sets and n different test sets",
+      "start": 208,
+      "end": 212,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "- Each learning set is created by taking all samples except one, so each model is trained on n − 1 samples",
+      "start": 321,
+      "end": 325,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- The documentation also states that LOO builds n models from n samples, each trained on n − 1 samples",
+      "start": 430,
+      "end": 434,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "Applying n = 19: 19 fits, each training set has 18 examples.",
+      "start": 496,
+      "end": 496,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E2",
+      "E1"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E2",
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states n training sets and n-1 samples each; E1 confirms n models from n samples."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [
+        1,
+        3
+      ],
+      "why": "E2 states for n samples, LOO has n training and n test sets."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [
+        4
+      ],
+      "why": "E2 states each learning set is all samples except one, so n-1 samples."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [
+        3
+      ],
+      "why": "E1 says one builds n models from n samples, each trained on n-1 samples."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [
+        3,
+        4
+      ],
+      "why": "E1/E2 support n models and n-1 training samples; applying n=19 is arithmetic."
+    }
+  ],
+  "calls": [
+    "primary-S11-edit-0",
+    "primary-S11-audit-1-5-0",
+    "primary-S11-audit-1-5-1",
+    "primary-S11-audit-1-2-0",
+    "primary-S11-audit-1-2-1",
+    "primary-S11-audit-1-1-0",
+    "primary-S11-audit-2-2-0",
+    "primary-S11-audit-3-5-0"
+  ]
+}

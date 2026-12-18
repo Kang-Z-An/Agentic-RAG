@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E5 for MaxAbsScaler/StandardScaler(with_mean=False) and E4 for SelectKBest, and all material claims are supported by the provided excerpts.",
+  "calls": [
+    "judge-b6fd59f86fbe7f8155e8c1708f3e275837985e00071da1fba8db2ea9c9602028-0"
+  ]
+}

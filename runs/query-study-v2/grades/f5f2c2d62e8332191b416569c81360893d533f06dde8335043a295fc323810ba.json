@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the x-axis is average predicted probability and y-axis is fraction of positives within each bin, matching the reference criterion and supported by E1.",
+  "calls": [
+    "judge-f5f2c2d62e8332191b416569c81360893d533f06dde8335043a295fc323810ba-0"
+  ]
+}

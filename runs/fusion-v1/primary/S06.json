@@ -1,0 +1,188 @@
+{
+  "id": "S06",
+  "question": "How does RFECV decide the number of features to retain?",
+  "queries": [
+    "RFECV number of features selection cross-validation"
+  ],
+  "rankings": [
+    {
+      "query": "RFECV number of features selection cross-validation",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L721-L752",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+          0.5261223912239075
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+          0.46821779012680054
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+          0.45235326886177063
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+          0.4520663619041443
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+          0.4513317048549652
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+          0.4132431745529175
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+          0.39527589082717896
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          0.3806608319282532
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          0.3646557927131653
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+          0.3609396815299988
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          0.35792863368988037
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          0.3571450710296631
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+          0.34952232241630554
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L145-L176",
+          0.3480897843837738
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L505-L536",
+          0.3314780592918396
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L121-L152",
+          0.3303108215332031
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.3261737525463104
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L313-L344",
+          0.32302069664001465
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+          0.3227251470088959
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L697-L728",
+          0.3175954818725586
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+          0.03125
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+          0.030303030303030304
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          0.03021353930031804
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+          0.029827662395050816
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+      "body": "* :ref:`sphx_glr_auto_examples_feature_selection_plot_f_test_vs_mi.py`\n\n.. _rfe:\n\nRecursive feature elimination\n=============================\n\nGiven an external estimator that assigns weights to features (e.g., the\ncoefficients of a linear model), the goal of recursive feature elimination (:class:`RFE`)\nis to select features by recursively considering smaller and smaller sets of\nfeatures. First, the estimator is trained on the initial set of features and\nthe importance of each feature is obtained either through any specific attribute\n(such as ``coef_``, ``feature_importances_``) or callable. Then, the least important\nfeatures are pruned from current set of features. That procedure is recursively\nrepeated on the pruned set until the desired number of features to select is\neventually reached.\n\n:class:`RFECV` performs RFE in a cross-validation loop to find the optimal\nnumber of features. In more details, the number of features selected is tuned\nautomatically by fitting an :class:`RFE` selector on the different\ncross-validation splits (provided by the `cv` parameter). The performance\nof the :class:`RFE` selector are evaluated using `scorer` for different number\nof selected features and aggregated together. Finally, the scores are averaged\nacross folds and the number of features selected is set to the number of\nfeatures that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+      "body": "\n\nThe available cross validation iterators are introduced in the following\nsection.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_roc_crossval.py`,\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_digits.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_text_feature_extraction.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_cv_predict.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_nested_cross_validation_iris.py`.\n\nCross validation iterators\n==========================\n\nThe following sections list utilities to generate indices\nthat can be used to generate dataset splits according to different cross\nvalidation strategies.\n\n.. _iid_cv:\n\nCross-validation iterators for i.i.d. data\n------------------------------------------\n\nAssuming that some data is Independent and Identically Distributed (i.i.d.) is\nmaking the assumption that all samples stem from the same generative process\nand that the generative process is assumed to have no memory of past generated\nsamples.\n\nThe following cross-validators can be used in such cases.",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+      "body": "but does not waste too much data\n(as is the case when fixing an arbitrary validation set),\nwhich is a major advantage in problems such as inverse inference\nwhere the number of samples is very small.\n\n.. image:: ../images/grid_search_cross_validation.png\n   :width: 500px\n   :height: 300px\n   :alt: A depiction of a 5 fold cross validation on a training set, while holding out a test set.\n   :align: center\n\nComputing cross-validated metrics\n=================================\n\nThe simplest way to use cross-validation is to call the\n:func:`cross_val_score` helper function on the estimator and the dataset.\n\nThe following example demonstrates how to estimate the accuracy of a linear\nkernel support vector machine on the iris dataset by splitting the data, fitting\na model and computing the score 5 consecutive times (with different splits each\ntime)::\n\n  >>> from sklearn.model_selection import cross_val_score\n  >>> clf = svm.SVC(kernel='linear', C=1, random_state=42)\n  >>> scores = cross_val_score(clf, X, y, cv=5)\n  >>> scores\n  array([0.96..., 1. , 0.96..., 0.96..., 1. ])\n\nThe mean score and the standard deviation are hence given by::\n\n  >>> print(\"%0.2f accuracy with a standard deviation of %0.2f\" % (scores.mean(), scores.std()))\n  0.98 accuracy with a standard deviation of 0.02",
+      "label": "E3"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+      "body": "features that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature\n  elimination example with automatic tuning of the number of features\n  selected with cross-validation.\n\n.. _select_from_model:\n\nFeature selection using SelectFromModel\n=======================================\n\n:class:`SelectFromModel` is a meta-transformer that can be used alongside any\nestimator that assigns importance to each feature through a specific attribute (such as\n``coef_``, ``feature_importances_``) or via an `importance_getter` callable after fitting.\nThe features are considered unimportant and removed if the corresponding\nimportance of the feature values are below the provided\n``threshold`` parameter. Apart from specifying the threshold numerically,\nthere are built-in heuristics for finding a threshold using a string argument.\nAvailable heuristics are \"mean\", \"median\" and float multiples of these like\n\"0.1*mean\". In combination with the `threshold` criteria, one can use the\n`max_features` parameter to set a limit on the number of features to select.\n\nFor examples on how it is to be used refer to the sections below.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 73,
+      "end": 104,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+      "body": "we drastically reduce the number of samples\nwhich can be used for learning the model,\nand the results can depend on a particular random choice for the pair of\n(train, validation) sets.\n\nA solution to this problem is a procedure called\n`cross-validation <https://en.wikipedia.org/wiki/Cross-validation_(statistics)>`_\n(CV for short).\nA test set should still be held out for final evaluation,\nbut the validation set is no longer needed when doing CV.\nIn the basic approach, called *k*-fold CV,\nthe training set is split into *k* smaller sets\n(other approaches are described below,\nbut generally follow the same principles).\nThe following procedure is followed for each of the *k* \"folds\":\n\n* A model is trained using :math:`k-1` of the folds as training data;\n* the resulting model is validated on the remaining part of the data\n  (i.e., it is used as a test set to compute a performance measure\n  such as accuracy).\n\nThe performance measure reported by *k*-fold cross-validation\nis then the average of the values computed in the loop.\nThis approach can be computationally expensive,\nbut does not waste too much data\n(as is the case when fixing an arbitrary validation set),\nwhich is a major advantage in problems such as inverse inference\nwhere the number of samples is very small.\n\n.. image:: ../images/grid_search_cross_validation.png\n   :width: 500px\n   :height: 300px",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1726,
+  "retrieval_ms": 5.272583104670048,
+  "reused": false,
+  "answer": "RFECV performs RFE inside a cross-validation loop to find the optimal number of features [E1]. Specifically, an RFE selector is fitted on the different cross-validation splits (provided by the `cv` parameter), and its performance is evaluated using `scorer` for different numbers of selected features and aggregated together [E1]. The scores are then averaged across folds, and the number of features selected is set to the number that maximizes the cross-validation score [E1][E4].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S06-answer-0"
+  ]
+}

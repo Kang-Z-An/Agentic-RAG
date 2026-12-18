@@ -1,0 +1,115 @@
+{
+  "id": "S23",
+  "question": "In a multiclass confusion matrix, does entry [2, 0] count items actually in class 0 or actually in class 2, assuming labels ordered 0,1,2?",
+  "before": "Entry [2, 0] counts items **actually in class 2** (true class), predicted as class 0.\n\nSupport: the documentation states that each row corresponds to the true class [E1][E5], and that entry i, j is the number of observations actually in group i but predicted to be in group j [E5]. With labels ordered 0,1,2, row index 2 is class 2 and column index 0 is class 0.",
+  "after": "Entry [2, 0] counts items **actually in class 2** (true class), predicted as class 0[E5].\n\nSupport: the documentation states that each row corresponds to the true class [E5], and that entry i, j is the number of observations actually in group i but predicted to be in group j [E5]. With labels ordered 0,1,2, row index 2 is class 2 and column index 0 is class 0.",
+  "body_sha256": "31edb55d75e64b9d384240c3a77672ad3fd91a3388c2366be1feea4e8b1036bc",
+  "context_sha256": "2e160c5d1fb1f63631b7adf3f07da2863164473307e51ee70d66d782d413d7f0",
+  "units": [
+    {
+      "u": 1,
+      "text": "Entry [2, 0] counts items **actually in class 2** (true class), predicted as class 0.",
+      "start": 84,
+      "end": 84,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "Support: the documentation states that each row corresponds to the true class",
+      "start": 165,
+      "end": 173,
+      "ids": [
+        "E1",
+        "E5"
+      ]
+    },
+    {
+      "u": 3,
+      "text": ", and that entry i, j is the number of observations actually in group i but predicted to be in group j",
+      "start": 276,
+      "end": 280,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "With labels ordered 0,1,2, row index 2 is class 2 and column index 0 is class 0.",
+      "start": 361,
+      "end": 361,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E5"
+    ],
+    [
+      "E5"
+    ],
+    [
+      "E5"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "E5 defines entry i,j as true group i predicted j; row 2 is true class 2."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both E1 and E5 state each row corresponds to the true class."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5 explicitly defines entry i,j as actually in group i, predicted j."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5's definition plus ordered labels implies row 2 is class 2, column 0 class 0."
+    }
+  ],
+  "calls": [
+    "primary-S23-edit-0",
+    "primary-S23-audit-1-4-0"
+  ]
+}

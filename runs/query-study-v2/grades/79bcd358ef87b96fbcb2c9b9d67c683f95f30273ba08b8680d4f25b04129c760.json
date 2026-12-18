@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt E1 explicitly states error_score='raise' raises an exception and the default score is np.nan.",
+  "calls": [
+    "judge-79bcd358ef87b96fbcb2c9b9d67c683f95f30273ba08b8680d4f25b04129c760-0"
+  ]
+}

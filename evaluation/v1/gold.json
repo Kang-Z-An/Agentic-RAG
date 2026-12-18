@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "S01",
+    "type": "single",
+    "question": "On a binary reliability diagram, what do the two coordinates of a point represent?",
+    "reference_answer": "Within a probability bin, x is mean predicted probability and y is the observed fraction of positives.",
+    "required_facts": [
+      {
+        "fact": "Within a probability bin, x is mean predicted probability and y is the observed fraction of positives.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 53,
+            "end": 56,
+            "quote": "In scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L53-L56"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S02",
+    "type": "single",
+    "question": "A calibrated binary classifier must keep its original score ordering. Which calibration method should I use and why might the alternative change ROC AUC?",
+    "reference_answer": "Sigmoid preserves ranking via a strictly monotonic map. Isotonic regression can create ties and change AUC.",
+    "required_facts": [
+      {
+        "fact": "Sigmoid preserves ranking via a strictly monotonic map. Isotonic regression can create ties and change AUC.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 258,
+            "end": 264,
+            "quote": "    It is generally expected that calibration does not affect ranking metrics such as\n    ROC-AUC. However, these metrics might differ after calibration when using\n    `method=\"isotonic\"` since isotonic regression introduces ties in the predicted\n    probabilities. This can be seen as within the uncertainty of the model predictions.\n    In case, you strictly want to keep the ranking and thus AUC scores, use\n    `method=\"sigmoid\"` which is a strictly monotonic transformation and thus keeps\n    the ranking.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L258-L264"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S03",
+    "type": "single",
+    "question": "How does multiclass probability calibration turn separate binary calibrations into a valid probability vector?",
+    "reference_answer": "Calibrate each class one versus the rest and then normalize the separate probabilities to sum to one.",
+    "required_facts": [
+      {
+        "fact": "Calibrate each class one versus the rest and then normalize the separate probabilities to sum to one.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 269,
+            "end": 278,
+            "quote": "Both isotonic and sigmoid regressors only\nsupport 1-dimensional data (e.g., binary classification output) but are\nextended for multiclass classification if the `base_estimator` supports\nmulticlass predictions. For multiclass predictions,\n:class:`CalibratedClassifierCV` calibrates for\neach class separately in a :ref:`ovr_classification` fashion [5]_. When\npredicting\nprobabilities, the calibrated probabilities for each class\nare predicted separately. As those probabilities do not necessarily sum to\none, a postprocessing is performed to normalize them.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L269-L278"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S04",
+    "type": "single",
+    "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?",
+    "reference_answer": "With its default threshold it removes zero-variance features, which have the same value for every sample.",
+    "required_facts": [
+      {
+        "fact": "With its default threshold it removes zero-variance features, which have the same value for every sample.",
+        "evidence": [
+          {
+            "file": "feature_selection.rst",
+            "start": 21,
+            "end": 24,
+            "quote": ":class:`VarianceThreshold` is a simple baseline approach to feature selection.\nIt removes all features whose variance doesn't meet some threshold.\nBy default, it removes all zero-variance features,\ni.e. features that have the same value in all samples.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L21-L24"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S05",
+    "type": "single",
+    "question": "If I specify seven input features out of ten, how many greedy selection rounds do forward and backward SFS take, and must they agree?",
+    "reference_answer": "Forward takes seven rounds and backward takes three. The resulting selections need not agree.",
+    "required_facts": [
+      {
+        "fact": "Forward takes seven rounds and backward takes three. The resulting selections need not agree.",
+        "evidence": [
+          {
+            "file": "feature_selection.rst",
+            "start": 302,
+            "end": 308,
+            "quote": ".. dropdown:: Details on Sequential Feature Selection\n\n  In general, forward and backward selection do not yield equivalent results.\n  Also, one may be much faster than the other depending on the requested number\n  of selected features: if we have 10 features and ask for 7 selected features,\n  forward selection would need to perform 7 iterations while backward selection\n  would only need to perform 3.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L302-L308"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S06",
+    "type": "single",
+    "question": "How does RFECV decide the number of features to retain?",
+    "reference_answer": "It evaluates feature counts on CV splits and selects the count maximizing the score averaged across folds.",
+    "required_facts": [
+      {
+        "fact": "It evaluates feature counts on CV splits and selects the count maximizing the score averaged across folds.",
+        "evidence": [
+          {
+            "file": "feature_selection.rst",
+            "start": 138,
+            "end": 145,
+            "quote": ":class:`RFECV` performs RFE in a cross-validation loop to find the optimal\nnumber of features. In more details, the number of features selected is tuned\nautomatically by fitting an :class:`RFE` selector on the different\ncross-validation splits (provided by the `cv` parameter). The performance\nof the :class:`RFE` selector are evaluated using `scorer` for different number\nof selected features and aggregated together. Finally, the scores are averaged\nacross folds and the number of features selected is set to the number of\nfeatures that maximize the cross-validation score.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L138-L145"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S07",
+    "type": "single",
+    "question": "I want variation across columns to inform an imputation. How is IterativeImputer different from a univariate imputer in what information it can use?",
+    "reference_answer": "A univariate imputer uses observed values of the same feature. A multivariate imputer such as IterativeImputer uses other available features as well.",
+    "required_facts": [
+      {
+        "fact": "A univariate imputer uses observed values of the same feature. A multivariate imputer such as IterativeImputer uses other available features as well.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 23,
+            "end": 27,
+            "quote": "One type of imputation algorithm is univariate, which imputes values in the\ni-th feature dimension using only non-missing values in that feature dimension\n(e.g. :class:`SimpleImputer`). By contrast, multivariate imputation\nalgorithms use the entire set of available feature dimensions to estimate the\nmissing values (e.g. :class:`IterativeImputer`).",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L23-L27"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S08",
+    "type": "single",
+    "question": "For a partly observed KNNImputer training column, what happens if a row has no defined distance to any training neighbor for that column?",
+    "reference_answer": "Use the training-set average for the feature when no neighbor has a defined distance.",
+    "required_facts": [
+      {
+        "fact": "Use the training-set average for the feature when no neighbor has a defined distance.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 202,
+            "end": 206,
+            "quote": "When the number of available neighbors is less than `n_neighbors` and there are\nno defined distances to the training set, the training set average for that\nfeature is used during imputation. If there is at least one neighbor with a\ndefined distance, the weighted or unweighted average of the remaining neighbors\nwill be used during imputation. If a feature is always missing in training, it",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L202-L206"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S09",
+    "type": "single",
+    "question": "Which flag keeps an entirely empty training column in the output of the default SimpleImputer, and what value does the documented example use?",
+    "reference_answer": "Set keep_empty_features=True. The retained column in the example is filled with zero.",
+    "required_facts": [
+      {
+        "fact": "Set keep_empty_features=True. The retained column in the example is filled with zero.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 248,
+            "end": 258,
+            "quote": "The first feature in `X` containing only `np.nan` was dropped after the\nimputation. While this feature will not help in predictive setting, dropping\nthe columns will change the shape of `X` which could be problematic when using\nimputers in a more complex machine-learning pipeline. The parameter\n`keep_empty_features` offers the option to keep the empty features by imputing\nwith a constant values. In most of the cases, this constant value is zero::\n\n  >>> imputer.set_params(keep_empty_features=True)\n  SimpleImputer(keep_empty_features=True)\n  >>> imputer.fit_transform(X)\n  array([[0., 1.],",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L248-L258"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S10",
+    "type": "single",
+    "question": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?",
+    "reference_answer": "Use test_fold=0 for validation rows and -1 for training-only rows.",
+    "required_facts": [
+      {
+        "fact": "Use test_fold=0 for validation rows and -1 for training-only rows.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 598,
+            "end": 604,
+            "quote": "For some datasets, a pre-defined split of the data into training- and\nvalidation fold or into several cross-validation folds already\nexists. Using :class:`PredefinedSplit` it is possible to use these folds\ne.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L598-L604"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S11",
+    "type": "single",
+    "question": "If I run LeaveOneOut on 19 examples, how many fits do I need and how many examples are in each training set?",
+    "reference_answer": "There are 19 fits. Each training set contains 18 examples and the one remaining example is tested.",
+    "required_facts": [
+      {
+        "fact": "There are 19 fits. Each training set contains 18 examples and the one remaining example is tested.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 403,
+            "end": 407,
+            "quote": ":class:`LeaveOneOut` (or LOO) is a simple cross-validation. Each learning\nset is created by taking all the samples except one, the test set being\nthe sample left out. Thus, for :math:`n` samples, we have :math:`n` different\ntraining sets and :math:`n` different tests set. This cross-validation\nprocedure does not waste much data as only one sample is removed from the",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L403-L407"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S12",
+    "type": "single",
+    "question": "Which variable does the classifier permutation test shuffle, and what does a low p-value suggest?",
+    "reference_answer": "Shuffle the labels to break feature-label dependency. A low p-value is evidence that the classifier exploited a real feature-label dependency.",
+    "required_facts": [
+      {
+        "fact": "Shuffle the labels to break feature-label dependency.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 955,
+            "end": 958,
+            "quote": ":func:`~sklearn.model_selection.permutation_test_score` generates a null\ndistribution by calculating `n_permutations` different permutations of the\ndata. In each permutation the labels are randomly shuffled, thereby removing\nany dependency between the features and the labels. The p-value output",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L955-L958"
+          }
+        ]
+      },
+      {
+        "fact": "A low p-value is evidence that the classifier exploited a real feature-label dependency.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 964,
+            "end": 966,
+            "quote": "A low p-value provides evidence that the dataset contains real dependency\nbetween features and labels and the classifier was able to utilize this\nto obtain good results. A high p-value could be due to a lack of dependency",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L964-L966"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S13",
+    "type": "single",
+    "question": "What setting makes a parameter search stop with an exception as soon as fitting fails, and what score does a failed fit normally get?",
+    "reference_answer": "Set error_score='raise'. The default failed-fit score is NaN.",
+    "required_facts": [
+      {
+        "fact": "Set error_score='raise'. The default failed-fit score is NaN.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 664,
+            "end": 668,
+            "quote": "Some parameter settings may result in a failure to ``fit`` one or more folds of\nthe data. By default, the score for those settings will be `np.nan`. This can\nbe controlled by setting `error_score=\"raise\"` to raise an exception if one fit\nfails, or for example `error_score=0` to set another value for the score of\nfailing parameter combinations.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L664-L668"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S14",
+    "type": "single",
+    "question": "In successive halving, how does factor=3 affect the nominal resource and candidate counts from one round to the next?",
+    "reference_answer": "Multiply resources per candidate by three and divide the candidate count by three, up to integer rounding.",
+    "required_facts": [
+      {
+        "fact": "Multiply resources per candidate by three and divide the candidate count by three, up to integer rounding.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 214,
+            "end": 217,
+            "quote": "``factor`` (> 1) parameter controls the rate at which the resources grow, and\nthe rate at which the number of candidates decreases. In each iteration, the\nnumber of resources per candidate is multiplied by ``factor`` and the number\nof candidates is divided by the same factor. Along with ``resource`` and",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L214-L217"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S15",
+    "type": "single",
+    "question": "How do I express a grid where gamma varies for an RBF SVM but is never searched for the linear kernel?",
+    "reference_answer": "Pass a list of two dictionaries as param_grid. Include gamma only in the dictionary for the RBF kernel.",
+    "required_facts": [
+      {
+        "fact": "Pass a list of two dictionaries as param_grid. Include gamma only in the dictionary for the RBF kernel.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 55,
+            "end": 67,
+            "quote": "The grid search provided by :class:`GridSearchCV` exhaustively generates\ncandidates from a grid of parameter values specified with the ``param_grid``\nparameter. For instance, the following ``param_grid``::\n\n  param_grid = [\n    {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n    {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n   ]\n\nspecifies that two grids should be explored: one with a linear kernel and\nC values in [1, 10, 100, 1000], and the second one with an RBF kernel,\nand the cross-product of C values ranging in [1, 10, 100, 1000] and gamma\nvalues in [0.001, 0.0001].",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L55-L67"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S16",
+    "type": "single",
+    "question": "How do ExtraTrees choose a numeric split threshold when growing a node?",
+    "reference_answer": "Draw thresholds at random for the candidate features, then choose the best of these randomly generated splits.",
+    "required_facts": [
+      {
+        "fact": "Draw thresholds at random for the candidate features, then choose the best of these randomly generated splits.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1015,
+            "end": 1021,
+            "quote": "In extremely randomized trees (see :class:`ExtraTreesClassifier`\nand :class:`ExtraTreesRegressor` classes), randomness goes one step\nfurther in the way splits are computed. As in random forests, a random\nsubset of candidate features is used, but instead of looking for the\nmost discriminative thresholds, thresholds are drawn at random for each\ncandidate feature and the best of these randomly-generated thresholds is\npicked as the splitting rule. This usually allows to reduce the variance",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1015-L1021"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S17",
+    "type": "single",
+    "question": "For a BaggingClassifier, which two switches control sampling with replacement on the row axis and on the feature axis?",
+    "reference_answer": "bootstrap controls replacement for rows and bootstrap_features controls it for columns.",
+    "required_facts": [
+      {
+        "fact": "bootstrap controls replacement for rows and bootstrap_features controls it for columns.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1281,
+            "end": 1285,
+            "quote": "taking as input a user-specified estimator along with parameters\nspecifying the strategy to draw random subsets. In particular, ``max_samples``\nand ``max_features`` control the size of the subsets (in terms of samples and\nfeatures), while ``bootstrap`` and ``bootstrap_features`` control whether\nsamples and features are drawn with or without replacement. When using a subset",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1281-L1285"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S18",
+    "type": "single",
+    "question": "Two voters choose different labels in a tied, equally weighted hard vote. How is the winning class selected?",
+    "reference_answer": "Break the tie by ascending class sort order, choosing the first tied class.",
+    "required_facts": [
+      {
+        "fact": "Break the tie by ascending class sort order, choosing the first tied class.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1342,
+            "end": 1346,
+            "quote": "the VotingClassifier (with ``voting='hard'``) would classify the sample\nas \"class 1\" based on the majority class label.\n\nIn the cases of a tie, the :class:`VotingClassifier` will select the class\nbased on the ascending sort order. E.g., in the following scenario",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1342-L1346"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S19",
+    "type": "single",
+    "question": "How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?",
+    "reference_answer": "In monotonic_cst use 1 for increasing, -1 for decreasing and 0 for unconstrained features.",
+    "required_facts": [
+      {
+        "fact": "In monotonic_cst use 1 for increasing, -1 for decreasing and 0 for unconstrained features.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 349,
+            "end": 352,
+            "quote": "You can specify a monotonic constraint on each feature using the\n`monotonic_cst` parameter. For each feature, a value of 0 indicates no\nconstraint, while 1 and -1 indicate a monotonic increase and\nmonotonic decrease constraint, respectively::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L349-L352"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S20",
+    "type": "single",
+    "question": "I need to compare document vectors by dot product after scaling each document individually. What does L2 normalization do to the rows?",
+    "reference_answer": "Scale each nonzero sample vector to unit L2 norm. Normalization operates on individual samples.",
+    "required_facts": [
+      {
+        "fact": "Scale each nonzero sample vector to unit L2 norm. Normalization operates on individual samples.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 454,
+            "end": 465,
+            "quote": "**Normalization** is the process of **scaling individual samples to have\nunit norm**. This process can be useful if you plan to use a quadratic form\nsuch as the dot-product or any other kernel to quantify the similarity\nof any pair of samples.\n\nThis assumption is the base of the `Vector Space Model\n<https://en.wikipedia.org/wiki/Vector_Space_Model>`_ often used in text\nclassification and clustering contexts.\n\nThe function :func:`normalize` provides a quick and easy way to perform this\noperation on a single array-like dataset, either using the ``l1``, ``l2``, or\n``max`` norms::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L454-L465"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S21",
+    "type": "single",
+    "question": "What happens to an unseen category with OneHotEncoder(handle_unknown='infrequent_if_exist') when an infrequent bucket exists, and when it does not?",
+    "reference_answer": "Map it to the infrequent category if available. Otherwise output all zeros for that feature without raising an error.",
+    "required_facts": [
+      {
+        "fact": "Map it to the infrequent category if available. Otherwise output all zeros for that feature without raising an error.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 625,
+            "end": 633,
+            "quote": "If there is a possibility that the training data might have missing categorical\nfeatures, it can often be better to specify\n`handle_unknown='infrequent_if_exist'` instead of setting the `categories`\nmanually as above. When `handle_unknown='infrequent_if_exist'` is specified\nand unknown categories are encountered during transform, no error will be\nraised but the resulting one-hot encoded columns for this feature will be all\nzeros or considered as an infrequent category if enabled.\n(`handle_unknown='infrequent_if_exist'` is only supported for one-hot\nencoding)::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L633"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S22",
+    "type": "single",
+    "question": "Can a feature transformer without a transform method sit between two steps in a Pipeline? What rule applies to the last step?",
+    "reference_answer": "Every nonfinal step must implement transform. The last estimator may be a transformer, classifier or other estimator type.",
+    "required_facts": [
+      {
+        "fact": "Every nonfinal step must implement transform. The last estimator may be a transformer, classifier or other estimator type.",
+        "evidence": [
+          {
+            "file": "compose.rst",
+            "start": 50,
+            "end": 52,
+            "quote": "All estimators in a pipeline, except the last one, must be transformers\n(i.e. must have a :term:`transform` method).\nThe last estimator may be any type (transformer, classifier, etc.).",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L50-L52"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S23",
+    "type": "single",
+    "question": "In a multiclass confusion matrix, does entry [2, 0] count items actually in class 0 or actually in class 2, assuming labels ordered 0,1,2?",
+    "reference_answer": "Rows are true classes and columns predicted classes. It counts true class 2 observations predicted as class 0.",
+    "required_facts": [
+      {
+        "fact": "Rows are true classes and columns predicted classes. It counts true class 2 observations predicted as class 0.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 796,
+            "end": 804,
+            "quote": "The :func:`confusion_matrix` function evaluates\nclassification accuracy by computing the `confusion matrix\n<https://en.wikipedia.org/wiki/Confusion_matrix>`_ with each row corresponding\nto the true class (Wikipedia and other references may use different convention\nfor axes).\n\nBy definition, entry :math:`i, j` in a confusion matrix is\nthe number of observations actually in group :math:`i`, but\npredicted to be in group :math:`j`. Here is an example::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L796-L804"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S24",
+    "type": "single",
+    "question": "Why can an ordinary R-squared score on a nonconstant target be negative, and what score does predicting the evaluation target mean give?",
+    "reference_answer": "It can be worse than the mean-prediction baseline. The constant evaluation-mean prediction scores zero.",
+    "required_facts": [
+      {
+        "fact": "It can be worse than the mean-prediction baseline. The constant evaluation-mean prediction scores zero.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 2439,
+            "end": 2443,
+            "quote": "As such variance is dataset dependent, :math:`R^2` may not be meaningfully comparable\nacross different datasets. Best possible score is 1.0 and it can be negative\n(because the model can be arbitrarily worse). A constant model that always\npredicts the expected (average) value of y, disregarding the input features,\nwould get an :math:`R^2` score of 0.0.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2439-L2443"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M01",
+    "type": "multi",
+    "question": "In a multi-metric search for an imbalanced classifier, I want the winning model selected by equal weight per class. Which metric and refit setting accomplish that?",
+    "reference_answer": "Balanced accuracy averages recall across classes. Include balanced accuracy among the scorers and set refit to its scoring key.",
+    "required_facts": [
+      {
+        "fact": "Balanced accuracy averages recall across classes.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 686,
+            "end": 690,
+            "quote": "The :func:`balanced_accuracy_score` function computes the `balanced accuracy\n<https://en.wikipedia.org/wiki/Accuracy_and_precision>`_, which avoids inflated\nperformance estimates on imbalanced datasets. It is the macro-average of recall\nscores per class or, equivalently, raw accuracy where each sample is weighted\naccording to the inverse prevalence of its true class.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L686-L690"
+          }
+        ]
+      },
+      {
+        "fact": "Include balanced accuracy among the scorers and set refit to its scoring key.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 572,
+            "end": 581,
+            "quote": ":class:`GridSearchCV` and :class:`RandomizedSearchCV` allow specifying\nmultiple metrics for the ``scoring`` parameter.\n\nMultimetric scoring can either be specified as a list of strings of predefined\nscores names or a dict mapping the scorer name to the scorer function and/or\nthe predefined scorer name(s). See :ref:`multimetric_scoring` for more details.\n\nWhen specifying multiple metrics, the ``refit`` parameter must be set to the\nmetric (string) for which the ``best_params_`` will be found and used to build\nthe ``best_estimator_`` on the whole dataset. If the search should not be",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L572-L581"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "type": "multi",
+    "question": "I want calibrated probabilities for a soft voting classifier. How should I choose calibration data for each already trained voter, and how does weighted voting combine their probabilities?",
+    "reference_answer": "Fit each calibrator using data independent of the base classifier's training examples. Weight each voter's class probabilities and predict the class with the highest weighted average.",
+    "required_facts": [
+      {
+        "fact": "Fit each calibrator using data independent of the base classifier's training examples.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 129,
+            "end": 139,
+            "quote": "Calibrating a classifier consists of fitting a regressor (called a\n*calibrator*) that maps the output of the classifier (as given by\n:term:`decision_function` or :term:`predict_proba`) to a calibrated probability\nin [0, 1]. Denoting the output of the classifier for a given sample by :math:`f_i`,\nthe calibrator tries to predict the conditional event probability\n:math:`P(y_i = 1 | f_i)`.\n\nIdeally, the calibrator is fit on a dataset independent of the training data used to\nfit the classifier in the first place.\nThis is because performance of the classifier on its training data would be\nbetter than for novel data. Using the classifier output of training data",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L129-L139"
+          }
+        ]
+      },
+      {
+        "fact": "Weight each voter's class probabilities and predict the class with the highest weighted average.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1388,
+            "end": 1395,
+            "quote": "In contrast to majority voting (hard voting), soft voting\nreturns the class label as argmax of the sum of predicted probabilities.\n\nSpecific weights can be assigned to each classifier via the ``weights``\nparameter. When weights are provided, the predicted class probabilities\nfor each classifier are collected, multiplied by the classifier weight,\nand averaged. The final class label is then derived from the class label\nwith the highest average probability.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1388-L1395"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "type": "multi",
+    "question": "I need an unbiased per-row prediction feature for stacking. What restriction must my splitter satisfy, and what input does the stack's final estimator consume?",
+    "reference_answer": "Each example must appear in a test fold exactly once for cross_val_predict. The final estimator uses the base estimators' predictions as its input features.",
+    "required_facts": [
+      {
+        "fact": "Each example must appear in a test fold exactly once for cross_val_predict.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 267,
+            "end": 271,
+            "quote": "The function :func:`cross_val_predict` has a similar interface to\n:func:`cross_val_score`, but returns, for each element in the input, the\nprediction that was obtained for that element when it was in the test set. Only\ncross-validation strategies that assign all elements to a test set exactly once\ncan be used (otherwise, an exception is raised).",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L267-L271"
+          }
+        ]
+      },
+      {
+        "fact": "The final estimator uses the base estimators' predictions as its input features.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1553,
+            "end": 1555,
+            "quote": "The `final_estimator` will use the predictions of the `estimators` as input. It\nneeds to be a classifier or a regressor when using :class:`StackingClassifier`\nor :class:`StackingRegressor`, respectively::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1553-L1555"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "type": "multi",
+    "question": "My median-imputed dataset hides which measurements were absent. How can I expose this to a linear model, and how could histogram boosting instead learn from NaNs directly?",
+    "reference_answer": "Enable add_indicator to append binary missing-value indicators to the imputed features. Histogram gradient boosting natively supports NaNs and learns the routing direction at each split from the potential gain.",
+    "required_facts": [
+      {
+        "fact": "Enable add_indicator to append binary missing-value indicators to the imputed features.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 267,
+            "end": 275,
+            "quote": "The :class:`MissingIndicator` transformer is useful to transform a dataset into\ncorresponding binary matrix indicating the presence of missing values in the\ndataset. This transformation is useful in conjunction with imputation. When\nusing imputation, preserving the information about which values had been\nmissing can be informative. Note that both the :class:`SimpleImputer` and\n:class:`IterativeImputer` have the boolean parameter ``add_indicator``\n(``False`` by default) which when set to ``True`` provides a convenient way of\nstacking the output of the :class:`MissingIndicator` transformer with the\noutput of the imputer.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L267-L275"
+          }
+        ]
+      },
+      {
+        "fact": "Histogram gradient boosting natively supports NaNs and learns the routing direction at each split from the potential gain.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 181,
+            "end": 188,
+            "quote": ":class:`HistGradientBoostingClassifier` and\n:class:`HistGradientBoostingRegressor` have built-in support for missing\nvalues (NaNs).\n\nDuring training, the tree grower learns at each split point whether samples\nwith missing values should go to the left or right child, based on the\npotential gain. When predicting, samples with missing values are assigned to\nthe left or right child consequently::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L181-L188"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "type": "multi",
+    "question": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?",
+    "reference_answer": "Use RobustScaler for more robust center and range estimates. Use median absolute error, the median of the absolute residuals.",
+    "required_facts": [
+      {
+        "fact": "Use RobustScaler for more robust center and range estimates.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 217,
+            "end": 220,
+            "quote": "If your data contains many outliers, scaling using the mean and variance\nof the data is likely to not work very well. In these cases, you can use\n:class:`RobustScaler` as a drop-in replacement instead. It uses\nmore robust estimates for the center and range of your data.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L220"
+          }
+        ]
+      },
+      {
+        "fact": "Use median absolute error, the median of the absolute residuals.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 2678,
+            "end": 2680,
+            "quote": "The :func:`median_absolute_error` is particularly interesting because it is\nrobust to outliers. The loss is calculated by taking the median of all absolute\ndifferences between the target and the prediction.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2678-L2680"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "type": "multi",
+    "question": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?",
+    "reference_answer": "Use MaxAbsScaler or StandardScaler(with_mean=False) to preserve sparsity. Use SelectKBest with k set to the desired number of retained features.",
+    "required_facts": [
+      {
+        "fact": "Use MaxAbsScaler or StandardScaler(with_mean=False) to preserve sparsity.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 189,
+            "end": 199,
+            "quote": "Centering sparse data would destroy the sparseness structure in the data, and\nthus rarely is a sensible thing to do. However, it can make sense to scale\nsparse inputs, especially if features are on different scales.\n\n:class:`MaxAbsScaler` was specifically designed for scaling\nsparse data, and is the recommended way to go about this.\nHowever, :class:`StandardScaler` can accept ``scipy.sparse``\nmatrices  as input, as long as ``with_mean=False`` is explicitly passed\nto the constructor. Otherwise a ``ValueError`` will be raised as\nsilently centering would break the sparsity and would often crash the\nexecution by allocating excessive amounts of memory unintentionally.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L189-L199"
+          }
+        ]
+      },
+      {
+        "fact": "Use SelectKBest with k set to the desired number of retained features.",
+        "evidence": [
+          {
+            "file": "feature_selection.rst",
+            "start": 55,
+            "end": 63,
+            "quote": "Univariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step\nto an estimator. Scikit-learn exposes feature selection routines\nas objects that implement the ``transform`` method:\n\n* :class:`SelectKBest` removes all but the :math:`k` highest scoring features\n\n* :class:`SelectPercentile` removes all but a user-specified highest scoring\n  percentage of features",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L55-L63"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M07",
+    "type": "multi",
+    "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?",
+    "reference_answer": "TransformedTargetRegressor transforms y for training and inverse-transforms predictions. Use max_error to report the largest absolute residual in the original target space.",
+    "required_facts": [
+      {
+        "fact": "TransformedTargetRegressor transforms y for training and inverse-transforms predictions.",
+        "evidence": [
+          {
+            "file": "compose.rst",
+            "start": 282,
+            "end": 286,
+            "quote": ":class:`~sklearn.compose.TransformedTargetRegressor` transforms the\ntargets ``y`` before fitting a regression model. The predictions are mapped\nback to the original space via an inverse transform. It takes as an argument\nthe regressor that will be used for prediction, and the transformer that will\nbe applied to the target variable::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L282-L286"
+          }
+        ]
+      },
+      {
+        "fact": "Use max_error to report the largest absolute residual in the original target space.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 2708,
+            "end": 2712,
+            "quote": "The :func:`max_error` function computes the maximum `residual error\n<https://en.wikipedia.org/wiki/Errors_and_residuals>`_ , a metric\nthat captures the worst case error between the predicted value and\nthe true value. In a perfectly fitted single output regression\nmodel, ``max_error`` would be ``0`` on the training set and though this",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2708-L2712"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M08",
+    "type": "multi",
+    "question": "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?",
+    "reference_answer": "Use SelectFromModel with estimator importances and a threshold. Impurity-based forest importances favor high-cardinality features and can overstate the value of an ID-like column.",
+    "required_facts": [
+      {
+        "fact": "Use SelectFromModel with estimator importances and a threshold.",
+        "evidence": [
+          {
+            "file": "feature_selection.rst",
+            "start": 161,
+            "end": 169,
+            "quote": ":class:`SelectFromModel` is a meta-transformer that can be used alongside any\nestimator that assigns importance to each feature through a specific attribute (such as\n``coef_``, ``feature_importances_``) or via an `importance_getter` callable after fitting.\nThe features are considered unimportant and removed if the corresponding\nimportance of the feature values are below the provided\n``threshold`` parameter. Apart from specifying the threshold numerically,\nthere are built-in heuristics for finding a threshold using a string argument.\nAvailable heuristics are \"mean\", \"median\" and float multiples of these like\n\"0.1*mean\". In combination with the `threshold` criteria, one can use the",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L161-L169"
+          }
+        ]
+      },
+      {
+        "fact": "Impurity-based forest importances favor high-cardinality features and can overstate the value of an ID-like column.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1145,
+            "end": 1152,
+            "quote": "  The impurity-based feature importances computed on tree-based models suffer\n  from two flaws that can lead to misleading conclusions. First they are\n  computed on statistics derived from the training dataset and therefore **do\n  not necessarily inform us on which features are most important to make good\n  predictions on held-out dataset**. Secondly, **they favor high cardinality\n  features**, that is features with many unique values.\n  :ref:`permutation_importance` is an alternative to impurity-based feature\n  importance that does not suffer from these flaws. These two methods of",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1145-L1152"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M09",
+    "type": "multi",
+    "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?",
+    "reference_answer": "StratifiedKFold approximately preserves each class proportion. With ensemble calibration a class missing from training gets zero probability for that pair; missing from test leaves no positive examples for its calibrator.",
+    "required_facts": [
+      {
+        "fact": "StratifiedKFold approximately preserves each class proportion.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 538,
+            "end": 540,
+            "quote": ":class:`StratifiedKFold` is a variation of *k-fold* which returns *stratified*\nfolds: each set contains approximately the same percentage of samples of each\ntarget class as the complete set.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L538-L540"
+          }
+        ]
+      },
+      {
+        "fact": "With ensemble calibration a class missing from training gets zero probability for that pair; missing from test leaves no positive examples for its calibrator.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 170,
+            "end": 177,
+            "quote": "It is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is\nfit on data with no positive class. This results in ineffective calibration.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L170-L177"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M10",
+    "type": "multi",
+    "question": "I can afford exactly 14 sampled settings for a pipeline step named clf. How do I limit the randomized search and refer to that step's C parameter?",
+    "reference_answer": "Set RandomizedSearchCV n_iter=14 to sample 14 candidates, assuming enough possible settings. Use clf__C to address the nested parameter.",
+    "required_facts": [
+      {
+        "fact": "Set RandomizedSearchCV n_iter=14 to sample 14 candidates, assuming enough possible settings.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 118,
+            "end": 128,
+            "quote": ":class:`RandomizedSearchCV` implements a randomized search over parameters,\nwhere each setting is sampled from a distribution over possible parameter values.\nThis has two main benefits over an exhaustive search:\n\n* A budget can be chosen independent of the number of parameters and possible values.\n* Adding parameters that do not influence the performance does not decrease efficiency.\n\nSpecifying how parameters should be sampled is done using a dictionary, very\nsimilar to specifying parameters for :class:`GridSearchCV`. Additionally,\na computation budget, being the number of sampled candidates or sampling\niterations, is specified using the ``n_iter`` parameter.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L118-L128"
+          }
+        ]
+      },
+      {
+        "fact": "Use clf__C to address the nested parameter.",
+        "evidence": [
+          {
+            "file": "compose.rst",
+            "start": 157,
+            "end": 161,
+            "quote": "It is common to adjust the parameters of an estimator within a pipeline. This parameter\nis therefore nested because it belongs to a particular sub-step. Parameters of the\nestimators in the pipeline are accessible using the ``<estimator>__<parameter>``\nsyntax::\n",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L157-L161"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M11",
+    "type": "multi",
+    "question": "I want to compare a categorical histogram boosting model to one-hot inputs. How does the default one-hot representation expand one field, and why might the native tree use fewer levels?",
+    "reference_answer": "One field with k known categories becomes k binary columns under the default encoding. Native categorical handling can split on nonordered categories; one-hot encoding can require greater tree depth for an equivalent split.",
+    "required_facts": [
+      {
+        "fact": "One field with k known categories becomes k binary columns under the default encoding.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 580,
+            "end": 586,
+            "quote": "Another possibility to convert categorical features to features that can be used\nwith scikit-learn estimators is to use a one-of-K, also known as one-hot or\ndummy encoding.\nThis type of encoding can be obtained with the :class:`OneHotEncoder`,\nwhich transforms each categorical feature with\n``n_categories`` possible values into ``n_categories`` binary features, with\none of them 1, and all others 0.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L580-L586"
+          }
+        ]
+      },
+      {
+        "fact": "Native categorical handling can split on nonordered categories; one-hot encoding can require greater tree depth for an equivalent split.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 259,
+            "end": 269,
+            "quote": ":class:`HistGradientBoostingClassifier` and\n:class:`HistGradientBoostingRegressor` have native support for categorical\nfeatures: they can consider splits on non-ordered, categorical data.\n\nFor datasets with categorical features, using the native categorical support\nis often better than relying on one-hot encoding\n(:class:`~sklearn.preprocessing.OneHotEncoder`), because one-hot encoding\nrequires more tree depth to achieve equivalent splits. It is also usually\nbetter to rely on the native categorical support rather than to treat\ncategorical features as continuous (ordinal), which happens for ordinal-encoded\ncategorical data, since categories are nominal quantities where order does not",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L259-L269"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M12",
+    "type": "multi",
+    "question": "A fitted ensemble is used to rank five candidate classes per query, and a case counts if its true class is in the top two. Which metric implements this and how does ensemble-mode CalibratedClassifierCV aggregate fold probabilities before ranking?",
+    "reference_answer": "Use top_k_accuracy_score with k=2 for multiclass predictions. CalibratedClassifierCV with ensemble=True averages the probabilities of its fitted classifier-calibrator pairs.",
+    "required_facts": [
+      {
+        "fact": "Use top_k_accuracy_score with k=2 for multiclass predictions.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 648,
+            "end": 654,
+            "quote": "The :func:`top_k_accuracy_score` function is a generalization of\n:func:`accuracy_score`. The difference is that a prediction is considered\ncorrect as long as the true label is associated with one of the ``k`` highest\npredicted scores. :func:`accuracy_score` is the special case of `k = 1`.\n\nThe function covers the binary and multiclass classification cases but not the\nmultilabel case.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L648-L654"
+          }
+        ]
+      },
+      {
+        "fact": "CalibratedClassifierCV with ensemble=True averages the probabilities of its fitted classifier-calibrator pairs.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 159,
+            "end": 167,
+            "quote": "This results in an\nensemble of k `(classifier, calibrator)` couples where each calibrator maps\nthe output of its corresponding classifier into [0, 1]. Each couple is exposed\nin the `calibrated_classifiers_` attribute, where each entry is a calibrated\nclassifier with a :term:`predict_proba` method that outputs calibrated\nprobabilities. The output of :term:`predict_proba` for the main\n:class:`CalibratedClassifierCV` instance corresponds to the average of the\npredicted probabilities of the `k` estimators in the `calibrated_classifiers_`\nlist. The output of :term:`predict` is the class that has the highest",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L159-L167"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M13",
+    "type": "multi",
+    "question": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?",
+    "reference_answer": "FeatureUnion fits branches independently and concatenates their output columns. Read cv_results_ from the fitted search and convert it to a pandas DataFrame.",
+    "required_facts": [
+      {
+        "fact": "FeatureUnion fits branches independently and concatenates their output columns.",
+        "evidence": [
+          {
+            "file": "compose.rst",
+            "start": 360,
+            "end": 365,
+            "quote": ":class:`FeatureUnion` combines several transformer objects into a new\ntransformer that combines their output. A :class:`FeatureUnion` takes\na list of transformer objects. During fitting, each of these\nis fit to the data independently. The transformers are applied in parallel,\nand the feature matrices they output are concatenated side-by-side into a\nlarger matrix.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L360-L365"
+          }
+        ]
+      },
+      {
+        "fact": "Read cv_results_ from the fitted search and convert it to a pandas DataFrame.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 502,
+            "end": 506,
+            "quote": "The ``cv_results_`` attribute contains useful information for analyzing the\nresults of a search. It can be converted to a pandas dataframe with ``df =\npd.DataFrame(est.cv_results_)``. The ``cv_results_`` attribute of\n:class:`HalvingGridSearchCV` and :class:`HalvingRandomSearchCV` is similar\nto that of :class:`GridSearchCV` and :class:`RandomizedSearchCV`, with",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L502-L506"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M14",
+    "type": "multi",
+    "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?",
+    "reference_answer": "A larger smoothing factor puts more weight on the global target mean. Use the nested parameter name enc__smooth for the step. Supply the candidate values in GridSearchCV's param_grid.",
+    "required_facts": [
+      {
+        "fact": "A larger smoothing factor puts more weight on the global target mean.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 905,
+            "end": 910,
+            "quote": "      \\lambda_i = \\frac{n_i}{m + n_i}\n\n  where :math:`m` is a smoothing factor, which is controlled with the `smooth`\n  parameter in :class:`TargetEncoder`. Large smoothing factors will put more\n  weight on the global mean. When `smooth=\"auto\"`, the smoothing factor is\n  computed as an empirical Bayes estimate: :math:`m=\\sigma_i^2/\\tau^2`, where",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L905-L910"
+          }
+        ]
+      },
+      {
+        "fact": "Use the nested parameter name enc__smooth for the step.",
+        "evidence": [
+          {
+            "file": "compose.rst",
+            "start": 157,
+            "end": 161,
+            "quote": "It is common to adjust the parameters of an estimator within a pipeline. This parameter\nis therefore nested because it belongs to a particular sub-step. Parameters of the\nestimators in the pipeline are accessible using the ``<estimator>__<parameter>``\nsyntax::\n",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L157-L161"
+          }
+        ]
+      },
+      {
+        "fact": "Supply the candidate values in GridSearchCV's param_grid.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 55,
+            "end": 57,
+            "quote": "The grid search provided by :class:`GridSearchCV` exhaustively generates\ncandidates from a grid of parameter values specified with the ``param_grid``\nparameter. For instance, the following ``param_grid``::",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L55-L57"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M15",
+    "type": "multi",
+    "question": "I want one CV call to report fit time and negative MSE as well as another score. Which function returns those results and why does it negate MSE?",
+    "reference_answer": "Use cross_validate with multiple scorers; its result contains per-scorer test values and fit_time. Scorers follow a higher-is-better convention so neg_mean_squared_error negates the loss.",
+    "required_facts": [
+      {
+        "fact": "Use cross_validate with multiple scorers; its result contains per-scorer test values and fit_time.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 206,
+            "end": 220,
+            "quote": "The :func:`cross_validate` function differs from :func:`cross_val_score` in\ntwo ways:\n\n- It allows specifying multiple metrics for evaluation.\n\n- It returns a dict containing fit-times, score-times\n  (and optionally training scores, fitted estimators, train-test split indices)\n  in addition to the test score.\n\nFor single metric evaluation, where the scoring parameter is a string,\ncallable or None, the keys will be - ``['test_score', 'fit_time', 'score_time']``\n\nAnd for multiple metric evaluation, the return value is a dict with the\nfollowing keys -\n``['test_<scorer1_name>', 'test_<scorer2_name>', 'test_<scorer...>', 'fit_time', 'score_time']``",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L206-L220"
+          }
+        ]
+      },
+      {
+        "fact": "Scorers follow a higher-is-better convention so neg_mean_squared_error negates the loss.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 204,
+            "end": 209,
+            "quote": "For the most common use cases, you can designate a scorer object with the\n``scoring`` parameter via a string name; the table below shows all possible values.\nAll scorer objects follow the convention that **higher return values are better\nthan lower return values**. Thus metrics which measure the distance between\nthe model and the data, like :func:`metrics.mean_squared_error`, are\navailable as 'neg_mean_squared_error' which return the negated value",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L204-L209"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M16",
+    "type": "multi",
+    "question": "For an imbalanced multilabel tagger, can I replace exact-set accuracy with top-k accuracy to give partial credit? What alternative counts individual label mistakes?",
+    "reference_answer": "Subset accuracy requires an exact label-set match. Top-k accuracy is for binary or multiclass, not multilabel targets. Hamming loss counts individual incorrect labels averaged over examples and labels.",
+    "required_facts": [
+      {
+        "fact": "Subset accuracy requires an exact label-set match.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 607,
+            "end": 609,
+            "quote": "In multilabel classification, the function returns the subset accuracy. If\nthe entire set of predicted labels for a sample strictly match with the true\nset of labels, then the subset accuracy is 1.0; otherwise it is 0.0.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L607-L609"
+          }
+        ]
+      },
+      {
+        "fact": "Top-k accuracy is for binary or multiclass, not multilabel targets.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 648,
+            "end": 654,
+            "quote": "The :func:`top_k_accuracy_score` function is a generalization of\n:func:`accuracy_score`. The difference is that a prediction is considered\ncorrect as long as the true label is associated with one of the ``k`` highest\npredicted scores. :func:`accuracy_score` is the special case of `k = 1`.\n\nThe function covers the binary and multiclass classification cases but not the\nmultilabel case.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L648-L654"
+          }
+        ]
+      },
+      {
+        "fact": "Hamming loss counts individual incorrect labels averaged over examples and labels.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 902,
+            "end": 912,
+            "quote": "If :math:`\\hat{y}_{i,j}` is the predicted value for the :math:`j`-th label of a\ngiven sample :math:`i`, :math:`y_{i,j}` is the corresponding true value,\n:math:`n_\\text{samples}` is the number of samples and :math:`n_\\text{labels}`\nis the number of labels, then the Hamming loss :math:`L_{Hamming}` is defined\nas:\n\n.. math::\n\n   L_{Hamming}(y, \\hat{y}) = \\frac{1}{n_\\text{samples} * n_\\text{labels}} \\sum_{i=0}^{n_\\text{samples}-1} \\sum_{j=0}^{n_\\text{labels} - 1} 1(\\hat{y}_{i,j} \\not= y_{i,j})\n\nwhere :math:`1(x)` is the `indicator function",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L902-L912"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M17",
+    "type": "multi",
+    "question": "For a polynomial regression with two numeric inputs, what six columns do default degree-two features generate, and how can I name the transformed features going into the pipeline's regressor?",
+    "reference_answer": "The columns are 1, x1, x2, x1 squared, x1*x2 and x2 squared. Slice off the final estimator and call pipe[:-1].get_feature_names_out().",
+    "required_facts": [
+      {
+        "fact": "The columns are 1, x1, x2, x1 squared, x1*x2 and x2 squared.",
+        "evidence": [
+          {
+            "file": "preprocessing.rst",
+            "start": 1165,
+            "end": 1172,
+            "quote": "    >>> poly = PolynomialFeatures(2)\n    >>> poly.fit_transform(X)\n    array([[ 1.,  0.,  1.,  0.,  0.,  1.],\n           [ 1.,  2.,  3.,  4.,  6.,  9.],\n           [ 1.,  4.,  5., 16., 20., 25.]])\n\nThe features of X have been transformed from :math:`(X_1, X_2)` to\n:math:`(1, X_1, X_2, X_1^2, X_1X_2, X_2^2)`.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1165-L1172"
+          }
+        ]
+      },
+      {
+        "fact": "Slice off the final estimator and call pipe[:-1].get_feature_names_out().",
+        "evidence": [
+          {
+            "file": "compose.rst",
+            "start": 129,
+            "end": 142,
+            "quote": "``get_feature_names_out()`` method, just like all transformers. You can use\npipeline slicing to get the feature names going into each step::\n\n    >>> from sklearn.datasets import load_iris\n    >>> from sklearn.linear_model import LogisticRegression\n    >>> from sklearn.feature_selection import SelectKBest\n    >>> iris = load_iris()\n    >>> pipe = Pipeline(steps=[\n    ...    ('select', SelectKBest(k=2)),\n    ...    ('clf', LogisticRegression())])\n    >>> pipe.fit(iris.data, iris.target)\n    Pipeline(steps=[('select', SelectKBest(...)), ('clf', LogisticRegression(...))])\n    >>> pipe[:-1].get_feature_names_out()\n    array(['x2', 'x3'], ...)",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L129-L142"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M18",
+    "type": "multi",
+    "question": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?",
+    "reference_answer": "Use DummyClassifier(strategy='prior'), which selects the most frequent class and returns class priors as probabilities. Request return_estimator=True and return_indices=True with cross_validate.",
+    "required_facts": [
+      {
+        "fact": "Use DummyClassifier(strategy='prior'), which selects the most frequent class and returns class priors as probabilities.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 3120,
+            "end": 3125,
+            "quote": "- ``stratified`` generates random predictions by respecting the training\n  set class distribution.\n- ``most_frequent`` always predicts the most frequent label in the training set.\n- ``prior`` always predicts the class that maximizes the class prior\n  (like ``most_frequent``) and ``predict_proba`` returns the class prior.\n- ``uniform`` generates predictions uniformly at random.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3120-L3125"
+          }
+        ]
+      },
+      {
+        "fact": "Request return_estimator=True and return_indices=True with cross_validate.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 222,
+            "end": 227,
+            "quote": "``return_train_score`` is set to ``False`` by default to save computation time.\nTo evaluate the scores on the training set as well you need to set it to\n``True``. You may also retain the estimator fitted on each training set by\nsetting ``return_estimator=True``. Similarly, you may set\n`return_indices=True` to retain the training and testing indices used to split\nthe dataset into train and test sets for each cv split.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L222-L227"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M19",
+    "type": "multi",
+    "question": "After halving tunes a gradient booster, I want to extend its fitted sequence of trees. How does halving allocate resources across candidates and which setting permits additional weak learners later?",
+    "reference_answer": "Start many candidates at low resources; promote selected candidates and give the survivors more resources. Use warm_start=True with the fitted GradientBoosting estimator to add estimators.",
+    "required_facts": [
+      {
+        "fact": "Start many candidates at low resources; promote selected candidates and give the survivors more resources.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 186,
+            "end": 195,
+            "quote": "Scikit-learn also provides the :class:`HalvingGridSearchCV` and\n:class:`HalvingRandomSearchCV` estimators that can be used to\nsearch a parameter space using successive halving [1]_ [2]_. Successive\nhalving (SH) is like a tournament among candidate parameter combinations.\nSH is an iterative selection process where all candidates (the\nparameter combinations) are evaluated with a small amount of resources at\nthe first iteration. Only some of these candidates are selected for the next\niteration, which will be allocated more resources. For parameter tuning, the\nresource is typically the number of training samples, but it can also be an\narbitrary numeric parameter such as `n_estimators` in a random forest.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L186-L195"
+          }
+        ]
+      },
+      {
+        "fact": "Use warm_start=True with the fitted GradientBoosting estimator to add estimators.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 587,
+            "end": 589,
+            "quote": "Both :class:`GradientBoostingRegressor` and :class:`GradientBoostingClassifier`\nsupport ``warm_start=True`` which allows you to add more estimators to an already\nfitted model.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L587-L589"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M20",
+    "type": "multi",
+    "question": "A sensor pipeline uses distance-based imputation. Can neighbors differ for two missing measurements in one row, and how do I evaluate the imputed-data classifier repeatedly on the exact same randomized folds across calls?",
+    "reference_answer": "Yes. For each feature, neighbors need an observed value for that feature, so the sets can differ. For a randomized CV splitter pass an integer random_state so repeated split calls give the same folds.",
+    "required_facts": [
+      {
+        "fact": "Yes. For each feature, neighbors need an observed value for that feature, so the sets can differ.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 193,
+            "end": 201,
+            "quote": "The :class:`KNNImputer` class provides imputation for filling in missing values\nusing the k-Nearest Neighbors approach. By default, a euclidean distance metric\nthat supports missing values,\n:func:`~sklearn.metrics.pairwise.nan_euclidean_distances`, is used to find the\nnearest neighbors. Each missing feature is imputed using values from\n``n_neighbors`` nearest neighbors that have a value for the feature. The\nfeature of the neighbors are averaged uniformly or weighted by distance to each\nneighbor. If a sample has more than one feature missing, then the neighbors for\nthat sample can be different depending on the particular feature being imputed.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L201"
+          }
+        ]
+      },
+      {
+        "fact": "For a randomized CV splitter pass an integer random_state so repeated split calls give the same folds.",
+        "evidence": [
+          {
+            "file": "common_pitfalls.rst",
+            "start": 263,
+            "end": 270,
+            "quote": "(for estimators) or to :term:`split` (for CV splitters) will produce the same\nresults, according to these rules:\n\n- If an integer is passed, calling `fit` or `split` multiple times always\n  yields the same results.\n- If `None` or a `RandomState` instance is passed: `fit` and `split` will\n  yield different results each time they are called, and the succession of\n  calls explores all sources of entropy. `None` is the default value for all",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L263-L270"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M21",
+    "type": "multi",
+    "question": "A regression pipeline is judged by squared loss but my report needs a number in the same units as y. What metric should I report and which samples should be used after selecting hyperparameters?",
+    "reference_answer": "Report RMSE, the square root of MSE, in the units of the target. Evaluate on held-out samples that were not used in grid search.",
+    "required_facts": [
+      {
+        "fact": "Report RMSE, the square root of MSE, in the units of the target.",
+        "evidence": [
+          {
+            "file": "model_evaluation.rst",
+            "start": 2577,
+            "end": 2578,
+            "quote": "Taking the square root of the MSE, called the root mean squared error (RMSE), is another\ncommon metric that provides a measure in the same units as the target variable. RSME is",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2577-L2578"
+          }
+        ]
+      },
+      {
+        "fact": "Evaluate on held-out samples that were not used in grid search.",
+        "evidence": [
+          {
+            "file": "grid_search.rst",
+            "start": 644,
+            "end": 648,
+            "quote": "When evaluating the resulting model it is important to do it on\nheld-out samples that were not seen during the grid search process:\nit is recommended to split the data into a **development set** (to\nbe fed to the :class:`GridSearchCV` instance) and an **evaluation set**\nto compute performance metrics.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L644-L648"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M22",
+    "type": "multi",
+    "question": "A classifier supplies no feature coefficients. How could I still greedily select a subset, and how can a splitter produce separately shuffled train/test draws with repeatable randomness?",
+    "reference_answer": "SequentialFeatureSelector can evaluate subsets without coef_ or feature_importances_. Use ShuffleSplit with an explicit random_state seed.",
+    "required_facts": [
+      {
+        "fact": "SequentialFeatureSelector can evaluate subsets without coef_ or feature_importances_.",
+        "evidence": [
+          {
+            "file": "feature_selection.rst",
+            "start": 309,
+            "end": 314,
+            "quote": "\n  SFS differs from :class:`~sklearn.feature_selection.RFE` and\n  :class:`~sklearn.feature_selection.SelectFromModel` in that it does not\n  require the underlying model to expose a `coef_` or `feature_importances_`\n  attribute. It may however be slower considering that more models need to be\n  evaluated, compared to the other approaches. For example in backward",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L309-L314"
+          }
+        ]
+      },
+      {
+        "fact": "Use ShuffleSplit with an explicit random_state seed.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 488,
+            "end": 494,
+            "quote": "The :class:`ShuffleSplit` iterator will generate a user defined number of\nindependent train / test dataset splits. Samples are first shuffled and\nthen split into a pair of train and test sets.\n\nIt is possible to control the randomness for reproducibility of the\nresults by explicitly seeding the ``random_state`` pseudo random number\ngenerator.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L488-L494"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M23",
+    "type": "multi",
+    "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?",
+    "reference_answer": "Use MissingIndicator with missing_values=-1. Specify features=\"all\" so every input has an indicator. Use permutation importance on held-out data to check the training-based impurity ranking.",
+    "required_facts": [
+      {
+        "fact": "Use MissingIndicator with missing_values=-1.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 277,
+            "end": 286,
+            "quote": "``NaN`` is usually used as the placeholder for missing values. However, it\nenforces the data type to be float. The parameter ``missing_values`` allows to\nspecify other placeholder such as integer. In the following example, we will\nuse ``-1`` as missing values::\n\n  >>> from sklearn.impute import MissingIndicator\n  >>> X = np.array([[-1, -1, 1, 3],\n  ...               [4, -1, 0, -1],\n  ...               [8, -1, 1, 0]])\n  >>> indicator = MissingIndicator(missing_values=-1)",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L277-L286"
+          }
+        ]
+      },
+      {
+        "fact": "Specify features=\"all\" so every input has an indicator.",
+        "evidence": [
+          {
+            "file": "impute.rst",
+            "start": 300,
+            "end": 304,
+            "quote": "The ``features`` parameter can be set to ``'all'`` to return all features\nwhether or not they contain missing values::\n\n  >>> indicator = MissingIndicator(missing_values=-1, features=\"all\")\n  >>> mask_all = indicator.fit_transform(X)",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L300-L304"
+          }
+        ]
+      },
+      {
+        "fact": "Use permutation importance on held-out data to check the training-based impurity ranking.",
+        "evidence": [
+          {
+            "file": "ensemble.rst",
+            "start": 1145,
+            "end": 1152,
+            "quote": "  The impurity-based feature importances computed on tree-based models suffer\n  from two flaws that can lead to misleading conclusions. First they are\n  computed on statistics derived from the training dataset and therefore **do\n  not necessarily inform us on which features are most important to make good\n  predictions on held-out dataset**. Secondly, **they favor high cardinality\n  features**, that is features with many unique values.\n  :ref:`permutation_importance` is an alternative to impurity-based feature\n  importance that does not suffer from these flaws. These two methods of",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1145-L1152"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "M24",
+    "type": "multi",
+    "question": "For a class-probability service with limited memory, how can I keep a single calibrated model and use CV predictions to fit its calibrator? What makes shuffled validation risky for timestamped articles?",
+    "reference_answer": "Use ensemble=False. The calibrator learns from out-of-fold predictions, and one full-data classifier-calibrator pair serves predictions. Randomly shuffling timestamped articles can make train and validation examples artificially similar in time, inflating validation performance.",
+    "required_facts": [
+      {
+        "fact": "Use ensemble=False. The calibrator learns from out-of-fold predictions, and one full-data classifier-calibrator pair serves predictions.",
+        "evidence": [
+          {
+            "file": "calibration.rst",
+            "start": 179,
+            "end": 194,
+            "quote": "When `ensemble=False`, cross-validation is used to obtain 'unbiased'\npredictions for all the data, via\n:func:`~sklearn.model_selection.cross_val_predict`.\nThese unbiased predictions are then used to train the calibrator. The attribute\n`calibrated_classifiers_` consists of only one `(classifier, calibrator)`\ncouple where the classifier is the `base_estimator` trained on all the data.\nIn this case the output of :term:`predict_proba` for\n:class:`CalibratedClassifierCV` is the predicted probabilities obtained\nfrom the single `(classifier, calibrator)` couple.\n\nThe main advantage of `ensemble=True` is to benefit from the traditional\nensembling effect (similar to :ref:`bagging`). The resulting ensemble should\nboth be well calibrated and slightly more accurate than with `ensemble=False`.\nThe main advantage of using `ensemble=False` is computational: it reduces the\noverall fit time by training only a single base classifier and calibrator\npair, decreases the final model size and increases prediction speed.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L179-L194"
+          }
+        ]
+      },
+      {
+        "fact": "Randomly shuffling timestamped articles can make train and validation examples artificially similar in time, inflating validation performance.",
+        "evidence": [
+          {
+            "file": "cross_validation.rst",
+            "start": 911,
+            "end": 918,
+            "quote": "If the data ordering is not arbitrary (e.g. samples with the same class label\nare contiguous), shuffling it first may be essential to get a meaningful cross-\nvalidation result. However, the opposite may be true if the samples are not\nindependently and identically distributed. For example, if samples correspond\nto news articles, and are ordered by their time of publication, then shuffling\nthe data will likely lead to a model that is overfit and an inflated validation\nscore: it will be tested on samples that are artificially similar (close in\ntime) to training samples.",
+            "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L911-L918"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "U01",
+    "type": "unanswerable",
+    "question": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?",
+    "reference_answer": "Insufficient evidence. The guide explains how the winning configuration is selected. Its identity requires the fitted search result or the run's scores.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "grid_search.rst",
+        "start": 69,
+        "end": 71,
+        "quote": "The :class:`GridSearchCV` instance implements the usual estimator API: when\n\"fitting\" it on a dataset all the possible combinations of parameter values are\nevaluated and the best combination is retained.",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L69-L71"
+      }
+    ],
+    "missing_information": "The guide explains how the winning configuration is selected. Its identity requires the fitted search result or the run's scores."
+  },
+  {
+    "id": "U02",
+    "type": "unanswerable",
+    "question": "My deployed text model encodes the merchant field with OneHotEncoder. Give the exact output column index for merchant QX-917.",
+    "reference_answer": "Insufficient evidence. Learned categories depend on the training data. The fitted encoder, its ordering and configuration are missing.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "preprocessing.rst",
+        "start": 599,
+        "end": 600,
+        "quote": "By default, the values each feature can take is inferred automatically\nfrom the dataset and can be found in the ``categories_`` attribute::",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L599-L600"
+      }
+    ],
+    "missing_information": "Learned categories depend on the training data. The fitted encoder, its ordering and configuration are missing."
+  },
+  {
+    "id": "U03",
+    "type": "unanswerable",
+    "question": "A KNN imputer is filling the first glucose reading in my CSV. What exact floating-point value will it write?",
+    "reference_answer": "Insufficient evidence. The value depends on the row, fitted training neighbors and weighting. Their values are absent.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "impute.rst",
+        "start": 193,
+        "end": 201,
+        "quote": "The :class:`KNNImputer` class provides imputation for filling in missing values\nusing the k-Nearest Neighbors approach. By default, a euclidean distance metric\nthat supports missing values,\n:func:`~sklearn.metrics.pairwise.nan_euclidean_distances`, is used to find the\nnearest neighbors. Each missing feature is imputed using values from\n``n_neighbors`` nearest neighbors that have a value for the feature. The\nfeature of the neighbors are averaged uniformly or weighted by distance to each\nneighbor. If a sample has more than one feature missing, then the neighbors for\nthat sample can be different depending on the particular feature being imputed.",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L201"
+      }
+    ],
+    "missing_information": "The value depends on the row, fitted training neighbors and weighting. Their values are absent."
+  },
+  {
+    "id": "U04",
+    "type": "unanswerable",
+    "question": "Will switching this deployed classifier to isotonic calibration raise its AUROC by at least 0.02 on next month's traffic?",
+    "reference_answer": "Insufficient evidence. The method can change ranking through ties. A numerical change on future traffic requires predictions and labels from that population.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "calibration.rst",
+        "start": 256,
+        "end": 264,
+        "quote": ".. note:: Impact on ranking metrics like AUC\n\n    It is generally expected that calibration does not affect ranking metrics such as\n    ROC-AUC. However, these metrics might differ after calibration when using\n    `method=\"isotonic\"` since isotonic regression introduces ties in the predicted\n    probabilities. This can be seen as within the uncertainty of the model predictions.\n    In case, you strictly want to keep the ranking and thus AUC scores, use\n    `method=\"sigmoid\"` which is a strictly monotonic transformation and thus keeps\n    the ranking.",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L256-L264"
+      }
+    ],
+    "missing_information": "The method can change ranking through ties. A numerical change on future traffic requires predictions and labels from that population."
+  },
+  {
+    "id": "U05",
+    "type": "unanswerable",
+    "question": "A production report shows balanced accuracy of 0.82. How many false positives were there in its positive-versus-negative confusion matrix?",
+    "reference_answer": "Insufficient evidence. Balanced accuracy averages two rates. The single score does not identify the individual rates or class counts.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "model_evaluation.rst",
+        "start": 693,
+        "end": 702,
+        "quote": "In the binary case, balanced accuracy is equal to the arithmetic mean of\n`sensitivity <https://en.wikipedia.org/wiki/Sensitivity_and_specificity>`_\n(true positive rate) and `specificity\n<https://en.wikipedia.org/wiki/Sensitivity_and_specificity>`_ (true negative\nrate), or the area under the ROC curve with binary predictions rather than\nscores:\n\n.. math::\n\n   \\texttt{balanced-accuracy} = \\frac{1}{2}\\left( \\frac{TP}{TP + FN} + \\frac{TN}{TN + FP}\\right )",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L693-L702"
+      }
+    ],
+    "missing_information": "Balanced accuracy averages two rates. The single score does not identify the individual rates or class counts."
+  },
+  {
+    "id": "U06",
+    "type": "unanswerable",
+    "question": "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?",
+    "reference_answer": "Insufficient evidence. R-squared gives a ratio to target variation. Target variation and the corresponding sample normalization or the observed residuals are missing.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "model_evaluation.rst",
+        "start": 2448,
+        "end": 2456,
+        "quote": "If :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample\nand :math:`y_i` is the corresponding true value for total :math:`n` samples,\nthe estimated :math:`R^2` is defined as:\n\n.. math::\n\n  R^2(y, \\hat{y}) = 1 - \\frac{\\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2}{\\sum_{i=1}^{n} (y_i - \\bar{y})^2}\n\nwhere :math:`\\bar{y} = \\frac{1}{n} \\sum_{i=1}^{n} y_i` and :math:`\\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2 = \\sum_{i=1}^{n} \\epsilon_i^2`.",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2448-L2456"
+      }
+    ],
+    "missing_information": "R-squared gives a ratio to target variation. Target variation and the corresponding sample normalization or the observed residuals are missing."
+  },
+  {
+    "id": "U07",
+    "type": "unanswerable",
+    "question": "For HistGradientBoostingClassifier, which child receives a missing measurement at node 17 of my fitted tree?",
+    "reference_answer": "Insufficient evidence. Training learns routing per split. The direction at this node requires the fitted tree or its training information.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "ensemble.rst",
+        "start": 181,
+        "end": 188,
+        "quote": ":class:`HistGradientBoostingClassifier` and\n:class:`HistGradientBoostingRegressor` have built-in support for missing\nvalues (NaNs).\n\nDuring training, the tree grower learns at each split point whether samples\nwith missing values should go to the left or right child, based on the\npotential gain. When predicting, samples with missing values are assigned to\nthe left or right child consequently::",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L181-L188"
+      }
+    ],
+    "missing_information": "Training learns routing per split. The direction at this node requires the fitted tree or its training information."
+  },
+  {
+    "id": "U08",
+    "type": "unanswerable",
+    "question": "My search used n_jobs=-1 on four hosts. How many seconds will the next 12-configuration run take?",
+    "reference_answer": "Insufficient evidence. Parallel fitting is documented, but workload size, hardware, scheduling and measured fit times for this run are missing.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "grid_search.rst",
+        "start": 653,
+        "end": 659,
+        "quote": "Parallelism\n-----------\n\nThe parameter search tools evaluate each parameter combination on each data\nfold independently. Computations can be run in parallel by using the keyword\n``n_jobs=-1``. See function signature for more details, and also the Glossary\nentry for :term:`n_jobs`.",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L653-L659"
+      }
+    ],
+    "missing_information": "Parallel fitting is documented, but workload size, hardware, scheduling and measured fit times for this run are missing."
+  },
+  {
+    "id": "U09",
+    "type": "unanswerable",
+    "question": "Which scikit-learn release after 1.6.1 first changed the default for the account-tier encoder in our internal fork?",
+    "reference_answer": "Insufficient evidence. The snapshot describes upstream encoding behavior. A later release history and the internal fork's changes are outside the corpus.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "preprocessing.rst",
+        "start": 580,
+        "end": 586,
+        "quote": "Another possibility to convert categorical features to features that can be used\nwith scikit-learn estimators is to use a one-of-K, also known as one-hot or\ndummy encoding.\nThis type of encoding can be obtained with the :class:`OneHotEncoder`,\nwhich transforms each categorical feature with\n``n_categories`` possible values into ``n_categories`` binary features, with\none of them 1, and all others 0.",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L580-L586"
+      }
+    ],
+    "missing_information": "The snapshot describes upstream encoding behavior. A later release history and the internal fork's changes are outside the corpus."
+  },
+  {
+    "id": "U10",
+    "type": "unanswerable",
+    "question": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?",
+    "reference_answer": "Insufficient evidence. The y coordinate supplies a fraction. The number of examples in that bin is missing.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "calibration.rst",
+        "start": 53,
+        "end": 56,
+        "quote": "In scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L53-L56"
+      }
+    ],
+    "missing_information": "The y coordinate supplies a fraction. The number of examples in that bin is missing."
+  },
+  {
+    "id": "U11",
+    "type": "unanswerable",
+    "question": "The deployed selector kept four input columns. What were their original names in yesterday's lab result?",
+    "reference_answer": "Insufficient evidence. Names can be inspected from a fitted preprocessing pipeline. The actual fitted selector and input feature names are missing.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "compose.rst",
+        "start": 129,
+        "end": 142,
+        "quote": "``get_feature_names_out()`` method, just like all transformers. You can use\npipeline slicing to get the feature names going into each step::\n\n    >>> from sklearn.datasets import load_iris\n    >>> from sklearn.linear_model import LogisticRegression\n    >>> from sklearn.feature_selection import SelectKBest\n    >>> iris = load_iris()\n    >>> pipe = Pipeline(steps=[\n    ...    ('select', SelectKBest(k=2)),\n    ...    ('clf', LogisticRegression())])\n    >>> pipe.fit(iris.data, iris.target)\n    Pipeline(steps=[('select', SelectKBest(...)), ('clf', LogisticRegression(...))])\n    >>> pipe[:-1].get_feature_names_out()\n    array(['x2', 'x3'], ...)",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L129-L142"
+      }
+    ],
+    "missing_information": "Names can be inspected from a fitted preprocessing pipeline. The actual fitted selector and input feature names are missing."
+  },
+  {
+    "id": "U12",
+    "type": "unanswerable",
+    "question": "Our team says missing entries were encoded by a negative integer before imputation. Which sentinel did our ingestion job actually use?",
+    "reference_answer": "Insufficient evidence. The placeholder is configurable and minus one is only an example. The ingestion configuration or observed schema is missing.",
+    "required_facts": [],
+    "related_evidence": [
+      {
+        "file": "impute.rst",
+        "start": 277,
+        "end": 280,
+        "quote": "``NaN`` is usually used as the placeholder for missing values. However, it\nenforces the data type to be float. The parameter ``missing_values`` allows to\nspecify other placeholder such as integer. In the following example, we will\nuse ``-1`` as missing values::",
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L277-L280"
+      }
+    ],
+    "missing_information": "The placeholder is configurable and minus one is only an example. The ingestion configuration or observed schema is missing."
+  }
+]

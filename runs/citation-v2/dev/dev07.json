@@ -1,0 +1,98 @@
+{
+  "id": "dev07",
+  "question": "With pipeline caching on, how do I inspect the fitted transformer, and which preprocessing method should I call on test observations?",
+  "before": "With caching enabled, the transformer instance passed to the pipeline is cloned before fitting, so you cannot inspect that original instance directly—accessing it (e.g., `pca2`) raises an `AttributeError` because it remains unfitted [E1]. Instead, inspect the fitted transformer via the pipeline's `named_steps` attribute, e.g., `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1].\n\nFor test observations, call `transform` (not `fit` or `fit_transform`): preprocessing should be learned from the training set and applied to held-out data, using `fit_transform` on train and `transform` on test [E2][E4].",
+  "after": "With caching enabled, the transformer instance passed to the pipeline is cloned before fitting, so you cannot inspect that original instance directly—accessing it (e.g., `pca2`) raises an `AttributeError` because it remains unfitted [E1]. Instead, inspect the fitted transformer via the pipeline's `named_steps` attribute, e.g., `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1].\n\nFor test observations, call `transform` (not `fit` or `fit_transform`): preprocessing should be learned from the training set and applied to held-out data, using `fit_transform` on train and `transform` on test [E2][E4].",
+  "body_sha256": "2e29aedd97cdbd83477bb0ead506184e117ae9815f57e200cd76e98d533c535f",
+  "context_sha256": "59623ba5ce6d0bb661718594555cebb3fa3e96b9bb5dccd0e39c20afebb9b9e8",
+  "units": [
+    {
+      "u": 1,
+      "text": "With caching enabled, the transformer instance passed to the pipeline is cloned before fitting, so you cannot inspect that original instance directly—accessing it (e.g., `pca2`) raises an `AttributeError` because it remains unfitted",
+      "start": 233,
+      "end": 237,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "Instead, inspect the fitted transformer via the pipeline's `named_steps` attribute, e.g., `cached_pipe.named_steps['reduce_dim'].components_.shape`",
+      "start": 387,
+      "end": 391,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "For test observations, call `transform` (not `fit` or `fit_transform`): preprocessing should be learned from the training set and applied to held-out data, using `fit_transform` on train and `transform` on test",
+      "start": 605,
+      "end": 613,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E2",
+      "E4"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 states caching clones transformers, original instance unfitted and raises AttributeError."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 shows inspecting fitted transformer via cached_pipe.named_steps['reduce_dim'].components_.shape."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 and E4 both state preprocessing learned on train, applied via transform on test."
+    }
+  ],
+  "calls": [
+    "dev-dev07-edit-0",
+    "dev-dev07-audit-1-3-0"
+  ]
+}

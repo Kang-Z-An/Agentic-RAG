@@ -1,0 +1,63 @@
+{
+  "repository": "https://github.com/scikit-learn/scikit-learn",
+  "version": "1.6.1",
+  "revision": "f159b78dc59f250cdde8fe391a21f0bc871960ad",
+  "license": "BSD-3-Clause",
+  "sources": [
+    {
+      "file": "common_pitfalls.rst",
+      "path": "doc/common_pitfalls.rst",
+      "sha256": "6e87d4dcdea788281e15c636dc5b84c07ac29589a71e4164ab85fce94648dca6"
+    },
+    {
+      "file": "cross_validation.rst",
+      "path": "doc/modules/cross_validation.rst",
+      "sha256": "30fce89a60c7905c134eb9f66709578e4fe85aff082f49241ce796acddb77657"
+    },
+    {
+      "file": "grid_search.rst",
+      "path": "doc/modules/grid_search.rst",
+      "sha256": "7ae3163c888003fb7b56f8846fe5f5a521b4d46214c5869e053bbf71c5b0a7bb"
+    },
+    {
+      "file": "compose.rst",
+      "path": "doc/modules/compose.rst",
+      "sha256": "3d3f58ed92d9300cf0faa893d9b309ad0576f93f6a4501847f64fedecec953f7"
+    },
+    {
+      "file": "preprocessing.rst",
+      "path": "doc/modules/preprocessing.rst",
+      "sha256": "92584b6586b422327b2ed65b3a80506aa07eaa849eec9cef5280f8cea431c681"
+    },
+    {
+      "file": "impute.rst",
+      "path": "doc/modules/impute.rst",
+      "sha256": "30927ef46c9c56eaa786aaa6a4cd781ed387308a5bb334f3aefd85f3783a86fb"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "path": "doc/modules/model_evaluation.rst",
+      "sha256": "f925d51b7981a45b2e100e69b8cd045f66bbc1ba0edffac6b3c74ec01206f227"
+    },
+    {
+      "file": "calibration.rst",
+      "path": "doc/modules/calibration.rst",
+      "sha256": "fcceb4d28047e456059cfe49168dfa6a91cf2fd793a56fe373725096bab5f063"
+    },
+    {
+      "file": "feature_selection.rst",
+      "path": "doc/modules/feature_selection.rst",
+      "sha256": "9d426cf0e37843d2447a17da626894aa1c1e7fe31ec1b1d1ccda766e8ddf4535"
+    },
+    {
+      "file": "ensemble.rst",
+      "path": "doc/modules/ensemble.rst",
+      "sha256": "24f886ac482f3c866e2cc7718caa37694fece73b9f23d74755b9010b98f8c8c6"
+    },
+    {
+      "file": "COPYING",
+      "path": "COPYING",
+      "sha256": "75684d16f4662ab842ed5af9482ac01939aee83c8243d89993616d959d3053f8"
+    }
+  ]
+}

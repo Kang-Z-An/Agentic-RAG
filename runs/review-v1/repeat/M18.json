@@ -1,0 +1,20 @@
+{
+  "id": "M18",
+  "question": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M18.json",
+  "passages_sha256": "b8d6d38f3f776966e65de35232ade48e9e984681c81f207831b2a6a3a4f8a370",
+  "context_sha256": "20dfc755f95134ade410a97ad434a39b37b70bf7c31c6f6fa5fea82894c173da",
+  "evidence_tokens": 1828,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M18-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use `DummyClassifier(strategy='prior')`: it predicts the class maximizing the class prior (like `most_frequent`) and its `predict_proba` returns the class prior [E1][E3].\n\nTo retain each fitted baseline and the test indices during CV, use `cross_validate` with `return_estimator=True` and `return_indices=True` [E2][E4]. The returned dict then includes the fitted estimators and the train/test split indices for each CV split [E2][E4].\n\nNote: the excerpts do not show the exact key names for the estimator/indices entries in the returned dict, so those specific key names cannot be determined from the supplied documentation.",
+  "complete": true
+}

@@ -1,0 +1,7 @@
+pipeline,strict_of_60,grounded_of_60,cite_pct,correct,supportable,p50_s,p95_s
+Direct BM25,44,57,65.8,192,292,1.43,2.71
+Whole rewrite,45,54,64.9,192,296,2.33,3.59
+Split BM25,52,55,68.4,188,275,2.38,3.34
+Split + fusion,50,57,65.3,173,265,2.19,3.33
+Split + review,54,56,69.3,194,280,3.10,5.57
+Review + citation edit,54,56,74.3,208,280,3.96,6.52

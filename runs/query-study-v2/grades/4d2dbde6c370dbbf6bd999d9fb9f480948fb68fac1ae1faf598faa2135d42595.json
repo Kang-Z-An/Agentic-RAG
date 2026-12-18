@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E3 documents n_iter as the computation budget, and E2 documents clf__C syntax.",
+  "calls": [
+    "judge-4d2dbde6c370dbbf6bd999d9fb9f480948fb68fac1ae1faf598faa2135d42595-0"
+  ]
+}

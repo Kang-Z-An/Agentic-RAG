@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "sealed_at_utc": "2026-11-19T09:56:49.157143+00:00",
+  "sha256": {
+    "evaluation/v1/questions.json": "eb68f9e9a58f9bed5257c21c401616f5856724978709582017a16e63e7be4468",
+    "evaluation/v1/gold.json": "e9497a800dec436d3fd8d96ff60d3d687d9349e80bd8b5965f0c63b5d5da9a60",
+    "evaluation/v1/protocol.md": "11c9d87284a5f2cfe6214f63567ff6571d446488e86f7c147ec2bbc564819688",
+    "pilots/sklearn-v1/manifest.json": "bb23ef11a697b6c064e5ad1a770d571e8ca537c60be9d5a15899e42d2b2936a9",
+    "pilots/sklearn-v1/development.json": "5b3fd57c75b3970cc91fd208a4ebd24f063cd86844c4c4f0987b43b3ee64d652"
+  }
+}

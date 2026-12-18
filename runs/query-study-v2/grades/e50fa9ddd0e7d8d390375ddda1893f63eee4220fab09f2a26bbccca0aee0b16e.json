@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states that entry [2,0] counts true class 2 predicted as class 0, and the cited E5 explicitly defines entry i,j as observations actually in group i predicted as group j.",
+  "calls": [
+    "judge-e50fa9ddd0e7d8d390375ddda1893f63eee4220fab09f2a26bbccca0aee0b16e-0"
+  ]
+}

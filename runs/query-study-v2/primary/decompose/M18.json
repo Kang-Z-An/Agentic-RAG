@@ -1,0 +1,70 @@
+{
+  "id": "M18",
+  "question": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?",
+  "queries": [
+    "DummyClassifier strategy most_frequent predict_proba class prior probabilities",
+    "cross-validation retain fitted estimators and test indices return_estimator return_indices"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 3121,
+      "end": 3152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3121-L3152",
+      "body": "  set class distribution.\n- ``most_frequent`` always predicts the most frequent label in the training set.\n- ``prior`` always predicts the class that maximizes the class prior\n  (like ``most_frequent``) and ``predict_proba`` returns the class prior.\n- ``uniform`` generates predictions uniformly at random.\n- ``constant`` always predicts a constant label that is provided by the user.\n   A major motivation of this method is F1-scoring, when the positive class\n   is in the minority.\n\nNote that with all these strategies, the ``predict`` method completely ignores\nthe input data!\n\nTo illustrate :class:`DummyClassifier`, first let's create an imbalanced\ndataset::\n\n  >>> from sklearn.datasets import load_iris\n  >>> from sklearn.model_selection import train_test_split\n  >>> X, y = load_iris(return_X_y=True)\n  >>> y[y != 1] = -1\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0)\n\nNext, let's compare the accuracy of ``SVC`` and ``most_frequent``::\n\n  >>> from sklearn.dummy import DummyClassifier\n  >>> from sklearn.svm import SVC\n  >>> clf = SVC(kernel='linear', C=1).fit(X_train, y_train)\n  >>> clf.score(X_test, y_test)\n  0.63...\n  >>> clf = DummyClassifier(strategy='most_frequent', random_state=0)\n  >>> clf.fit(X_train, y_train)\n  DummyClassifier(random_state=0, strategy='most_frequent')\n  >>> clf.score(X_test, y_test)",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+      "body": "\nAnd for multiple metric evaluation, the return value is a dict with the\nfollowing keys -\n``['test_<scorer1_name>', 'test_<scorer2_name>', 'test_<scorer...>', 'fit_time', 'score_time']``\n\n``return_train_score`` is set to ``False`` by default to save computation time.\nTo evaluate the scores on the training set as well you need to set it to\n``True``. You may also retain the estimator fitted on each training set by\nsetting ``return_estimator=True``. Similarly, you may set\n`return_indices=True` to retain the training and testing indices used to split\nthe dataset into train and test sets for each cv split.\n\nThe multiple metrics can be specified either as a list, tuple or set of\npredefined scorer names::\n\n    >>> from sklearn.model_selection import cross_validate\n    >>> from sklearn.metrics import recall_score\n    >>> scoring = ['precision_macro', 'recall_macro']\n    >>> clf = svm.SVC(kernel='linear', C=1, random_state=0)\n    >>> scores = cross_validate(clf, X, y, scoring=scoring)\n    >>> sorted(scores.keys())\n    ['fit_time', 'score_time', 'test_precision_macro', 'test_recall_macro']\n    >>> scores['test_recall_macro']\n    array([0.96..., 1.  ..., 0.96..., 0.96..., 1.        ])\n\nOr as a dict mapping scorer name to a predefined or custom scoring function::\n\n    >>> from sklearn.metrics import make_scorer\n    >>> scoring = {'prec_macro': 'precision_macro',\n    ...            'rec_macro': make_scorer(recall_score, average='macro')}\n    >>> scores = cross_validate(clf, X, y, scoring=scoring,\n    ...                         cv=5, return_train_score=True)",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 3097,
+      "end": 3128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3097-L3128",
+      "body": "\nClustering metrics\n==================\n\n.. currentmodule:: sklearn.metrics\n\nThe :mod:`sklearn.metrics` module implements several loss, score, and utility\nfunctions to measure clustering performance. For more information see the\n:ref:`clustering_evaluation` section for instance clustering, and\n:ref:`biclustering_evaluation` for biclustering.\n\n.. _dummy_estimators:\n\n\nDummy estimators\n=================\n\n.. currentmodule:: sklearn.dummy\n\nWhen doing supervised learning, a simple sanity check consists of comparing\none's estimator against simple rules of thumb. :class:`DummyClassifier`\nimplements several such simple strategies for classification:\n\n- ``stratified`` generates random predictions by respecting the training\n  set class distribution.\n- ``most_frequent`` always predicts the most frequent label in the training set.\n- ``prior`` always predicts the class that maximizes the class prior\n  (like ``most_frequent``) and ``predict_proba`` returns the class prior.\n- ``uniform`` generates predictions uniformly at random.\n- ``constant`` always predicts a constant label that is provided by the user.\n   A major motivation of this method is F1-scoring, when the positive class\n   is in the minority.",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+      "body": "    >>> from sklearn.pipeline import make_pipeline\n    >>> clf = make_pipeline(preprocessing.StandardScaler(), svm.SVC(C=1))\n    >>> cross_val_score(clf, X, y, cv=cv)\n    array([0.977..., 0.933..., 0.955..., 0.933..., 0.977...])\n\n  See :ref:`combining_estimators`.\n\n\n.. _multimetric_cross_validation:\n\nThe cross_validate function and multiple metric evaluation\n----------------------------------------------------------\n\nThe :func:`cross_validate` function differs from :func:`cross_val_score` in\ntwo ways:\n\n- It allows specifying multiple metrics for evaluation.\n\n- It returns a dict containing fit-times, score-times\n  (and optionally training scores, fitted estimators, train-test split indices)\n  in addition to the test score.\n\nFor single metric evaluation, where the scoring parameter is a string,\ncallable or None, the keys will be - ``['test_score', 'fit_time', 'score_time']``\n\nAnd for multiple metric evaluation, the return value is a dict with the\nfollowing keys -\n``['test_<scorer1_name>', 'test_<scorer2_name>', 'test_<scorer...>', 'fit_time', 'score_time']``\n\n``return_train_score`` is set to ``False`` by default to save computation time.\nTo evaluate the scores on the training set as well you need to set it to\n``True``. You may also retain the estimator fitted on each training set by",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+      "body": "\n  * for classification metrics only: whether the python function you provided requires\n    continuous decision certainties. If the scoring function only accepts probability\n    estimates (e.g. :func:`metrics.log_loss`), then one needs to set the parameter\n    `response_method=\"predict_proba\"`. Some scoring\n    functions do not necessarily require probability estimates but rather non-thresholded\n    decision values (e.g. :func:`metrics.roc_auc_score`). In this case, one can provide a\n    list (e.g., `response_method=[\"decision_function\", \"predict_proba\"]`),\n    and scorer will use the first available method, in the order given in the list,\n    to compute the scores.\n\n  * any additional parameters of the scoring function, such as ``beta`` or ``labels``.\n\n  Here is an example of building custom scorers, and of using the\n  ``greater_is_better`` parameter::\n\n      >>> import numpy as np\n      >>> def my_custom_loss_func(y_true, y_pred):\n      ...     diff = np.abs(y_true - y_pred).max()\n      ...     return np.log1p(diff)\n      ...\n      >>> # score will negate the return value of my_custom_loss_func,\n      >>> # which will be np.log(2), 0.693, given the values for X\n      >>> # and y defined below.\n      >>> score = make_scorer(my_custom_loss_func, greater_is_better=False)\n      >>> X = [[1], [1]]\n      >>> y = [0, 1]\n      >>> from sklearn.dummy import DummyClassifier\n      >>> clf = DummyClassifier(strategy='most_frequent', random_state=0)\n      >>> clf = clf.fit(X, y)\n      >>> my_custom_loss_func(y, clf.predict(X))\n      0.69...",
+      "label": "E5"
+    }
+  ],
+  "answer": "Use `DummyClassifier(strategy='prior')`: it predicts the class maximizing the class prior (like `most_frequent`) and `predict_proba` returns the class prior [E1][E3].\n\nTo retain each fitted baseline and the test indices during CV, use `cross_validate` with `return_estimator=True` and `return_indices=True` [E2][E4]. `cross_validate` returns a dict that can optionally include fitted estimators and train-test split indices [E4], and setting `return_estimator=True` retains the estimator fitted on each training set while `return_indices=True` retains the training and testing indices for each CV split [E2].\n\nNot determinable from the excerpts: the exact key names under which the estimators and indices are stored in the returned dict (the excerpts only describe the option flags, not those key names).",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M18-plan-0",
+    "primary-decompose-M18-answer-0"
+  ],
+  "evidence_tokens": 1828,
+  "online_ms": 2615.08
+}

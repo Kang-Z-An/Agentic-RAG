@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly cites E1/E3 for DummyClassifier(strategy='prior') and E2/E4 for return_estimator and return_indices, and appropriately notes the missing key names.",
+  "calls": [
+    "judge-8258bd4a1399d68d33bb1cab22ceeb1edcf51d903f704c5180c3e1eb53498eac-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate correctly cites E3 for approximate preservation, but the second criterion about calibration consequences is not supported by any cited excerpt.",
+  "calls": [
+    "judge-fdbe2fa28f6bd2b4f8fe17cffe8ba0f4e882fc79227f7a217776048e204bb90f-0"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "M12",
+  "question": "A fitted ensemble is used to rank five candidate classes per query, and a case counts if its true class is in the top two. Which metric implements this and how does ensemble-mode CalibratedClassifierCV aggregate fold probabilities before ranking?",
+  "baseline": "runs/query-study-v2/primary/decompose/M12.json",
+  "passages_sha256": "c53481f0342ccf34b91dab17118aeee04170eff3e762df847dee56df09deaf56",
+  "context_sha256": "ac849a4799d2f2001e3872893e82484aca967882a14b40561eac598f50021e53",
+  "evidence_tokens": 2028,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M12-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The metric is **top-k accuracy** (`top_k_accuracy_score`), with k=2: a prediction counts as correct if the true label is among the k highest predicted scores, and accuracy_score is the special case k=1 [E1][E3]. It covers binary and multiclass but not multilabel [E1][E3].\n\nIn ensemble mode (`ensemble=True`), `CalibratedClassifierCV` trains k (classifier, calibrator) couples across CV splits, and the main instance's `predict_proba` output is the **average of the predicted probabilities of the k estimators** in `calibrated_classifiers_` [E2]. Ranking would then be done on these averaged probabilities (the docs state `predict` picks the highest-probability class) [E2].\n\nNote: the excerpts do not explicitly state that top-k ranking is applied to the averaged ensemble probabilities; that combination is inferred, not directly documented.",
+  "complete": true
+}

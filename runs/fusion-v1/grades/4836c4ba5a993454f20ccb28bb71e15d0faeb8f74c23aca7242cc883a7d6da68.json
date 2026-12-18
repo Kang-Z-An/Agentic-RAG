@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies SelectFromModel and the high-cardinality bias, both supported by the cited excerpts.",
+  "calls": [
+    "judge-4836c4ba5a993454f20ccb28bb71e15d0faeb8f74c23aca7242cc883a7d6da68-0"
+  ],
+  "reused_verdict": false
+}

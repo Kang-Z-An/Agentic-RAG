@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies cross_validate for multiple metrics and fit time, and explains the negation convention, with both claims supported by the cited excerpts.",
+  "calls": [
+    "judge-a87c34c8690b0385830701bc0ea2981af082731e59e12b12b70e2f7b1c28482c-0"
+  ]
+}

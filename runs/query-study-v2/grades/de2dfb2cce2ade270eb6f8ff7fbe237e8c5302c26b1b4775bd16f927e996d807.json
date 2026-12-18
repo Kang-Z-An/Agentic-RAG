@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states that FP cannot be determined from balanced accuracy alone and cites the definition showing it depends on multiple counts.",
+  "calls": [
+    "judge-de2dfb2cce2ade270eb6f8ff7fbe237e8c5302c26b1b4775bd16f927e996d807-0"
+  ]
+}

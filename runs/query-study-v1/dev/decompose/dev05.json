@@ -1,0 +1,54 @@
+{
+  "id": "dev05",
+  "question": "How can IterativeImputer produce several different imputations for the same input matrix?",
+  "queries": [
+    "IterativeImputer multiple imputations different results sample_posterior random_state",
+    "IterativeImputer multiple imputation variability sample_posterior"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "impute.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+      "body": "See :ref:`sphx_glr_auto_examples_impute_plot_iterative_imputer_variants_comparison.py`.\n\n\n.. _multiple_imputation:\n\nMultiple vs. Single Imputation\n------------------------------\n\nIn the statistics community, it is common practice to perform multiple\nimputations, generating, for example, ``m`` separate imputations for a single\nfeature matrix. Each of these ``m`` imputations is then put through the\nsubsequent analysis pipeline (e.g. feature engineering, clustering, regression,\nclassification). The ``m`` final analysis results (e.g. held-out validation\nerrors) allow the data scientist to obtain understanding of how analytic\nresults may differ as a consequence of the inherent uncertainty caused by the\nmissing values. The above practice is called multiple imputation.\n\nOur implementation of :class:`IterativeImputer` was inspired by the R MICE\npackage (Multivariate Imputation by Chained Equations) [1]_, but differs from\nit by returning a single imputation instead of multiple imputations.  However,\n:class:`IterativeImputer` can also be used for multiple imputations by applying\nit repeatedly to the same dataset with different random seeds when\n``sample_posterior=True``. See [2]_, chapter 4 for more discussion on multiple\nvs. single imputations.\n\nIt is still an open problem as to how useful single vs. multiple imputation is\nin the context of prediction and classification when the user is not\ninterested in measuring uncertainty due to missing values.\n\nNote that a call to the ``transform`` method of :class:`IterativeImputer` is\nnot allowed to change the number of samples. Therefore multiple imputations\ncannot be achieved by a single call to ``transform``.",
+      "label": "E1"
+    },
+    {
+      "file": "impute.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+      "body": "    >>> from sklearn.impute import IterativeImputer\n    >>> imp = IterativeImputer(max_iter=10, random_state=0)\n    >>> imp.fit([[1, 2], [3, 6], [4, 8], [np.nan, 3], [7, np.nan]])\n    IterativeImputer(random_state=0)\n    >>> X_test = [[np.nan, 2], [6, np.nan], [np.nan, 6]]\n    >>> # the model learns that the second feature is double the first\n    >>> print(np.round(imp.transform(X_test)))\n    [[ 1.  2.]\n     [ 6. 12.]\n     [ 3.  6.]]\n\nBoth :class:`SimpleImputer` and :class:`IterativeImputer` can be used in a\nPipeline as a way to build a composite estimator that supports imputation.\nSee :ref:`sphx_glr_auto_examples_impute_plot_missing_values.py`.\n\nFlexibility of IterativeImputer\n-------------------------------\n\nThere are many well-established imputation packages in the R data science\necosystem: Amelia, mi, mice, missForest, etc. missForest is popular, and turns\nout to be a particular instance of different sequential imputation algorithms\nthat can all be implemented with :class:`IterativeImputer` by passing in\ndifferent regressors to be used for predicting missing feature values. In the\ncase of missForest, this regressor is a Random Forest.\nSee :ref:`sphx_glr_auto_examples_impute_plot_iterative_imputer_variants_comparison.py`.\n\n\n.. _multiple_imputation:\n\nMultiple vs. Single Imputation\n------------------------------\n",
+      "label": "E2"
+    },
+    {
+      "file": "impute.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+      "body": "\nA more sophisticated approach is to use the :class:`IterativeImputer` class,\nwhich models each feature with missing values as a function of other features,\nand uses that estimate for imputation. It does so in an iterated round-robin\nfashion: at each step, a feature column is designated as output ``y`` and the\nother feature columns are treated as inputs ``X``. A regressor is fit on ``(X,\ny)`` for known ``y``. Then, the regressor is used to predict the missing values\nof ``y``.  This is done for each feature in an iterative fashion, and then is\nrepeated for ``max_iter`` imputation rounds. The results of the final\nimputation round are returned.\n\n.. note::\n\n   This estimator is still **experimental** for now: default parameters or\n   details of behaviour might change without any deprecation cycle. Resolving\n   the following issues would help stabilize :class:`IterativeImputer`:\n   convergence criteria (:issue:`14338`) and default estimators\n   (:issue:`13286`). To use it, you need to explicitly import\n   ``enable_iterative_imputer``.\n\n::\n\n    >>> import numpy as np\n    >>> from sklearn.experimental import enable_iterative_imputer\n    >>> from sklearn.impute import IterativeImputer\n    >>> imp = IterativeImputer(max_iter=10, random_state=0)\n    >>> imp.fit([[1, 2], [3, 6], [4, 8], [np.nan, 3], [7, np.nan]])\n    IterativeImputer(random_state=0)\n    >>> X_test = [[np.nan, 2], [6, np.nan], [np.nan, 6]]\n    >>> # the model learns that the second feature is double the first\n    >>> print(np.round(imp.transform(X_test)))\n    [[ 1.  2.]",
+      "label": "E3"
+    }
+  ],
+  "answer": "IterativeImputer can produce several different imputations for the same input matrix by being applied repeatedly to the same dataset with different random seeds when `sample_posterior=True` [E1]. A single call to `transform` cannot achieve multiple imputations, because `transform` is not allowed to change the number of samples [E1].",
+  "complete": true,
+  "calls": [
+    "dev-decompose-dev05-plan-0",
+    "dev-decompose-dev05-answer-0"
+  ],
+  "evidence_tokens": 1206,
+  "online_ms": 1769.59
+}

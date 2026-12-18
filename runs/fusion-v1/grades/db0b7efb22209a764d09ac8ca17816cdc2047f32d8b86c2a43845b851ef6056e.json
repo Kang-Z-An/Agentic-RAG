@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites E3 for SFS not requiring coef_/feature_importances_, but the second criterion is not met because the answer does not affirmatively state using ShuffleSplit with an explicit random_state seed; it only discusses RandomState behavior and says the repeatability mechanism cannot be fully determined.",
+  "calls": [
+    "judge-db0b7efb22209a764d09ac8ca17816cdc2047f32d8b86c2a43845b851ef6056e-0"
+  ],
+  "reused_verdict": false
+}

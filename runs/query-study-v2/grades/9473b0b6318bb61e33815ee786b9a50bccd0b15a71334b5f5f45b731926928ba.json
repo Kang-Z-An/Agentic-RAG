@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states x is average predicted probability and y is fraction of positives, supported by E1.",
+  "calls": [
+    "judge-9473b0b6318bb61e33815ee786b9a50bccd0b15a71334b5f5f45b731926928ba-0"
+  ]
+}

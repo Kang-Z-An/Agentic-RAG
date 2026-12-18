@@ -1,0 +1,298 @@
+{
+  "id": "dev07",
+  "question": "With pipeline caching on, how do I inspect the fitted transformer, and which preprocessing method should I call on test observations?",
+  "queries": [
+    "Pipeline caching memory inspect fitted named steps transformers access",
+    "Pipeline preprocessing transform test data fit_transform training transform test"
+  ],
+  "rankings": [
+    {
+      "query": "Pipeline caching memory inspect fitted named steps transformers access",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+          0.4929225742816925
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+          0.4316684603691101
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L73-L104",
+          0.4219966530799866
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.39920341968536377
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.3804848790168762
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.3725973665714264
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+          0.3706413209438324
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.3541502058506012
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.3239250183105469
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          0.31877386569976807
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+          0.31058281660079956
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+          0.3094552755355835
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          0.30700597167015076
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L337-L352",
+          0.29415690898895264
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.2906041443347931
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.28646063804626465
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.26693013310432434
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.26228946447372437
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+          0.260844886302948
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+          0.25232192873954773
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+          0.032018442622950824
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+          0.03200204813108039
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+          0.03131881575727918
+        ]
+      ]
+    },
+    {
+      "query": "Pipeline preprocessing transform test data fit_transform training transform test",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L337-L361",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1033-L1064"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.6126036047935486
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.5521900653839111
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.5503315925598145
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+          0.47960689663887024
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.4705909192562103
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L337-L368",
+          0.461874395608902
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+          0.45501041412353516
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L49-L80",
+          0.4456098675727844
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+          0.44222405552864075
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1273-L1304",
+          0.43804383277893066
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L25-L56",
+          0.4314759373664856
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+          0.41839599609375
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+          0.41741809248924255
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L313-L344",
+          0.41548585891723633
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L337-L361",
+          0.41188478469848633
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+          0.406238853931427
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L1-L32",
+          0.3988165855407715
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+          0.3947296738624573
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+          0.3928583264350891
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+          0.3891078531742096
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+          0.032266458495966696
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L193-L224",
+      "body": "* :ref:`sphx_glr_auto_examples_miscellaneous_plot_kernel_approximation.py`\n* :ref:`sphx_glr_auto_examples_svm_plot_svm_anova.py`\n* :ref:`sphx_glr_auto_examples_compose_plot_compare_reduction.py`\n* :ref:`sphx_glr_auto_examples_miscellaneous_plot_pipeline_display.py`\n\n\n.. _pipeline_cache:\n\nCaching transformers: avoid repeated computation\n-------------------------------------------------\n\n.. currentmodule:: sklearn.pipeline\n\nFitting transformers may be computationally expensive. With its\n``memory`` parameter set, :class:`Pipeline` will cache each transformer\nafter calling ``fit``.\nThis feature is used to avoid computing the fit transformers within a pipeline\nif the parameters and input data are identical. A typical example is the case of\na grid search in which the transformers can be fitted only once and reused for\neach configuration. The last step will never be cached, even if it is a transformer.\n\nThe parameter ``memory`` is needed in order to cache the transformers.\n``memory`` can be either a string containing the directory where to cache the\ntransformers or a `joblib.Memory <https://joblib.readthedocs.io/en/latest/memory.html>`_\nobject::\n\n    >>> from tempfile import mkdtemp\n    >>> from shutil import rmtree\n    >>> from sklearn.decomposition import PCA\n    >>> from sklearn.svm import SVC\n    >>> from sklearn.pipeline import Pipeline\n    >>> estimators = [('reduce_dim', PCA()), ('clf', SVC())]",
+      "label": "E1"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+      "body": "be the average of the train subset, **not** the average of all the data. If the\ntest subset is included in the average calculation, information from the test\nsubset is influencing the model.\n\nHow to avoid data leakage\n-------------------------\n\nBelow are some tips on avoiding data leakage:\n\n* Always split the data into train and test subsets first, particularly\n  before any preprocessing steps.\n* Never include test data when using the `fit` and `fit_transform`\n  methods. Using all the data, e.g., `fit(X)`, can result in overly optimistic\n  scores.\n\n  Conversely, the `transform` method should be used on both train and test\n  subsets as the same preprocessing should be applied to all the data.\n  This can be achieved by using `fit_transform` on the train subset and\n  `transform` on the test subset.\n* The scikit-learn :ref:`pipeline <pipeline>` is a great way to prevent data\n  leakage as it ensures that the appropriate method is performed on the\n  correct data subset. The pipeline is ideal for use in cross-validation\n  and hyper-parameter tuning functions.\n\nAn example of data leakage during preprocessing is detailed below.\n\nData leakage during pre-processing\n----------------------------------\n\n.. note::\n    We here choose to illustrate data leakage with a feature selection step.\n    This risk of leakage is however relevant with almost all transformations",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+      "body": "A sub-pipeline can be extracted using the slicing notation commonly used\nfor Python Sequences such as lists or strings (although only a step of 1 is\npermitted). This is convenient for performing only some of the transformations\n(or their inverse):\n\n    >>> pipe[:1]\n    Pipeline(steps=[('reduce_dim', PCA())])\n    >>> pipe[-1:]\n    Pipeline(steps=[('clf', SVC())])\n\n.. dropdown:: Accessing a step by name or position\n\n  A specific step can also be accessed by index or name by indexing (with ``[idx]``) the\n  pipeline::\n\n      >>> pipe.steps[0]\n      ('reduce_dim', PCA())\n      >>> pipe[0]\n      PCA()\n      >>> pipe['reduce_dim']\n      PCA()\n\n  `Pipeline`'s `named_steps` attribute allows accessing steps by name with tab\n  completion in interactive environments::\n\n      >>> pipe.named_steps.reduce_dim is pipe['reduce_dim']\n      True\n\nTracking feature names in a pipeline\n....................................\n\nTo enable model inspection, :class:`~sklearn.pipeline.Pipeline` has a",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+      "body": "  >>> custom_cv = custom_cv_2folds(X)\n  >>> cross_val_score(clf, X, y, cv=custom_cv)\n  array([1.        , 0.973...])\n\n.. dropdown:: Data transformation with held-out data\n\n  Just as it is important to test a predictor on data held-out from\n  training, preprocessing (such as standardization, feature selection, etc.)\n  and similar :ref:`data transformations <data-transforms>` similarly should\n  be learnt from a training set and applied to held-out data for prediction::\n\n    >>> from sklearn import preprocessing\n    >>> X_train, X_test, y_train, y_test = train_test_split(\n    ...     X, y, test_size=0.4, random_state=0)\n    >>> scaler = preprocessing.StandardScaler().fit(X_train)\n    >>> X_train_transformed = scaler.transform(X_train)\n    >>> clf = svm.SVC(C=1).fit(X_train_transformed, y_train)\n    >>> X_test_transformed = scaler.transform(X_test)\n    >>> clf.score(X_test_transformed, y_test)\n    0.9333...\n\n  A :class:`Pipeline <sklearn.pipeline.Pipeline>` makes it easier to compose\n  estimators, providing this behavior under cross-validation::\n\n    >>> from sklearn.pipeline import make_pipeline\n    >>> clf = make_pipeline(preprocessing.StandardScaler(), svm.SVC(C=1))\n    >>> cross_val_score(clf, X, y, cv=cv)\n    array([0.977..., 0.933..., 0.955..., 0.933..., 0.977...])\n\n  See :ref:`combining_estimators`.\n\n",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+      "body": "      >>> pca1 = PCA(n_components=10)\n      >>> svm1 = SVC()\n      >>> pipe = Pipeline([('reduce_dim', pca1), ('clf', svm1)])\n      >>> pipe.fit(X_digits, y_digits)\n      Pipeline(steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> # The pca instance can be inspected directly\n      >>> pca1.components_.shape\n      (10, 64)\n\n  Enabling caching triggers a clone of the transformers before fitting.\n  Therefore, the transformer instance given to the pipeline cannot be\n  inspected directly.\n  In following example, accessing the :class:`~sklearn.decomposition.PCA`\n  instance ``pca2`` will raise an ``AttributeError`` since ``pca2`` will be an\n  unfitted transformer.\n  Instead, use the attribute ``named_steps`` to inspect estimators within\n  the pipeline::\n\n      >>> cachedir = mkdtemp()\n      >>> pca2 = PCA(n_components=10)\n      >>> svm2 = SVC()\n      >>> cached_pipe = Pipeline([('reduce_dim', pca2), ('clf', svm2)],\n      ...                        memory=cachedir)\n      >>> cached_pipe.fit(X_digits, y_digits)\n      Pipeline(memory=...,\n               steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> cached_pipe.named_steps['reduce_dim'].components_.shape\n      (10, 64)\n      >>> # Remove the cache directory\n      >>> rmtree(cachedir)\n\n",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1659,
+  "retrieval_ms": 5.1007079891860485,
+  "reused": false,
+  "answer": "With caching enabled, the transformer instance you passed to the pipeline cannot be inspected directly, because enabling caching triggers a clone of the transformers before fitting; the original instance remains unfitted (accessing it raises an `AttributeError`) [E5]. Instead, inspect the fitted transformer through the pipeline's `named_steps` attribute, e.g. `cached_pipe.named_steps['reduce_dim'].components_.shape` [E5]. Steps can also be accessed by index or name via `pipe[idx]` / `pipe['name']`, and `named_steps` supports name-based access [E3].\n\nFor test observations, call `transform` (not `fit` or `fit_transform`): use `fit_transform` on the train subset and `transform` on the test subset, since the same preprocessing should be applied to all data and test data must never be included in `fit`/`fit_transform` [E2]. The pipeline enforces the appropriate method on the correct data subset [E2].",
+  "complete": true,
+  "answer_receipts": [
+    "dev-dev07-answer-0"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-M05-plan-0",
+  "sent": "2026-11-19T11:13:49.732061+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.00382,
+  "text": "{\"queries\": [\"outlier resistant scaler robust preprocessing regression loss\", \"RobustScaler outlier robust scaling regression loss\", \"regression loss outliers robust evaluation\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 133,
+    "completion_tokens": 35,
+    "total_tokens": 168,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 133
+  },
+  "response_id": "234dc10f-8f27-46fe-b96b-2e67eb2c7da4",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000546,
+  "latency_ms": 669.11
+}

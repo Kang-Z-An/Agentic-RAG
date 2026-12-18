@@ -1,0 +1,44 @@
+{
+  "tag": "primary-decompose-U01-plan-0",
+  "sent": "2026-11-19T11:13:55.486306+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. If separate information needs could require different passages, produce two self-contained focused queries, one per need. Otherwise produce one. Include shared context only where useful."
+      },
+      {
+        "role": "user",
+        "content": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003918,
+  "text": "{\"queries\":[\"GridSearchCV best_params_ attribute retrieve best parameter dictionary\",\"GridSearchCV cv_results_ params rank_test_score best parameters\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 144,
+    "completion_tokens": 31,
+    "total_tokens": 175,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 144
+  },
+  "response_id": "c7547cb4-c410-481b-95a9-a7d24e0434ba",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000536,
+  "latency_ms": 743.83
+}

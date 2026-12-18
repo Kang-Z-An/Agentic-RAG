@@ -1,0 +1,243 @@
+{
+  "id": "dev08",
+  "question": "What numerical decision threshold maximizes profit for my bank's unpublished production dataset?",
+  "before": "The documentation does not provide a numerical decision threshold that maximizes profit for any dataset, let alone an unpublished production dataset.\n\n- It describes that `precision_recall_curve` computes a precision-recall curve \"by varying a decision threshold\" [E2], but it does not specify how to select a profit-maximizing threshold.\n- It notes that `average_precision_score` computes AP from prediction scores, with precision and recall at the nth threshold [E4], but again gives no profit optimization procedure.\n- It advises that if a scoring function is given \"in a business context, use that one,\" and otherwise to consider the ultimate goal and application [E5]—but it provides no formula or threshold value.\n\nWhat is missing: any definition of profit, cost matrix, or method for optimizing a threshold against profit, as well as any information about your unpublished dataset. Therefore the profit-maximizing threshold cannot be determined from these excerpts.",
+  "after": "The documentation does not provide a numerical decision threshold that maximizes profit for any dataset, let alone an unpublished production dataset.\n\n- It describes that `precision_recall_curve` computes a precision-recall curve \"by varying a decision threshold\" [E2], but it does not specify how to select a profit-maximizing threshold.\n- It notes that `average_precision_score` computes AP from prediction scores, with precision and recall at the nth threshold [E4], but again gives no profit optimization procedure.\n- It advises that if a scoring function is given \"in a business context, use that one,\" and otherwise to consider the ultimate goal and application [E5]—but it provides no formula or threshold value.\n\nWhat is missing: any definition of profit, cost matrix, or method for optimizing a threshold against profit, as well as any information about your unpublished dataset. Therefore the profit-maximizing threshold cannot be determined from these excerpts.",
+  "body_sha256": "0ae3cc99313513885f082a04fae59a6c3cf53a92af6792b5b8e95e6096dbf258",
+  "context_sha256": "bb15d1621cdac9f0ba17b6789fb4e9478c3f3b4beba05c0ce012d84d5082c7df",
+  "units": [
+    {
+      "u": 1,
+      "text": "The documentation does not provide a numerical decision threshold that maximizes profit for any dataset, let alone an unpublished production dataset.",
+      "start": 148,
+      "end": 148,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "- It describes that `precision_recall_curve` computes a precision-recall curve \"by varying a decision threshold\"",
+      "start": 264,
+      "end": 268,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": ", but it does not specify how to select a profit-maximizing threshold.",
+      "start": 337,
+      "end": 337,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "- It notes that `average_precision_score` computes AP from prediction scores, with precision and recall at the nth threshold",
+      "start": 464,
+      "end": 468,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", but again gives no profit optimization procedure.",
+      "start": 518,
+      "end": 518,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "- It advises that if a scoring function is given \"in a business context, use that one,\" and otherwise to consider the ultimate goal and application",
+      "start": 668,
+      "end": 672,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 7,
+      "text": "—but it provides no formula or threshold value.",
+      "start": 718,
+      "end": 718,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "What is missing: any definition of profit, cost matrix, or method for optimizing a threshold against profit, as well as any information about your unpublished dataset.",
+      "start": 887,
+      "end": 887,
+      "ids": []
+    },
+    {
+      "u": 9,
+      "text": "Therefore the profit-maximizing threshold cannot be determined from these excerpts.",
+      "start": 971,
+      "end": 971,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E2"
+    ],
+    [],
+    [
+      "E4"
+    ],
+    [],
+    [
+      "E5"
+    ],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E4"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts discuss metrics but no profit-maximizing threshold for any dataset."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states precision_recall_curve varies a decision threshold."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E4"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No excerpt specifies selecting a profit-maximizing threshold."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 defines AP from prediction scores with precision/recall at nth threshold."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E4"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No profit optimization procedure appears in any excerpt."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5 advises using given scoring function in business context and considering goal."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E5 provides no formula or threshold value."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E4"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No excerpt defines profit, cost matrix, or threshold optimization method."
+    },
+    {
+      "u": 9,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E4"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts lack profit definition, cost matrix, or threshold optimization method."
+    }
+  ],
+  "calls": [
+    "dev-dev08-edit-0",
+    "dev-dev08-audit-1-8-0",
+    "dev-dev08-audit-1-8-1",
+    "dev-dev08-audit-9-9-0"
+  ]
+}

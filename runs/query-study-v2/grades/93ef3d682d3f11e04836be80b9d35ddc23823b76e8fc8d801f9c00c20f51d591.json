@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1/E2 for DummyClassifier(strategy='prior') and E5 for return_estimator=True, but the second reference criterion also requires return_indices=True, which the candidate does not mention.",
+  "calls": [
+    "judge-93ef3d682d3f11e04836be80b9d35ddc23823b76e8fc8d801f9c00c20f51d591-0"
+  ]
+}

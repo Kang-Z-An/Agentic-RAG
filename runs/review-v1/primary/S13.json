@@ -1,0 +1,20 @@
+{
+  "id": "S13",
+  "question": "What setting makes a parameter search stop with an exception as soon as fitting fails, and what score does a failed fit normally get?",
+  "baseline": "runs/query-study-v2/primary/decompose/S13.json",
+  "passages_sha256": "4b23b6663d31012a929f29c8ae80574986bb8b725138a450426edc99e6e08d51",
+  "context_sha256": "dfb640072df821548b4b06c61843706da4ec2041f028c99a9ddc8abd822c6c34",
+  "evidence_tokens": 1174,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S13-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Setting `error_score=\"raise\"` makes the parameter search raise an exception as soon as a fit fails [E1]. By default, a failed fit's score is `np.nan` [E1].",
+  "complete": true
+}

@@ -1,0 +1,20 @@
+{
+  "id": "S02",
+  "question": "A calibrated binary classifier must keep its original score ordering. Which calibration method should I use and why might the alternative change ROC AUC?",
+  "baseline": "runs/query-study-v2/primary/decompose/S02.json",
+  "passages_sha256": "c45e4ac407316548ee9c41a408cff822fb0a04dc9eb9e8c09fb1adf68b66fa68",
+  "context_sha256": "f1d01a85d8213e7fd80a16053fd02bbd0c0c66cd4b45a867d51ab5a199e25f47",
+  "evidence_tokens": 1517,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S02-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use `method=\"sigmoid\"`. It is a strictly monotonic transformation and therefore keeps the ranking (and thus AUC scores) [E1]. The alternative, `method=\"isotonic\"`, introduces ties in the predicted probabilities, so ranking metrics like ROC-AUC may differ after calibration [E1].",
+  "complete": true
+}

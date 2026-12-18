@@ -1,0 +1,20 @@
+{
+  "id": "S23",
+  "question": "In a multiclass confusion matrix, does entry [2, 0] count items actually in class 0 or actually in class 2, assuming labels ordered 0,1,2?",
+  "baseline": "runs/query-study-v2/primary/decompose/S23.json",
+  "passages_sha256": "7a6cba3d4fda9fac7c1ed25fb2ee6bc4703b62c6e1b8fe1ea7a9369687e76be1",
+  "context_sha256": "2e160c5d1fb1f63631b7adf3f07da2863164473307e51ee70d66d782d413d7f0",
+  "evidence_tokens": 1710,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S23-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Entry [2, 0] counts items **actually in class 2** (true class), predicted as class 0.\n\nSupport: the documentation states that each row corresponds to the true class [E1][E5], and that entry i, j is the number of observations actually in group i but predicted to be in group j [E5]. With labels ordered 0,1,2, row index 2 is class 2 and column index 0 is class 0.",
+  "complete": true
+}

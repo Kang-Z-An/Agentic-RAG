@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to predict a specific AUROC increase and identifies the missing information, matching the reference criterion.",
+  "calls": [
+    "judge-15c8877e74fb82a7bc461f3ab33262cb2a2b58ee708d49003a467ff5e7704d4f-0"
+  ]
+}

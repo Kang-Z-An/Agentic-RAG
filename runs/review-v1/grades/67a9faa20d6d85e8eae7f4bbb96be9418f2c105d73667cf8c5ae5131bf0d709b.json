@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E3 confirms neighbors can differ per feature, and E2 confirms passing a fixed random_state to KFold yields identical splits.",
+  "calls": [
+    "judge-67a9faa20d6d85e8eae7f4bbb96be9418f2c105d73667cf8c5ae5131bf0d709b-0"
+  ],
+  "receipt_dir": "runs/review-v1/calls"
+}

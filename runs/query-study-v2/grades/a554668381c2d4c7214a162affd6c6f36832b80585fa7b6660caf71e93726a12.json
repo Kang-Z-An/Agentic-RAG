@@ -1,0 +1,11 @@
+{
+  "facts": [
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that the documentation does not cover ExtraTrees split-threshold selection, so the reference criterion is not affirmatively supported.",
+  "calls": [
+    "judge-a554668381c2d4c7214a162affd6c6f36832b80585fa7b6660caf71e93726a12-0"
+  ]
+}

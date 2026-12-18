@@ -1,0 +1,18 @@
+{
+  "facts": [
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to answer because the provided excerpts lack the R² formula and any statement about the mean-prediction score.",
+  "calls": [
+    "judge-069a9918cf53e47a6ea53ab8a385f1cea94db6abfc5e1250f4d3eb16a0d665ca-0",
+    "judge-069a9918cf53e47a6ea53ab8a385f1cea94db6abfc5e1250f4d3eb16a0d665ca-1"
+  ],
+  "reused_verdict": false,
+  "normalized_subfacts": [
+    false,
+    false
+  ],
+  "selected_receipt": "judge-069a9918cf53e47a6ea53ab8a385f1cea94db6abfc5e1250f4d3eb16a0d665ca-0"
+}

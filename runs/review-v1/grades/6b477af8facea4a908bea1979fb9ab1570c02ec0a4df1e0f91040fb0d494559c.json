@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly identifies cross_validate and the higher-is-better convention, both supported by the cited excerpts.",
+  "calls": [
+    "judge-6b477af8facea4a908bea1979fb9ab1570c02ec0a4df1e0f91040fb0d494559c-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

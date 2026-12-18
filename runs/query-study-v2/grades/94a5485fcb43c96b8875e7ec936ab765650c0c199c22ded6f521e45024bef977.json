@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that x is the average predicted probability in each bin and y is the fraction of positives, matching the reference criterion and supported by E1/E2.",
+  "calls": [
+    "judge-94a5485fcb43c96b8875e7ec936ab765650c0c199c22ded6f521e45024bef977-0"
+  ]
+}

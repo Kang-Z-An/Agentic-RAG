@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E5 confirms the six columns and E1 confirms pipe[:-1].get_feature_names_out().",
+  "calls": [
+    "judge-50ae79376d09d6f2ba9a7758cc3d6ba92a23aa4b4746b56e104a716cd402aaae-0"
+  ]
+}

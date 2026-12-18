@@ -1,0 +1,70 @@
+{
+  "id": "M13",
+  "question": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?",
+  "queries": [
+    "ColumnTransformer combine outputs of multiple transformers preprocessing branches",
+    "GridSearchCV results table cv_results_ attribute"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1033-L1064"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 433,
+      "end": 464,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+      "body": "   :ref:`parameter search <grid_search>`.\n\nThe :class:`~sklearn.compose.ColumnTransformer` helps performing different\ntransformations for different columns of the data, within a\n:class:`~sklearn.pipeline.Pipeline` that is safe from data leakage and that can\nbe parametrized. :class:`~sklearn.compose.ColumnTransformer` works on\narrays, sparse matrices, and\n`pandas DataFrames <https://pandas.pydata.org/pandas-docs/stable/>`__.\n\nTo each column, a different transformation can be applied, such as\npreprocessing or a specific feature extraction method::\n\n  >>> import pandas as pd\n  >>> X = pd.DataFrame(\n  ...     {'city': ['London', 'London', 'Paris', 'Sallisaw'],\n  ...      'title': [\"His Last Bow\", \"How Watson Learned the Trick\",\n  ...                \"A Moveable Feast\", \"The Grapes of Wrath\"],\n  ...      'expert_rating': [5, 3, 4, 5],\n  ...      'user_rating': [4, 5, 4, 3]})\n\nFor this data, we might want to encode the ``'city'`` column as a categorical\nvariable using :class:`~sklearn.preprocessing.OneHotEncoder` but apply a\n:class:`~sklearn.feature_extraction.text.CountVectorizer` to the ``'title'`` column.\nAs we might use multiple feature extraction methods on the same column, we give\neach transformer a unique name, say ``'city_category'`` and ``'title_bow'``.\nBy default, the remaining rating columns are ignored (``remainder='drop'``)::\n\n  >>> from sklearn.compose import ColumnTransformer\n  >>> from sklearn.feature_extraction.text import CountVectorizer\n  >>> from sklearn.preprocessing import OneHotEncoder\n  >>> column_trans = ColumnTransformer(\n  ...     [('categories', OneHotEncoder(dtype='int'), ['city']),",
+      "label": "E1"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 481,
+      "end": 512,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+      "body": "  candidates as necessary using ``min_resources`` resources::\n\n      >>> sh = HalvingGridSearchCV(base_estimator, param_grid, cv=5,\n      ...                            factor=2,\n      ...                            max_resources=40,\n      ...                            aggressive_elimination=True,\n      ...                            ).fit(X, y)\n      >>> sh.n_resources_\n      [20, 20, 40]\n      >>> sh.n_candidates_\n      [6, 3, 2]\n\n  Notice that we end with 2 candidates at the last iteration since we have\n  eliminated enough candidates during the first iterations, using ``n_resources =\n  min_resources = 20``.\n\n.. _successive_halving_cv_results:\n\nAnalyzing results with the `cv_results_` attribute\n--------------------------------------------------\n\nThe ``cv_results_`` attribute contains useful information for analyzing the\nresults of a search. It can be converted to a pandas dataframe with ``df =\npd.DataFrame(est.cv_results_)``. The ``cv_results_`` attribute of\n:class:`HalvingGridSearchCV` and :class:`HalvingRandomSearchCV` is similar\nto that of :class:`GridSearchCV` and :class:`RandomizedSearchCV`, with\nadditional information related to the successive halving process.\n\n.. dropdown:: Example of a (truncated) output dataframe:\n\n  ====  ======  ===============  =================  ========================================================================================\n    ..    iter      n_resources    mean_test_score  params",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+      "body": "  >>> regr.fit(X_train, y_train)\n  TransformedTargetRegressor(...)\n  >>> print('R2 score: {0:.2f}'.format(regr.score(X_test, y_test)))\n  R2 score: -1.57\n\n.. note::\n\n   The transformation can be triggered by setting either ``transformer`` or the\n   pair of functions ``func`` and ``inverse_func``. However, setting both\n   options will raise an error.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_compose_plot_transformed_target.py`\n\n\n.. _feature_union:\n\nFeatureUnion: composite feature spaces\n======================================\n\n.. currentmodule:: sklearn.pipeline\n\n:class:`FeatureUnion` combines several transformer objects into a new\ntransformer that combines their output. A :class:`FeatureUnion` takes\na list of transformer objects. During fitting, each of these\nis fit to the data independently. The transformers are applied in parallel,\nand the feature matrices they output are concatenated side-by-side into a\nlarger matrix.\n\nWhen you want to apply different transformations to each field of the data,\nsee the related class :class:`~sklearn.compose.ColumnTransformer`",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1033,
+      "end": 1064,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1033-L1064",
+      "body": "    NIPS 2015.\n\nBinary classification\n^^^^^^^^^^^^^^^^^^^^^\n\nIn a binary classification task, the terms ''positive'' and ''negative'' refer\nto the classifier's prediction, and the terms ''true'' and ''false'' refer to\nwhether that prediction corresponds to the external judgment (sometimes known\nas the ''observation''). Given these definitions, we can formulate the\nfollowing table:\n\n+-------------------+------------------------------------------------+\n|                   |    Actual class (observation)                  |\n+-------------------+---------------------+--------------------------+\n|   Predicted class | tp (true positive)  | fp (false positive)      |\n|   (expectation)   | Correct result      | Unexpected result        |\n|                   +---------------------+--------------------------+\n|                   | fn (false negative) | tn (true negative)       |\n|                   | Missing result      | Correct absence of result|\n+-------------------+---------------------+--------------------------+\n\nIn this context, we can define the notions of precision and recall:\n\n.. math::\n\n   \\text{precision} = \\frac{\\text{tp}}{\\text{tp} + \\text{fp}},\n\n.. math::\n\n   \\text{recall} = \\frac{\\text{tp}}{\\text{tp} + \\text{fn}},\n\n(Sometimes recall is also called ''sensitivity'')",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L361-L392",
+      "body": "transformer that combines their output. A :class:`FeatureUnion` takes\na list of transformer objects. During fitting, each of these\nis fit to the data independently. The transformers are applied in parallel,\nand the feature matrices they output are concatenated side-by-side into a\nlarger matrix.\n\nWhen you want to apply different transformations to each field of the data,\nsee the related class :class:`~sklearn.compose.ColumnTransformer`\n(see :ref:`user guide <column_transformer>`).\n\n:class:`FeatureUnion` serves the same purposes as :class:`Pipeline` -\nconvenience and joint parameter estimation and validation.\n\n:class:`FeatureUnion` and :class:`Pipeline` can be combined to\ncreate complex models.\n\n(A :class:`FeatureUnion` has no way of checking whether two transformers\nmight produce identical features. It only produces a union when the\nfeature sets are disjoint, and making sure they are is the caller's\nresponsibility.)\n\n\nUsage\n-----\n\nA :class:`FeatureUnion` is built using a list of ``(key, value)`` pairs,\nwhere the ``key`` is the name you want to give to a given transformation\n(an arbitrary string; it only serves as an identifier)\nand ``value`` is an estimator object::\n\n    >>> from sklearn.pipeline import FeatureUnion\n    >>> from sklearn.decomposition import PCA",
+      "label": "E5"
+    }
+  ],
+  "answer": "**Merging outputs:** `FeatureUnion` combines several transformer objects into a new transformer; the transformers are applied in parallel and their output feature matrices are concatenated side-by-side into a larger matrix [E3][E5]. (Note: the excerpts describe `FeatureUnion` as fitting each transformer independently and concatenating outputs; they do not explicitly state that all branches see identical inputs, so that specific \"same inputs\" guarantee cannot be confirmed from these passages.)\n\n**Table of search results:** The `cv_results_` attribute contains useful information for analyzing search results, and it can be converted to a pandas dataframe with `df = pd.DataFrame(est.cv_results_)` [E2].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M13-plan-0",
+    "primary-decompose-M13-answer-0"
+  ],
+  "evidence_tokens": 1630,
+  "online_ms": 3324.34
+}

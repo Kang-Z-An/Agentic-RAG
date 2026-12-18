@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies TransformedTargetRegressor and max_error, and the cited excerpts support both claims.",
+  "calls": [
+    "judge-68688bd63d5e58b5fbca661bb9b2f50c6431c6d80304cd1661b10c539f2fb275-0"
+  ],
+  "reused_verdict": false
+}

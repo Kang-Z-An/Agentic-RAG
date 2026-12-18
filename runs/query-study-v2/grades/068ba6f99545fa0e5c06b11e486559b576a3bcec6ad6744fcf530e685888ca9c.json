@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt E1 explicitly shows keep_empty_features=True and the empty column imputed with zeros.",
+  "calls": [
+    "judge-068ba6f99545fa0e5c06b11e486559b576a3bcec6ad6744fcf530e685888ca9c-0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer correctly declines the encoding part due to missing documentation, but the importance check claim is not supported by the cited excerpts.",
+  "calls": [
+    "judge-4823ee2c2873b99f406d1125430e7da61a7dd7021033d0e32c3eaddb1cd4dd59-0"
+  ]
+}

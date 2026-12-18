@@ -1,0 +1,70 @@
+{
+  "id": "M12",
+  "question": "A fitted ensemble is used to rank five candidate classes per query, and a case counts if its true class is in the top two. Which metric implements this and how does ensemble-mode CalibratedClassifierCV aggregate fold probabilities before ranking?",
+  "queries": [
+    "top_k_accuracy_score metric definition top two predicted classes ranking",
+    "CalibratedClassifierCV ensemble mode aggregate fold probabilities predict_proba averaging"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L649-L680",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 649,
+      "end": 680,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L649-L680",
+      "body": ":func:`accuracy_score`. The difference is that a prediction is considered\ncorrect as long as the true label is associated with one of the ``k`` highest\npredicted scores. :func:`accuracy_score` is the special case of `k = 1`.\n\nThe function covers the binary and multiclass classification cases but not the\nmultilabel case.\n\nIf :math:`\\hat{f}_{i,j}` is the predicted class for the :math:`i`-th sample\ncorresponding to the :math:`j`-th largest predicted score and :math:`y_i` is the\ncorresponding true value, then the fraction of correct predictions over\n:math:`n_\\text{samples}` is defined as\n\n.. math::\n\n   \\texttt{top-k accuracy}(y, \\hat{f}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples}-1} \\sum_{j=1}^{k} 1(\\hat{f}_{i,j} = y_i)\n\nwhere :math:`k` is the number of guesses allowed and :math:`1(x)` is the\n`indicator function <https://en.wikipedia.org/wiki/Indicator_function>`_.\n\n  >>> import numpy as np\n  >>> from sklearn.metrics import top_k_accuracy_score\n  >>> y_true = np.array([0, 1, 2, 2])\n  >>> y_score = np.array([[0.5, 0.2, 0.2],\n  ...                     [0.3, 0.4, 0.2],\n  ...                     [0.2, 0.4, 0.3],\n  ...                     [0.7, 0.2, 0.1]])\n  >>> top_k_accuracy_score(y_true, y_score, k=2)\n  0.75\n  >>> # Not normalizing gives the number of \"correctly\" classified samples\n  >>> top_k_accuracy_score(y_true, y_score, k=2, normalize=False)\n  3\n",
+      "label": "E1"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "body": "\nThe :class:`CalibratedClassifierCV` class is used to calibrate a classifier.\n\n:class:`CalibratedClassifierCV` uses a cross-validation approach to ensure\nunbiased data is always used to fit the calibrator. The data is split into k\n`(train_set, test_set)` couples (as determined by `cv`). When `ensemble=True`\n(default), the following procedure is repeated independently for each\ncross-validation split:\n\n1. a clone of `base_estimator` is trained on the train subset\n2. the trained `base_estimator` makes predictions on the test subset\n3. the predictions are used to fit a calibrator (either a sigmoid or isotonic\n   regressor) (when the data is multiclass, a calibrator is fit for every class)\n\nThis results in an\nensemble of k `(classifier, calibrator)` couples where each calibrator maps\nthe output of its corresponding classifier into [0, 1]. Each couple is exposed\nin the `calibrated_classifiers_` attribute, where each entry is a calibrated\nclassifier with a :term:`predict_proba` method that outputs calibrated\nprobabilities. The output of :term:`predict_proba` for the main\n:class:`CalibratedClassifierCV` instance corresponds to the average of the\npredicted probabilities of the `k` estimators in the `calibrated_classifiers_`\nlist. The output of :term:`predict` is the class that has the highest\nprobability.\n\nIt is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 625,
+      "end": 656,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+      "body": "  >>> y_pred = [0, 2, 1, 3]\n  >>> y_true = [0, 1, 2, 3]\n  >>> accuracy_score(y_true, y_pred)\n  0.5\n  >>> accuracy_score(y_true, y_pred, normalize=False)\n  2.0\n\nIn the multilabel case with binary label indicators::\n\n  >>> accuracy_score(np.array([[0, 1], [1, 1]]), np.ones((2, 2)))\n  0.5\n\n.. rubric:: Examples\n\n* See :ref:`sphx_glr_auto_examples_model_selection_plot_permutation_tests_for_classification.py`\n  for an example of accuracy score usage using permutations of\n  the dataset.\n\n.. _top_k_accuracy_score:\n\nTop-k accuracy score\n--------------------\n\nThe :func:`top_k_accuracy_score` function is a generalization of\n:func:`accuracy_score`. The difference is that a prediction is considered\ncorrect as long as the true label is associated with one of the ``k`` highest\npredicted scores. :func:`accuracy_score` is the special case of `k = 1`.\n\nThe function covers the binary and multiclass classification cases but not the\nmultilabel case.\n\nIf :math:`\\hat{f}_{i,j}` is the predicted class for the :math:`i`-th sample",
+      "label": "E3"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+      "body": "\nIt is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is\nfit on data with no positive class. This results in ineffective calibration.\n\nWhen `ensemble=False`, cross-validation is used to obtain 'unbiased'\npredictions for all the data, via\n:func:`~sklearn.model_selection.cross_val_predict`.\nThese unbiased predictions are then used to train the calibrator. The attribute\n`calibrated_classifiers_` consists of only one `(classifier, calibrator)`\ncouple where the classifier is the `base_estimator` trained on all the data.\nIn this case the output of :term:`predict_proba` for\n:class:`CalibratedClassifierCV` is the predicted probabilities obtained\nfrom the single `(classifier, calibrator)` couple.\n\nThe main advantage of `ensemble=True` is to benefit from the traditional\nensembling effect (similar to :ref:`bagging`). The resulting ensemble should\nboth be well calibrated and slightly more accurate than with `ensemble=False`.\nThe main advantage of using `ensemble=False` is computational: it reduces the\noverall fit time by training only a single base classifier and calibrator\npair, decreases the final model size and increases prediction speed.\n\nAlternatively an already fitted classifier can be calibrated by using a\n:class:`~sklearn.frozen.FrozenEstimator` as\n``CalibratedClassifierCV(estimator=FrozenEstimator(estimator))``.\nIt is up to the user to make sure that the data used for fitting the classifier\nis disjoint from the data used for fitting the regressor.",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 193,
+      "end": 224,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+      "body": "* :ref:`Callable <scoring_callable>`: more complex metrics can be passed via a custom\n  metric callable (e.g., function).\n\nSome tools do also accept multiple metric evaluation. See :ref:`multimetric_scoring`\nfor details.\n\n.. _scoring_string_names:\n\nString name scorers\n-------------------\n\nFor the most common use cases, you can designate a scorer object with the\n``scoring`` parameter via a string name; the table below shows all possible values.\nAll scorer objects follow the convention that **higher return values are better\nthan lower return values**. Thus metrics which measure the distance between\nthe model and the data, like :func:`metrics.mean_squared_error`, are\navailable as 'neg_mean_squared_error' which return the negated value\nof the metric.\n\n====================================   ==============================================     ==================================\nScoring string name                    Function                                           Comment\n====================================   ==============================================     ==================================\n**Classification**\n'accuracy'                             :func:`metrics.accuracy_score`\n'balanced_accuracy'                    :func:`metrics.balanced_accuracy_score`\n'top_k_accuracy'                       :func:`metrics.top_k_accuracy_score`\n'average_precision'                    :func:`metrics.average_precision_score`\n'neg_brier_score'                      :func:`metrics.brier_score_loss`\n'f1'                                   :func:`metrics.f1_score`                           for binary targets\n'f1_micro'                             :func:`metrics.f1_score`                           micro-averaged\n'f1_macro'                             :func:`metrics.f1_score`                           macro-averaged\n'f1_weighted'                          :func:`metrics.f1_score`                           weighted average",
+      "label": "E5"
+    }
+  ],
+  "answer": "The metric is **top-k accuracy** (`top_k_accuracy_score`), with k=2: a prediction counts as correct if the true label is among the k highest predicted scores, and accuracy_score is the special case k=1 [E1][E3]. It covers binary and multiclass but not multilabel [E1][E3].\n\nIn ensemble mode (`ensemble=True`), `CalibratedClassifierCV` trains k (classifier, calibrator) couples across CV splits, and the main instance's `predict_proba` output is the **average of the predicted probabilities of the k estimators** in `calibrated_classifiers_` [E2]. Ranking would then be done on these averaged probabilities (the docs state `predict` picks the highest-probability class) [E2].\n\nNote: the excerpts do not explicitly state that top-k ranking is applied to the averaged ensemble probabilities; that combination is inferred, not directly documented.",
+  "complete": true,
+  "calls": [
+    "primary-decompose-M12-plan-0",
+    "primary-decompose-M12-answer-0"
+  ],
+  "evidence_tokens": 2028,
+  "online_ms": 2628.43
+}

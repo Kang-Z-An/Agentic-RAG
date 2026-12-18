@@ -1,0 +1,20 @@
+{
+  "id": "S07",
+  "question": "I want variation across columns to inform an imputation. How is IterativeImputer different from a univariate imputer in what information it can use?",
+  "baseline": "runs/query-study-v2/primary/decompose/S07.json",
+  "passages_sha256": "608fa3b2b20affea25a714b4b7718cbc84f0d4162fff0c96c2c09972500973a6",
+  "context_sha256": "215078e93f06c37c8e4348c8352dc90c46a32bf9f0a7ca018293af76f6bc6691",
+  "evidence_tokens": 1778,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S07-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "A univariate imputer imputes values in the i-th feature dimension using only non-missing values in that same feature dimension (e.g., `SimpleImputer`) [E1]. In contrast, multivariate imputation algorithms use the entire set of available feature dimensions to estimate missing values (e.g., `IterativeImputer`) [E1][E3].\n\nSpecifically, `IterativeImputer` models each feature with missing values as a function of other features, treating one feature column as output `y` and the other feature columns as inputs `X`, fitting a regressor on `(X, y)` for known `y` and using it to predict missing values of `y` [E2][E4]. This is done iteratively in a round-robin fashion over features and repeated for `max_iter` rounds [E2].\n\nSo the key difference for your goal: `IterativeImputer` can use variation across other columns, whereas a univariate imputer cannot—it only uses information within the column being imputed [E1].",
+  "complete": true
+}

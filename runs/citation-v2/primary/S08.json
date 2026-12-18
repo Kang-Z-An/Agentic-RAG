@@ -1,0 +1,67 @@
+{
+  "id": "S08",
+  "question": "For a partly observed KNNImputer training column, what happens if a row has no defined distance to any training neighbor for that column?",
+  "before": "If a row has no defined distance to any training neighbor for that column, the training set average for that feature is used during imputation [E1]. If there is at least one neighbor with a defined distance, the weighted or unweighted average of the remaining neighbors is used instead [E1].",
+  "after": "If a row has no defined distance to any training neighbor for that column, the training set average for that feature is used during imputation [E1]. If there is at least one neighbor with a defined distance, the weighted or unweighted average of the remaining neighbors is used instead [E1].",
+  "body_sha256": "9c9387bf07a946401a9b32380dc8f43647cdc123b6c93fc0d441e2f1252b68c0",
+  "context_sha256": "41091736ee27ee8faefe051c707e1bd8a5a1238b98d240265907cd02c20b3550",
+  "units": [
+    {
+      "u": 1,
+      "text": "If a row has no defined distance to any training neighbor for that column, the training set average for that feature is used during imputation",
+      "start": 143,
+      "end": 147,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "If there is at least one neighbor with a defined distance, the weighted or unweighted average of the remaining neighbors is used instead",
+      "start": 286,
+      "end": 290,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states training set average is used when no defined distances."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states weighted/unweighted average of remaining neighbors is used."
+    }
+  ],
+  "calls": [
+    "primary-S08-edit-0",
+    "primary-S08-audit-1-2-0"
+  ]
+}

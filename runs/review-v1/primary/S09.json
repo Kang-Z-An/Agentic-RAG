@@ -1,0 +1,20 @@
+{
+  "id": "S09",
+  "question": "Which flag keeps an entirely empty training column in the output of the default SimpleImputer, and what value does the documented example use?",
+  "baseline": "runs/query-study-v2/primary/decompose/S09.json",
+  "passages_sha256": "d726322c25d1176d349a4c168889b5e17ab06f851ba9865c2ef1677af1ef0c08",
+  "context_sha256": "ca2b84d02b0b619f6250a653264dfaeb26ac8809e609f1511f606bc5e215c520",
+  "evidence_tokens": 1083,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S09-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The flag is `keep_empty_features` [E1]. The documented example sets it with `imputer.set_params(keep_empty_features=True)` [E1], and the empty feature is imputed with a constant value, which \"in most of the cases ... is zero\" [E1].",
+  "complete": true
+}

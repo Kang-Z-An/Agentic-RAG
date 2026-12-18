@@ -1,0 +1,298 @@
+{
+  "id": "S24",
+  "question": "Why can an ordinary R-squared score on a nonconstant target be negative, and what score does predicting the evaluation target mean give?",
+  "queries": [
+    "R-squared score negative nonconstant target predicting mean baseline",
+    "r2_score negative values constant target mean prediction"
+  ],
+  "rankings": [
+    {
+      "query": "R-squared score negative nonconstant target predicting mean baseline",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2785-L2816",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2929-L2960",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2521-L2552",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2617-L2648",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1993-L2024",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2833-L2864",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2449-L2480"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          0.441084623336792
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.41190704703330994
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.38615065813064575
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+          0.37970662117004395
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.36707234382629395
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          0.3642125725746155
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L97-L128",
+          0.36301618814468384
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1921-L1952",
+          0.36010000109672546
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+          0.3571017384529114
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+          0.35276469588279724
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+          0.3508263826370239
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2593-L2624",
+          0.34807005524635315
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2929-L2960",
+          0.34774550795555115
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.3432193696498871
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.3419699966907501
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.34162867069244385
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2113-L2144",
+          0.34005260467529297
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.33889690041542053
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56",
+          0.3375893831253052
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+          0.33751022815704346
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+          0.031544957774465976
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+          0.031544957774465976
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+          0.029709507042253523
+        ]
+      ]
+    },
+    {
+      "query": "r2_score negative values constant target mean prediction",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2953-L2984",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2449-L2480",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3169-L3182",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2929-L2960",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2473-L2504",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2497-L2528",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2113-L2144",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L697-L728",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2137-L2168",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L73-L104"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.49900034070014954
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.47273510694503784
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+          0.4691576361656189
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.45739054679870605
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+          0.45351094007492065
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+          0.44608455896377563
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.4387704133987427
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.43181976675987244
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L97-L128",
+          0.4307011365890503
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L625-L656",
+          0.4299430549144745
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3169-L3182",
+          0.4262949824333191
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1921-L1952",
+          0.42115646600723267
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2929-L2960",
+          0.4197114109992981
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.4196734130382538
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+          0.418936163187027
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.4188600182533264
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.41858452558517456
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+          0.4164826571941376
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+          0.4161645472049713
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56",
+          0.41427674889564514
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.03200204813108039
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+          0.030303030303030304
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+      "body": "'fowlkes_mallows_score'                :func:`metrics.fowlkes_mallows_score`\n'homogeneity_score'                    :func:`metrics.homogeneity_score`\n'mutual_info_score'                    :func:`metrics.mutual_info_score`\n'normalized_mutual_info_score'         :func:`metrics.normalized_mutual_info_score`\n'rand_score'                           :func:`metrics.rand_score`\n'v_measure_score'                      :func:`metrics.v_measure_score`\n\n**Regression**\n'explained_variance'                   :func:`metrics.explained_variance_score`\n'neg_max_error'                        :func:`metrics.max_error`\n'neg_mean_absolute_error'              :func:`metrics.mean_absolute_error`\n'neg_mean_squared_error'               :func:`metrics.mean_squared_error`\n'neg_root_mean_squared_error'          :func:`metrics.root_mean_squared_error`\n'neg_mean_squared_log_error'           :func:`metrics.mean_squared_log_error`\n'neg_root_mean_squared_log_error'      :func:`metrics.root_mean_squared_log_error`\n'neg_median_absolute_error'            :func:`metrics.median_absolute_error`\n'r2'                                   :func:`metrics.r2_score`\n'neg_mean_poisson_deviance'            :func:`metrics.mean_poisson_deviance`\n'neg_mean_gamma_deviance'              :func:`metrics.mean_gamma_deviance`\n'neg_mean_absolute_percentage_error'   :func:`metrics.mean_absolute_percentage_error`\n'd2_absolute_error_score' \t           :func:`metrics.d2_absolute_error_score`\n====================================   ==============================================     ==================================\n\nUsage examples:\n\n    >>> from sklearn import svm, datasets\n    >>> from sklearn.model_selection import cross_val_score\n    >>> X, y = datasets.load_iris(return_X_y=True)\n    >>> clf = svm.SVC(random_state=0)\n    >>> cross_val_score(clf, X, y, cv=5, scoring='recall_macro')\n    array([0.96..., 0.96..., 0.96..., 0.93..., 1.        ])\n",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2737,
+      "end": 2768,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+      "body": "Explained variance score\n-------------------------\n\nThe :func:`explained_variance_score` computes the `explained variance\nregression score <https://en.wikipedia.org/wiki/Explained_variation>`_.\n\nIf :math:`\\hat{y}` is the estimated target output, :math:`y` the corresponding\n(correct) target output, and :math:`Var` is `Variance\n<https://en.wikipedia.org/wiki/Variance>`_, the square of the standard deviation,\nthen the explained variance is estimated as follow:\n\n.. math::\n\n  explained\\_{}variance(y, \\hat{y}) = 1 - \\frac{Var\\{ y - \\hat{y}\\}}{Var\\{y\\}}\n\nThe best possible score is 1.0, lower values are worse.\n\n.. topic:: Link to :ref:`r2_score`\n\n    The difference between the explained variance score and the :ref:`r2_score`\n    is that the explained variance score does not account for\n    systematic offset in the prediction. For this reason, the\n    :ref:`r2_score` should be preferred in general.\n\nIn the particular case where the true target is constant, the Explained\nVariance score is not finite: it is either ``NaN`` (perfect predictions) or\n``-Inf`` (imperfect predictions). Such non-finite scores may prevent correct\nmodel optimization such as grid-search cross-validation to be performed\ncorrectly. For this reason the default behaviour of\n:func:`explained_variance_score` is to replace them with 1.0 (perfect\npredictions) or 0.0 (imperfect predictions). You can set the ``force_finite``\nparameter to ``False`` to prevent this fix from happening and fallback on the",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2569,
+      "end": 2600,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2569-L2600",
+      "body": "  >>> mean_squared_error(y_true, y_pred)\n  0.7083...\n\n.. rubric:: Examples\n\n* See :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n  for an example of mean squared error usage to evaluate gradient boosting regression.\n\nTaking the square root of the MSE, called the root mean squared error (RMSE), is another\ncommon metric that provides a measure in the same units as the target variable. RSME is\navailable through the :func:`root_mean_squared_error` function.\n\n.. _mean_squared_log_error:\n\nMean squared logarithmic error\n------------------------------\n\nThe :func:`mean_squared_log_error` function computes a risk metric\ncorresponding to the expected value of the squared logarithmic (quadratic)\nerror or loss.\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample,\nand :math:`y_i` is the corresponding true value, then the mean squared\nlogarithmic error (MSLE) estimated over :math:`n_{\\text{samples}}` is\ndefined as\n\n.. math::\n\n  \\text{MSLE}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples} - 1} (\\log_e (1 + y_i) - \\log_e (1 + \\hat{y}_i) )^2.\n\nWhere :math:`\\log_e (x)` means the natural logarithm of :math:`x`. This metric\nis best to use when targets having exponential growth, such as population",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2401,
+      "end": 2432,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2401-L2432",
+      "body": "functions to measure regression performance. Some of those have been enhanced\nto handle the multioutput case: :func:`mean_squared_error`,\n:func:`mean_absolute_error`, :func:`r2_score`,\n:func:`explained_variance_score`, :func:`mean_pinball_loss`, :func:`d2_pinball_score`\nand :func:`d2_absolute_error_score`.\n\n\nThese functions have a ``multioutput`` keyword argument which specifies the\nway the scores or losses for each individual target should be averaged. The\ndefault is ``'uniform_average'``, which specifies a uniformly weighted mean\nover outputs. If an ``ndarray`` of shape ``(n_outputs,)`` is passed, then its\nentries are interpreted as weights and an according weighted average is\nreturned. If ``multioutput`` is ``'raw_values'``, then all unaltered\nindividual scores or losses will be returned in an array of shape\n``(n_outputs,)``.\n\n\nThe :func:`r2_score` and :func:`explained_variance_score` accept an additional\nvalue ``'variance_weighted'`` for the ``multioutput`` parameter. This option\nleads to a weighting of each individual score by the variance of the\ncorresponding target variable. This setting quantifies the globally captured\nunscaled variance. If the target variables are of different scale, then this\nscore puts more importance on explaining the higher variance variables.\n\n.. _r2_score:\n\nR² score, the coefficient of determination\n-------------------------------------------\n\nThe :func:`r2_score` function computes the `coefficient of\ndetermination <https://en.wikipedia.org/wiki/Coefficient_of_determination>`_,\nusually denoted as :math:`R^2`.",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2545,
+      "end": 2576,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2545-L2576",
+      "body": "\nThe :func:`mean_squared_error` function computes `mean squared\nerror <https://en.wikipedia.org/wiki/Mean_squared_error>`_, a risk\nmetric corresponding to the expected value of the squared (quadratic) error or\nloss.\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample,\nand :math:`y_i` is the corresponding true value, then the mean squared error\n(MSE) estimated over :math:`n_{\\text{samples}}` is defined as\n\n.. math::\n\n  \\text{MSE}(y, \\hat{y}) = \\frac{1}{n_\\text{samples}} \\sum_{i=0}^{n_\\text{samples} - 1} (y_i - \\hat{y}_i)^2.\n\nHere is a small example of usage of the :func:`mean_squared_error`\nfunction::\n\n  >>> from sklearn.metrics import mean_squared_error\n  >>> y_true = [3, -0.5, 2, 7]\n  >>> y_pred = [2.5, 0.0, 2, 8]\n  >>> mean_squared_error(y_true, y_pred)\n  0.375\n  >>> y_true = [[0.5, 1], [-1, 1], [7, -6]]\n  >>> y_pred = [[0, 2], [-1, 2], [8, -5]]\n  >>> mean_squared_error(y_true, y_pred)\n  0.7083...\n\n.. rubric:: Examples\n\n* See :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n  for an example of mean squared error usage to evaluate gradient boosting regression.\n",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1999,
+  "retrieval_ms": 8.52341577410698,
+  "reused": false,
+  "answer": "The supplied excerpts do not contain the R² formula or any statement explaining why R² can be negative, nor do they state what score results from predicting the evaluation target mean. [E4] only identifies `r2_score` as computing the coefficient of determination, and [E2] mentions `r2_score` only in comparison with explained variance. Therefore:\n\n- **Why an ordinary R-squared score on a nonconstant target can be negative:** cannot be determined from the provided documentation; the relevant R² definition/explanation is missing.\n- **What score predicting the evaluation target mean gives:** cannot be determined from the provided documentation; no passage states this result.\n\nThe excerpts do discuss non-finite explained-variance scores when the true target is constant [E2], but that concerns `explained_variance_score`, not the requested R² behavior on a nonconstant target.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S24-answer-0"
+  ]
+}

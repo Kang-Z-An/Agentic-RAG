@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites RobustScaler for robust center/range, but recommends absolute_error/huber instead of the required median absolute error.",
+  "calls": [
+    "judge-4f58e7e5388b7ba59c874b74068cf995839c779a296951efd2246a59ba5bc892-0"
+  ]
+}

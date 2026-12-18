@@ -1,0 +1,241 @@
+{
+  "id": "U08",
+  "question": "My search used n_jobs=-1 on four hosts. How many seconds will the next 12-configuration run take?",
+  "before": "The documentation does not provide enough information to determine how many seconds the next 12-configuration run will take.\n\nWhat can be determined:\n- With `n_jobs=-1`, all cores available on the machine are used [E2].\n- Parameter search tools evaluate each parameter combination on each data fold independently, and computations can be run in parallel using `n_jobs=-1` [E3].\n- Speedup may not be linear due to inter-process communication overhead; using k jobs will not necessarily be k times as fast [E2].\n\nWhat cannot be determined:\n- The number of cores on each of the four hosts is not given.\n- The runtime per configuration/fold is not given.\n- The number of data folds (cv) is not given.\n- The overhead and scaling behavior for a distributed four-host setup is not described.\n\nTherefore, no specific number of seconds can be computed from the supplied excerpts.",
+  "after": "The documentation does not provide enough information to determine how many seconds the next 12-configuration run will take.\n\nWhat can be determined:\n- With `n_jobs=-1`, all cores available on the machine are used [E2].\n- Parameter search tools evaluate each parameter combination on each data fold independently, and computations can be run in parallel using `n_jobs=-1` [E3].\n- Speedup may not be linear due to inter-process communication overhead; using k jobs will not necessarily be k times as fast [E2].\n\nWhat cannot be determined:\n- The number of cores on each of the four hosts is not given.\n- The runtime per configuration/fold is not given.\n- The number of data folds (cv) is not given.\n- The overhead and scaling behavior for a distributed four-host setup is not described.\n\nTherefore, no specific number of seconds can be computed from the supplied excerpts.",
+  "body_sha256": "3605a4612cc51fb5ff51714395a26395cb6e9770018ab547e2f82281b4e891e6",
+  "context_sha256": "4b216254c4907e88650d4d938d116f9a0f5250fca81927fcbff36ef0444cf612",
+  "units": [
+    {
+      "u": 1,
+      "text": "The documentation does not provide enough information to determine how many seconds the next 12-configuration run will take.",
+      "start": 123,
+      "end": 123,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "What can be determined:",
+      "start": 149,
+      "end": 149,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- With `n_jobs=-1`, all cores available on the machine are used",
+      "start": 214,
+      "end": 218,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- Parameter search tools evaluate each parameter combination on each data fold independently, and computations can be run in parallel using `n_jobs=-1`",
+      "start": 372,
+      "end": 376,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "- Speedup may not be linear due to inter-process communication overhead; using k jobs will not necessarily be k times as fast",
+      "start": 504,
+      "end": 508,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "What cannot be determined:",
+      "start": 537,
+      "end": 537,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "- The number of cores on each of the four hosts is not given.",
+      "start": 598,
+      "end": 598,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "- The runtime per configuration/fold is not given.",
+      "start": 649,
+      "end": 649,
+      "ids": []
+    },
+    {
+      "u": 9,
+      "text": "- The number of data folds (cv) is not given.",
+      "start": 695,
+      "end": 695,
+      "ids": []
+    },
+    {
+      "u": 10,
+      "text": "- The overhead and scaling behavior for a distributed four-host setup is not described.",
+      "start": 783,
+      "end": 783,
+      "ids": []
+    },
+    {
+      "u": 11,
+      "text": "Therefore, no specific number of seconds can be computed from the supplied excerpts.",
+      "start": 869,
+      "end": 869,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E2"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts lack runtime, cores, folds, overhead details; no seconds computable."
+    },
+    {
+      "u": 2,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural heading without a claim."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states n_jobs=-1 uses all cores."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states parameter search evaluates each combination per fold independently and parallel via n_jobs=-1."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states speedup may not be linear due to inter-process communication overhead."
+    },
+    {
+      "u": 6,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural heading without a claim."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says n_jobs=-1 uses all cores, but number of cores per host is not given."
+    },
+    {
+      "u": 8,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides runtime per configuration/fold."
+    },
+    {
+      "u": 9,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt mentions number of data folds."
+    },
+    {
+      "u": 10,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt describes distributed four-host overhead or scaling."
+    },
+    {
+      "u": 11,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2/E3 show n_jobs=-1 uses all cores and parallel evaluation, but no runtime data."
+    }
+  ],
+  "calls": [
+    "primary-U08-edit-0",
+    "primary-U08-audit-1-8-0",
+    "primary-U08-audit-1-8-1",
+    "primary-U08-audit-1-4-0",
+    "primary-U08-audit-5-8-0",
+    "primary-U08-audit-9-11-0"
+  ]
+}

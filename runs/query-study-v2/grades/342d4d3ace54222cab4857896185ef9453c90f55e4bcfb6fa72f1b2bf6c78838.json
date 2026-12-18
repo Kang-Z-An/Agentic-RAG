@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E1 states the user must ensure calibration data is disjoint from classifier training data, and E3 describes weighted averaging of probabilities with argmax.",
+  "calls": [
+    "judge-342d4d3ace54222cab4857896185ef9453c90f55e4bcfb6fa72f1b2bf6c78838-0"
+  ]
+}

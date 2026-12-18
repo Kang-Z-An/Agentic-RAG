@@ -1,0 +1,67 @@
+{
+  "id": "dev04",
+  "question": "In TimeSeriesSplit with default settings, how does the training set change from one split to the next?",
+  "queries": [
+    "TimeSeriesSplit default settings training set size increase between splits"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 865,
+      "end": 896,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+      "body": "between training and testing instances (yielding poor estimates of\ngeneralization error) on time series data. Therefore, it is very important\nto evaluate our model for time series data on the \"future\" observations\nleast like those that are used to train the model. To achieve this, one\nsolution is provided by :class:`TimeSeriesSplit`.\n\n.. _time_series_split:\n\nTime Series Split\n^^^^^^^^^^^^^^^^^\n\n:class:`TimeSeriesSplit` is a variation of *k-fold* which\nreturns first :math:`k` folds as train set and the :math:`(k+1)` th\nfold as test set. Note that unlike standard cross-validation methods,\nsuccessive training sets are supersets of those that come before them.\nAlso, it adds all surplus data to the first training partition, which\nis always used to train the model.\n\nThis class can be used to cross-validate time series data samples\nthat are observed at fixed time intervals.\n\nExample of 3-split time series cross-validation on a dataset with 6 samples::\n\n  >>> from sklearn.model_selection import TimeSeriesSplit\n\n  >>> X = np.array([[1, 2], [3, 4], [1, 2], [3, 4], [1, 2], [3, 4]])\n  >>> y = np.array([1, 2, 3, 4, 5, 6])\n  >>> tscv = TimeSeriesSplit(n_splits=3)\n  >>> print(tscv)\n  TimeSeriesSplit(gap=0, max_train_size=None, n_splits=3, test_size=None)\n  >>> for train, test in tscv.split(X):\n  ...     print(\"%s %s\" % (train, test))",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 889,
+      "end": 920,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+      "body": "\n  >>> X = np.array([[1, 2], [3, 4], [1, 2], [3, 4], [1, 2], [3, 4]])\n  >>> y = np.array([1, 2, 3, 4, 5, 6])\n  >>> tscv = TimeSeriesSplit(n_splits=3)\n  >>> print(tscv)\n  TimeSeriesSplit(gap=0, max_train_size=None, n_splits=3, test_size=None)\n  >>> for train, test in tscv.split(X):\n  ...     print(\"%s %s\" % (train, test))\n  [0 1 2] [3]\n  [0 1 2 3] [4]\n  [0 1 2 3 4] [5]\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_013.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\nA note on shuffling\n===================\n\nIf the data ordering is not arbitrary (e.g. samples with the same class label\nare contiguous), shuffling it first may be essential to get a meaningful cross-\nvalidation result. However, the opposite may be true if the samples are not\nindependently and identically distributed. For example, if samples correspond\nto news articles, and are ordered by their time of publication, then shuffling\nthe data will likely lead to a model that is overfit and an inflated validation\nscore: it will be tested on samples that are artificially similar (close in\ntime) to training samples.\n\nSome cross validation iterators, such as :class:`KFold`, have an inbuilt option",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1057,
+      "end": 1088,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+      "body": ".. _random_forest_parameters:\n\nParameters\n----------\n\nThe main parameters to adjust when using these methods is ``n_estimators`` and\n``max_features``. The former is the number of trees in the forest. The larger\nthe better, but also the longer it will take to compute. In addition, note that\nresults will stop getting significantly better beyond a critical number of\ntrees. The latter is the size of the random subsets of features to consider\nwhen splitting a node. The lower the greater the reduction of variance, but\nalso the greater the increase in bias. Empirical good default values are\n``max_features=1.0`` or equivalently ``max_features=None`` (always considering\nall features instead of a random subset) for regression problems, and\n``max_features=\"sqrt\"`` (using a random subset of size ``sqrt(n_features)``)\nfor classification tasks (where ``n_features`` is the number of features in\nthe data). The default value of ``max_features=1.0`` is equivalent to bagged\ntrees and more randomness can be achieved by setting smaller values (e.g. 0.3\nis a typical default in the literature). Good results are often achieved when\nsetting ``max_depth=None`` in combination with ``min_samples_split=2`` (i.e.,\nwhen fully developing the trees). Bear in mind though that these values are\nusually not optimal, and might result in models that consume a lot of RAM.\nThe best parameter values should always be cross-validated. In addition, note\nthat in random forests, bootstrap samples are used by default\n(``bootstrap=True``) while the default strategy for extra-trees is to use the\nwhole dataset (``bootstrap=False``). When using bootstrap sampling the\ngeneralization error can be estimated on the left out or out-of-bag samples.\nThis can be enabled by setting ``oob_score=True``.\n\n.. note::\n\n    The size of the model with the default parameters is :math:`O( M * N * log (N) )`,",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+      "body": "  >>> est = GradientBoostingRegressor(\n  ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n  ...     loss='squared_error'\n  ... )\n  >>> est = est.fit(X_train, y_train)  # fit with 100 trees\n  >>> mean_squared_error(y_test, est.predict(X_test))\n  5.00...\n  >>> _ = est.set_params(n_estimators=200, warm_start=True)  # set warm_start and increase num of trees\n  >>> _ = est.fit(X_train, y_train) # fit additional 100 trees to est\n  >>> mean_squared_error(y_test, est.predict(X_test))\n  3.84...\n\n.. _gradient_boosting_tree_size:\n\nControlling the tree size\n^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nThe size of the regression tree base learners defines the level of variable\ninteractions that can be captured by the gradient boosting model. In general,\na tree of depth ``h`` can capture interactions of order ``h`` .\nThere are two ways in which the size of the individual regression trees can\nbe controlled.\n\nIf you specify ``max_depth=h`` then complete binary trees\nof depth ``h`` will be grown. Such trees will have (at most) ``2**h`` leaf nodes\nand ``2**h - 1`` split nodes.\n\nAlternatively, you can control the tree size by specifying the number of\nleaf nodes via the parameter ``max_leaf_nodes``. In this case,\ntrees will be grown using best-first search where nodes with the highest improvement\nin impurity will be expanded first.\nA tree with ``max_leaf_nodes=k`` has ``k - 1`` split nodes and thus can",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 841,
+      "end": 872,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+      "body": "\n  >>> X = np.array([0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 0.001])\n  >>> y = np.array([\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"a\"])\n  >>> groups = np.array([1, 1, 2, 2, 3, 3, 4, 4])\n  >>> train_indx, test_indx = next(\n  ...     GroupShuffleSplit(random_state=7).split(X, y, groups)\n  ... )\n  >>> X_train, X_test, y_train, y_test = \\\n  ...     X[train_indx], X[test_indx], y[train_indx], y[test_indx]\n  >>> X_train.shape, X_test.shape\n  ((6,), (2,))\n  >>> np.unique(groups[train_indx]), np.unique(groups[test_indx])\n  (array([1, 2, 4]), array([3]))\n\n.. _timeseries_cv:\n\nCross validation of time series data\n------------------------------------\n\nTime series data is characterized by the correlation between observations\nthat are near in time (*autocorrelation*). However, classical\ncross-validation techniques such as :class:`KFold` and\n:class:`ShuffleSplit` assume the samples are independent and\nidentically distributed, and would result in unreasonable correlation\nbetween training and testing instances (yielding poor estimates of\ngeneralization error) on time series data. Therefore, it is very important\nto evaluate our model for time series data on the \"future\" observations\nleast like those that are used to train the model. To achieve this, one\nsolution is provided by :class:`TimeSeriesSplit`.\n\n.. _time_series_split:\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "With default settings, successive training sets are supersets of the earlier ones—each new split adds the previous test fold to the training set [E1]. The example shows training indices growing from `[0 1 2]` to `[0 1 2 3]` to `[0 1 2 3 4]` across splits [E2].",
+  "complete": true,
+  "calls": [
+    "dev-decompose-dev04-plan-0",
+    "dev-decompose-dev04-answer-0"
+  ],
+  "evidence_tokens": 2039,
+  "online_ms": 2004.12
+}

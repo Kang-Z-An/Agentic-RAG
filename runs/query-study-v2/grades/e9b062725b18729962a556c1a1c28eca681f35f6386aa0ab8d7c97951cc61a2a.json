@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to specify the default one-hot expansion because the cited excerpt E3 is truncated and does not state the column count, while the claim about native categorical handling requiring fewer levels is supported by E1/E2.",
+  "calls": [
+    "judge-e9b062725b18729962a556c1a1c28eca681f35f6386aa0ab8d7c97951cc61a2a-0"
+  ]
+}

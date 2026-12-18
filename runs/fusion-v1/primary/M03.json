@@ -1,0 +1,298 @@
+{
+  "id": "M03",
+  "question": "I need an unbiased per-row prediction feature for stacking. What restriction must my splitter satisfy, and what input does the stack's final estimator consume?",
+  "queries": [
+    "cross_val_predict unbiased per-row predictions stacking splitter partition constraint groups",
+    "StackingClassifier final_estimator input cross_val_predict predictions passthrough"
+  ],
+  "rankings": [
+    {
+      "query": "cross_val_predict unbiased per-row predictions stacking splitter partition constraint groups",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+          0.41987353563308716
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+          0.3931944668292999
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L913-L944",
+          0.3848164975643158
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+          0.3710438907146454
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+          0.36105430126190186
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.3533179759979248
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.35330989956855774
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L241-L272",
+          0.3429712951183319
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          0.3425062298774719
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+          0.34111401438713074
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.3400934934616089
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+          0.33398550748825073
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L697-L728",
+          0.3330191969871521
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2737-L2768",
+          0.33186808228492737
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+          0.3293755054473877
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.3286798298358917
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.3275015950202942
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+          0.32507866621017456
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+          0.31963619589805603
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.31719857454299927
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.031054405392392875
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+          0.02921395544346364
+        ]
+      ]
+    },
+    {
+      "query": "StackingClassifier final_estimator input cross_val_predict predictions passthrough",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1681-L1712",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1033-L1064",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.5327136516571045
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+          0.5104161500930786
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.4948408603668213
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.4928869605064392
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1585-L1616",
+          0.4920232892036438
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.4828208088874817
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+          0.4787035882472992
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+          0.4250850975513458
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544",
+          0.41781044006347656
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.4104747176170349
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L385-L416",
+          0.4086318910121918
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+          0.407152384519577
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+          0.39825475215911865
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L145-L176",
+          0.39701980352401733
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          0.3962084650993347
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.3894885778427124
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L121-L152",
+          0.3881557881832123
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+          0.37420523166656494
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L1-L32",
+          0.37202030420303345
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L337-L368",
+          0.370178759098053
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+          0.03252247488101534
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+          0.032266458495966696
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L265-L296",
+      "body": "-----------------------------------------\n\nThe function :func:`cross_val_predict` has a similar interface to\n:func:`cross_val_score`, but returns, for each element in the input, the\nprediction that was obtained for that element when it was in the test set. Only\ncross-validation strategies that assign all elements to a test set exactly once\ncan be used (otherwise, an exception is raised).\n\n\n.. warning:: Note on inappropriate usage of cross_val_predict\n\n    The result of :func:`cross_val_predict` may be different from those\n    obtained using :func:`cross_val_score` as the elements are grouped in\n    different ways. The function :func:`cross_val_score` takes an average\n    over cross-validation folds, whereas :func:`cross_val_predict` simply\n    returns the labels (or probabilities) from several distinct models\n    undistinguished. Thus, :func:`cross_val_predict` is not an appropriate\n    measure of generalization error.\n\n\nThe function :func:`cross_val_predict` is appropriate for:\n  - Visualization of predictions obtained from different models.\n  - Model blending: When predictions of one supervised estimator are used to\n    train another estimator in ensemble methods.\n\n\nThe available cross validation iterators are introduced in the following\nsection.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_roc_crossval.py`,",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1561,
+      "end": 1592,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1561-L1592",
+      "body": "  ...     random_state=42)\n  >>> reg = StackingRegressor(\n  ...     estimators=estimators,\n  ...     final_estimator=final_estimator)\n\nTo train the `estimators` and `final_estimator`, the `fit` method needs\nto be called on the training data::\n\n  >>> from sklearn.datasets import load_diabetes\n  >>> X, y = load_diabetes(return_X_y=True)\n  >>> from sklearn.model_selection import train_test_split\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y,\n  ...                                                     random_state=42)\n  >>> reg.fit(X_train, y_train)\n  StackingRegressor(...)\n\nDuring training, the `estimators` are fitted on the whole training data\n`X_train`. They will be used when calling `predict` or `predict_proba`. To\ngeneralize and avoid over-fitting, the `final_estimator` is trained on\nout-samples using :func:`sklearn.model_selection.cross_val_predict` internally.\n\nFor :class:`StackingClassifier`, note that the output of the ``estimators`` is\ncontrolled by the parameter `stack_method` and it is called by each estimator.\nThis parameter is either a string, being estimator method names, or `'auto'`\nwhich will automatically identify an available method depending on the\navailability, tested in the order of preference: `predict_proba`,\n`decision_function` and `predict`.\n\nA :class:`StackingRegressor` and :class:`StackingClassifier` can be used as\nany other regressor or classifier, exposing a `predict`, `predict_proba`, or\n`decision_function` method, e.g.::\n",
+      "label": "E2"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+      "body": "    >>> accuracy_score(y_test, y_pred)\n    0.5\n\nThe pipeline can also be fed into a cross-validation\nfunction such as :func:`~sklearn.model_selection.cross_val_score`.\nAgain, the pipeline ensures that the correct data subset and estimator\nmethod is used during fitting and predicting::\n\n    >>> from sklearn.model_selection import cross_val_score\n    >>> scores = cross_val_score(pipeline, X, y)\n    >>> print(f\"Mean accuracy: {scores.mean():.2f}+/-{scores.std():.2f}\")\n    Mean accuracy: 0.43+/-0.05\n\n\n.. _randomness:\n\nControlling randomness\n======================\n\nSome scikit-learn objects are inherently random. These are usually estimators\n(e.g. :class:`~sklearn.ensemble.RandomForestClassifier`) and cross-validation\nsplitters (e.g. :class:`~sklearn.model_selection.KFold`). The randomness of\nthese objects is controlled via their `random_state` parameter, as described\nin the :term:`Glossary <random_state>`. This section expands on the glossary\nentry, and describes good practices and common pitfalls w.r.t. this\nsubtle parameter.\n\n.. note:: Recommendation summary\n\n    For an optimal robustness of cross-validation (CV) results, pass\n    `RandomState` instances when creating estimators, or leave `random_state`\n    to `None`. Passing integers to CV splitters is usually the safest option",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1537,
+      "end": 1568,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1537-L1568",
+      "body": "cross-validation.\n\nThe :class:`StackingClassifier` and :class:`StackingRegressor` provide such\nstrategies which can be applied to classification and regression problems.\n\nThe `estimators` parameter corresponds to the list of the estimators which\nare stacked together in parallel on the input data. It should be given as a\nlist of names and estimators::\n\n  >>> from sklearn.linear_model import RidgeCV, LassoCV\n  >>> from sklearn.neighbors import KNeighborsRegressor\n  >>> estimators = [('ridge', RidgeCV()),\n  ...               ('lasso', LassoCV(random_state=42)),\n  ...               ('knr', KNeighborsRegressor(n_neighbors=20,\n  ...                                           metric='euclidean'))]\n\nThe `final_estimator` will use the predictions of the `estimators` as input. It\nneeds to be a classifier or a regressor when using :class:`StackingClassifier`\nor :class:`StackingRegressor`, respectively::\n\n  >>> from sklearn.ensemble import GradientBoostingRegressor\n  >>> from sklearn.ensemble import StackingRegressor\n  >>> final_estimator = GradientBoostingRegressor(\n  ...     n_estimators=25, subsample=0.5, min_samples_leaf=25, max_features=1,\n  ...     random_state=42)\n  >>> reg = StackingRegressor(\n  ...     estimators=estimators,\n  ...     final_estimator=final_estimator)\n\nTo train the `estimators` and `final_estimator`, the `fit` method needs\nto be called on the training data::\n",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 817,
+      "end": 848,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+      "body": "   :scale: 75%\n\nThis class is useful when the behavior of :class:`LeavePGroupsOut` is\ndesired, but the number of groups is large enough that generating all\npossible partitions with :math:`P` groups withheld would be prohibitively\nexpensive. In such a scenario, :class:`GroupShuffleSplit` provides\na random sample (with replacement) of the train / test splits\ngenerated by :class:`LeavePGroupsOut`.\n\nUsing cross-validation iterators to split train and test\n--------------------------------------------------------\n\nThe above group cross-validation functions may also be useful for splitting a\ndataset into training and testing subsets. Note that the convenience\nfunction :func:`train_test_split` is a wrapper around :func:`ShuffleSplit`\nand thus only allows for stratified splitting (using the class labels)\nand cannot account for groups.\n\nTo perform the train and test split, use the indices for the train and test\nsubsets yielded by the generator output by the `split()` method of the\ncross-validation splitter. For example::\n\n  >>> import numpy as np\n  >>> from sklearn.model_selection import GroupShuffleSplit\n\n  >>> X = np.array([0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 0.001])\n  >>> y = np.array([\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"a\"])\n  >>> groups = np.array([1, 1, 2, 2, 3, 3, 4, 4])\n  >>> train_indx, test_indx = next(\n  ...     GroupShuffleSplit(random_state=7).split(X, y, groups)\n  ... )\n  >>> X_train, X_test, y_train, y_test = \\",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1783,
+  "retrieval_ms": 5.67549979314208,
+  "reused": false,
+  "answer": "The splitter must assign all elements to a test set exactly once; otherwise an exception is raised [E1]. The stack's final estimator consumes the predictions of the base estimators as input [E4], and it is trained on out-of-sample predictions generated internally via `cross_val_predict` [E2].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-M03-answer-0"
+  ]
+}

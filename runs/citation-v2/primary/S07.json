@@ -1,0 +1,155 @@
+{
+  "id": "S07",
+  "question": "I want variation across columns to inform an imputation. How is IterativeImputer different from a univariate imputer in what information it can use?",
+  "before": "A univariate imputer imputes values in the i-th feature dimension using only non-missing values in that same feature dimension (e.g., `SimpleImputer`) [E1]. In contrast, multivariate imputation algorithms use the entire set of available feature dimensions to estimate missing values (e.g., `IterativeImputer`) [E1][E3].\n\nSpecifically, `IterativeImputer` models each feature with missing values as a function of other features, treating one feature column as output `y` and the other feature columns as inputs `X`, fitting a regressor on `(X, y)` for known `y` and using it to predict missing values of `y` [E2][E4]. This is done iteratively in a round-robin fashion over features and repeated for `max_iter` rounds [E2].\n\nSo the key difference for your goal: `IterativeImputer` can use variation across other columns, whereas a univariate imputer cannot—it only uses information within the column being imputed [E1].",
+  "after": "A univariate imputer imputes values in the i-th feature dimension using only non-missing values in that same feature dimension (e.g., `SimpleImputer`) [E1]. In contrast, multivariate imputation algorithms use the entire set of available feature dimensions to estimate missing values (e.g., `IterativeImputer`) [E1][E3].\n\nSpecifically, `IterativeImputer` models each feature with missing values as a function of other features, treating one feature column as output `y` and the other feature columns as inputs `X`, fitting a regressor on `(X, y)` for known `y` and using it to predict missing values of `y` [E2]. This is done iteratively in a round-robin fashion over features and repeated for `max_iter` rounds [E2].\n\nSo the key difference for your goal: `IterativeImputer` can use variation across other columns, whereas a univariate imputer cannot—it only uses information within the column being imputed [E1][E2].",
+  "body_sha256": "4962a257aff5d819a7defde52398d88490e129ee46a765960e579c158c8f58c4",
+  "context_sha256": "215078e93f06c37c8e4348c8352dc90c46a32bf9f0a7ca018293af76f6bc6691",
+  "units": [
+    {
+      "u": 1,
+      "text": "A univariate imputer imputes values in the i-th feature dimension using only non-missing values in that same feature dimension (e.g., `SimpleImputer`)",
+      "start": 151,
+      "end": 155,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "In contrast, multivariate imputation algorithms use the entire set of available feature dimensions to estimate missing values (e.g., `IterativeImputer`)",
+      "start": 310,
+      "end": 318,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "Specifically, `IterativeImputer` models each feature with missing values as a function of other features, treating one feature column as output `y` and the other feature columns as inputs `X`, fitting a regressor on `(X, y)` for known `y` and using it to predict missing values of `y`",
+      "start": 606,
+      "end": 614,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "This is done iteratively in a round-robin fashion over features and repeated for `max_iter` rounds",
+      "start": 715,
+      "end": 719,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "So the key difference for your goal: `IterativeImputer` can use variation across other columns, whereas a univariate imputer cannot—it only uses information within the column being imputed",
+      "start": 911,
+      "end": 915,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1",
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 states univariate imputer uses only non-missing values in same feature dimension."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 states multivariate imputation uses entire set of available feature dimensions."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E2 describes modeling each feature as function of others, fitting regressor on (X,y)."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E2 states done iteratively round-robin and repeated for max_iter rounds."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "also": [
+        "E3",
+        "E4"
+      ],
+      "share": [],
+      "why": "E1 gives univariate limitation; E2 gives IterativeImputer using other columns."
+    }
+  ],
+  "calls": [
+    "primary-S07-edit-0",
+    "primary-S07-audit-1-5-0"
+  ]
+}

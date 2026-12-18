@@ -1,0 +1,20 @@
+{
+  "id": "M01",
+  "question": "In a multi-metric search for an imbalanced classifier, I want the winning model selected by equal weight per class. Which metric and refit setting accomplish that?",
+  "baseline": "runs/query-study-v2/primary/decompose/M01.json",
+  "passages_sha256": "113866b428d028c5503586c29cc2c0ce5cc6a9e76ce20bf89d6af5ed5b128933",
+  "context_sha256": "959968170e3c230acc8fd41f93caeb5a2d8bcedee8dbe76c5be92246fc908bda",
+  "evidence_tokens": 1490,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M01-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use **balanced accuracy** as the metric, and set **`refit=\"balanced_accuracy\"`** (the metric string) so the best parameters are selected by that metric and used to build `best_estimator_`.\n\n- Balanced accuracy \"avoids inflated performance estimates on imbalanced datasets\" and is the macro-average of per-class recall / accuracy weighted by inverse class prevalence [E1].\n- With multiple metrics, `refit` must be set to the metric string for which `best_params_` is found and `best_estimator_` is built [E4].\n\nNote: the excerpts do not show the exact scorer name string to pass in `scoring`; only the metric concept and the `refit` requirement are documented.",
+  "complete": true
+}

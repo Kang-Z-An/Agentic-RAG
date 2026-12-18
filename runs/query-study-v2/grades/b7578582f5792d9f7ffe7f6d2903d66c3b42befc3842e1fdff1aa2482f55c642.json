@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that factor=3 multiplies resources per candidate by 3 and divides candidate count by 3, which is supported by E1 and E5.",
+  "calls": [
+    "judge-b7578582f5792d9f7ffe7f6d2903d66c3b42befc3842e1fdff1aa2482f55c642-0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states the smoothing effect, uses the nested parameter name enc__smooth, and supplies candidate values in GridSearchCV's param_grid.",
+  "calls": [
+    "judge-765775b74b945d70f46c9312b5f4ab28c0d8bbfe92ce8c0222ac1c154871cad9-0"
+  ]
+}

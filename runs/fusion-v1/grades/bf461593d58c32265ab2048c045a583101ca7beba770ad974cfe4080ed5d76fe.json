@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "E1 states the splitter must assign all elements to a test set exactly once, and E4 states the final estimator uses the estimators' predictions as input.",
+  "calls": [
+    "judge-bf461593d58c32265ab2048c045a583101ca7beba770ad974cfe4080ed5d76fe-0"
+  ],
+  "reused_verdict": false
+}

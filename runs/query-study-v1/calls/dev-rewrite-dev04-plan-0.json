@@ -1,0 +1,44 @@
+{
+  "tag": "dev-rewrite-dev04-plan-0",
+  "sent": "2026-11-19T11:13:24.146088+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "In TimeSeriesSplit with default settings, how does the training set change from one split to the next?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.0037,
+  "text": "{\"queries\": [\"TimeSeriesSplit default settings training set change between splits\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 127,
+    "completion_tokens": 17,
+    "total_tokens": 144,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 127
+  },
+  "response_id": "109238f7-ff92-45cc-9f63-66057fdd9e03",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.00039,
+  "latency_ms": 875.55
+}

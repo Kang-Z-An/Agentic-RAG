@@ -1,0 +1,62 @@
+{
+  "id": "S10",
+  "question": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?",
+  "queries": [
+    "PredefinedSplit test_fold array encode validation and training rows",
+    "PredefinedSplit sklearn cross-validation predefined folds example"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L337-L368"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 577,
+      "end": 608,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+      "body": ".. _stratified_shuffle_split:\n\nStratified Shuffle Split\n^^^^^^^^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedShuffleSplit` is a variation of *ShuffleSplit*, which returns\nstratified splits, *i.e* which creates splits by preserving the same\npercentage for each target class as in the complete set.\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_012.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\n.. _predefined_split:\n\nPredefined fold-splits / Validation-sets\n----------------------------------------\n\nFor some datasets, a pre-defined split of the data into training- and\nvalidation fold or into several cross-validation folds already\nexists. Using :class:`PredefinedSplit` it is possible to use these folds\ne.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.\n\n.. _group_cv:\n\nCross-validation iterators for grouped data",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 937,
+      "end": 968,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+      "body": "  :math:`n_i` is the number of observations with category :math:`i`.\n\n\n:meth:`~TargetEncoder.fit_transform` internally relies on a :term:`cross fitting`\nscheme to prevent target information from leaking into the train-time\nrepresentation, especially for non-informative high-cardinality categorical\nvariables, and help prevent the downstream model from overfitting spurious\ncorrelations. Note that as a result, `fit(X, y).transform(X)` does not equal\n`fit_transform(X, y)`. In :meth:`~TargetEncoder.fit_transform`, the training\ndata is split into *k* folds (determined by the `cv` parameter) and each fold is\nencoded using the encodings learnt using the other *k-1* folds. The following\ndiagram shows the :term:`cross fitting` scheme in\n:meth:`~TargetEncoder.fit_transform` with the default `cv=5`:\n\n.. image:: ../images/target_encoder_cross_validation.svg\n   :width: 600\n   :align: center\n\n:meth:`~TargetEncoder.fit_transform` also learns a 'full data' encoding using\nthe whole training set. This is never used in\n:meth:`~TargetEncoder.fit_transform` but is saved to the attribute `encodings_`,\nfor use when :meth:`~TargetEncoder.transform` is called. Note that the encodings\nlearned for each fold during the :term:`cross fitting` scheme are not saved to\nan attribute.\n\nThe :meth:`~TargetEncoder.fit` method does **not** use any :term:`cross fitting`\nschemes and learns one encoding on the entire training set, which is used to\nencode categories in :meth:`~TargetEncoder.transform`.\nThis encoding is the same as the 'full data'\nencoding learned in :meth:`~TargetEncoder.fit_transform`.\n\n.. note::",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L217-L248",
+      "body": "\nAnd for multiple metric evaluation, the return value is a dict with the\nfollowing keys -\n``['test_<scorer1_name>', 'test_<scorer2_name>', 'test_<scorer...>', 'fit_time', 'score_time']``\n\n``return_train_score`` is set to ``False`` by default to save computation time.\nTo evaluate the scores on the training set as well you need to set it to\n``True``. You may also retain the estimator fitted on each training set by\nsetting ``return_estimator=True``. Similarly, you may set\n`return_indices=True` to retain the training and testing indices used to split\nthe dataset into train and test sets for each cv split.\n\nThe multiple metrics can be specified either as a list, tuple or set of\npredefined scorer names::\n\n    >>> from sklearn.model_selection import cross_validate\n    >>> from sklearn.metrics import recall_score\n    >>> scoring = ['precision_macro', 'recall_macro']\n    >>> clf = svm.SVC(kernel='linear', C=1, random_state=0)\n    >>> scores = cross_validate(clf, X, y, scoring=scoring)\n    >>> sorted(scores.keys())\n    ['fit_time', 'score_time', 'test_precision_macro', 'test_recall_macro']\n    >>> scores['test_recall_macro']\n    array([0.96..., 1.  ..., 0.96..., 0.96..., 1.        ])\n\nOr as a dict mapping scorer name to a predefined or custom scoring function::\n\n    >>> from sklearn.metrics import make_scorer\n    >>> scoring = {'prec_macro': 'precision_macro',\n    ...            'rec_macro': make_scorer(recall_score, average='macro')}\n    >>> scores = cross_validate(clf, X, y, scoring=scoring,\n    ...                         cv=5, return_train_score=True)",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L337-L368",
+      "body": ":class:`KFold` divides all the samples in :math:`k` groups of samples,\ncalled folds (if :math:`k = n`, this is equivalent to the *Leave One\nOut* strategy), of equal sizes (if possible). The prediction function is\nlearned using :math:`k - 1` folds, and the fold left out is used for test.\n\nExample of 2-fold cross-validation on a dataset with 4 samples::\n\n  >>> import numpy as np\n  >>> from sklearn.model_selection import KFold\n\n  >>> X = [\"a\", \"b\", \"c\", \"d\"]\n  >>> kf = KFold(n_splits=2)\n  >>> for train, test in kf.split(X):\n  ...     print(\"%s %s\" % (train, test))\n  [2 3] [0 1]\n  [0 1] [2 3]\n\nHere is a visualization of the cross-validation behavior. Note that\n:class:`KFold` is not affected by classes or groups.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_006.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\nEach fold is constituted by two arrays: the first one is related to the\n*training set*, and the second one to the *test set*.\nThus, one can create the training/test sets using numpy indexing::\n\n  >>> X = np.array([[0., 0.], [1., 1.], [-1., -1.], [2., 2.]])\n  >>> y = np.array([0, 1, 0, 1])\n  >>> X_train, X_test, y_train, y_test = X[train], X[test], y[train], y[test]",
+      "label": "E4"
+    }
+  ],
+  "answer": "Set `test_fold` to 0 for all samples that are part of the validation set, and to -1 for all other samples [E1]. Thus, for your pre-supplied validation subset, assign 0 to its rows and -1 to the training-only rows [E1].\n\nThe excerpts do not specify the exact constructor signature or array format beyond the `test_fold` values, so that detail cannot be determined from the supplied documentation.",
+  "complete": true,
+  "calls": [
+    "primary-decompose-S10-plan-0",
+    "primary-decompose-S10-answer-0"
+  ],
+  "evidence_tokens": 1541,
+  "online_ms": 2218.31
+}

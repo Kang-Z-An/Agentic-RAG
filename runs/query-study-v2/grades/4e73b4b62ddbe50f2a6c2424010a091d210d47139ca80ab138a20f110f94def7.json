@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies clf__C but explicitly declines to provide the n_iter=14 setting due to missing documentation.",
+  "calls": [
+    "judge-4e73b4b62ddbe50f2a6c2424010a091d210d47139ca80ab138a20f110f94def7-0"
+  ]
+}

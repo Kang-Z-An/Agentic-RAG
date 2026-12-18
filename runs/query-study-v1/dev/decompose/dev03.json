@@ -1,0 +1,70 @@
+{
+  "id": "dev03",
+  "question": "Repeated visits from one patient must stay on one side of each split. Which cross-validation splitter can enforce this across patients?",
+  "queries": [
+    "cross-validation splitter group patients same group not split across train test GroupKFold",
+    "split data keeping groups together train test split group labels"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L697-L728"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L673-L704",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 649,
+      "end": 680,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+      "body": "  >>> for train, test in gkf.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))\n  [0 1 2 3 4 5] [6 7 8 9]\n  [0 1 2 6 7 8 9] [3 4 5]\n  [3 4 5 6 7 8 9] [0 1 2]\n\nEach subject is in a different testing fold, and the same subject is never in\nboth testing and training. Notice that the folds do not have exactly the same\nsize due to the imbalance in the data. If class proportions must be balanced\nacross folds, :class:`StratifiedGroupKFold` is a better option.\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_007.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\nSimilar to :class:`KFold`, the test sets from :class:`GroupKFold` will form a\ncomplete partition of all the data.\n\nWhile :class:`GroupKFold` attempts to place the same number of samples in each\nfold when ``shuffle=False``, when ``shuffle=True`` it attempts to place equal\nnumber of distinct groups in each fold (but doesn not account for group sizes).\n\n.. _stratified_group_k_fold:\n\nStratifiedGroupKFold\n^^^^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedGroupKFold` is a cross-validation scheme that combines both\n:class:`StratifiedKFold` and :class:`GroupKFold`. The idea is to try to",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 673,
+      "end": 704,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L673-L704",
+      "body": "\n.. _stratified_group_k_fold:\n\nStratifiedGroupKFold\n^^^^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedGroupKFold` is a cross-validation scheme that combines both\n:class:`StratifiedKFold` and :class:`GroupKFold`. The idea is to try to\npreserve the distribution of classes in each split while keeping each group\nwithin a single split. That might be useful when you have an unbalanced\ndataset so that using just :class:`GroupKFold` might produce skewed splits.\n\nExample::\n\n  >>> from sklearn.model_selection import StratifiedGroupKFold\n  >>> X = list(range(18))\n  >>> y = [1] * 6 + [0] * 12\n  >>> groups = [1, 2, 3, 3, 4, 4, 1, 1, 2, 2, 3, 4, 5, 5, 5, 6, 6, 6]\n  >>> sgkf = StratifiedGroupKFold(n_splits=3)\n  >>> for train, test in sgkf.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))\n  [ 0  2  3  4  5  6  7 10 11 15 16 17] [ 1  8  9 12 13 14]\n  [ 0  1  4  5  6  7  8  9 11 12 13 14] [ 2  3 10 15 16 17]\n  [ 1  2  3  8  9 10 12 13 14 15 16 17] [ 0  4  5  6  7 11]\n\n.. dropdown:: Implementation notes\n\n  - With the current implementation full shuffle is not possible in most\n    scenarios. When shuffle=True, the following happens:\n\n    1. All groups are shuffled.\n    2. Groups are sorted by standard deviation of classes using stable sort.",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "body": "e.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.\n\n.. _group_cv:\n\nCross-validation iterators for grouped data\n-------------------------------------------\n\nThe i.i.d. assumption is broken if the underlying generative process yields\ngroups of dependent samples.\n\nSuch a grouping of data is domain specific. An example would be when there is\nmedical data collected from multiple patients, with multiple samples taken from\neach patient. And such data is likely to be dependent on the individual group.\nIn our example, the patient id for each sample will be its group identifier.\n\nIn this case we would like to know if a model trained on a particular set of\ngroups generalizes well to the unseen groups. To measure this, we need to\nensure that all the samples in the validation fold come from groups that are\nnot represented at all in the paired training fold.\n\nThe following cross-validation splitters can be used to do that.\nThe grouping identifier for the samples is specified via the ``groups``\nparameter.\n\n.. _group_k_fold:\n\nGroup k-fold\n^^^^^^^^^^^^\n",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 817,
+      "end": 848,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+      "body": "   :scale: 75%\n\nThis class is useful when the behavior of :class:`LeavePGroupsOut` is\ndesired, but the number of groups is large enough that generating all\npossible partitions with :math:`P` groups withheld would be prohibitively\nexpensive. In such a scenario, :class:`GroupShuffleSplit` provides\na random sample (with replacement) of the train / test splits\ngenerated by :class:`LeavePGroupsOut`.\n\nUsing cross-validation iterators to split train and test\n--------------------------------------------------------\n\nThe above group cross-validation functions may also be useful for splitting a\ndataset into training and testing subsets. Note that the convenience\nfunction :func:`train_test_split` is a wrapper around :func:`ShuffleSplit`\nand thus only allows for stratified splitting (using the class labels)\nand cannot account for groups.\n\nTo perform the train and test split, use the indices for the train and test\nsubsets yielded by the generator output by the `split()` method of the\ncross-validation splitter. For example::\n\n  >>> import numpy as np\n  >>> from sklearn.model_selection import GroupShuffleSplit\n\n  >>> X = np.array([0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 0.001])\n  >>> y = np.array([\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"a\"])\n  >>> groups = np.array([1, 1, 2, 2, 3, 3, 4, 4])\n  >>> train_indx, test_indx = next(\n  ...     GroupShuffleSplit(random_state=7).split(X, y, groups)\n  ... )\n  >>> X_train, X_test, y_train, y_test = \\",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 697,
+      "end": 728,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L697-L728",
+      "body": "\n.. dropdown:: Implementation notes\n\n  - With the current implementation full shuffle is not possible in most\n    scenarios. When shuffle=True, the following happens:\n\n    1. All groups are shuffled.\n    2. Groups are sorted by standard deviation of classes using stable sort.\n    3. Sorted groups are iterated over and assigned to folds.\n\n    That means that only groups with the same standard deviation of class\n    distribution will be shuffled, which might be useful when each group has only\n    a single class.\n  - The algorithm greedily assigns each group to one of n_splits test sets,\n    choosing the test set that minimises the variance in class distribution\n    across test sets. Group assignment proceeds from groups with highest to\n    lowest variance in class frequency, i.e. large groups peaked on one or few\n    classes are assigned first.\n  - This split is suboptimal in a sense that it might produce imbalanced splits\n    even if perfect stratification is possible. If you have relatively close\n    distribution of classes in each group, using :class:`GroupKFold` is better.\n\n\nHere is a visualization of cross-validation behavior for uneven groups:\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_005.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\n.. _leave_one_group_out:\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "Use a group-aware splitter with the patient ID passed as `groups`, so all samples from one patient stay in the same fold. The documentation describes exactly this medical/patient case and says the grouping identifier is specified via the `groups` parameter [E3].\n\n`GroupKFold` enforces that the same subject is never in both testing and training [E1]. If class proportions must also be balanced across folds, `StratifiedGroupKFold` is the better option; it preserves class distribution while keeping each group within a single split [E1][E2].\n\nSo: `GroupKFold` for group integrity alone; `StratifiedGroupKFold` if you also need class balance across folds [E1][E2].",
+  "complete": true,
+  "calls": [
+    "dev-decompose-dev03-plan-0",
+    "dev-decompose-dev03-answer-0"
+  ],
+  "evidence_tokens": 1852,
+  "online_ms": 3081.89
+}

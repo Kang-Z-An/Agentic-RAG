@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states the excerpts lack guidance on calibration data selection, so the first criterion is not affirmatively supported; the second criterion is directly supported by E3.",
+  "calls": [
+    "judge-83d11b5372a709d06c10bc0942ea486b7f62b1ce315f55bbe301d51cc3e19e87-0"
+  ]
+}

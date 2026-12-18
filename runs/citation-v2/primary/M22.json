@@ -1,0 +1,184 @@
+{
+  "id": "M22",
+  "question": "A classifier supplies no feature coefficients. How could I still greedily select a subset, and how can a splitter produce separately shuffled train/test draws with repeatable randomness?",
+  "before": "For greedy subset selection without coefficients: use Sequential Feature Selection (SFS), which \"does not require the underlying model to expose a `coef_` or `feature_importances_` attribute\" [E3]. Forward-SFS \"is a greedy procedure that iteratively finds the best new feature to add to the set of selected features,\" starting with zero features and stopping at `n_features_to_select` [E1][E3]; backward-SFS instead starts with all features and greedily removes them, controlled by the `direction` parameter [E3].\n\nFor separately shuffled train/test draws with repeatable randomness: `RepeatedKFold` \"repeats K-Fold n times\" and can \"produce different splits in each repetition,\" and it accepts a `random_state` (e.g., `random_state=12883823`) for repeatability [E2]. The excerpt shows each split yielding separate train and test index arrays [E2].\n\nNote: The excerpts do not explicitly state that `RepeatedKFold` shuffles before splitting; they only show repeated, different splits with a `random_state`. Whether shuffling is enabled by default cannot be determined from the supplied passages.",
+  "after": "For greedy subset selection without coefficients: use Sequential Feature Selection (SFS), which \"does not require the underlying model to expose a `coef_` or `feature_importances_` attribute\" [E3]. Forward-SFS \"is a greedy procedure that iteratively finds the best new feature to add to the set of selected features,\" starting with zero features and stopping at `n_features_to_select` [E1][E3]; backward-SFS instead starts with all features and greedily removes them, controlled by the `direction` parameter [E3].\n\nFor separately shuffled train/test draws with repeatable randomness: `RepeatedKFold` \"repeats K-Fold n times\" and can \"produce different splits in each repetition,\" and it accepts a `random_state` (e.g., `random_state=12883823`) for repeatability [E2]. The excerpt shows each split yielding separate train and test index arrays [E2].\n\nNote: The excerpts do not explicitly state that `RepeatedKFold` shuffles before splitting; they only show repeated, different splits with a `random_state`. Whether shuffling is enabled by default cannot be determined from the supplied passages.",
+  "body_sha256": "2e62ee44ce03ec106c0d07ba805b7272c4ad8ed8f7b5e32a1e09a7e7b45c4c2d",
+  "context_sha256": "4cd2a73a3033690ed37e8aee52c40d51175e79e134855672e3ca45af703ad791",
+  "units": [
+    {
+      "u": 1,
+      "text": "For greedy subset selection without coefficients: use Sequential Feature Selection (SFS), which \"does not require the underlying model to expose a `coef_` or `feature_importances_` attribute\"",
+      "start": 192,
+      "end": 196,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "Forward-SFS \"is a greedy procedure that iteratively finds the best new feature to add to the set of selected features,\" starting with zero features and stopping at `n_features_to_select`",
+      "start": 385,
+      "end": 393,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "; backward-SFS instead starts with all features and greedily removes them, controlled by the `direction` parameter",
+      "start": 508,
+      "end": 512,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "For separately shuffled train/test draws with repeatable randomness: `RepeatedKFold` \"repeats K-Fold n times\" and can \"produce different splits in each repetition,\" and it accepts a `random_state` (e.g., `random_state=12883823`) for repeatability",
+      "start": 762,
+      "end": 766,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "The excerpt shows each split yielding separate train and test index arrays",
+      "start": 843,
+      "end": 847,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "Note: The excerpts do not explicitly state that `RepeatedKFold` shuffles before splitting; they only show repeated, different splits with a `random_state`.",
+      "start": 1004,
+      "end": 1004,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "Whether shuffling is enabled by default cannot be determined from the supplied passages.",
+      "start": 1093,
+      "end": 1093,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E3"
+    ],
+    [
+      "E1",
+      "E3"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states SFS does not require coef_ or feature_importances_."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E3 describe forward-SFS as greedy, starting with zero features, stopping at n_features_to_select."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states backward-SFS starts with all features and greedily removes, controlled by direction."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says RepeatedKFold repeats K-Fold n times, produces different splits, and accepts random_state."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows each split yielding separate train and test index arrays."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows repeated different splits with random_state but does not mention shuffling."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 lacks information on default shuffling; cannot determine from passages."
+    }
+  ],
+  "calls": [
+    "primary-M22-edit-0",
+    "primary-M22-audit-1-7-0"
+  ]
+}

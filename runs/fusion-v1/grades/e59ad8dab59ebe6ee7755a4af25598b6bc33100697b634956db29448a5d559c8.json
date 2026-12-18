@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly lists the six columns and the pipeline slicing method, both supported by the cited excerpts.",
+  "calls": [
+    "judge-e59ad8dab59ebe6ee7755a4af25598b6bc33100697b634956db29448a5d559c8-0"
+  ],
+  "reused_verdict": false
+}

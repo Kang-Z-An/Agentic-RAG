@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly reports RMSE and uses held-out test set after validation, supported by E1 and E2.",
+  "calls": [
+    "judge-3bafca858e9017308a38975842351d426e08fb17faa21be5c0369983f70ddd55-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

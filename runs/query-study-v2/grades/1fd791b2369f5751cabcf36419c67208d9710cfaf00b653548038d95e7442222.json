@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly uses ensemble=False for a single calibrated model and accurately explains the timestamped shuffling risk, with both claims supported by the cited excerpts.",
+  "calls": [
+    "judge-1fd791b2369f5751cabcf36419c67208d9710cfaf00b653548038d95e7442222-0"
+  ]
+}

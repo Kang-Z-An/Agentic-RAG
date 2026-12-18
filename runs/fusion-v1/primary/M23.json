@@ -1,0 +1,298 @@
+{
+  "id": "M23",
+  "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?",
+  "queries": [
+    "OneHotEncoder handle_unknown ignore encode missing values as -1 keep all indicator features",
+    "permutation importance alternative to impurity-based feature importance random forest scikit-learn"
+  ],
+  "rankings": [
+    {
+      "query": "OneHotEncoder handle_unknown ignore encode missing values as -1 keep all indicator features",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L697-L728",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L649-L680",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+          0.49722036719322205
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+          0.4971541166305542
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          0.4835779666900635
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L937-L968",
+          0.47775501012802124
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L793-L824",
+          0.47540760040283203
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          0.46478211879730225
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+          0.46095865964889526
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L961-L992",
+          0.45395079255104065
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L577-L608",
+          0.4251296818256378
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.4104473888874054
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L697-L728",
+          0.4103171229362488
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L721-L752",
+          0.3975602388381958
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L817-L848",
+          0.3789028227329254
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L601-L632",
+          0.37098556756973267
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L265-L296",
+          0.3392047584056854
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+          0.33100876212120056
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L457-L488",
+          0.3307027220726013
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+          0.3255181312561035
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L649-L680",
+          0.32167625427246094
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536",
+          0.31915295124053955
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+          0.032266458495966696
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+          0.03200204813108039
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+          0.031544957774465976
+        ]
+      ]
+    },
+    {
+      "query": "permutation importance alternative to impurity-based feature importance random forest scikit-learn",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1153-L1184",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L985-L1002",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L985-L1016",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1273-L1304",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1249-L1280",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.4978805482387543
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+          0.4078887701034546
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1153-L1184",
+          0.4041818678379059
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          0.37958699464797974
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L985-L1016",
+          0.34697186946868896
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L889-L920",
+          0.3468834161758423
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1249-L1280",
+          0.32176992297172546
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.2923741936683655
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L937-L968",
+          0.2907301187515259
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+          0.282536119222641
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.2718780040740967
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L145-L176",
+          0.2715591490268707
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L865-L896",
+          0.26778125762939453
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L217-L248",
+          0.26546624302864075
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.26436400413513184
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L937-L968",
+          0.2599984109401703
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992",
+          0.2561679184436798
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L913-L944",
+          0.2534303665161133
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208",
+          0.2524898052215576
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L553-L574",
+          0.249179407954216
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+          0.03200204813108039
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 769,
+      "end": 800,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+      "body": "   array([[2.],\n          [0.],\n          [1.],\n          [2.]])\n\n:class:`OrdinalEncoder`'s `max_categories` do **not** take into account missing\nor unknown categories. Setting `unknown_value` or `encoded_missing_value` to an\ninteger will increase the number of unique integer codes by one each. This can\nresult in up to `max_categories + 2` integer codes. In the following example,\n\"a\" and \"d\" are considered infrequent and grouped together into a single\ncategory, \"b\" and \"c\" are their own categories, unknown values are encoded as 3\nand missing values are encoded as 4.\n\n  >>> X_train = np.array(\n  ...     [[\"a\"] * 5 + [\"b\"] * 20 + [\"c\"] * 10 + [\"d\"] * 3 + [np.nan]],\n  ...     dtype=object).T\n  >>> enc = preprocessing.OrdinalEncoder(\n  ...     handle_unknown=\"use_encoded_value\", unknown_value=3,\n  ...     max_categories=3, encoded_missing_value=4)\n  >>> _ = enc.fit(X_train)\n  >>> X_test = np.array([[\"a\"], [\"b\"], [\"c\"], [\"d\"], [\"e\"], [np.nan]], dtype=object)\n  >>> enc.transform(X_test)\n  array([[2.],\n         [0.],\n         [1.],\n         [2.],\n         [3.],\n         [4.]])\n\nSimilarity, :class:`OneHotEncoder` can be configured to group together infrequent\ncategories::\n",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1129,
+      "end": 1160,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+      "body": "the top of the tree contribute to the final prediction decision of a\nlarger fraction of the input samples. The **expected fraction of the\nsamples** they contribute to can thus be used as an estimate of the\n**relative importance of the features**. In scikit-learn, the fraction of\nsamples a feature contributes to is combined with the decrease in impurity\nfrom splitting them to create a normalized estimate of the predictive power\nof that feature.\n\nBy **averaging** the estimates of predictive ability over several randomized\ntrees one can **reduce the variance** of such an estimate and use it\nfor feature selection. This is known as the mean decrease in impurity, or MDI.\nRefer to [L2014]_ for more information on MDI and feature importance\nevaluation with Random Forests.\n\n.. warning::\n\n  The impurity-based feature importances computed on tree-based models suffer\n  from two flaws that can lead to misleading conclusions. First they are\n  computed on statistics derived from the training dataset and therefore **do\n  not necessarily inform us on which features are most important to make good\n  predictions on held-out dataset**. Secondly, **they favor high cardinality\n  features**, that is features with many unique values.\n  :ref:`permutation_importance` is an alternative to impurity-based feature\n  importance that does not suffer from these flaws. These two methods of\n  obtaining feature importance are explored in:\n  :ref:`sphx_glr_auto_examples_inspection_plot_permutation_importance.py`.\n\nIn practice those estimates are stored as an attribute named\n``feature_importances_`` on the fitted model. This is an array with shape\n``(n_features,)`` whose values are positive and sum to 1.0. The higher\nthe value, the more important is the contribution of the matching feature\nto the prediction function.",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 625,
+      "end": 656,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L625-L656",
+      "body": "If there is a possibility that the training data might have missing categorical\nfeatures, it can often be better to specify\n`handle_unknown='infrequent_if_exist'` instead of setting the `categories`\nmanually as above. When `handle_unknown='infrequent_if_exist'` is specified\nand unknown categories are encountered during transform, no error will be\nraised but the resulting one-hot encoded columns for this feature will be all\nzeros or considered as an infrequent category if enabled.\n(`handle_unknown='infrequent_if_exist'` is only supported for one-hot\nencoding)::\n\n    >>> enc = preprocessing.OneHotEncoder(handle_unknown='infrequent_if_exist')\n    >>> X = [['male', 'from US', 'uses Safari'], ['female', 'from Europe', 'uses Firefox']]\n    >>> enc.fit(X)\n    OneHotEncoder(handle_unknown='infrequent_if_exist')\n    >>> enc.transform([['female', 'from Asia', 'uses Chrome']]).toarray()\n    array([[1., 0., 0., 0., 0., 0.]])\n\n\nIt is also possible to encode each column into ``n_categories - 1`` columns\ninstead of ``n_categories`` columns by using the ``drop`` parameter. This\nparameter allows the user to specify a category for each feature to be dropped.\nThis is useful to avoid co-linearity in the input matrix in some classifiers.\nSuch functionality is useful, for example, when using non-regularized\nregression (:class:`LinearRegression <sklearn.linear_model.LinearRegression>`),\nsince co-linearity would cause the covariance matrix to be non-invertible::\n\n    >>> X = [['male', 'from US', 'uses Safari'],\n    ...      ['female', 'from Europe', 'uses Firefox']]\n    >>> drop_enc = preprocessing.OneHotEncoder(drop='first').fit(X)\n    >>> drop_enc.categories_\n    [array(['female', 'male'], dtype=object), array(['from Europe', 'from US'], dtype=object),\n     array(['uses Firefox', 'uses Safari'], dtype=object)]",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1105,
+      "end": 1136,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1105-L1136",
+      "body": "amount of time (e.g., on large datasets).\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_iris.py`\n* :ref:`sphx_glr_auto_examples_miscellaneous_plot_multioutput_face_completion.py`\n\n.. rubric:: References\n\n.. [B2001] L. Breiman, \"Random Forests\", Machine Learning, 45(1), 5-32, 2001.\n\n.. [B1998] L. Breiman, \"Arcing Classifiers\", Annals of Statistics 1998.\n\n* P. Geurts, D. Ernst., and L. Wehenkel, \"Extremely randomized\n  trees\", Machine Learning, 63(1), 3-42, 2006.\n\n.. _random_forest_feature_importance:\n\nFeature importance evaluation\n-----------------------------\n\nThe relative rank (i.e. depth) of a feature used as a decision node in a\ntree can be used to assess the relative importance of that feature with\nrespect to the predictability of the target variable. Features used at\nthe top of the tree contribute to the final prediction decision of a\nlarger fraction of the input samples. The **expected fraction of the\nsamples** they contribute to can thus be used as an estimate of the\n**relative importance of the features**. In scikit-learn, the fraction of\nsamples a feature contributes to is combined with the decrease in impurity\nfrom splitting them to create a normalized estimate of the predictive power\nof that feature.\n",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 673,
+      "end": 704,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L673-L704",
+      "body": "           [0., 0., 1., 0., 0., 1., 0.],\n           [0., 1., 0., 0., 1., 0., 0.]])\n\nIn the transformed `X`, the first column is the encoding of the feature with\ncategories \"male\"/\"female\", while the remaining 6 columns is the encoding of\nthe 2 features with respectively 3 categories each.\n\nWhen `handle_unknown='ignore'` and `drop` is not None, unknown categories will\nbe encoded as all zeros::\n\n    >>> drop_enc = preprocessing.OneHotEncoder(drop='first',\n    ...                                        handle_unknown='ignore').fit(X)\n    >>> X_test = [['unknown', 'America', 'IE']]\n    >>> drop_enc.transform(X_test).toarray()\n    array([[0., 0., 0., 0., 0.]])\n\nAll the categories in `X_test` are unknown during transform and will be mapped\nto all zeros. This means that unknown categories will have the same mapping as\nthe dropped category. :meth:`OneHotEncoder.inverse_transform` will map all zeros\nto the dropped category if a category is dropped and `None` if a category is\nnot dropped::\n\n    >>> drop_enc = preprocessing.OneHotEncoder(drop='if_binary', sparse_output=False,\n    ...                                        handle_unknown='ignore').fit(X)\n    >>> X_test = [['unknown', 'America', 'IE']]\n    >>> X_trans = drop_enc.transform(X_test)\n    >>> X_trans\n    array([[0., 0., 0., 0., 0., 0., 0.]])\n    >>> drop_enc.inverse_transform(X_trans)\n    array([['female', None, None]], dtype=object)\n\n.. dropdown:: Support of categorical features with missing values",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1978,
+  "retrieval_ms": 6.163374986499548,
+  "reused": false,
+  "answer": "**Encoding -1 while keeping every indicator:** The excerpts do not show a configuration that encodes missing values as -1 while retaining all one-hot indicators. [E1] shows `OrdinalEncoder` with `encoded_missing_value=4` (an integer code), and notes that setting `unknown_value` or `encoded_missing_value` to an integer increases the number of unique integer codes by one each [E1]. For `OneHotEncoder`, [E3] describes `handle_unknown='infrequent_if_exist'`, where unknown categories yield all-zero columns or an infrequent category [E3], and [E5] notes that with `handle_unknown='ignore'` and `drop` not None, unknown categories map to all zeros [E5]. None of these passages specify `encoded_missing_value=-1` for `OneHotEncoder` or confirm that all indicators are kept. **This cannot be determined from the supplied excerpts; the missing information is the `OneHotEncoder` documentation on `encoded_missing_value` and its interaction with indicator retention.**\n\n**Independent importance check:** The guide suggests **permutation importance** as an alternative to impurity-based feature importance, stating it does not suffer from the flaws of MDI (computed on training statistics and favoring high-cardinality features) [E2].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-M23-answer-0"
+  ]
+}

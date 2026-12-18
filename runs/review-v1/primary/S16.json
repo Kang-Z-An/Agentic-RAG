@@ -1,0 +1,20 @@
+{
+  "id": "S16",
+  "question": "How do ExtraTrees choose a numeric split threshold when growing a node?",
+  "baseline": "runs/query-study-v2/primary/decompose/S16.json",
+  "passages_sha256": "1bbb32ab4a6bb7496c7997d08481e1798e175aacb4e78da10216286f7a77249f",
+  "context_sha256": "6f5aec494c2c80c2b24dcf3bd236b63a56edb49c31d32dfe12226f87eb7d94b9",
+  "evidence_tokens": 1585,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S16-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "ExtraTrees draws thresholds at random for each candidate feature and then picks the best of those randomly generated thresholds as the splitting rule [E1]. The documentation does not specify the exact numeric distribution or procedure used to generate those random threshold values, so that detail cannot be determined from the supplied excerpts.",
+  "complete": true
+}

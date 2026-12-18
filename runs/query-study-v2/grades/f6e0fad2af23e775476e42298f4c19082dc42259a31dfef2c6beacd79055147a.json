@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to provide names and identifies the missing selector configuration and dataset schema.",
+  "calls": [
+    "judge-f6e0fad2af23e775476e42298f4c19082dc42259a31dfef2c6beacd79055147a-0"
+  ]
+}

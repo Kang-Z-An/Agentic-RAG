@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-U08-plan-0",
+  "sent": "2026-11-19T11:13:56.988904+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "My search used n_jobs=-1 on four hosts. How many seconds will the next 12-configuration run take?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.00369,
+  "text": "{\"queries\":[\"n_jobs=-1 parallel jobs number of CPUs scikit-learn\",\"parallel computing n_jobs parameter user guide\",\"n_jobs -1 all processors joblib scikit-learn\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 131,
+    "completion_tokens": 42,
+    "total_tokens": 173,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 131
+  },
+  "response_id": "8c373351-5d27-462c-a683-55187062e130",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000598,
+  "latency_ms": 1418.05
+}

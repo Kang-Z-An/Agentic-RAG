@@ -1,0 +1,310 @@
+{
+  "id": "M06",
+  "question": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?",
+  "before": "To scale sparse counts without centering, use `MaxAbsScaler`, which \"was specifically designed for scaling sparse data, and is the recommended way to go about this\" [E5]. Alternatively, `StandardScaler` can accept sparse matrices \"as long as `with_mean=False` is explicitly passed to the constructor,\" otherwise a `ValueError` is raised because centering would break sparsity [E5]. `RobustScaler` cannot be fitted to sparse inputs [E5].\n\nTo eliminate features with a fixed number of survivors chosen by univariate scores, use `SelectKBest`, which \"removes all but the k highest scoring features\" [E4]. It takes a scoring function returning univariate scores [E2]; for classification you can use `chi2`, `f_classif`, or `mutual_info_classif` [E2]. Note that `chi2` \"should only be applied to non-negative features, such as frequencies\" [E2], which fits count data. For sparse data, `chi2`, `mutual_info_regression`, and `mutual_info_classif` \"will deal with the data without making it dense\" [E2].\n\nYou can combine both in a pipeline, e.g., `MaxAbsScaler()` followed by `SelectKBest(chi2, k=...)`. The excerpts show pipelines are supported [E3], but do not explicitly demonstrate this exact combination, so the precise pipeline syntax is not directly documented here.",
+  "after": "To scale sparse counts without centering, use `MaxAbsScaler`, which \"was specifically designed for scaling sparse data, and is the recommended way to go about this\" [E5]. Alternatively, `StandardScaler` can accept sparse matrices \"as long as `with_mean=False` is explicitly passed to the constructor,\" otherwise a `ValueError` is raised because centering would break sparsity [E5]. `RobustScaler` cannot be fitted to sparse inputs [E5].\n\nTo eliminate features with a fixed number of survivors chosen by univariate scores, use `SelectKBest`, which \"removes all but the k highest scoring features\" [E4]. It takes a scoring function returning univariate scores [E2]; for classification you can use `chi2`, `f_classif`, or `mutual_info_classif` [E2]. Note that `chi2` \"should only be applied to non-negative features, such as frequencies\" [E2], which fits count data[E2]. For sparse data, `chi2`, `mutual_info_regression`, and `mutual_info_classif` \"will deal with the data without making it dense\" [E2].\n\nYou can combine both in a pipeline, e.g., `MaxAbsScaler()` followed by `SelectKBest(chi2, k=...)`. The excerpts show pipelines are supported [E3], but do not explicitly demonstrate this exact combination, so the precise pipeline syntax is not directly documented here.",
+  "body_sha256": "46fb04cb89dfff4793f8c9ada7225ea34e20c39dffeb0d471563d0d7abcaea29",
+  "context_sha256": "b3f525f3c8fdf8e820707d955ef24664719aa04a34b0a2fb0bad53322b0405cb",
+  "units": [
+    {
+      "u": 1,
+      "text": "To scale sparse counts without centering, use `MaxAbsScaler`, which \"was specifically designed for scaling sparse data, and is the recommended way to go about this\"",
+      "start": 165,
+      "end": 169,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "Alternatively, `StandardScaler` can accept sparse matrices \"as long as `with_mean=False` is explicitly passed to the constructor,\" otherwise a `ValueError` is raised because centering would break sparsity",
+      "start": 376,
+      "end": 380,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "`RobustScaler` cannot be fitted to sparse inputs",
+      "start": 431,
+      "end": 435,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "To eliminate features with a fixed number of survivors chosen by univariate scores, use `SelectKBest`, which \"removes all but the k highest scoring features\"",
+      "start": 596,
+      "end": 600,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "It takes a scoring function returning univariate scores",
+      "start": 658,
+      "end": 662,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "; for classification you can use `chi2`, `f_classif`, or `mutual_info_classif`",
+      "start": 741,
+      "end": 745,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 7,
+      "text": "Note that `chi2` \"should only be applied to non-negative features, such as frequencies\"",
+      "start": 835,
+      "end": 839,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 8,
+      "text": ", which fits count data.",
+      "start": 862,
+      "end": 862,
+      "ids": []
+    },
+    {
+      "u": 9,
+      "text": "For sparse data, `chi2`, `mutual_info_regression`, and `mutual_info_classif` \"will deal with the data without making it dense\"",
+      "start": 991,
+      "end": 995,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 10,
+      "text": "You can combine both in a pipeline, e.g., `MaxAbsScaler()` followed by `SelectKBest(chi2, k=...)`.",
+      "start": 1095,
+      "end": 1095,
+      "ids": []
+    },
+    {
+      "u": 11,
+      "text": "The excerpts show pipelines are supported",
+      "start": 1139,
+      "end": 1143,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 12,
+      "text": ", but do not explicitly demonstrate this exact combination, so the precise pipeline syntax is not directly documented here.",
+      "start": 1265,
+      "end": 1265,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E5"
+    ],
+    [
+      "E5"
+    ],
+    [
+      "E5"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [],
+    [
+      "E3"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E5 state MaxAbsScaler is designed for sparse data and recommended."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E5 state StandardScaler accepts sparse if with_mean=False, else ValueError."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E5"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E5 state RobustScaler cannot be fitted to sparse inputs."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 states SelectKBest removes all but k highest scoring features."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states these objects take a scoring function returning univariate scores."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 lists chi2, f_classif, mutual_info_classif for classification."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states chi2 should only be applied to non-negative features."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 mentions frequencies as non-negative features, fitting count data."
+    },
+    {
+      "u": 9,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states chi2, mutual_info_regression, mutual_info_classif handle sparse data without densifying."
+    },
+    {
+      "u": 10,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 supports MaxAbsScaler for sparse; E2 supports SelectKBest with chi2; combination is straightforward."
+    },
+    {
+      "u": 11,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 shows a pipeline with StandardScaler and LogisticRegression, demonstrating pipeline support."
+    },
+    {
+      "u": 12,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No excerpt shows MaxAbsScaler+SelectKBest pipeline; E1/E2/E3 individually support components but not exact combination."
+    }
+  ],
+  "calls": [
+    "primary-M06-edit-0",
+    "primary-M06-audit-1-8-0",
+    "primary-M06-audit-9-12-0"
+  ]
+}

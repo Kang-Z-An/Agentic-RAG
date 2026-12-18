@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines the unsupported one-hot expansion detail and cites the documentation for the depth comparison.",
+  "calls": [
+    "judge-7c2cafa7b0038832a98646366db26162d7d9eaac3d2c9c95d8a0786610a3b507-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

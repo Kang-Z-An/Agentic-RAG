@@ -1,0 +1,20 @@
+{
+  "id": "S22",
+  "question": "Can a feature transformer without a transform method sit between two steps in a Pipeline? What rule applies to the last step?",
+  "baseline": "runs/query-study-v2/primary/decompose/S22.json",
+  "passages_sha256": "9ef63d40e892e953e4d55da162c73b5c97bc4bbd530fcd54711b88bd9f843556",
+  "context_sha256": "3c1a0c1412040777c015c5c1246561f3ba70f71347814ab87ec6e2a22d273265",
+  "evidence_tokens": 929,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S22-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "No. All steps except the last must be transformers, i.e., must have a `transform` method [E2][E3]. A feature transformer without a `transform` method therefore cannot sit between two steps.\n\nRule for the last step: the last estimator may be any type (transformer, classifier, etc.) [E2][E3]; it can be a transformer, a predictor, or a clustering estimator which might or might not have a `.predict(...)` method [E1]. The pipeline exposes the methods provided by the last estimator [E1][E2].",
+  "complete": true
+}

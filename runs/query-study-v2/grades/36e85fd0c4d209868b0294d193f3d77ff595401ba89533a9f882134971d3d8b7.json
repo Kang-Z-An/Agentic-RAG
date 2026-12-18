@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the difference and cites E1 for both univariate and multivariate definitions, and E3/E5 for IterativeImputer's modeling of features as functions of other features.",
+  "calls": [
+    "judge-36e85fd0c4d209868b0294d193f3d77ff595401ba89533a9f882134971d3d8b7-0"
+  ]
+}

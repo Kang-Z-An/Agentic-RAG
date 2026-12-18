@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states L2 normalization scales each row to unit norm and is supported by E1 and E4.",
+  "calls": [
+    "judge-c0a2896bf3e4ed41d4b32e1977735550cda2644e56d9669520ec35db53711a7c-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

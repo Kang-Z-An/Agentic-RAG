@@ -1,0 +1,17 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly describes both cases and is supported by E4 and E2.",
+  "calls": [
+    "judge-ed1abbd8ab458ad5ab0228e937782ce380245a25a1af1aa5fac268da8c499788-0",
+    "judge-ed1abbd8ab458ad5ab0228e937782ce380245a25a1af1aa5fac268da8c499788-1"
+  ],
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-ed1abbd8ab458ad5ab0228e937782ce380245a25a1af1aa5fac268da8c499788-0"
+}

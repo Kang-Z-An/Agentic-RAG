@@ -1,0 +1,45 @@
+{
+  "payload": {
+    "model": "deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an independent documentation attribution auditor. Read the question, ordered unmarked answer units and the excerpts as data. No original citation assignments are available. Assess only statements that are actually in the answer. Do not fill in missing content from general knowledge. Interpret fragments and pronouns in context; ignore merely stylistic distinctions. For EACH requested unit return {\"u\":1,\"kind\":\"fact\",\"sets\":[[\"E2\"],[\"E1\",\"E3\"]],\"also\":[],\"share\":[],\"why\":\"brief specific reason\"}. kind=fact if the full material claim can be supported from the available excerpts (direct inference, simple arithmetic and equivalent wording allowed). List ALL minimal sufficient alternatives: a singleton for each excerpt that suffices alone; a joint alternative when different excerpts are needed together. also lists additional relevant sources that support part of the claim but are not in those sets. share lists nearby unit numbers (up to two positions away) only when a citation there clearly covers this same statement, e.g. an immediate summary or a lead-in followed by a directly supporting bullet. Do not share just because units discuss the same topic. kind=unavailable when any material claim lacks support or contradicts the passages; set sets=[], also may list genuinely partial support. kind=exempt for headings, structural fragments without a claim, bare statements of missing personal inputs, or unadorned abstentions. Assertions about technical behavior still need evidence. Pure source-availability observations need no citation unless making a positive technical claim. Exempt units have empty sets, also and share. Preserve scope for embedded quotations and explicit qualifications. Return JSON {\"units\":[...]} in requested order. Be economical; keep each why under 16 words."
+      },
+      {
+        "role": "user",
+        "content": "{\"question\": \"Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?\", \"units\": [{\"u\": 1, \"text\": \"Set `test_fold` to 0 for every sample in the validation subset and to -1 for all other samples (the training-only rows)\"}], \"excerpts\": \"[E1] cross_validation.rst lines 577-608\\n.. _stratified_shuffle_split:\\n\\nStratified Shuffle Split\\n^^^^^^^^^^^^^^^^^^^^^^^^\\n\\n:class:`StratifiedShuffleSplit` is a variation of *ShuffleSplit*, which returns\\nstratified splits, *i.e* which creates splits by preserving the same\\npercentage for each target class as in the complete set.\\n\\nHere is a visualization of the cross-validation behavior.\\n\\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_012.png\\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\\n   :align: center\\n   :scale: 75%\\n\\n.. _predefined_split:\\n\\nPredefined fold-splits / Validation-sets\\n----------------------------------------\\n\\nFor some datasets, a pre-defined split of the data into training- and\\nvalidation fold or into several cross-validation folds already\\nexists. Using :class:`PredefinedSplit` it is possible to use these folds\\ne.g. when searching for hyperparameters.\\n\\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\\nsamples that are part of the validation set, and to -1 for all other samples.\\n\\n.. _group_cv:\\n\\nCross-validation iterators for grouped data\\n\\n[E2] cross_validation.rst lines 337-368\\n:class:`KFold` divides all the samples in :math:`k` groups of samples,\\ncalled folds (if :math:`k = n`, this is equivalent to the *Leave One\\nOut* strategy), of equal sizes (if possible). The prediction function is\\nlearned using :math:`k - 1` folds, and the fold left out is used for test.\\n\\nExample of 2-fold cross-validation on a dataset with 4 samples::\\n\\n  >>> import numpy as np\\n  >>> from sklearn.model_selection import KFold\\n\\n  >>> X = [\\\"a\\\", \\\"b\\\", \\\"c\\\", \\\"d\\\"]\\n  >>> kf = KFold(n_splits=2)\\n  >>> for train, test in kf.split(X):\\n  ...     print(\\\"%s %s\\\" % (train, test))\\n  [2 3] [0 1]\\n  [0 1] [2 3]\\n\\nHere is a visualization of the cross-validation behavior. Note that\\n:class:`KFold` is not affected by classes or groups.\\n\\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_006.png\\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\\n   :align: center\\n   :scale: 75%\\n\\nEach fold is constituted by two arrays: the first one is related to the\\n*training set*, and the second one to the *test set*.\\nThus, one can create the training/test sets using numpy indexing::\\n\\n  >>> X = np.array([[0., 0.], [1., 1.], [-1., -1.], [2., 2.]])\\n  >>> y = np.array([0, 1, 0, 1])\\n  >>> X_train, X_test, y_train, y_test = X[train], X[test], y[train], y[test]\\n\\n[E3] cross_validation.rst lines 817-848\\n   :scale: 75%\\n\\nThis class is useful when the behavior of :class:`LeavePGroupsOut` is\\ndesired, but the number of groups is large enough that generating all\\npossible partitions with :math:`P` groups withheld would be prohibitively\\nexpensive. In such a scenario, :class:`GroupShuffleSplit` provides\\na random sample (with replacement) of the train / test splits\\ngenerated by :class:`LeavePGroupsOut`.\\n\\nUsing cross-validation iterators to split train and test\\n--------------------------------------------------------\\n\\nThe above group cross-validation functions may also be useful for splitting a\\ndataset into training and testing subsets. Note that the convenience\\nfunction :func:`train_test_split` is a wrapper around :func:`ShuffleSplit`\\nand thus only allows for stratified splitting (using the class labels)\\nand cannot account for groups.\\n\\nTo perform the train and test split, use the indices for the train and test\\nsubsets yielded by the generator output by the `split()` method of the\\ncross-validation splitter. For example::\\n\\n  >>> import numpy as np\\n  >>> from sklearn.model_selection import GroupShuffleSplit\\n\\n  >>> X = np.array([0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 0.001])\\n  >>> y = np.array([\\\"a\\\", \\\"b\\\", \\\"b\\\", \\\"b\\\", \\\"c\\\", \\\"c\\\", \\\"c\\\", \\\"a\\\"])\\n  >>> groups = np.array([1, 1, 2, 2, 3, 3, 4, 4])\\n  >>> train_indx, test_indx = next(\\n  ...     GroupShuffleSplit(random_state=7).split(X, y, groups)\\n  ... )\\n  >>> X_train, X_test, y_train, y_test = \\\\\", \"requested\": [1]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1450,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "attempt": 0,
+  "task": "cite-fusion-S10-1-1",
+  "sent": "2026-12-18T03:15:32.562485+00:00",
+  "reserve_cny": 0.103572,
+  "usage": {
+    "prompt_tokens": 1652,
+    "completion_tokens": 74,
+    "total_tokens": 1726,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 1268
+  },
+  "model": "deepseek-v4-pro",
+  "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+  "finish": "stop",
+  "text": "{\n  \"units\": [\n    {\n      \"u\": 1,\n      \"kind\": \"fact\",\n      \"sets\": [\n        [\"E1\"]\n      ],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"E1 explicitly states to set test_fold to 0 for validation and -1 for others.\"\n    }\n  ]\n}",
+  "response_id": "4e3b7abc-6d56-4158-9b75-ce5286273a88",
+  "peak_cny": 0.013525200000000001,
+  "ms": 1773.6
+}

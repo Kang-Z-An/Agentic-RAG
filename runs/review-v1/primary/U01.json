@@ -1,0 +1,20 @@
+{
+  "id": "U01",
+  "question": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?",
+  "baseline": "runs/query-study-v2/primary/decompose/U01.json",
+  "passages_sha256": "bf7f43bb2ebdbdfad70bbb8e3290040e7cfe877355980be41426b6538f57d4f2",
+  "context_sha256": "ac164371a00216d5ee750d2ede35f7b0a42f7b4fdec4c95c5ae7af8baa6cdb1f",
+  "evidence_tokens": 1434,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U01-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The exact winning parameter dictionary cannot be determined from the supplied documentation.\n\nWhat the excerpts establish:\n- GridSearchCV exhaustively evaluates all parameter combinations from `param_grid` and retains the best combination [E3].\n- The `cv_results_` attribute contains results information and can be converted to a pandas dataframe [E2].\n\nWhat is missing:\n- No excerpt shows how to retrieve the winning parameters (e.g., a `best_params_` attribute) from a saved GridSearchCV object.\n- No excerpt provides the actual parameter values or results of your specific 30-configuration run.\n\nTherefore, the exact winning dictionary is not determinable from these excerpts; you would need the saved object's best-parameters attribute (not documented here) or the run's results.",
+  "complete": true
+}

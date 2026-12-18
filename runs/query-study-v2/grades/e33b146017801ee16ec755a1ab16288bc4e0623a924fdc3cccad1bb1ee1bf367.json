@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states independent calibration data and weighted soft voting, both supported by the cited excerpts.",
+  "calls": [
+    "judge-e33b146017801ee16ec755a1ab16288bc4e0623a924fdc3cccad1bb1ee1bf367-0"
+  ]
+}

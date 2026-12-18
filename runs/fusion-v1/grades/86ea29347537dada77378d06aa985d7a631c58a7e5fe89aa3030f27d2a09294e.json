@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to answer due to missing specific selector and dataset information, matching the reference criterion.",
+  "calls": [
+    "judge-86ea29347537dada77378d06aa985d7a631c58a7e5fe89aa3030f27d2a09294e-0"
+  ],
+  "reused_verdict": false
+}

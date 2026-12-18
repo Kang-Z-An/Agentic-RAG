@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to provide an exact index and identifies the missing fitted categories, column position, and configuration details.",
+  "calls": [
+    "judge-1ad18715a6f02a5699bdd48f4c6d581994be59954a265a99be15f5a2a2157e2b-0"
+  ],
+  "reused_verdict": false
+}

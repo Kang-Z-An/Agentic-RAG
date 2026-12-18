@@ -1,0 +1,20 @@
+{
+  "id": "S21",
+  "question": "What happens to an unseen category with OneHotEncoder(handle_unknown='infrequent_if_exist') when an infrequent bucket exists, and when it does not?",
+  "baseline": "runs/query-study-v2/primary/decompose/S21.json",
+  "passages_sha256": "f515e363c8526753f7390a376b895117c1e66e21ac2ae879b8475b085a220e93",
+  "context_sha256": "9f3cfec86121d2b05a035152b1ce8164a3587b67a895b9cb697025fd1189e227",
+  "evidence_tokens": 1227,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S21-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "When an unseen category is encountered during transform with `handle_unknown='infrequent_if_exist'`, no error is raised; the resulting one-hot encoded columns for that feature will be all zeros or considered as an infrequent category if enabled [E1].\n\n- **When an infrequent bucket exists (enabled):** the unknown category is considered infrequent. With `min_frequency=6`, transforming `[['dragon']]` yields `[[0., 0., 1.]]`, i.e., it maps to the infrequent category column [E2].\n- **When it does not exist (not enabled):** the encoded columns for that feature are all zeros [E1].\n\nNote: The excerpts do not explicitly state the exact condition that \"enables\" the infrequent bucket beyond the `min_frequency` example; that precise enabling criterion cannot be fully determined from the supplied text.",
+  "complete": true
+}

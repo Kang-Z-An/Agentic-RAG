@@ -1,0 +1,67 @@
+{
+  "id": "M14",
+  "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?",
+  "queries": [
+    "binary target encoding smoothing parameter high cardinality postal codes compare smoothing values pipeline named step enc"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 865,
+      "end": 896,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+      "body": "If there are infrequent categories with the same cardinality at the cutoff of\n`max_categories`, then then the first `max_categories` are taken based on lexicon\nordering. In the following example, \"b\", \"c\", and \"d\", have the same cardinality\nand with `max_categories=2`, \"b\" and \"c\" are infrequent because they have a higher\nlexicon order.\n\n   >>> X = np.asarray([[\"a\"] * 20 + [\"b\"] * 10 + [\"c\"] * 10 + [\"d\"] * 10], dtype=object).T\n   >>> enc = preprocessing.OneHotEncoder(max_categories=3).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['b', 'c'], dtype=object)]\n\n.. _target_encoder:\n\nTarget Encoder\n--------------\n\n.. currentmodule:: sklearn.preprocessing\n\nThe :class:`TargetEncoder` uses the target mean conditioned on the categorical\nfeature for encoding unordered categories, i.e. nominal categories [PAR]_\n[MIC]_. This encoding scheme is useful with categorical features with high\ncardinality, where one-hot encoding would inflate the feature space making it\nmore expensive for a downstream model to process. A classical example of high\ncardinality categories are location based such as zip code or region.\n\n.. dropdown:: Binary classification targets\n\n  For the binary classification target, the target encoding is given by:\n\n  .. math::\n      S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\n",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 553,
+      "end": 584,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L553-L584",
+      "body": "\n:class:`OrdinalEncoder` provides a parameter `encoded_missing_value` to encode\nthe missing values without the need to create a pipeline and using\n:class:`~sklearn.impute.SimpleImputer`.\n\n    >>> enc = preprocessing.OrdinalEncoder(encoded_missing_value=-1)\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [-1.],\n           [ 0.]])\n\nThe above processing is equivalent to the following pipeline::\n\n    >>> from sklearn.pipeline import Pipeline\n    >>> from sklearn.impute import SimpleImputer\n    >>> enc = Pipeline(steps=[\n    ...     (\"encoder\", preprocessing.OrdinalEncoder()),\n    ...     (\"imputer\", SimpleImputer(strategy=\"constant\", fill_value=-1)),\n    ... ])\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [-1.],\n           [ 0.]])\n\nAnother possibility to convert categorical features to features that can be used\nwith scikit-learn estimators is to use a one-of-K, also known as one-hot or\ndummy encoding.\nThis type of encoding can be obtained with the :class:`OneHotEncoder`,\nwhich transforms each categorical feature with",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 745,
+      "end": 776,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+      "body": "enable the gathering of infrequent categories are `min_frequency` and\n`max_categories`.\n\n1. `min_frequency` is either an  integer greater or equal to 1, or a float in\n   the interval `(0.0, 1.0)`. If `min_frequency` is an integer, categories with\n   a cardinality smaller than `min_frequency`  will be considered infrequent.\n   If `min_frequency` is a float, categories with a cardinality smaller than\n   this fraction of the total number of samples will be considered infrequent.\n   The default value is 1, which means every category is encoded separately.\n\n2. `max_categories` is either `None` or any integer greater than 1. This\n   parameter sets an upper limit to the number of output features for each\n   input feature. `max_categories` includes the feature that combines\n   infrequent categories.\n\nIn the following example with :class:`OrdinalEncoder`, the categories `'dog' and\n'snake'` are considered infrequent::\n\n   >>> X = np.array([['dog'] * 5 + ['cat'] * 20 + ['rabbit'] * 10 +\n   ...               ['snake'] * 3], dtype=object).T\n   >>> enc = preprocessing.OrdinalEncoder(min_frequency=6).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['dog', 'snake'], dtype=object)]\n   >>> enc.transform(np.array([['dog'], ['cat'], ['rabbit'], ['snake']]))\n   array([[2.],\n          [0.],\n          [1.],\n          [2.]])\n\n:class:`OrdinalEncoder`'s `max_categories` do **not** take into account missing\nor unknown categories. Setting `unknown_value` or `encoded_missing_value` to an\ninteger will increase the number of unique integer codes by one each. This can",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 985,
+      "end": 1016,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+      "body": ".. [PAR] :doi:`Pargent, F., Pfisterer, F., Thomas, J. et al. \"Regularized target\n    encoding outperforms traditional methods in supervised machine learning with\n    high cardinality features\" Comput Stat 37, 2671-2692 (2022)\n    <10.1007/s00180-022-01207-6>`\n\n.. _preprocessing_discretization:\n\nDiscretization\n==============\n\n`Discretization <https://en.wikipedia.org/wiki/Discretization_of_continuous_features>`_\n(otherwise known as quantization or binning) provides a way to partition continuous\nfeatures into discrete values. Certain datasets with continuous features\nmay benefit from discretization, because discretization can transform the dataset\nof continuous attributes to one with only nominal attributes.\n\nOne-hot encoded discretized features can make a model more expressive, while\nmaintaining interpretability. For instance, pre-processing with a discretizer\ncan introduce nonlinearity to linear models. For more advanced possibilities,\nin particular smooth ones, see :ref:`generating_polynomial_features` further\nbelow.\n\nK-bins discretization\n---------------------\n\n:class:`KBinsDiscretizer` discretizes features into ``k`` bins::\n\n  >>> X = np.array([[ -3., 5., 15 ],\n  ...               [  0., 6., 14 ],\n  ...               [  6., 3., 11 ]])\n  >>> est = preprocessing.KBinsDiscretizer(n_bins=[3, 2, 2], encode='ordinal').fit(X)\n",
+      "label": "E4"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1177,
+      "end": 1208,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1177-L1208",
+      "body": ":class:`RandomTreesEmbedding` implements an unsupervised transformation of the\ndata.  Using a forest of completely random trees, :class:`RandomTreesEmbedding`\nencodes the data by the indices of the leaves a data point ends up in.  This\nindex is then encoded in a one-of-K manner, leading to a high dimensional,\nsparse binary coding.\nThis coding can be computed very efficiently and can then be used as a basis\nfor other learning tasks.\nThe size and sparsity of the code can be influenced by choosing the number of\ntrees and the maximum depth per tree. For each tree in the ensemble, the coding\ncontains one entry of one. The size of the coding is at most ``n_estimators * 2\n** max_depth``, the maximum number of leaves in the forest.\n\nAs neighboring data points are more likely to lie within the same leaf of a\ntree, the transformation performs an implicit, non-parametric density\nestimation.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_random_forest_embedding.py`\n\n* :ref:`sphx_glr_auto_examples_manifold_plot_lle_digits.py` compares non-linear\n  dimensionality reduction techniques on handwritten digits.\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_feature_transformation.py` compares\n  supervised and unsupervised tree based feature transformations.\n\n.. seealso::\n\n   :ref:`manifold` techniques can also be useful to derive non-linear\n   representations of feature space, also these approaches focus also on\n   dimensionality reduction.\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "The excerpts are insufficient to answer the question fully.\n\n- What stronger smoothing does in binary target encoding: The documentation gives the binary target encoding formula S_i = λ_i·(n_iY/n_i) + (1−λ_i)·(n_Y/n) [E1], but it does not explain how the smoothing parameter λ_i is computed or what increasing smoothing does. So the effect of \"stronger smoothing\" cannot be determined from the supplied excerpts.\n- How to compare several smoothing values within a named preprocessing pipeline step `enc`: The excerpts show a `Pipeline` with named steps (e.g., `(\"encoder\", ...)`) [E2], but they do not describe any method for comparing multiple smoothing values or tuning the TargetEncoder's smoothing parameter. This cannot be determined from the provided documentation.\n\nMissing information: the TargetEncoder smoothing parameter definition/behavior and any guidance on tuning/comparing smoothing values (e.g., via grid search) within a named pipeline step.",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-M14-plan-0",
+    "primary-rewrite-M14-answer-0"
+  ],
+  "evidence_tokens": 1778,
+  "online_ms": 2592.93
+}

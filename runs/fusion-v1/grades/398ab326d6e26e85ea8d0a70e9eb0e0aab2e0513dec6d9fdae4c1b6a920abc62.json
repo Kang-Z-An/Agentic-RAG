@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the encoding values and is supported by the cited excerpt E1.",
+  "calls": [
+    "judge-398ab326d6e26e85ea8d0a70e9eb0e0aab2e0513dec6d9fdae4c1b6a920abc62-0"
+  ],
+  "reused_verdict": false
+}

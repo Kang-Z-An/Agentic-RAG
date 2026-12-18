@@ -1,0 +1,188 @@
+{
+  "id": "dev04",
+  "question": "In TimeSeriesSplit with default settings, how does the training set change from one split to the next?",
+  "queries": [
+    "TimeSeriesSplit default settings training set size increase between splits"
+  ],
+  "rankings": [
+    {
+      "query": "TimeSeriesSplit default settings training set size increase between splits",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1081-L1112",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L769-L800",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+          0.39358481764793396
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L793-L824",
+          0.24861162900924683
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L817-L848",
+          0.24789470434188843
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+          0.2477196902036667
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+          0.2476850152015686
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+          0.21447241306304932
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          0.20948666334152222
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+          0.2019665241241455
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L49-L80",
+          0.19502083957195282
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L697-L728",
+          0.18821898102760315
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L985-L1016",
+          0.18246939778327942
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L145-L176",
+          0.17887021601200104
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L169-L200",
+          0.1707182377576828
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L25-L56",
+          0.16467177867889404
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+          0.16248875856399536
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L769-L800",
+          0.16140303015708923
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L937-L968",
+          0.16135059297084808
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L673-L704",
+          0.15564611554145813
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+          0.15022802352905273
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.1496787965297699
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+          0.0315136476426799
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L793-L824",
+          0.03128054740957967
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+          0.031024531024531024
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+          0.031009615384615385
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 865,
+      "end": 896,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L865-L896",
+      "body": "between training and testing instances (yielding poor estimates of\ngeneralization error) on time series data. Therefore, it is very important\nto evaluate our model for time series data on the \"future\" observations\nleast like those that are used to train the model. To achieve this, one\nsolution is provided by :class:`TimeSeriesSplit`.\n\n.. _time_series_split:\n\nTime Series Split\n^^^^^^^^^^^^^^^^^\n\n:class:`TimeSeriesSplit` is a variation of *k-fold* which\nreturns first :math:`k` folds as train set and the :math:`(k+1)` th\nfold as test set. Note that unlike standard cross-validation methods,\nsuccessive training sets are supersets of those that come before them.\nAlso, it adds all surplus data to the first training partition, which\nis always used to train the model.\n\nThis class can be used to cross-validate time series data samples\nthat are observed at fixed time intervals.\n\nExample of 3-split time series cross-validation on a dataset with 6 samples::\n\n  >>> from sklearn.model_selection import TimeSeriesSplit\n\n  >>> X = np.array([[1, 2], [3, 4], [1, 2], [3, 4], [1, 2], [3, 4]])\n  >>> y = np.array([1, 2, 3, 4, 5, 6])\n  >>> tscv = TimeSeriesSplit(n_splits=3)\n  >>> print(tscv)\n  TimeSeriesSplit(gap=0, max_train_size=None, n_splits=3, test_size=None)\n  >>> for train, test in tscv.split(X):\n  ...     print(\"%s %s\" % (train, test))",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 889,
+      "end": 920,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L889-L920",
+      "body": "\n  >>> X = np.array([[1, 2], [3, 4], [1, 2], [3, 4], [1, 2], [3, 4]])\n  >>> y = np.array([1, 2, 3, 4, 5, 6])\n  >>> tscv = TimeSeriesSplit(n_splits=3)\n  >>> print(tscv)\n  TimeSeriesSplit(gap=0, max_train_size=None, n_splits=3, test_size=None)\n  >>> for train, test in tscv.split(X):\n  ...     print(\"%s %s\" % (train, test))\n  [0 1 2] [3]\n  [0 1 2 3] [4]\n  [0 1 2 3 4] [5]\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_013.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\nA note on shuffling\n===================\n\nIf the data ordering is not arbitrary (e.g. samples with the same class label\nare contiguous), shuffling it first may be essential to get a meaningful cross-\nvalidation result. However, the opposite may be true if the samples are not\nindependently and identically distributed. For example, if samples correspond\nto news articles, and are ordered by their time of publication, then shuffling\nthe data will likely lead to a model that is overfit and an inflated validation\nscore: it will be tested on samples that are artificially similar (close in\ntime) to training samples.\n\nSome cross validation iterators, such as :class:`KFold`, have an inbuilt option",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 793,
+      "end": 824,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L793-L824",
+      "body": "out for each split. Each train/test split is performed independently meaning\nthere is no guaranteed relationship between successive test sets.\n\nHere is a usage example::\n\n  >>> from sklearn.model_selection import GroupShuffleSplit\n\n  >>> X = [0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 0.001]\n  >>> y = [\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"a\"]\n  >>> groups = [1, 1, 2, 2, 3, 3, 4, 4]\n  >>> gss = GroupShuffleSplit(n_splits=4, test_size=0.5, random_state=0)\n  >>> for train, test in gss.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))\n  ...\n  [0 1 2 3] [4 5 6 7]\n  [2 3 6 7] [0 1 4 5]\n  [2 3 4 5] [0 1 6 7]\n  [4 5 6 7] [0 1 2 3]\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_011.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\nThis class is useful when the behavior of :class:`LeavePGroupsOut` is\ndesired, but the number of groups is large enough that generating all\npossible partitions with :math:`P` groups withheld would be prohibitively\nexpensive. In such a scenario, :class:`GroupShuffleSplit` provides\na random sample (with replacement) of the train / test splits\ngenerated by :class:`LeavePGroupsOut`.",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1057,
+      "end": 1088,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+      "body": ".. _random_forest_parameters:\n\nParameters\n----------\n\nThe main parameters to adjust when using these methods is ``n_estimators`` and\n``max_features``. The former is the number of trees in the forest. The larger\nthe better, but also the longer it will take to compute. In addition, note that\nresults will stop getting significantly better beyond a critical number of\ntrees. The latter is the size of the random subsets of features to consider\nwhen splitting a node. The lower the greater the reduction of variance, but\nalso the greater the increase in bias. Empirical good default values are\n``max_features=1.0`` or equivalently ``max_features=None`` (always considering\nall features instead of a random subset) for regression problems, and\n``max_features=\"sqrt\"`` (using a random subset of size ``sqrt(n_features)``)\nfor classification tasks (where ``n_features`` is the number of features in\nthe data). The default value of ``max_features=1.0`` is equivalent to bagged\ntrees and more randomness can be achieved by setting smaller values (e.g. 0.3\nis a typical default in the literature). Good results are often achieved when\nsetting ``max_depth=None`` in combination with ``min_samples_split=2`` (i.e.,\nwhen fully developing the trees). Bear in mind though that these values are\nusually not optimal, and might result in models that consume a lot of RAM.\nThe best parameter values should always be cross-validated. In addition, note\nthat in random forests, bootstrap samples are used by default\n(``bootstrap=True``) while the default strategy for extra-trees is to use the\nwhole dataset (``bootstrap=False``). When using bootstrap sampling the\ngeneralization error can be estimated on the left out or out-of-bag samples.\nThis can be enabled by setting ``oob_score=True``.\n\n.. note::\n\n    The size of the model with the default parameters is :math:`O( M * N * log (N) )`,",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 841,
+      "end": 872,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L841-L872",
+      "body": "\n  >>> X = np.array([0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 0.001])\n  >>> y = np.array([\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"a\"])\n  >>> groups = np.array([1, 1, 2, 2, 3, 3, 4, 4])\n  >>> train_indx, test_indx = next(\n  ...     GroupShuffleSplit(random_state=7).split(X, y, groups)\n  ... )\n  >>> X_train, X_test, y_train, y_test = \\\n  ...     X[train_indx], X[test_indx], y[train_indx], y[test_indx]\n  >>> X_train.shape, X_test.shape\n  ((6,), (2,))\n  >>> np.unique(groups[train_indx]), np.unique(groups[test_indx])\n  (array([1, 2, 4]), array([3]))\n\n.. _timeseries_cv:\n\nCross validation of time series data\n------------------------------------\n\nTime series data is characterized by the correlation between observations\nthat are near in time (*autocorrelation*). However, classical\ncross-validation techniques such as :class:`KFold` and\n:class:`ShuffleSplit` assume the samples are independent and\nidentically distributed, and would result in unreasonable correlation\nbetween training and testing instances (yielding poor estimates of\ngeneralization error) on time series data. Therefore, it is very important\nto evaluate our model for time series data on the \"future\" observations\nleast like those that are used to train the model. To achieve this, one\nsolution is provided by :class:`TimeSeriesSplit`.\n\n.. _time_series_split:\n",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 2116,
+  "retrieval_ms": 7.126583252102137,
+  "reused": false,
+  "answer": "With default settings, each successive training set is a superset of the previous one: \"successive training sets are supersets of those that come before them\" [E1]. The example shows the training indices growing from `[0 1 2]` to `[0 1 2 3]` to `[0 1 2 3 4]` across splits [E2]. Also, surplus data is added to the first training partition [E1].",
+  "complete": true,
+  "answer_receipts": [
+    "dev-dev04-answer-0"
+  ]
+}

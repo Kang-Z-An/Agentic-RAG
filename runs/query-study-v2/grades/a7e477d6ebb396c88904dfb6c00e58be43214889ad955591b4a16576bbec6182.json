@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt E1 explicitly states that bootstrap and bootstrap_features control whether samples and features are drawn with or without replacement.",
+  "calls": [
+    "judge-a7e477d6ebb396c88904dfb6c00e58be43214889ad955591b4a16576bbec6182-0"
+  ]
+}

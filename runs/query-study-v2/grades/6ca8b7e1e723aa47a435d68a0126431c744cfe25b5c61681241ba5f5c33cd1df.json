@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the training-set average is used when no defined distances exist, and E1 explicitly supports this.",
+  "calls": [
+    "judge-6ca8b7e1e723aa47a435d68a0126431c744cfe25b5c61681241ba5f5c33cd1df-0"
+  ]
+}

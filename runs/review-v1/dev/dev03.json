@@ -1,0 +1,20 @@
+{
+  "id": "dev03",
+  "question": "Repeated visits from one patient must stay on one side of each split. Which cross-validation splitter can enforce this across patients?",
+  "baseline": "runs/query-study-v2/dev/decompose/dev03.json",
+  "passages_sha256": "c48cad01283df6777f2beee5234e4bbfb03421f7dc0ab0c6493df9a97ebf37a7",
+  "context_sha256": "da56910dd385772d1e4fbfa080b16ecd51c610ad15059e816f12cd156f961fef",
+  "evidence_tokens": 1397,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "dev-dev03-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use **GroupKFold** (or, if class proportions must also be balanced across folds, **StratifiedGroupKFold**). The documentation states that with grouped data such as multiple samples per patient, the patient id is the group identifier, and the splitter must ensure that all samples in the validation fold come from groups not represented in the paired training fold; the grouping identifier is passed via the `groups` parameter [E2]. It also states that with `GroupKFold`, “the same subject is never in both testing and training” [E1], and that `StratifiedGroupKFold` combines `StratifiedKFold` and `GroupKFold` and is a better option if class proportions must be balanced across folds [E1].",
+  "complete": true
+}

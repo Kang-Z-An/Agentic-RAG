@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that non-final steps must have transform and the last step can be any estimator, supported by E1 and E3.",
+  "calls": [
+    "judge-ab27c5395c09562824c65de7c4212f5f42009ab08ff22a33dc4c97d56b5126f1-0",
+    "judge-ab27c5395c09562824c65de7c4212f5f42009ab08ff22a33dc4c97d56b5126f1-1"
+  ],
+  "reused_verdict": false,
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-ab27c5395c09562824c65de7c4212f5f42009ab08ff22a33dc4c97d56b5126f1-0"
+}

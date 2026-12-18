@@ -1,0 +1,62 @@
+{
+  "id": "S23",
+  "question": "In a multiclass confusion matrix, does entry [2, 0] count items actually in class 0 or actually in class 2, assuming labels ordered 0,1,2?",
+  "queries": [
+    "confusion matrix multiclass row true label column predicted label orientation",
+    "confusion matrix entry i j true class predicted class meaning"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L769-L800",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1489-L1520"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L769-L800"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 769,
+      "end": 800,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L769-L800",
+      "body": "Cohen's kappa\n-------------\n\nThe function :func:`cohen_kappa_score` computes `Cohen's kappa\n<https://en.wikipedia.org/wiki/Cohen%27s_kappa>`_ statistic.\nThis measure is intended to compare labelings by different human annotators,\nnot a classifier versus a ground truth.\n\nThe kappa score is a number between -1 and 1.\nScores above .8 are generally considered good agreement;\nzero or lower means no agreement (practically random labels).\n\nKappa scores can be computed for binary or multiclass problems,\nbut not for multilabel problems (except by manually computing a per-label score)\nand not for more than two annotators.\n\n  >>> from sklearn.metrics import cohen_kappa_score\n  >>> labeling1 = [2, 0, 2, 2, 0, 1]\n  >>> labeling2 = [0, 0, 2, 2, 0, 2]\n  >>> cohen_kappa_score(labeling1, labeling2)\n  0.4285714285714286\n\n.. _confusion_matrix:\n\nConfusion matrix\n----------------\n\nThe :func:`confusion_matrix` function evaluates\nclassification accuracy by computing the `confusion matrix\n<https://en.wikipedia.org/wiki/Confusion_matrix>`_ with each row corresponding\nto the true class (Wikipedia and other references may use different convention\nfor axes).",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 793,
+      "end": 824,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+      "body": "Confusion matrix\n----------------\n\nThe :func:`confusion_matrix` function evaluates\nclassification accuracy by computing the `confusion matrix\n<https://en.wikipedia.org/wiki/Confusion_matrix>`_ with each row corresponding\nto the true class (Wikipedia and other references may use different convention\nfor axes).\n\nBy definition, entry :math:`i, j` in a confusion matrix is\nthe number of observations actually in group :math:`i`, but\npredicted to be in group :math:`j`. Here is an example::\n\n  >>> from sklearn.metrics import confusion_matrix\n  >>> y_true = [2, 0, 2, 2, 0, 1]\n  >>> y_pred = [0, 0, 2, 2, 0, 2]\n  >>> confusion_matrix(y_true, y_pred)\n  array([[2, 0, 0],\n         [0, 0, 1],\n         [1, 0, 2]])\n\n:class:`ConfusionMatrixDisplay` can be used to visually represent a confusion\nmatrix as shown in the\n:ref:`sphx_glr_auto_examples_model_selection_plot_confusion_matrix.py`\nexample, which creates the following figure:\n\n.. image:: ../auto_examples/model_selection/images/sphx_glr_plot_confusion_matrix_001.png\n   :target: ../auto_examples/model_selection/plot_confusion_matrix.html\n   :scale: 75\n   :align: center\n\nThe parameter ``normalize`` allows to report ratios instead of counts. The",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 817,
+      "end": 848,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+      "body": "example, which creates the following figure:\n\n.. image:: ../auto_examples/model_selection/images/sphx_glr_plot_confusion_matrix_001.png\n   :target: ../auto_examples/model_selection/plot_confusion_matrix.html\n   :scale: 75\n   :align: center\n\nThe parameter ``normalize`` allows to report ratios instead of counts. The\nconfusion matrix can be normalized in 3 different ways: ``'pred'``, ``'true'``,\nand ``'all'`` which will divide the counts by the sum of each columns, rows, or\nthe entire matrix, respectively.\n\n  >>> y_true = [0, 0, 0, 1, 1, 1, 1, 1]\n  >>> y_pred = [0, 1, 0, 1, 0, 1, 0, 1]\n  >>> confusion_matrix(y_true, y_pred, normalize='all')\n  array([[0.25 , 0.125],\n         [0.25 , 0.375]])\n\nFor binary problems, we can get counts of true negatives, false positives,\nfalse negatives and true positives as follows::\n\n  >>> y_true = [0, 0, 0, 1, 1, 1, 1, 1]\n  >>> y_pred = [0, 1, 0, 1, 0, 1, 0, 1]\n  >>> tn, fp, fn, tp = confusion_matrix(y_true, y_pred).ravel()\n  >>> tn, fp, fn, tp\n  (2, 1, 2, 3)\n\n.. rubric:: Examples\n\n* See :ref:`sphx_glr_auto_examples_model_selection_plot_confusion_matrix.py`\n  for an example of using a confusion matrix to evaluate classifier output\n  quality.",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1489,
+      "end": 1520,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1489-L1520",
+      "body": "            [0, 1]],\n    <BLANKLINE>\n           [[0, 1],\n            [1, 0]]])\n\nOr a confusion matrix can be constructed for each sample's labels:\n\n    >>> multilabel_confusion_matrix(y_true, y_pred, samplewise=True)\n    array([[[1, 0],\n            [1, 1]],\n    <BLANKLINE>\n           [[1, 1],\n            [0, 1]]])\n\nHere is an example demonstrating the use of the\n:func:`multilabel_confusion_matrix` function with\n:term:`multiclass` input::\n\n    >>> y_true = [\"cat\", \"ant\", \"cat\", \"cat\", \"ant\", \"bird\"]\n    >>> y_pred = [\"ant\", \"ant\", \"cat\", \"cat\", \"ant\", \"cat\"]\n    >>> multilabel_confusion_matrix(y_true, y_pred,\n    ...                             labels=[\"ant\", \"bird\", \"cat\"])\n    array([[[3, 1],\n            [0, 2]],\n    <BLANKLINE>\n           [[5, 0],\n            [1, 0]],\n    <BLANKLINE>\n           [[2, 1],\n            [1, 2]]])\n\nHere are some examples demonstrating the use of the",
+      "label": "E4"
+    }
+  ],
+  "answer": "Entry [2, 0] counts items **actually in class 2** (true class), predicted as class 0.\n\nSupport: \"each row corresponding to the true class\" [E1][E2], and \"entry i, j in a confusion matrix is the number of observations actually in group i, but predicted to be in group j\" [E2]. So row index 2 = true class 2, column index 0 = predicted class 0.",
+  "complete": true,
+  "calls": [
+    "primary-decompose-S23-plan-0",
+    "primary-decompose-S23-answer-0"
+  ],
+  "evidence_tokens": 1356,
+  "online_ms": 2505.62
+}

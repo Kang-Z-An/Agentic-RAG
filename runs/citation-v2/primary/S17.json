@@ -1,0 +1,43 @@
+{
+  "id": "S17",
+  "question": "For a BaggingClassifier, which two switches control sampling with replacement on the row axis and on the feature axis?",
+  "before": "The two switches are `bootstrap` (for samples/rows) and `bootstrap_features` (for features): \"``bootstrap`` and ``bootstrap_features`` control whether samples and features are drawn with or without replacement\" [E1].",
+  "after": "The two switches are `bootstrap` (for samples/rows) and `bootstrap_features` (for features): \"``bootstrap`` and ``bootstrap_features`` control whether samples and features are drawn with or without replacement\" [E1].",
+  "body_sha256": "49ef58f570c2431de7e3d9278f475590dfd8077bc06b6bd73a90bc53f99963db",
+  "context_sha256": "dc8404408aa0b03e5717f76110f32450f74e4b204103ef794bcc141445ef3307",
+  "units": [
+    {
+      "u": 1,
+      "text": "The two switches are `bootstrap` (for samples/rows) and `bootstrap_features` (for features): \"``bootstrap`` and ``bootstrap_features`` control whether samples and features are drawn with or without replacement\"",
+      "start": 211,
+      "end": 215,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 explicitly states bootstrap and bootstrap_features control replacement for samples and features."
+    }
+  ],
+  "calls": [
+    "primary-S17-edit-0",
+    "primary-S17-audit-1-1-0"
+  ]
+}

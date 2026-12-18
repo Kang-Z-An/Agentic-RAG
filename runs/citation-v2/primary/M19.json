@@ -1,0 +1,183 @@
+{
+  "id": "M19",
+  "question": "After halving tunes a gradient booster, I want to extend its fitted sequence of trees. How does halving allocate resources across candidates and which setting permits additional weak learners later?",
+  "before": "Halving runs candidates as a tournament: all candidates are evaluated with a small amount of resources in the first iteration, and only some are selected for the next iteration, which gets more resources [E5]. In each iteration, resources per candidate are multiplied by `factor` and the number of candidates is divided by the same factor [E3]. `min_resources` is the amount allocated at the first iteration for each candidate [E1].\n\nFor extending a fitted gradient booster's sequence of trees, `GradientBoostingRegressor` and `GradientBoostingClassifier` support `warm_start=True`, which allows adding more estimators to an already fitted model [E2]. The example sets `warm_start=True` and increases `n_estimators` to add trees [E2].\n\nThe excerpts do not specify how halving interacts with a gradient booster's `warm_start`/`n_estimators` beyond noting that a resource can be an arbitrary numeric parameter such as `n_estimators` in a random forest [E3]; that specific integration cannot be determined from the supplied documentation.",
+  "after": "Halving runs candidates as a tournament: all candidates are evaluated with a small amount of resources in the first iteration, and only some are selected for the next iteration, which gets more resources [E5]. In each iteration, resources per candidate are multiplied by `factor` and the number of candidates is divided by the same factor [E3]. `min_resources` is the amount allocated at the first iteration for each candidate [E1].\n\nFor extending a fitted gradient booster's sequence of trees, `GradientBoostingRegressor` and `GradientBoostingClassifier` support `warm_start=True`, which allows adding more estimators to an already fitted model [E2]. The example sets `warm_start=True` and increases `n_estimators` to add trees [E2].\n\nThe excerpts do not specify how halving interacts with a gradient booster's `warm_start`/`n_estimators` beyond noting that a resource can be an arbitrary numeric parameter such as `n_estimators` in a random forest [E3]; that specific integration cannot be determined from the supplied documentation.",
+  "body_sha256": "7bed47bf3734b1db2351e371aa3a13dd1172ed3d737d76414dda85189622d6c5",
+  "context_sha256": "a72ef7d7a469813403eafaa0b544fe5e648427746c16eaafaf464e17eac6e231",
+  "units": [
+    {
+      "u": 1,
+      "text": "Halving runs candidates as a tournament: all candidates are evaluated with a small amount of resources in the first iteration, and only some are selected for the next iteration, which gets more resources",
+      "start": 204,
+      "end": 208,
+      "ids": [
+        "E5"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "In each iteration, resources per candidate are multiplied by `factor` and the number of candidates is divided by the same factor",
+      "start": 339,
+      "end": 343,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "`min_resources` is the amount allocated at the first iteration for each candidate",
+      "start": 427,
+      "end": 431,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "For extending a fitted gradient booster's sequence of trees, `GradientBoostingRegressor` and `GradientBoostingClassifier` support `warm_start=True`, which allows adding more estimators to an already fitted model",
+      "start": 646,
+      "end": 650,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "The example sets `warm_start=True` and increases `n_estimators` to add trees",
+      "start": 729,
+      "end": 733,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "The excerpts do not specify how halving interacts with a gradient booster's `warm_start`/`n_estimators` beyond noting that a resource can be an arbitrary numeric parameter such as `n_estimators` in a random forest",
+      "start": 950,
+      "end": 954,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 7,
+      "text": "; that specific integration cannot be determined from the supplied documentation.",
+      "start": 1034,
+      "end": 1034,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E5"
+    ],
+    [
+      "E3"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E3"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E5"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E5 states tournament, all candidates evaluated with small resources, only some selected for next iteration with more resources."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "E3 explicitly says resources per candidate multiplied by factor and candidates divided by same factor."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 defines min_resources as amount allocated at first iteration for each candidate."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states GradientBoostingRegressor and Classifier support warm_start=True to add more estimators."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 example sets warm_start=True and increases n_estimators to add trees."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 notes resource can be arbitrary numeric parameter such as n_estimators in random forest."
+    },
+    {
+      "u": 7,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Statement of inability to determine from supplied documentation; no positive technical claim."
+    }
+  ],
+  "calls": [
+    "primary-M19-edit-0",
+    "primary-M19-audit-1-7-0"
+  ]
+}

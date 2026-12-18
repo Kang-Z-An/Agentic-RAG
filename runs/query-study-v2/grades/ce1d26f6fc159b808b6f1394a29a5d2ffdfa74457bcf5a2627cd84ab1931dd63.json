@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly identifies the splitter restriction from E3 and the final estimator input from E4/E2, with no material errors.",
+  "calls": [
+    "judge-ce1d26f6fc159b808b6f1394a29a5d2ffdfa74457bcf5a2627cd84ab1931dd63-0"
+  ]
+}

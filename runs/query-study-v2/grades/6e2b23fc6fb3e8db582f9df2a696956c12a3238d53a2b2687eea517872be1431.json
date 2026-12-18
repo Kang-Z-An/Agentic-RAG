@@ -1,0 +1,13 @@
+{
+  "facts": [
+    false,
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer declines to answer due to missing documentation, which is appropriate because the excerpts do not cover the smooth parameter or grid search over a named pipeline step.",
+  "calls": [
+    "judge-6e2b23fc6fb3e8db582f9df2a696956c12a3238d53a2b2687eea517872be1431-0"
+  ]
+}

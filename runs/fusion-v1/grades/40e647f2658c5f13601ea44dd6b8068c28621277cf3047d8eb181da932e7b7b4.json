@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly describes both cases and is supported by the cited documentation excerpts.",
+  "calls": [
+    "judge-40e647f2658c5f13601ea44dd6b8068c28621277cf3047d8eb181da932e7b7b4-0",
+    "judge-40e647f2658c5f13601ea44dd6b8068c28621277cf3047d8eb181da932e7b7b4-1"
+  ],
+  "reused_verdict": false,
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-40e647f2658c5f13601ea44dd6b8068c28621277cf3047d8eb181da932e7b7b4-0"
+}

@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to answer due to missing information, and the cited excerpts do not contain any relevant release history or internal fork details.",
+  "calls": [
+    "judge-2ce7dfca91b2b5eeb214d9bce318f19cd5e3be1b13b5922eaea811038cc74779-0"
+  ]
+}

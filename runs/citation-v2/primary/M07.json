@@ -1,0 +1,181 @@
+{
+  "id": "M07",
+  "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?",
+  "before": "Use **`TransformedTargetRegressor`** as the wrapper and **`neg_max_error`** (i.e., `metrics.max_error`) as the metric.\n\n- `TransformedTargetRegressor` transforms `y` before fitting and maps predictions back to the original space via an inverse transform [E1]. It can be configured with either a `transformer` or `func`/`inverse_func` pair [E1][E3][E5].\n- `neg_max_error` corresponds to `metrics.max_error` in the regression scoring list [E2], which is the worst-case (maximum) error metric.\n\nCaveat: the excerpts do not explicitly state that scoring is computed in the original target units after inverse transformation; that is implied by predictions being mapped back to the original space [E1], but the exact scoring-unit behavior is not directly documented here.",
+  "after": "Use **`TransformedTargetRegressor`** as the wrapper and **`neg_max_error`** (i.e., `metrics.max_error`) as the metric[E1][E2].\n\n- `TransformedTargetRegressor` transforms `y` before fitting and maps predictions back to the original space via an inverse transform [E1]. It can be configured with either a `transformer` or `func`/`inverse_func` pair [E1][E3][E5].\n- `neg_max_error` corresponds to `metrics.max_error` in the regression scoring list [E2], which is the worst-case (maximum) error metric[E2].\n\nCaveat: the excerpts do not explicitly state that scoring is computed in the original target units after inverse transformation; that is implied by predictions being mapped back to the original space [E1], but the exact scoring-unit behavior is not directly documented here.",
+  "body_sha256": "8f4e8c520283ef5325a4f43188eaabd1a5d28fe4f9b347be2fa6d504b66ff9c2",
+  "context_sha256": "005e60e3998d701246827baec4843761e1efa12effc9b966b35c6e7ef6bd2437",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use **`TransformedTargetRegressor`** as the wrapper and **`neg_max_error`** (i.e., `metrics.max_error`) as the metric.",
+      "start": 117,
+      "end": 117,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "- `TransformedTargetRegressor` transforms `y` before fitting and maps predictions back to the original space via an inverse transform",
+      "start": 254,
+      "end": 258,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "It can be configured with either a `transformer` or `func`/`inverse_func` pair",
+      "start": 339,
+      "end": 351,
+      "ids": [
+        "E1",
+        "E3",
+        "E5"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- `neg_max_error` corresponds to `metrics.max_error` in the regression scoring list",
+      "start": 437,
+      "end": 441,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", which is the worst-case (maximum) error metric.",
+      "start": 489,
+      "end": 489,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "Caveat: the excerpts do not explicitly state that scoring is computed in the original target units after inverse transformation; that is implied by predictions being mapped back to the original space",
+      "start": 692,
+      "end": 696,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 7,
+      "text": ", but the exact scoring-unit behavior is not directly documented here.",
+      "start": 765,
+      "end": 765,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E3",
+      "E5"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 names wrapper; E2 maps neg_max_error to max_error."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states transforms y and maps predictions back via inverse transform."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E5"
+      ],
+      "share": [],
+      "why": "E3 note says transformation can be triggered by transformer or func/inverse_func."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 lists neg_max_error corresponding to metrics.max_error."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows neg_max_error in regression scoring; max_error is worst-case."
+    },
+    {
+      "u": 6,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "No excerpt states scoring units after inverse transform."
+    },
+    {
+      "u": 7,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt documents scoring-unit behavior."
+    }
+  ],
+  "calls": [
+    "primary-M07-edit-0",
+    "primary-M07-audit-1-7-0"
+  ]
+}

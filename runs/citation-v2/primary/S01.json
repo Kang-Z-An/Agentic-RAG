@@ -1,0 +1,93 @@
+{
+  "id": "S01",
+  "question": "On a binary reliability diagram, what do the two coordinates of a point represent?",
+  "before": "On a binary reliability diagram (calibration curve), the two coordinates of a point represent:\n\n- **x-axis:** the predicted probability (`predict_proba`) of the model; in scikit-learn this is computed by binning predictions so that the x-axis represents the average predicted probability in each bin [E1][E2].\n- **y-axis:** the frequency of the positive label — more precisely, an estimate of the conditional event probability \\(P(Y=1|\\text{predict_proba})\\) — i.e., the fraction of positives (proportion of samples whose class is the positive class) in that bin [E1][E2].",
+  "after": "On a binary reliability diagram (calibration curve), the two coordinates of a point represent:\n\n- **x-axis:** the predicted probability (`predict_proba`) of the model; in scikit-learn this is computed by binning predictions so that the x-axis represents the average predicted probability in each bin [E1][E2].\n- **y-axis:** the frequency of the positive label — more precisely, an estimate of the conditional event probability \\(P(Y=1|\\text{predict_proba})\\) — i.e., the fraction of positives (proportion of samples whose class is the positive class) in that bin [E1][E2].",
+  "body_sha256": "c9849e5152f2cc327db41e95bf63349cedccbebf610c9bd82c2e772d27481995",
+  "context_sha256": "b1f74a2e9ac21db5c1e2497b73df40626a98ae3bf203c31854158cd9fce968b8",
+  "units": [
+    {
+      "u": 1,
+      "text": "On a binary reliability diagram (calibration curve), the two coordinates of a point represent:",
+      "start": 94,
+      "end": 94,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "- **x-axis:** the predicted probability (`predict_proba`) of the model; in scikit-learn this is computed by binning predictions so that the x-axis represents the average predicted probability in each bin",
+      "start": 300,
+      "end": 308,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "- **y-axis:** the frequency of the positive label — more precisely, an estimate of the conditional event probability \\(P(Y=1|\\text{predict_proba})\\) — i.e., the fraction of positives (proportion of samples whose class is the positive class) in that bin",
+      "start": 563,
+      "end": 571,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E1",
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Heading/introductory fragment without a standalone claim"
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E2 state x-axis is predicted probability, binned to average predicted probability"
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E2 state y-axis is frequency of positive label, conditional event probability"
+    }
+  ],
+  "calls": [
+    "primary-S01-edit-0",
+    "primary-S01-audit-1-3-0"
+  ]
+}

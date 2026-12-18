@@ -1,0 +1,72 @@
+{
+  "id": "S12",
+  "question": "Which variable does the classifier permutation test shuffle, and what does a low p-value suggest?",
+  "before": "The classifier permutation test shuffles the **labels**: \"In each permutation the labels are randomly shuffled, thereby removing any dependency between the features and the labels\" [E1].\n\nA low p-value \"provides evidence that the dataset contains real dependency between features and labels and the classifier was able to utilize this to obtain good results\" [E1][E2].",
+  "after": "The classifier permutation test shuffles the **labels**: \"In each permutation the labels are randomly shuffled, thereby removing any dependency between the features and the labels\" [E1].\n\nA low p-value \"provides evidence that the dataset contains real dependency between features and labels and the classifier was able to utilize this to obtain good results\" [E1][E2].",
+  "body_sha256": "ff8353884f381117c2432ae0dcdd97413d9fdf568633a170bc6af3b1fa2acac3",
+  "context_sha256": "77d67e402bff9ff56ae09c72e4c0c8d89ed491f6d8fb94655bdb92918b81478f",
+  "units": [
+    {
+      "u": 1,
+      "text": "The classifier permutation test shuffles the **labels**: \"In each permutation the labels are randomly shuffled, thereby removing any dependency between the features and the labels\"",
+      "start": 181,
+      "end": 185,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "A low p-value \"provides evidence that the dataset contains real dependency between features and labels and the classifier was able to utilize this to obtain good results\"",
+      "start": 359,
+      "end": 367,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states labels are randomly shuffled in each permutation."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both E1 and E2 contain the exact low p-value explanation."
+    }
+  ],
+  "calls": [
+    "primary-S12-edit-0",
+    "primary-S12-audit-1-2-0"
+  ]
+}

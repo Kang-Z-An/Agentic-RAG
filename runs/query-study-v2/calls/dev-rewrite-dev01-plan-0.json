@@ -1,0 +1,44 @@
+{
+  "tag": "dev-rewrite-dev01-plan-0",
+  "sent": "2026-11-19T11:14:23.953324+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "Why does enabling Pipeline caching leave my original PCA object unfitted, and where can I inspect the fitted transformer?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.0037,
+  "text": "{\"query\": \"Pipeline memory caching unfitted original transformer inspect fitted steps PCA\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 125,
+    "completion_tokens": 16,
+    "total_tokens": 141,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 125
+  },
+  "response_id": "f3e7ab0b-2216-4d36-8ecb-892a3bfbd77b",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000378,
+  "latency_ms": 890.79
+}

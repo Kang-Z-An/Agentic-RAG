@@ -1,0 +1,36 @@
+{
+  "id": "M14",
+  "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?",
+  "baseline": "runs/query-study-v2/primary/decompose/M14.json",
+  "passages_sha256": "91af1f8f036fa68172da91e1c8bde9462455135e1181110c60151fbe30c44385",
+  "context_sha256": "4b11ae68391925803f0e0d2b9b0c939f5c0232a200cc30b6d89356a296dc89ad",
+  "evidence_tokens": 1704,
+  "review": {
+    "action": "repair",
+    "issues": [
+      {
+        "issue": "The draft is empty; it must answer using the supplied excerpts. It should state that for binary targets the encoding is S_i = lambda_i*(n_iY/n_i) + (1-lambda_i)*(n_Y/n), so stronger smoothing (larger lambda_i) shifts the encoding toward the category mean n_iY/n_i and away from the global target mean n_Y/n, and that TargetEncoder is suited to high-cardinality features such as zip codes.",
+        "sources": [
+          "E1"
+        ]
+      },
+      {
+        "issue": "The draft does not address comparing several smoothing values within a named pipeline step 'enc'. The excerpts do not show a named pipeline step or a grid-search comparison for TargetEncoder smoothing, so the answer should note that the supplied excerpts do not provide that procedure rather than inventing one.",
+        "sources": [
+          "E1",
+          "E3"
+        ]
+      }
+    ]
+  },
+  "route": "missing_draft",
+  "review_calls": [
+    "primary-M14-review-0"
+  ],
+  "repair_calls": [
+    "primary-M14-repair-0"
+  ],
+  "used_revision": true,
+  "answer": "For binary targets, target encoding is \\(S_i = \\lambda_i\\frac{n_{iY}}{n_i} + (1 - \\lambda_i)\\frac{n_Y}{n}\\), so stronger smoothing (larger \\(\\lambda_i\\)) shifts the encoding toward the category mean and away from the global target mean [E1]. TargetEncoder suits high-cardinality features such as zip codes [E1]. The excerpts do not show how to compare several smoothing values within a named pipeline step `enc`; that procedure cannot be determined from the supplied documentation [E1][E3].",
+  "complete": true
+}

@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that an unconfigured VarianceThreshold removes zero-variance features, and E2 explicitly supports this.",
+  "calls": [
+    "judge-1661e9f4ac8b0899ef3d203a2dca13cf88ec487905862da0cfb74b42887eb72a-0"
+  ]
+}

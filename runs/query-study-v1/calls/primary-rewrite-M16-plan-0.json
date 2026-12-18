@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-M16-plan-0",
+  "sent": "2026-11-19T11:13:52.168206+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "For an imbalanced multilabel tagger, can I replace exact-set accuracy with top-k accuracy to give partial credit? What alternative counts individual label mistakes?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003824,
+  "text": "{\"queries\": [\"multilabel top-k accuracy partial credit imbalanced\", \"multilabel ranking metrics coverage error Hamming loss\", \"accuracy_score multilabel exact set match\", \"top_k_accuracy_score multilabel classification\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 137,
+    "completion_tokens": 48,
+    "total_tokens": 185,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 137
+  },
+  "response_id": "8d1b63cc-353e-4bd6-ae88-a52114163008",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000658,
+  "latency_ms": 934.77
+}

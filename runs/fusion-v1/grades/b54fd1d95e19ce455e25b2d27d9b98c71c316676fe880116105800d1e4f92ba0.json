@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites FeatureUnion's independent fitting and concatenation, but explicitly states the results table detail cannot be determined from the supplied documentation, failing the second criterion.",
+  "calls": [
+    "judge-b54fd1d95e19ce455e25b2d27d9b98c71c316676fe880116105800d1e4f92ba0-0"
+  ],
+  "reused_verdict": false
+}

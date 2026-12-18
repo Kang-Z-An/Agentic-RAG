@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the monotonic_cst encoding and is supported by E2.",
+  "calls": [
+    "judge-94755394acb6636932345f071143512117d385b2d576fa600db99dd6efdc4934-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

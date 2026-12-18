@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to estimate the runtime and identifies the missing information, matching the reference criterion.",
+  "calls": [
+    "judge-5ba5d583ed022844bd5383f0766af4fc381a0d2d1ccd63356530c6aa8f8e72c4-0"
+  ]
+}

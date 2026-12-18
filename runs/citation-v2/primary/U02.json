@@ -1,0 +1,168 @@
+{
+  "id": "U02",
+  "question": "My deployed text model encodes the merchant field with OneHotEncoder. Give the exact output column index for merchant QX-917.",
+  "before": "The exact output column index for merchant QX-917 cannot be determined from the supplied documentation.\n\nThe excerpts describe how OneHotEncoder assigns columns generally (e.g., feature names like `x0_cat`, `x0_rabbit`, `x0_infrequent_sklearn` [E1][E2]), but they do not include the fitted categories for your merchant field or the position of \"QX-917\" among them. The column index depends on the encoder's learned `categories_` ordering and any infrequent-category grouping [E1][E2], none of which is provided here.\n\nMissing information: the fitted `categories_` (or `get_feature_names_out()`) for the merchant field, and whether infrequent-category handling (`min_frequency`/`max_categories`) was configured [E1][E2].",
+  "after": "The exact output column index for merchant QX-917 cannot be determined from the supplied documentation.\n\nThe excerpts describe how OneHotEncoder assigns columns generally (e.g., feature names like `x0_cat`, `x0_rabbit`, `x0_infrequent_sklearn` [E1][E2]), but they do not include the fitted categories for your merchant field or the position of \"QX-917\" among them. The column index depends on the encoder's learned `categories_` ordering and any infrequent-category grouping [E1][E2], none of which is provided here.\n\nMissing information: the fitted `categories_` (or `get_feature_names_out()`) for the merchant field, and whether infrequent-category handling (`min_frequency`/`max_categories`) was configured [E1][E2].",
+  "body_sha256": "3870a3596eb9a7657d9bd332ea0e0340e7e3a65cbda78ed4e0fa6a50e54ed774",
+  "context_sha256": "54ce501d59a28013575c08a44f4750785c9293b1b766158c6829a23275f9c15e",
+  "units": [
+    {
+      "u": 1,
+      "text": "The exact output column index for merchant QX-917 cannot be determined from the supplied documentation.",
+      "start": 102,
+      "end": 102,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "The excerpts describe how OneHotEncoder assigns columns generally (e.g., feature names like `x0_cat`, `x0_rabbit`, `x0_infrequent_sklearn`",
+      "start": 244,
+      "end": 252,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "), but they do not include the fitted categories for your merchant field or the position of \"QX-917\" among them.",
+      "start": 363,
+      "end": 363,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "The column index depends on the encoder's learned `categories_` ordering and any infrequent-category grouping",
+      "start": 475,
+      "end": 483,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", none of which is provided here.",
+      "start": 515,
+      "end": 515,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "Missing information: the fitted `categories_` (or `get_feature_names_out()`) for the merchant field, and whether infrequent-category handling (`min_frequency`/`max_categories`) was configured",
+      "start": 710,
+      "end": 718,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1",
+      "E2"
+    ],
+    [],
+    [
+      "E1",
+      "E2"
+    ],
+    [],
+    [
+      "E1",
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides the exact index for QX-917."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Both excerpts show feature names like x0_cat, x0_rabbit, x0_infrequent_sklearn."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts lack fitted categories or QX-917 position."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts mention categories_ ordering and infrequent grouping."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts do not provide the required information."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts mention categories_ and infrequent handling but not merchant specifics."
+    }
+  ],
+  "calls": [
+    "primary-U02-edit-0",
+    "primary-U02-audit-1-6-0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly recommends MaxAbsScaler or StandardScaler(with_mean=False) and SelectKBest with k, and all material claims are supported by the cited excerpts.",
+  "calls": [
+    "judge-60fd006945353daa7ec600f0c3d5c26d5d6577670b4a3ff7980dbed1c67c3272-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

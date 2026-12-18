@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the value cannot be determined and identifies the missing inputs, matching the reference criterion.",
+  "calls": [
+    "judge-065bdef42f2483196cb0ae54ad15b966308abab6b0f205a431f6bc5e444022ce-0"
+  ]
+}

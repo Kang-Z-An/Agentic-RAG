@@ -1,0 +1,43 @@
+{
+  "id": "S10",
+  "question": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?",
+  "before": "Set `test_fold` to 0 for all samples in the validation subset and to -1 for all other samples (the training-only rows) [E1].",
+  "after": "Set `test_fold` to 0 for all samples in the validation subset and to -1 for all other samples (the training-only rows) [E1].",
+  "body_sha256": "6dd86586c6e3e74c94fb57a45fad3da80148f6eea740c9a5d83a40586e2f584b",
+  "context_sha256": "b8601b08c36513e3931abc219d17e49338eb3ae17020af732e9bc4ad47d1df10",
+  "units": [
+    {
+      "u": 1,
+      "text": "Set `test_fold` to 0 for all samples in the validation subset and to -1 for all other samples (the training-only rows)",
+      "start": 119,
+      "end": 123,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 explicitly states test_fold=0 for validation and -1 for others."
+    }
+  ],
+  "calls": [
+    "primary-S10-edit-0",
+    "primary-S10-audit-1-1-0"
+  ]
+}

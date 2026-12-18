@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to compute a runtime and identifies the missing information, with cited excerpts supporting the general parallelization claims.",
+  "calls": [
+    "judge-3e184c37f9c02d5ebc79739919a912b1ae3735e184cbf9639a488fa3c2dc598a-0"
+  ]
+}

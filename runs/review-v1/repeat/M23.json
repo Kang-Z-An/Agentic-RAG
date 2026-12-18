@@ -1,0 +1,20 @@
+{
+  "id": "M23",
+  "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M23.json",
+  "passages_sha256": "c01a096cfb80ca74d41a5df2dd09f662d5a99bdb3f63d9b1fc3cd5f69933403a",
+  "context_sha256": "3fe1d95f51c5060dc4659a389ebedf90b5dbf8d2a9db0d1f6a97e974d4b601bc",
+  "evidence_tokens": 2016,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M23-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**Encoding -1 while keeping every indicator:** The excerpts do not show a configuration that encodes missing values as -1 while retaining all one-hot indicators. [E5] shows `OrdinalEncoder` with `encoded_missing_value=4` (an integer code for missing), but that is ordinal encoding, not one-hot with all indicators. [E3] shows `OneHotEncoder` with `handle_unknown='infrequent_if_exist'`, where unknown categories yield all-zero columns (or an infrequent category if enabled), and [E1] shows unknown categories mapped to all zeros when `handle_unknown='ignore'`. None of these passages documents encoding missingness as -1 in a one-hot encoder while preserving every indicator column. **This cannot be determined from the supplied excerpts; the missing information is the specific `OneHotEncoder` parameter/behavior for a -1 missing indicator.**\n\n**Independent importance check:** The guide suggests `permutation_importance` as an alternative to impurity-based feature importance, noting it does not suffer from the flaws of MDI (computed on training statistics and favoring high-cardinality features) [E2]. It is also described as based on permutation of features, distinct from entropy-based importance [E4].",
+  "complete": true
+}

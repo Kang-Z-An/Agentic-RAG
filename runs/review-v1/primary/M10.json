@@ -1,0 +1,20 @@
+{
+  "id": "M10",
+  "question": "I can afford exactly 14 sampled settings for a pipeline step named clf. How do I limit the randomized search and refer to that step's C parameter?",
+  "baseline": "runs/query-study-v2/primary/decompose/M10.json",
+  "passages_sha256": "5c40539baa318e0e3dc0ca8c446329418f8e60b9a43ee6127d0737ae84450683",
+  "context_sha256": "ee887965240b34cbe800dd9c5862867d73b6e7548cb0f4f9f0ccdb6848ea81e0",
+  "evidence_tokens": 1079,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M10-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "To refer to the `C` parameter of the pipeline step named `clf`, use the nested parameter syntax `<estimator>__<parameter>`, i.e. `clf__C` [E1][E3].\n\nTo limit a randomized search to exactly 14 sampled settings, you would set `n_iter=14` on `RandomizedSearchCV`. However, the supplied excerpts do not document `RandomizedSearchCV`'s `n_iter` parameter or show a `RandomizedSearchCV` example — they only show `GridSearchCV` usage [E1][E2] and state that `RandomizedSearchCV` supports the `<estimator>__<parameter>` syntax for composite/nested estimators [E3]. So the exact `n_iter` argument name/value cannot be confirmed from these excerpts; that information is missing.",
+  "complete": true
+}

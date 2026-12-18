@@ -1,0 +1,44 @@
+{
+  "tag": "primary-decompose-M13-plan-0",
+  "sent": "2026-11-19T11:13:41.459904+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. If separate information needs could require different passages, produce two self-contained focused queries, one per need. Otherwise produce one. Include shared context only where useful."
+      },
+      {
+        "role": "user",
+        "content": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.004076,
+  "text": "{\"queries\":[\"ColumnTransformer combine outputs of multiple transformers preprocessing branches\",\"GridSearchCV results table cv_results_ attribute\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 159,
+    "completion_tokens": 26,
+    "total_tokens": 185,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 159
+  },
+  "response_id": "8a849314-f259-4797-bed9-8c4d55efd020",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000526,
+  "latency_ms": 950.78
+}

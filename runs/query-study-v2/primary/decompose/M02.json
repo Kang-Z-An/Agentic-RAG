@@ -1,0 +1,63 @@
+{
+  "id": "M02",
+  "question": "I want calibrated probabilities for a soft voting classifier. How should I choose calibration data for each already trained voter, and how does weighted voting combine their probabilities?",
+  "queries": [
+    "soft voting classifier calibrated probabilities calibration data each trained voter weighted voting combine probabilities",
+    "VotingClassifier soft voting weights average predicted probabilities calibration prefit estimators"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "ensemble.rst",
+      "start": 1369,
+      "end": 1400,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1369-L1400",
+      "body": "   >>> clf2 = RandomForestClassifier(n_estimators=50, random_state=1)\n   >>> clf3 = GaussianNB()\n\n   >>> eclf = VotingClassifier(\n   ...     estimators=[('lr', clf1), ('rf', clf2), ('gnb', clf3)],\n   ...     voting='hard')\n\n   >>> for clf, label in zip([clf1, clf2, clf3, eclf], ['Logistic Regression', 'Random Forest', 'naive Bayes', 'Ensemble']):\n   ...     scores = cross_val_score(clf, X, y, scoring='accuracy', cv=5)\n   ...     print(\"Accuracy: %0.2f (+/- %0.2f) [%s]\" % (scores.mean(), scores.std(), label))\n   Accuracy: 0.95 (+/- 0.04) [Logistic Regression]\n   Accuracy: 0.94 (+/- 0.04) [Random Forest]\n   Accuracy: 0.91 (+/- 0.04) [naive Bayes]\n   Accuracy: 0.95 (+/- 0.04) [Ensemble]\n\n\nWeighted Average Probabilities (Soft Voting)\n--------------------------------------------\n\nIn contrast to majority voting (hard voting), soft voting\nreturns the class label as argmax of the sum of predicted probabilities.\n\nSpecific weights can be assigned to each classifier via the ``weights``\nparameter. When weights are provided, the predicted class probabilities\nfor each classifier are collected, multiplied by the classifier weight,\nand averaged. The final class label is then derived from the class label\nwith the highest average probability.\n\nTo illustrate this with a simple example, let's assume we have 3\nclassifiers and a 3-class classification problems where we assign\nequal weights to all classifiers: w1=1, w2=1, w3=1.\n",
+      "label": "E1"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+      "body": "focus on difficult to classify samples that are close to the decision boundary (the\nsupport vectors).\n\nCalibrating a classifier\n------------------------\n\n.. currentmodule:: sklearn.calibration\n\nCalibrating a classifier consists of fitting a regressor (called a\n*calibrator*) that maps the output of the classifier (as given by\n:term:`decision_function` or :term:`predict_proba`) to a calibrated probability\nin [0, 1]. Denoting the output of the classifier for a given sample by :math:`f_i`,\nthe calibrator tries to predict the conditional event probability\n:math:`P(y_i = 1 | f_i)`.\n\nIdeally, the calibrator is fit on a dataset independent of the training data used to\nfit the classifier in the first place.\nThis is because performance of the classifier on its training data would be\nbetter than for novel data. Using the classifier output of training data\nto fit the calibrator would thus result in a biased calibrator that maps to\nprobabilities closer to 0 and 1 than it should.\n\nUsage\n-----\n\nThe :class:`CalibratedClassifierCV` class is used to calibrate a classifier.\n\n:class:`CalibratedClassifierCV` uses a cross-validation approach to ensure\nunbiased data is always used to fit the calibrator. The data is split into k\n`(train_set, test_set)` couples (as determined by `cv`). When `ensemble=True`\n(default), the following procedure is repeated independently for each\ncross-validation split:",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1441,
+      "end": 1472,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1441-L1472",
+      "body": "   >>> clf3 = clf3.fit(X, y)\n   >>> eclf = eclf.fit(X, y)\n\n.. figure:: ../auto_examples/ensemble/images/sphx_glr_plot_voting_decision_regions_001.png\n    :target: ../auto_examples/ensemble/plot_voting_decision_regions.html\n    :align: center\n    :scale: 75%\n\nUsage\n-----\n\nIn order to predict the class labels based on the predicted\nclass-probabilities (scikit-learn estimators in the VotingClassifier\nmust support ``predict_proba`` method)::\n\n   >>> eclf = VotingClassifier(\n   ...     estimators=[('lr', clf1), ('rf', clf2), ('gnb', clf3)],\n   ...     voting='soft'\n   ... )\n\nOptionally, weights can be provided for the individual classifiers::\n\n   >>> eclf = VotingClassifier(\n   ...     estimators=[('lr', clf1), ('rf', clf2), ('gnb', clf3)],\n   ...     voting='soft', weights=[2,5,1]\n   ... )\n\n.. dropdown:: Using the :class:`VotingClassifier` with :class:`~sklearn.model_selection.GridSearchCV`\n\n  The :class:`VotingClassifier` can also be used together with\n  :class:`~sklearn.model_selection.GridSearchCV` in order to tune the\n  hyperparameters of the individual estimators::",
+      "label": "E3"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+      "body": "\nThe :class:`CalibratedClassifierCV` class is used to calibrate a classifier.\n\n:class:`CalibratedClassifierCV` uses a cross-validation approach to ensure\nunbiased data is always used to fit the calibrator. The data is split into k\n`(train_set, test_set)` couples (as determined by `cv`). When `ensemble=True`\n(default), the following procedure is repeated independently for each\ncross-validation split:\n\n1. a clone of `base_estimator` is trained on the train subset\n2. the trained `base_estimator` makes predictions on the test subset\n3. the predictions are used to fit a calibrator (either a sigmoid or isotonic\n   regressor) (when the data is multiclass, a calibrator is fit for every class)\n\nThis results in an\nensemble of k `(classifier, calibrator)` couples where each calibrator maps\nthe output of its corresponding classifier into [0, 1]. Each couple is exposed\nin the `calibrated_classifiers_` attribute, where each entry is a calibrated\nclassifier with a :term:`predict_proba` method that outputs calibrated\nprobabilities. The output of :term:`predict_proba` for the main\n:class:`CalibratedClassifierCV` instance corresponds to the average of the\npredicted probabilities of the `k` estimators in the `calibrated_classifiers_`\nlist. The output of :term:`predict` is the class that has the highest\nprobability.\n\nIt is important to choose `cv` carefully when using `ensemble=True`.\nAll classes should be present in both train and test subsets for every split.\nWhen a class is absent in the train subset, the predicted probability for that\nclass will default to 0 for the `(classifier, calibrator)` couple of that split.\nThis skews the :term:`predict_proba` as it averages across all couples.\nWhen a class is absent in the test subset, the calibrator for that class\n(within the `(classifier, calibrator)` couple of that split) is",
+      "label": "E4"
+    }
+  ],
+  "answer": "",
+  "complete": false,
+  "calls": [
+    "primary-decompose-M02-plan-0",
+    "primary-decompose-M02-answer-0",
+    "primary-decompose-M02-answer-1"
+  ],
+  "evidence_tokens": 1519,
+  "online_ms": 6390.44
+}

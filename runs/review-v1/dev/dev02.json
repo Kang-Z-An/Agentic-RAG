@@ -1,0 +1,20 @@
+{
+  "id": "dev02",
+  "question": "How can ColumnTransformer keep columns omitted from my transformer list, and where are those columns placed?",
+  "baseline": "runs/query-study-v2/dev/decompose/dev02.json",
+  "passages_sha256": "8c728f4f13f6852056937269701611ea5ae7caa4311cb25d062d1429da17ca13",
+  "context_sha256": "375ffb7ac170c507317e93f1fcd5724d16399b015170c601e0ddb619ba736313",
+  "evidence_tokens": 1404,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "dev-dev02-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Set `remainder='passthrough'` to keep the omitted columns; their values are appended to the end of the transformation [E1]. Alternatively, set `remainder` to an estimator to transform the remaining columns, with the transformed values also appended to the end [E1][E2]. By default, remaining columns are ignored (`remainder='drop'`) [E3].",
+  "complete": true
+}

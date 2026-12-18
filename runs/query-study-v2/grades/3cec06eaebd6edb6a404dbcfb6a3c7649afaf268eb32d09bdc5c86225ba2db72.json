@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly identifies keep_empty_features=True and the example's zero imputation, supported by E1.",
+  "calls": [
+    "judge-3cec06eaebd6edb6a404dbcfb6a3c7649afaf268eb32d09bdc5c86225ba2db72-0"
+  ]
+}

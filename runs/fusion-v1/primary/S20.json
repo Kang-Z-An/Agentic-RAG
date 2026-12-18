@@ -1,0 +1,290 @@
+{
+  "id": "S20",
+  "question": "I need to compare document vectors by dot product after scaling each document individually. What does L2 normalization do to the rows?",
+  "queries": [
+    "L2 normalization rows normalize dot product document vectors",
+    "normalize parameter cosine similarity dot product linear kernel"
+  ],
+  "rankings": [
+    {
+      "query": "L2 normalization rows normalize dot product document vectors",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2329-L2360",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1849-L1880",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2305-L2336",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L793-L824",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+          0.4544128477573395
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+          0.4426170587539673
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488",
+          0.41699928045272827
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+          0.3063911497592926
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L121-L152",
+          0.2989019751548767
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.29271620512008667
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          0.26358866691589355
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L985-L1016",
+          0.25661173462867737
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L409-L440",
+          0.25465628504753113
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1057-L1088",
+          0.25410494208335876
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.24991130828857422
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2233-L2264",
+          0.2481546700000763
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L697-L728",
+          0.24718835949897766
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L361-L392",
+          0.24530445039272308
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+          0.24420662224292755
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L145-L176",
+          0.24277129769325256
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+          0.2405710518360138
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L433-L464",
+          0.237537682056427
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+          0.23711636662483215
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1849-L1880",
+          0.23533964157104492
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488",
+          0.031746031746031744
+        ]
+      ]
+    },
+    {
+      "query": "normalize parameter cosine similarity dot product linear kernel",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1417-L1448",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3145-L3176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1177-L1208",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1393-L1424",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L433-L464",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L385-L416",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L25-L56"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+          0.41795188188552856
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L673-L704",
+          0.38466206192970276
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+          0.38181227445602417
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          0.3705348074436188
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L121-L152",
+          0.34799063205718994
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L121-L152",
+          0.3428473472595215
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L697-L728",
+          0.33076784014701843
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L97-L128",
+          0.3254825472831726
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L241-L272",
+          0.32376623153686523
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L193-L224",
+          0.3209801912307739
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L193-L224",
+          0.31965839862823486
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L385-L416",
+          0.3181389570236206
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.31319311261177063
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3073-L3104",
+          0.31269514560699463
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+          0.31001460552215576
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L289-L320",
+          0.30996599793434143
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.3020157217979431
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1393-L1424",
+          0.29989635944366455
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L649-L680",
+          0.2990194261074066
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1705-L1736",
+          0.29514196515083313
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+          0.03200204813108039
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 433,
+      "end": 464,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L433-L464",
+      "body": "  ...     output_distribution='normal', random_state=0)\n  >>> X_trans = quantile_transformer.fit_transform(X)\n  >>> quantile_transformer.quantiles_\n  array([[4.3, 2. , 1. , 0.1],\n         [4.4, 2.2, 1.1, 0.1],\n         [4.4, 2.2, 1.2, 0.1],\n         ...,\n         [7.7, 4.1, 6.7, 2.5],\n         [7.7, 4.2, 6.7, 2.5],\n         [7.9, 4.4, 6.9, 2.5]])\n\nThus the median of the input becomes the mean of the output, centered at 0. The\nnormal output is clipped so that the input's minimum and maximum ---\ncorresponding to the 1e-7 and 1 - 1e-7 quantiles respectively --- do not\nbecome infinite under the transformation.\n\n.. _preprocessing_normalization:\n\nNormalization\n=============\n\n**Normalization** is the process of **scaling individual samples to have\nunit norm**. This process can be useful if you plan to use a quadratic form\nsuch as the dot-product or any other kernel to quantify the similarity\nof any pair of samples.\n\nThis assumption is the base of the `Vector Space Model\n<https://en.wikipedia.org/wiki/Vector_Space_Model>`_ often used in text\nclassification and clustering contexts.\n\nThe function :func:`normalize` provides a quick and easy way to perform this\noperation on a single array-like dataset, either using the ``l1``, ``l2``, or",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+      "body": "If your data contains many outliers, scaling using the mean and variance\nof the data is likely to not work very well. In these cases, you can use\n:class:`RobustScaler` as a drop-in replacement instead. It uses\nmore robust estimates for the center and range of your data.\n\n\n.. dropdown:: References\n\n  Further discussion on the importance of centering and scaling data is\n  available on this FAQ: `Should I normalize/standardize/rescale the data?\n  <http://www.faqs.org/faqs/ai-faq/neural-nets/part2/section-16.html>`_\n\n.. dropdown:: Scaling vs Whitening\n\n  It is sometimes not enough to center and scale the features\n  independently, since a downstream model can further make some assumption\n  on the linear independence of the features.\n\n  To address this issue you can use :class:`~sklearn.decomposition.PCA` with\n  ``whiten=True`` to further remove the linear correlation across features.\n\n\n.. _kernel_centering:\n\nCentering kernel matrices\n-------------------------\n\nIf you have a kernel matrix of a kernel :math:`K` that computes a dot product\nin a feature space (possibly implicitly) defined by a function\n:math:`\\phi(\\cdot)`, a :class:`KernelCenterer` can transform the kernel matrix\nso that it contains inner products in the feature space defined by :math:`\\phi`\nfollowed by the removal of the mean in that space. In other words,",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 481,
+      "end": 512,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+      "body": "\nThis class is hence suitable for use in the early steps of a\n:class:`~sklearn.pipeline.Pipeline`::\n\n  >>> normalizer = preprocessing.Normalizer().fit(X)  # fit does nothing\n  >>> normalizer\n  Normalizer()\n\n\nThe normalizer instance can then be used on sample vectors as any transformer::\n\n  >>> normalizer.transform(X)\n  array([[ 0.40..., -0.40...,  0.81...],\n         [ 1.  ...,  0.  ...,  0.  ...],\n         [ 0.  ...,  0.70..., -0.70...]])\n\n  >>> normalizer.transform([[-1.,  1., 0.]])\n  array([[-0.70...,  0.70...,  0.  ...]])\n\n\nNote: L2 normalization is also known as spatial sign preprocessing.\n\n.. dropdown:: Sparse input\n\n  :func:`normalize` and :class:`Normalizer` accept **both dense array-like\n  and sparse matrices from scipy.sparse as input**.\n\n  For sparse input the data is **converted to the Compressed Sparse Rows\n  representation** (see ``scipy.sparse.csr_matrix``) before being fed to\n  efficient Cython routines. To avoid unnecessary memory copies, it is\n  recommended to choose the CSR representation upstream.\n",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 457,
+      "end": 488,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L457-L488",
+      "body": "of any pair of samples.\n\nThis assumption is the base of the `Vector Space Model\n<https://en.wikipedia.org/wiki/Vector_Space_Model>`_ often used in text\nclassification and clustering contexts.\n\nThe function :func:`normalize` provides a quick and easy way to perform this\noperation on a single array-like dataset, either using the ``l1``, ``l2``, or\n``max`` norms::\n\n  >>> X = [[ 1., -1.,  2.],\n  ...      [ 2.,  0.,  0.],\n  ...      [ 0.,  1., -1.]]\n  >>> X_normalized = preprocessing.normalize(X, norm='l2')\n\n  >>> X_normalized\n  array([[ 0.40..., -0.40...,  0.81...],\n         [ 1.  ...,  0.  ...,  0.  ...],\n         [ 0.  ...,  0.70..., -0.70...]])\n\nThe ``preprocessing`` module further provides a utility class\n:class:`Normalizer` that implements the same operation using the\n``Transformer`` API (even though the ``fit`` method is useless in this case:\nthe class is stateless as this operation treats samples independently).\n\nThis class is hence suitable for use in the early steps of a\n:class:`~sklearn.pipeline.Pipeline`::\n\n  >>> normalizer = preprocessing.Normalizer().fit(X)  # fit does nothing\n  >>> normalizer\n  Normalizer()\n",
+      "label": "E4"
+    }
+  ],
+  "evidence_tokens": 1350,
+  "retrieval_ms": 3.9177918806672096,
+  "reused": true,
+  "answer": "L2 normalization scales each row (sample/document) individually to have unit L2 norm [E1][E4]. It treats samples independently and is stateless (fit does nothing) [E4]. This is useful when using a dot-product or kernel to compare samples [E1]. The example shows rows divided by their L2 norms, e.g., [1, -1, 2] → [0.40…, -0.40…, 0.81…] [E4]. L2 normalization is also called spatial sign preprocessing [E3].\n\nNote: The excerpts do not explicitly state the exact formula (dividing each row by its Euclidean norm), though the unit-norm description and example imply it.",
+  "complete": true,
+  "answer_receipts": [
+    "primary-decompose-S20-answer-0"
+  ]
+}

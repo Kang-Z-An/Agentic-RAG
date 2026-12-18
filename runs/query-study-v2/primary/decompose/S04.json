@@ -1,0 +1,67 @@
+{
+  "id": "S04",
+  "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?",
+  "queries": [
+    "VarianceThreshold default threshold remove features with zero variance constant features"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+      "body": ".. currentmodule:: sklearn.feature_selection\n\n.. _feature_selection:\n\n=================\nFeature selection\n=================\n\n\nThe classes in the :mod:`sklearn.feature_selection` module can be used\nfor feature selection/dimensionality reduction on sample sets, either to\nimprove estimators' accuracy scores or to boost their performance on very\nhigh-dimensional datasets.\n\n\n.. _variance_threshold:\n\nRemoving features with low variance\n===================================\n\n:class:`VarianceThreshold` is a simple baseline approach to feature selection.\nIt removes all features whose variance doesn't meet some threshold.\nBy default, it removes all zero-variance features,\ni.e. features that have the same value in all samples.\n\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)",
+      "label": "E1"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+      "body": "\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)\n\nso we can select using the threshold ``.8 * (1 - .8)``::\n\n  >>> from sklearn.feature_selection import VarianceThreshold\n  >>> X = [[0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1]]\n  >>> sel = VarianceThreshold(threshold=(.8 * (1 - .8)))\n  >>> sel.fit_transform(X)\n  array([[0, 1],\n         [1, 0],\n         [0, 0],\n         [1, 1],\n         [1, 0],\n         [1, 1]])\n\nAs expected, ``VarianceThreshold`` has removed the first column,\nwhich has a probability :math:`p = 5/6 > .8` of containing a zero.\n\n.. _univariate_feature_selection:\n\nUnivariate feature selection\n============================\n\nUnivariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "body": "\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each\nfeature, then scale it by dividing non-constant features by their\nstandard deviation.\n\nFor instance, many elements used in the objective function of\na learning algorithm (such as the RBF kernel of Support Vector\nMachines or the l1 and l2 regularizers of linear models) may assume that\nall features are centered around zero or have variance in the same\norder. If a feature has a variance that is orders of magnitude larger\nthan others, it might dominate the objective function and make the\nestimator unable to learn from other features correctly as expected.\n\n\nThe :mod:`~sklearn.preprocessing` module provides the\n:class:`StandardScaler` utility class, which is a quick and\neasy way to perform the following operation on an array-like\ndataset::\n\n  >>> from sklearn import preprocessing\n  >>> import numpy as np\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  >>> scaler = preprocessing.StandardScaler().fit(X_train)\n  >>> scaler",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "body": ".. _preprocessing:\n\n==================\nPreprocessing data\n==================\n\n.. currentmodule:: sklearn.preprocessing\n\nThe ``sklearn.preprocessing`` package provides several common\nutility functions and transformer classes to change raw feature vectors\ninto a representation that is more suitable for the downstream estimators.\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set\n(see :ref:`sphx_glr_auto_examples_preprocessing_plot_scaling_importance.py`).\nIf some outliers are present in the set, robust scalers or other transformers can\nbe more appropriate. The behaviors of the different scalers, transformers, and\nnormalizers on a dataset containing marginal outliers is highlighted in\n:ref:`sphx_glr_auto_examples_preprocessing_plot_all_scaling.py`.\n\n\n.. _preprocessing_scaler:\n\nStandardization, or mean removal and variance scaling\n=====================================================\n\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each",
+      "label": "E4"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+      "body": "features that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature\n  elimination example with automatic tuning of the number of features\n  selected with cross-validation.\n\n.. _select_from_model:\n\nFeature selection using SelectFromModel\n=======================================\n\n:class:`SelectFromModel` is a meta-transformer that can be used alongside any\nestimator that assigns importance to each feature through a specific attribute (such as\n``coef_``, ``feature_importances_``) or via an `importance_getter` callable after fitting.\nThe features are considered unimportant and removed if the corresponding\nimportance of the feature values are below the provided\n``threshold`` parameter. Apart from specifying the threshold numerically,\nthere are built-in heuristics for finding a threshold using a string argument.\nAvailable heuristics are \"mean\", \"median\" and float multiples of these like\n\"0.1*mean\". In combination with the `threshold` criteria, one can use the\n`max_features` parameter to set a limit on the number of features to select.\n\nFor examples on how it is to be used refer to the sections below.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`",
+      "label": "E5"
+    }
+  ],
+  "answer": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples [E1]. So constant sensor channels (same value in every sample) would be removed [E1].\n\nThe documentation does not specify any additional behavior for \"constant\" channels beyond this zero-variance definition; that is the only removal criterion stated for the default configuration [E1].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-S04-plan-0",
+    "primary-decompose-S04-answer-0"
+  ],
+  "evidence_tokens": 1541,
+  "online_ms": 1727.64
+}

@@ -1,0 +1,44 @@
+{
+  "tag": "primary-decompose-U10-plan-0",
+  "sent": "2026-11-19T11:15:13.428306+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. If separate information needs could require different passages, produce two self-contained focused queries, one per need. Otherwise produce one. Include shared context only where useful. Output {\"queries\": [\"query text\", ...]}."
+      },
+      {
+        "role": "user",
+        "content": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.00398,
+  "text": "{\"queries\": [\"calibration curve one point per bin fraction of positives bin count\", \"calibration_curve returns fraction of positives per bin number of samples\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 156,
+    "completion_tokens": 34,
+    "total_tokens": 190,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 156
+  },
+  "response_id": "1617dcb7-ee90-4bcf-a097-742e2102d970",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000584,
+  "latency_ms": 890.78
+}

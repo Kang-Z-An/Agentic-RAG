@@ -1,0 +1,20 @@
+{
+  "id": "M09",
+  "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M09.json",
+  "passages_sha256": "b542b38366c6f602457c317e00c8e5184d3ac415af09f989fea2292520c7d348",
+  "context_sha256": "8e20cb6ff413e9b07b2784b78e812229cd71df33124be95f63db0ffd2f0cc661",
+  "evidence_tokens": 1860,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M09-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Checking class presence in every fold is necessary because stratification only approximately preserves class frequencies; it does not guarantee that every class appears in both train and test subsets of every split [E2]. For calibrated models using `CalibratedClassifierCV` with `ensemble=True`, all classes should be present in both train and test subsets for every split [E3]. If a class is absent from the train subset, its predicted probability defaults to 0 for that split’s `(classifier, calibrator)` couple, which skews `predict_proba` because it averages across all couples [E3]. The excerpt also begins to describe the problem when a class is absent from the test subset, but the supplied text is truncated and does not state the full consequence [E3].",
+  "complete": true
+}

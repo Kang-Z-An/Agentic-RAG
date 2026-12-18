@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the tie-breaking rule and example, which are directly supported by E1 and E3.",
+  "calls": [
+    "judge-984b384035834da5fbe76588d7a73745c693d7c641425c8088b58d7bdcdb5aeb-0"
+  ]
+}

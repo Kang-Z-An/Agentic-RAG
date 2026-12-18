@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "Both claims are directly supported by the cited excerpts E1 and E4.",
+  "calls": [
+    "judge-857e61638a993b28eba06fb348e72f85d9dffc0eb15f73e7fcb7f99ce7d8c2de-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

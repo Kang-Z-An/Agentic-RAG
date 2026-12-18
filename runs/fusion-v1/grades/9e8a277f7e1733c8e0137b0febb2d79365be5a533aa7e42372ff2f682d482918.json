@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and states that ensemble-mode CalibratedClassifierCV averages probabilities, both supported by the cited excerpts.",
+  "calls": [
+    "judge-9e8a277f7e1733c8e0137b0febb2d79365be5a533aa7e42372ff2f682d482918-0"
+  ],
+  "reused_verdict": false
+}

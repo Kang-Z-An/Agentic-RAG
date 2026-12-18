@@ -1,0 +1,44 @@
+{
+  "tag": "repeat-rewrite-M18-plan-0",
+  "sent": "2026-11-19T11:15:29.313080+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003906,
+  "text": "{\"query\": \"DummyClassifier strategy prior multiclass baseline predict_proba class priors cross-validation return_estimator cv_indices\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 144,
+    "completion_tokens": 28,
+    "total_tokens": 172,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 144
+  },
+  "response_id": "57c1b50c-ea4f-4f10-a482-c2dca0ab39b4",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000512,
+  "latency_ms": 900.31
+}

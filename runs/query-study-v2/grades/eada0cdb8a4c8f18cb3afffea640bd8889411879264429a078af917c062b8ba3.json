@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies cross_validate and the higher-is-better convention, with citations supporting both claims.",
+  "calls": [
+    "judge-eada0cdb8a4c8f18cb3afffea640bd8889411879264429a078af917c062b8ba3-0"
+  ]
+}

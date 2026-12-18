@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1 for add_indicator, but E2/E4 only state native support without describing the split routing mechanism, so the second criterion is not affirmatively answered.",
+  "calls": [
+    "judge-d6670397157ae8b25cd92436e634435233fead85cf842e49b732b21342e40c0c-0"
+  ]
+}

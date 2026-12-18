@@ -1,0 +1,67 @@
+{
+  "id": "S04",
+  "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?",
+  "queries": [
+    "VarianceThreshold remove constant features zero variance"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+      "body": ".. currentmodule:: sklearn.feature_selection\n\n.. _feature_selection:\n\n=================\nFeature selection\n=================\n\n\nThe classes in the :mod:`sklearn.feature_selection` module can be used\nfor feature selection/dimensionality reduction on sample sets, either to\nimprove estimators' accuracy scores or to boost their performance on very\nhigh-dimensional datasets.\n\n\n.. _variance_threshold:\n\nRemoving features with low variance\n===================================\n\n:class:`VarianceThreshold` is a simple baseline approach to feature selection.\nIt removes all features whose variance doesn't meet some threshold.\nBy default, it removes all zero-variance features,\ni.e. features that have the same value in all samples.\n\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)",
+      "label": "E1"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+      "body": "\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)\n\nso we can select using the threshold ``.8 * (1 - .8)``::\n\n  >>> from sklearn.feature_selection import VarianceThreshold\n  >>> X = [[0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1]]\n  >>> sel = VarianceThreshold(threshold=(.8 * (1 - .8)))\n  >>> sel.fit_transform(X)\n  array([[0, 1],\n         [1, 0],\n         [0, 0],\n         [1, 1],\n         [1, 0],\n         [1, 1]])\n\nAs expected, ``VarianceThreshold`` has removed the first column,\nwhich has a probability :math:`p = 5/6 > .8` of containing a zero.\n\n.. _univariate_feature_selection:\n\nUnivariate feature selection\n============================\n\nUnivariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "body": "\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each\nfeature, then scale it by dividing non-constant features by their\nstandard deviation.\n\nFor instance, many elements used in the objective function of\na learning algorithm (such as the RBF kernel of Support Vector\nMachines or the l1 and l2 regularizers of linear models) may assume that\nall features are centered around zero or have variance in the same\norder. If a feature has a variance that is orders of magnitude larger\nthan others, it might dominate the objective function and make the\nestimator unable to learn from other features correctly as expected.\n\n\nThe :mod:`~sklearn.preprocessing` module provides the\n:class:`StandardScaler` utility class, which is a quick and\neasy way to perform the following operation on an array-like\ndataset::\n\n  >>> from sklearn import preprocessing\n  >>> import numpy as np\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  >>> scaler = preprocessing.StandardScaler().fit(X_train)\n  >>> scaler",
+      "label": "E3"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "body": ".. _preprocessing:\n\n==================\nPreprocessing data\n==================\n\n.. currentmodule:: sklearn.preprocessing\n\nThe ``sklearn.preprocessing`` package provides several common\nutility functions and transformer classes to change raw feature vectors\ninto a representation that is more suitable for the downstream estimators.\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set\n(see :ref:`sphx_glr_auto_examples_preprocessing_plot_scaling_importance.py`).\nIf some outliers are present in the set, robust scalers or other transformers can\nbe more appropriate. The behaviors of the different scalers, transformers, and\nnormalizers on a dataset containing marginal outliers is highlighted in\n:ref:`sphx_glr_auto_examples_preprocessing_plot_all_scaling.py`.\n\n\n.. _preprocessing_scaler:\n\nStandardization, or mean removal and variance scaling\n=====================================================\n\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 2425,
+      "end": 2456,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L2425-L2456",
+      "body": ".. _r2_score:\n\nR² score, the coefficient of determination\n-------------------------------------------\n\nThe :func:`r2_score` function computes the `coefficient of\ndetermination <https://en.wikipedia.org/wiki/Coefficient_of_determination>`_,\nusually denoted as :math:`R^2`.\n\nIt represents the proportion of variance (of y) that has been explained by the\nindependent variables in the model. It provides an indication of goodness of\nfit and therefore a measure of how well unseen samples are likely to be\npredicted by the model, through the proportion of explained variance.\n\nAs such variance is dataset dependent, :math:`R^2` may not be meaningfully comparable\nacross different datasets. Best possible score is 1.0 and it can be negative\n(because the model can be arbitrarily worse). A constant model that always\npredicts the expected (average) value of y, disregarding the input features,\nwould get an :math:`R^2` score of 0.0.\n\nNote: when the prediction residuals have zero mean, the :math:`R^2` score and\nthe :ref:`explained_variance_score` are identical.\n\nIf :math:`\\hat{y}_i` is the predicted value of the :math:`i`-th sample\nand :math:`y_i` is the corresponding true value for total :math:`n` samples,\nthe estimated :math:`R^2` is defined as:\n\n.. math::\n\n  R^2(y, \\hat{y}) = 1 - \\frac{\\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2}{\\sum_{i=1}^{n} (y_i - \\bar{y})^2}\n\nwhere :math:`\\bar{y} = \\frac{1}{n} \\sum_{i=1}^{n} y_i` and :math:`\\sum_{i=1}^{n} (y_i - \\hat{y}_i)^2 = \\sum_{i=1}^{n} \\epsilon_i^2`.",
+      "label": "E5"
+    }
+  ],
+  "answer": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples [E1]. Therefore, constant sensor channels (same value in every sample) will be removed [E1].\n\nThe documentation does not specify any additional behavior beyond this default (e.g., handling of near-constant channels) — that cannot be determined from the supplied excerpts.",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-S04-plan-0",
+    "primary-rewrite-S04-answer-0"
+  ],
+  "evidence_tokens": 1638,
+  "online_ms": 1966.58
+}

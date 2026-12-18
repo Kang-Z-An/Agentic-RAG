@@ -1,0 +1,29 @@
+{
+  "id": "M20",
+  "question": "A sensor pipeline uses distance-based imputation. Can neighbors differ for two missing measurements in one row, and how do I evaluate the imputed-data classifier repeatedly on the exact same randomized folds across calls?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M20.json",
+  "passages_sha256": "617563c837c65db1412eefdcd350ead7bb49ea836e034fd5e65114bae84a3f8f",
+  "context_sha256": "6a62b8301b576e9cc62f3c50dff785b0539eb2a53c3ff025f28f7e0473823638",
+  "evidence_tokens": 2019,
+  "review": {
+    "action": "repair",
+    "issues": [
+      {
+        "issue": "The draft claims the excerpts do not confirm that reusing a KFold with an integer random_state yields identical folds across calls, but E2's example uses KFold(shuffle=True, random_state=rng) and states splits differ each time because cv.split is called repeatedly; the supported fix is to pass a fixed integer random_state to KFold so cv.split produces the same randomized folds on each call, rather than a RandomState instance.",
+        "sources": [
+          "E2"
+        ]
+      }
+    ]
+  },
+  "route": "repair",
+  "review_calls": [
+    "repeat-M20-review-0"
+  ],
+  "repair_calls": [
+    "repeat-M20-repair-0"
+  ],
+  "used_revision": true,
+  "answer": "Yes: for KNNImputer, if a sample has multiple missing features, the neighbors can differ depending on which feature is being imputed [E3]. To reuse the exact same randomized folds across calls, pass a KFold with a fixed integer random_state; otherwise cross_val_score calls cv.split on the same KFold instance but the splits differ each time [E2].",
+  "complete": true
+}

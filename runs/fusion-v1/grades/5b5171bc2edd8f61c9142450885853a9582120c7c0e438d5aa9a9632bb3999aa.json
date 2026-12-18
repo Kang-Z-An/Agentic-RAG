@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites E1 for SFS not requiring coef_/feature_importances_ and E2/E4 for repeatable randomness via random_state.",
+  "calls": [
+    "judge-5b5171bc2edd8f61c9142450885853a9582120c7c0e438d5aa9a9632bb3999aa-0"
+  ],
+  "reused_verdict": false
+}

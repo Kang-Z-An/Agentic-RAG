@@ -1,0 +1,188 @@
+{
+  "id": "S01",
+  "question": "On a binary reliability diagram, what do the two coordinates of a point represent?",
+  "queries": [
+    "binary reliability diagram coordinates point represent probability calibration curve"
+  ],
+  "rankings": [
+    {
+      "query": "binary reliability diagram coordinates point represent probability calibration curve",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L313-L327",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.676520824432373
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.6133893728256226
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1777-L1808",
+          0.5389095544815063
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+          0.5195990800857544
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+          0.5170689821243286
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.5158768892288208
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L25-L56",
+          0.4910987913608551
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.47862252593040466
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L481-L512",
+          0.46787235140800476
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+          0.46653762459754944
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.4640803337097168
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+          0.4627537131309509
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1921-L1952",
+          0.45816338062286377
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1369-L1400",
+          0.45604220032691956
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L697-L728",
+          0.4534703493118286
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L289-L320",
+          0.45061251521110535
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1825-L1856",
+          0.44829002022743225
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L3025-L3056",
+          0.4475678503513336
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.44638770818710327
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.4462670683860779
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+          0.03125
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.031024531024531024
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+          0.030536130536130537
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "calibration.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+      "body": "0.8, approximately 80% actually belong to the positive class.\n\nBefore we show how to re-calibrate a classifier, we first need a way to detect how\ngood a classifier is calibrated.\n\n.. note::\n    Strictly proper scoring rules for probabilistic predictions like\n    :func:`sklearn.metrics.brier_score_loss` and\n    :func:`sklearn.metrics.log_loss` assess calibration (reliability) and\n    discriminative power (resolution) of a model, as well as the randomness of the data\n    (uncertainty) at the same time. This follows from the well-known Brier score\n    decomposition of Murphy [1]_. As it is not clear which term dominates, the score is\n    of limited use for assessing calibration alone (unless one computes each term of\n    the decomposition). A lower Brier loss, for instance, does not necessarily\n    mean a better calibrated model, it could also mean a worse calibrated model with much\n    more discriminatory power, e.g. using many more features.\n\n.. _calibration_curve:\n\nCalibration curves\n------------------\n\nCalibration curves, also referred to as *reliability diagrams* (Wilks 1995 [2]_),\ncompare how well the probabilistic predictions of a binary classifier are calibrated.\nIt plots the frequency of the positive label (to be more precise, an estimation of the\n*conditional event probability* :math:`P(Y=1|\\text{predict_proba})`) on the y-axis\nagainst the predicted probability :term:`predict_proba` of a model on the x-axis.\nThe tricky part is to get values for the y-axis.\nIn scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).",
+      "label": "E1"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+      "body": "It plots the frequency of the positive label (to be more precise, an estimation of the\n*conditional event probability* :math:`P(Y=1|\\text{predict_proba})`) on the y-axis\nagainst the predicted probability :term:`predict_proba` of a model on the x-axis.\nThe tricky part is to get values for the y-axis.\nIn scikit-learn, this is accomplished by binning the predictions such that the x-axis\nrepresents the average predicted probability in each bin.\nThe y-axis is then the *fraction of positives* given the predictions of that bin, i.e.\nthe proportion of samples whose class is the positive class (in each bin).\n\nThe top calibration curve plot is created with\n:func:`CalibrationDisplay.from_estimator`, which uses :func:`calibration_curve` to\ncalculate the per bin average predicted probabilities and fraction of positives.\n:func:`CalibrationDisplay.from_estimator`\ntakes as input a fitted classifier, which is used to calculate the predicted\nprobabilities. The classifier thus must have :term:`predict_proba` method. For\nthe few classifiers that do not have a :term:`predict_proba` method, it is\npossible to use :class:`CalibratedClassifierCV` to calibrate the classifier\noutputs to probabilities.\n\nThe bottom histogram gives some insight into the behavior of each classifier\nby showing the number of samples in each predicted probability bin.\n\n.. figure:: ../auto_examples/calibration/images/sphx_glr_plot_compare_calibration_001.png\n   :target: ../auto_examples/calibration/plot_compare_calibration.html\n   :align: center\n\n.. currentmodule:: sklearn.linear_model\n\n:class:`LogisticRegression` is more likely to return well calibrated predictions by itself as it has a\ncanonical link function for its loss, i.e. the logit-link for the :ref:`log_loss`.\nIn the unpenalized case, this leads to the so-called **balance property**, see [8]_ and :ref:`Logistic_regression`.\nIn the plot above, data is generated according to a linear mechanism, which is",
+      "label": "E2"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+      "body": "is the output of the un-calibrated classifier for sample :math:`i`. :math:`A`\nand :math:`B` are real numbers to be determined when fitting the regressor via\nmaximum likelihood.\n\nThe sigmoid method assumes the :ref:`calibration curve <calibration_curve>`\ncan be corrected by applying a sigmoid function to the raw predictions. This\nassumption has been empirically justified in the case of :ref:`svm` with\ncommon kernel functions on various benchmark datasets in section 2.1 of Platt\n1999 [4]_ but does not necessarily hold in general. Additionally, the\nlogistic model works best if the calibration error is symmetrical, meaning\nthe classifier output for each binary class is normally distributed with\nthe same variance [7]_. This can be a problem for highly imbalanced\nclassification problems, where outputs do not have equal variance.\n\nIn general this method is most effective for small sample sizes or when the\nun-calibrated model is under-confident and has similar calibration errors for both\nhigh and low outputs.\n\nIsotonic\n^^^^^^^^\n\nThe `method=\"isotonic\"` fits a non-parametric isotonic regressor, which outputs\na step-wise non-decreasing function, see :mod:`sklearn.isotonic`. It minimizes:\n\n.. math::\n       \\sum_{i=1}^{n} (y_i - \\hat{f}_i)^2\n\nsubject to :math:`\\hat{f}_i \\geq \\hat{f}_j` whenever\n:math:`f_i \\geq f_j`. :math:`y_i` is the true\nlabel of sample :math:`i` and :math:`\\hat{f}_i` is the output of the\ncalibrated classifier for sample :math:`i` (i.e., the calibrated probability).\nThis method is more general when compared to 'sigmoid' as the only restriction",
+      "label": "E3"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+      "body": "\nMulticlass support\n^^^^^^^^^^^^^^^^^^\n\nBoth isotonic and sigmoid regressors only\nsupport 1-dimensional data (e.g., binary classification output) but are\nextended for multiclass classification if the `base_estimator` supports\nmulticlass predictions. For multiclass predictions,\n:class:`CalibratedClassifierCV` calibrates for\neach class separately in a :ref:`ovr_classification` fashion [5]_. When\npredicting\nprobabilities, the calibrated probabilities for each class\nare predicted separately. As those probabilities do not necessarily sum to\none, a postprocessing is performed to normalize them.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_calibration_plot_calibration_curve.py`\n* :ref:`sphx_glr_auto_examples_calibration_plot_calibration_multiclass.py`\n* :ref:`sphx_glr_auto_examples_calibration_plot_calibration.py`\n* :ref:`sphx_glr_auto_examples_calibration_plot_compare_calibration.py`\n\n.. rubric:: References\n\n.. [1] Allan H. Murphy (1973).\n       :doi:`\"A New Vector Partition of the Probability Score\"\n       <10.1175/1520-0450(1973)012%3C0595:ANVPOT%3E2.0.CO;2>`\n       Journal of Applied Meteorology and Climatology\n\n.. [2] `On the combination of forecast probabilities for\n       consecutive precipitation periods.\n       <https://journals.ametsoc.org/waf/article/5/4/640/40179>`_",
+      "label": "E4"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+      "body": ".. _calibration:\n\n=======================\nProbability calibration\n=======================\n\n.. currentmodule:: sklearn.calibration\n\n\nWhen performing classification you often want not only to predict the class\nlabel, but also obtain a probability of the respective label. This probability\ngives you some kind of confidence on the prediction. Some models can give you\npoor estimates of the class probabilities and some even do not support\nprobability prediction (e.g., some instances of\n:class:`~sklearn.linear_model.SGDClassifier`).\nThe calibration module allows you to better calibrate\nthe probabilities of a given model, or to add support for probability\nprediction.\n\nWell calibrated classifiers are probabilistic classifiers for which the output\nof the :term:`predict_proba` method can be directly interpreted as a confidence\nlevel.\nFor instance, a well calibrated (binary) classifier should classify the samples such\nthat among the samples to which it gave a :term:`predict_proba` value close to, say,\n0.8, approximately 80% actually belong to the positive class.\n\nBefore we show how to re-calibrate a classifier, we first need a way to detect how\ngood a classifier is calibrated.\n\n.. note::\n    Strictly proper scoring rules for probabilistic predictions like\n    :func:`sklearn.metrics.brier_score_loss` and",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1958,
+  "retrieval_ms": 7.872250396758318,
+  "reused": false,
+  "answer": "On a binary reliability diagram (calibration curve):\n\n- **x-axis**: the predicted probability (`predict_proba`) of the model; in scikit-learn this is the average predicted probability within each bin [E1][E2].\n- **y-axis**: the frequency of the positive label — more precisely, an estimate of the conditional event probability \\(P(Y=1|\\text{predict_proba})\\); in scikit-learn this is the fraction of positives in each bin, i.e., the proportion of samples whose class is the positive class [E1][E2].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S01-answer-0"
+  ]
+}

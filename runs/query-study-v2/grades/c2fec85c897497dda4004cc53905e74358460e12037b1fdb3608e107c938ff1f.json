@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly explains the negation convention but fails to identify cross_validate as the function that returns fit_time and multiple scores.",
+  "calls": [
+    "judge-c2fec85c897497dda4004cc53905e74358460e12037b1fdb3608e107c938ff1f-0"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies top_k_accuracy_score with k=2 and accurately describes ensemble averaging from the cited calibration documentation.",
+  "calls": [
+    "judge-b681af786d909cba8ee48df6aac579a86994ea64136c9ec9efe3f31ba5fe1c8d-0"
+  ],
+  "reused_verdict": false
+}

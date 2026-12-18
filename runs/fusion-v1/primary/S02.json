@@ -1,0 +1,298 @@
+{
+  "id": "S02",
+  "question": "A calibrated binary classifier must keep its original score ordering. Which calibration method should I use and why might the alternative change ROC AUC?",
+  "queries": [
+    "probability calibration sigmoid isotonic preserves ranking ROC AUC",
+    "calibration method that does not change ROC AUC score ordering"
+  ],
+  "rankings": [
+    {
+      "query": "probability calibration sigmoid isotonic preserves ranking ROC AUC",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L313-L327",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1705-L1736",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1657-L1688",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1681-L1712",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1729-L1760",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.5543985366821289
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.43096739053726196
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+          0.4304914176464081
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+          0.4258597791194916
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+          0.4014354944229126
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.4003535807132721
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+          0.3945853114128113
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1705-L1736",
+          0.3837234675884247
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.37241876125335693
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+          0.3380906879901886
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+          0.336574912071228
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          0.33567750453948975
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.33015188574790955
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.3240511119365692
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+          0.31546276807785034
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+          0.31333985924720764
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1729-L1760",
+          0.3013773262500763
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L289-L320",
+          0.2989741563796997
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.2948402166366577
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+          0.28728070855140686
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+          0.03200204813108039
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.03200204813108039
+        ]
+      ]
+    },
+    {
+      "query": "calibration method that does not change ROC AUC score ordering",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1681-L1712",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1705-L1736",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1729-L1760",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1657-L1688",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+          0.5159550905227661
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+          0.5116577744483948
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1705-L1736",
+          0.45973727107048035
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1561-L1592",
+          0.40519875288009644
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L25-L56",
+          0.404801607131958
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1945-L1976",
+          0.4041904807090759
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L217-L248",
+          0.40317201614379883
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1729-L1760",
+          0.400884747505188
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L121-L152",
+          0.3851175308227539
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L529-L560",
+          0.38453730940818787
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L145-L176",
+          0.3668251037597656
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1969-L2000",
+          0.36161720752716064
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L505-L536",
+          0.3571566343307495
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+          0.35598957538604736
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1657-L1688",
+          0.3433246612548828
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L49-L80",
+          0.34159672260284424
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L1-L32",
+          0.3258568048477173
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1609-L1640",
+          0.3254845440387726
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L673-L704",
+          0.31903162598609924
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L169-L200",
+          0.3153769373893738
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+          0.0315136476426799
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+          0.031099324975891997
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "calibration.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L241-L272",
+      "body": ".. math::\n       \\sum_{i=1}^{n} (y_i - \\hat{f}_i)^2\n\nsubject to :math:`\\hat{f}_i \\geq \\hat{f}_j` whenever\n:math:`f_i \\geq f_j`. :math:`y_i` is the true\nlabel of sample :math:`i` and :math:`\\hat{f}_i` is the output of the\ncalibrated classifier for sample :math:`i` (i.e., the calibrated probability).\nThis method is more general when compared to 'sigmoid' as the only restriction\nis that the mapping function is monotonically increasing. It is thus more\npowerful as it can correct any monotonic distortion of the un-calibrated model.\nHowever, it is more prone to overfitting, especially on small datasets [6]_.\n\nOverall, 'isotonic' will perform as well as or better than 'sigmoid' when\nthere is enough data (greater than ~ 1000 samples) to avoid overfitting [3]_.\n\n.. note:: Impact on ranking metrics like AUC\n\n    It is generally expected that calibration does not affect ranking metrics such as\n    ROC-AUC. However, these metrics might differ after calibration when using\n    `method=\"isotonic\"` since isotonic regression introduces ties in the predicted\n    probabilities. This can be seen as within the uncertainty of the model predictions.\n    In case, you strictly want to keep the ranking and thus AUC scores, use\n    `method=\"sigmoid\"` which is a strictly monotonic transformation and thus keeps\n    the ranking.\n\nMulticlass support\n^^^^^^^^^^^^^^^^^^\n\nBoth isotonic and sigmoid regressors only\nsupport 1-dimensional data (e.g., binary classification output) but are\nextended for multiclass classification if the `base_estimator` supports\nmulticlass predictions. For multiclass predictions,",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1633,
+      "end": 1664,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1633-L1664",
+      "body": "  >>> from sklearn.metrics import roc_auc_score\n  >>> X, y = load_breast_cancer(return_X_y=True)\n  >>> clf = LogisticRegression(solver=\"liblinear\").fit(X, y)\n  >>> clf.classes_\n  array([0, 1])\n\nWe can use the probability estimates corresponding to `clf.classes_[1]`.\n\n  >>> y_score = clf.predict_proba(X)[:, 1]\n  >>> roc_auc_score(y, y_score)\n  0.99...\n\nOtherwise, we can use the non-thresholded decision values\n\n  >>> roc_auc_score(y, clf.decision_function(X))\n  0.99...\n\n.. _roc_auc_multiclass:\n\nMulti-class case\n^^^^^^^^^^^^^^^^\n\nThe :func:`roc_auc_score` function can also be used in **multi-class\nclassification**. Two averaging strategies are currently supported: the\none-vs-one algorithm computes the average of the pairwise ROC AUC scores, and\nthe one-vs-rest algorithm computes the average of the ROC AUC scores for each\nclass against all other classes. In both cases, the predicted labels are\nprovided in an array with values from 0 to ``n_classes``, and the scores\ncorrespond to the probability estimates that a sample belongs to a particular\nclass. The OvO and OvR algorithms support weighting uniformly\n(``average='macro'``) and by prevalence (``average='weighted'``).\n",
+      "label": "E2"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L217-L248",
+      "body": "is the output of the un-calibrated classifier for sample :math:`i`. :math:`A`\nand :math:`B` are real numbers to be determined when fitting the regressor via\nmaximum likelihood.\n\nThe sigmoid method assumes the :ref:`calibration curve <calibration_curve>`\ncan be corrected by applying a sigmoid function to the raw predictions. This\nassumption has been empirically justified in the case of :ref:`svm` with\ncommon kernel functions on various benchmark datasets in section 2.1 of Platt\n1999 [4]_ but does not necessarily hold in general. Additionally, the\nlogistic model works best if the calibration error is symmetrical, meaning\nthe classifier output for each binary class is normally distributed with\nthe same variance [7]_. This can be a problem for highly imbalanced\nclassification problems, where outputs do not have equal variance.\n\nIn general this method is most effective for small sample sizes or when the\nun-calibrated model is under-confident and has similar calibration errors for both\nhigh and low outputs.\n\nIsotonic\n^^^^^^^^\n\nThe `method=\"isotonic\"` fits a non-parametric isotonic regressor, which outputs\na step-wise non-decreasing function, see :mod:`sklearn.isotonic`. It minimizes:\n\n.. math::\n       \\sum_{i=1}^{n} (y_i - \\hat{f}_i)^2\n\nsubject to :math:`\\hat{f}_i \\geq \\hat{f}_j` whenever\n:math:`f_i \\geq f_j`. :math:`y_i` is the true\nlabel of sample :math:`i` and :math:`\\hat{f}_i` is the output of the\ncalibrated classifier for sample :math:`i` (i.e., the calibrated probability).\nThis method is more general when compared to 'sigmoid' as the only restriction",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1585,
+      "end": 1616,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1585-L1616",
+      "body": "    >>> import numpy as np\n    >>> from sklearn.metrics import roc_curve\n    >>> y = np.array([1, 1, 2, 2])\n    >>> scores = np.array([0.1, 0.4, 0.35, 0.8])\n    >>> fpr, tpr, thresholds = roc_curve(y, scores, pos_label=2)\n    >>> fpr\n    array([0. , 0. , 0.5, 0.5, 1. ])\n    >>> tpr\n    array([0. , 0.5, 0.5, 1. , 1. ])\n    >>> thresholds\n    array([ inf, 0.8 , 0.4 , 0.35, 0.1 ])\n\nCompared to metrics such as the subset accuracy, the Hamming loss, or the\nF1 score, ROC doesn't require optimizing a threshold for each label.\n\nThe :func:`roc_auc_score` function, denoted by ROC-AUC or AUROC, computes the\narea under the ROC curve. By doing so, the curve information is summarized in\none number.\n\nThe following figure shows the ROC curve and ROC-AUC score for a classifier\naimed to distinguish the virginica flower from the rest of the species in the\n:ref:`iris_dataset`:\n\n.. image:: ../auto_examples/model_selection/images/sphx_glr_plot_roc_001.png\n   :target: ../auto_examples/model_selection/plot_roc.html\n   :scale: 75\n   :align: center\n\n\n\nFor more information see the `Wikipedia article on AUC\n<https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve>`_.",
+      "label": "E4"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L265-L296",
+      "body": "\nMulticlass support\n^^^^^^^^^^^^^^^^^^\n\nBoth isotonic and sigmoid regressors only\nsupport 1-dimensional data (e.g., binary classification output) but are\nextended for multiclass classification if the `base_estimator` supports\nmulticlass predictions. For multiclass predictions,\n:class:`CalibratedClassifierCV` calibrates for\neach class separately in a :ref:`ovr_classification` fashion [5]_. When\npredicting\nprobabilities, the calibrated probabilities for each class\nare predicted separately. As those probabilities do not necessarily sum to\none, a postprocessing is performed to normalize them.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_calibration_plot_calibration_curve.py`\n* :ref:`sphx_glr_auto_examples_calibration_plot_calibration_multiclass.py`\n* :ref:`sphx_glr_auto_examples_calibration_plot_calibration.py`\n* :ref:`sphx_glr_auto_examples_calibration_plot_compare_calibration.py`\n\n.. rubric:: References\n\n.. [1] Allan H. Murphy (1973).\n       :doi:`\"A New Vector Partition of the Probability Score\"\n       <10.1175/1520-0450(1973)012%3C0595:ANVPOT%3E2.0.CO;2>`\n       Journal of Applied Meteorology and Climatology\n\n.. [2] `On the combination of forecast probabilities for\n       consecutive precipitation periods.\n       <https://journals.ametsoc.org/waf/article/5/4/640/40179>`_",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1919,
+  "retrieval_ms": 6.183916237205267,
+  "reused": false,
+  "answer": "Use `method=\"sigmoid\"`. It is a strictly monotonic transformation and therefore keeps the ranking (and thus AUC scores) [E1].\n\nThe alternative, `method=\"isotonic\"`, can change ROC-AUC because isotonic regression introduces ties in the predicted probabilities [E1]. Isotonic fits a step-wise non-decreasing function [E3], and its only restriction is that the mapping is monotonically increasing [E1]; the resulting ties can alter ranking metrics [E1].",
+  "complete": true,
+  "answer_receipts": [
+    "primary-S02-answer-0"
+  ]
+}

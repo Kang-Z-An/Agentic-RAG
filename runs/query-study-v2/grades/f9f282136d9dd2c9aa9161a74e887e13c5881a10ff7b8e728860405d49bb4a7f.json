@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies keep_empty_features=True and the zero fill, which is directly supported by the cited excerpt E1.",
+  "calls": [
+    "judge-f9f282136d9dd2c9aa9161a74e887e13c5881a10ff7b8e728860405d49bb4a7f-0"
+  ]
+}

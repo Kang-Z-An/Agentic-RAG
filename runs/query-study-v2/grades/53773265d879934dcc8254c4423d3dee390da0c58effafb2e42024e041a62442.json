@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly uses a list of two dictionaries with gamma only in the RBF dict, and the cited excerpt E1 explicitly shows this pattern.",
+  "calls": [
+    "judge-53773265d879934dcc8254c4423d3dee390da0c58effafb2e42024e041a62442-0"
+  ]
+}

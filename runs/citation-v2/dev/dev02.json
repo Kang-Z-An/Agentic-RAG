@@ -1,0 +1,93 @@
+{
+  "id": "dev02",
+  "question": "How can ColumnTransformer keep columns omitted from my transformer list, and where are those columns placed?",
+  "before": "Set `remainder='passthrough'` to keep the omitted columns; their values are appended to the end of the transformation [E1]. Alternatively, set `remainder` to an estimator to transform the remaining columns, with the transformed values also appended to the end [E1][E2]. By default, remaining columns are ignored (`remainder='drop'`) [E3].",
+  "after": "Set `remainder='passthrough'` to keep the omitted columns; their values are appended to the end of the transformation [E1]. Alternatively, set `remainder` to an estimator to transform the remaining columns, with the transformed values also appended to the end [E1][E2]. By default, remaining columns are ignored (`remainder='drop'`) [E3].",
+  "body_sha256": "f9db897cef935768267a69691ca9cf53d3d020af144efb5f5e87d3623228708f",
+  "context_sha256": "375ffb7ac170c507317e93f1fcd5724d16399b015170c601e0ddb619ba736313",
+  "units": [
+    {
+      "u": 1,
+      "text": "Set `remainder='passthrough'` to keep the omitted columns; their values are appended to the end of the transformation",
+      "start": 118,
+      "end": 122,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "Alternatively, set `remainder` to an estimator to transform the remaining columns, with the transformed values also appended to the end",
+      "start": 260,
+      "end": 268,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "By default, remaining columns are ignored (`remainder='drop'`)",
+      "start": 333,
+      "end": 337,
+      "ids": [
+        "E3"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E3"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states remainder='passthrough' keeps columns and appends values to end."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states remainder can be estimator, transformed values appended to end."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 states default remainder='drop' ignores remaining columns."
+    }
+  ],
+  "calls": [
+    "dev-dev02-edit-0",
+    "dev-dev02-audit-1-3-0"
+  ]
+}

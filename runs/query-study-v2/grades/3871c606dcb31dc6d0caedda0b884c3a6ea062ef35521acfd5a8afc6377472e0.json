@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1/E2 for top-k not covering multilabel and E5 for hamming_loss being multilabel-capable, while appropriately noting the missing formula.",
+  "calls": [
+    "judge-3871c606dcb31dc6d0caedda0b884c3a6ea062ef35521acfd5a8afc6377472e0-0"
+  ]
+}

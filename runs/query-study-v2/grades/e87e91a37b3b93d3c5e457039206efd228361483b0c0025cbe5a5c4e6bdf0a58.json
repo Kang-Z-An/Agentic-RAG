@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly describes halving's tournament allocation but fails to identify warm_start=True as the setting for adding estimators.",
+  "calls": [
+    "judge-e87e91a37b3b93d3c5e457039206efd228361483b0c0025cbe5a5c4e6bdf0a58-0"
+  ]
+}

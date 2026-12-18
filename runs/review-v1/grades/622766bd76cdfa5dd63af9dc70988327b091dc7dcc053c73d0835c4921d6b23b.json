@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies balanced accuracy and refit setting, supported by E1 and E4.",
+  "calls": [
+    "judge-622766bd76cdfa5dd63af9dc70988327b091dc7dcc053c73d0835c4921d6b23b-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

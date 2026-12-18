@@ -1,0 +1,67 @@
+{
+  "id": "S06",
+  "question": "How does RFECV decide the number of features to retain?",
+  "queries": [
+    "RFECV number of features selection cross-validation"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L841-L872"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "feature_selection.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+      "body": "* :ref:`sphx_glr_auto_examples_feature_selection_plot_f_test_vs_mi.py`\n\n.. _rfe:\n\nRecursive feature elimination\n=============================\n\nGiven an external estimator that assigns weights to features (e.g., the\ncoefficients of a linear model), the goal of recursive feature elimination (:class:`RFE`)\nis to select features by recursively considering smaller and smaller sets of\nfeatures. First, the estimator is trained on the initial set of features and\nthe importance of each feature is obtained either through any specific attribute\n(such as ``coef_``, ``feature_importances_``) or callable. Then, the least important\nfeatures are pruned from current set of features. That procedure is recursively\nrepeated on the pruned set until the desired number of features to select is\neventually reached.\n\n:class:`RFECV` performs RFE in a cross-validation loop to find the optimal\nnumber of features. In more details, the number of features selected is tuned\nautomatically by fitting an :class:`RFE` selector on the different\ncross-validation splits (provided by the `cv` parameter). The performance\nof the :class:`RFE` selector are evaluated using `scorer` for different number\nof selected features and aggregated together. Finally, the scores are averaged\nacross folds and the number of features selected is set to the number of\nfeatures that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature",
+      "label": "E1"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+      "body": "features that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature\n  elimination example with automatic tuning of the number of features\n  selected with cross-validation.\n\n.. _select_from_model:\n\nFeature selection using SelectFromModel\n=======================================\n\n:class:`SelectFromModel` is a meta-transformer that can be used alongside any\nestimator that assigns importance to each feature through a specific attribute (such as\n``coef_``, ``feature_importances_``) or via an `importance_getter` callable after fitting.\nThe features are considered unimportant and removed if the corresponding\nimportance of the feature values are below the provided\n``threshold`` parameter. Apart from specifying the threshold numerically,\nthere are built-in heuristics for finding a threshold using a string argument.\nAvailable heuristics are \"mean\", \"median\" and float multiples of these like\n\"0.1*mean\". In combination with the `threshold` criteria, one can use the\n`max_features` parameter to set a limit on the number of features to select.\n\nFor examples on how it is to be used refer to the sections below.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`",
+      "label": "E2"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+      "body": "Forward-SFS is a greedy procedure that iteratively finds the best new feature\nto add to the set of selected features. Concretely, we initially start with\nzero features and find the one feature that maximizes a cross-validated score\nwhen an estimator is trained on this single feature. Once that first feature\nis selected, we repeat the procedure by adding a new feature to the set of\nselected features. The procedure stops when the desired number of selected\nfeatures is reached, as determined by the `n_features_to_select` parameter.\n\nBackward-SFS follows the same idea but works in the opposite direction:\ninstead of starting with no features and greedily adding features, we start\nwith *all* the features and greedily *remove* features from the set. The\n`direction` parameter controls whether forward or backward SFS is used.\n\n.. dropdown:: Details on Sequential Feature Selection\n\n  In general, forward and backward selection do not yield equivalent results.\n  Also, one may be much faster than the other depending on the requested number\n  of selected features: if we have 10 features and ask for 7 selected features,\n  forward selection would need to perform 7 iterations while backward selection\n  would only need to perform 3.\n\n  SFS differs from :class:`~sklearn.feature_selection.RFE` and\n  :class:`~sklearn.feature_selection.SelectFromModel` in that it does not\n  require the underlying model to expose a `coef_` or `feature_importances_`\n  attribute. It may however be slower considering that more models need to be\n  evaluated, compared to the other approaches. For example in backward\n  selection, the iteration going from `m` features to `m - 1` features using k-fold\n  cross-validation requires fitting `m * k` models, while\n  :class:`~sklearn.feature_selection.RFE` would require only a single fit, and\n  :class:`~sklearn.feature_selection.SelectFromModel` always just does a single\n  fit and requires no iterations.\n",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 289,
+      "end": 320,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L289-L320",
+      "body": "\n\nThe available cross validation iterators are introduced in the following\nsection.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_model_selection_plot_roc_crossval.py`,\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_digits.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_grid_search_text_feature_extraction.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_cv_predict.py`,\n* :ref:`sphx_glr_auto_examples_model_selection_plot_nested_cross_validation_iris.py`.\n\nCross validation iterators\n==========================\n\nThe following sections list utilities to generate indices\nthat can be used to generate dataset splits according to different cross\nvalidation strategies.\n\n.. _iid_cv:\n\nCross-validation iterators for i.i.d. data\n------------------------------------------\n\nAssuming that some data is Independent and Identically Distributed (i.i.d.) is\nmaking the assumption that all samples stem from the same generative process\nand that the generative process is assumed to have no memory of past generated\nsamples.\n\nThe following cross-validators can be used in such cases.",
+      "label": "E4"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 841,
+      "end": 872,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L841-L872",
+      "body": "   :align: center\n   :scale: 75\n\nAnother strategy to reduce the variance is by subsampling the features\nanalogous to the random splits in :class:`RandomForestClassifier`.\nThe number of subsampled features can be controlled via the ``max_features``\nparameter.\n\n.. note:: Using a small ``max_features`` value can significantly decrease the runtime.\n\nStochastic gradient boosting allows to compute out-of-bag estimates of the\ntest deviance by computing the improvement in deviance on the examples that are\nnot included in the bootstrap sample (i.e. the out-of-bag examples).\nThe improvements are stored in the attribute `oob_improvement_`.\n``oob_improvement_[i]`` holds the improvement in terms of the loss on the OOB samples\nif you add the i-th stage to the current predictions.\nOut-of-bag estimates can be used for model selection, for example to determine\nthe optimal number of iterations. OOB estimates are usually very pessimistic thus\nwe recommend to use cross-validation instead and only use OOB if cross-validation\nis too time consuming.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regularization.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_oob.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_ensemble_oob.py`\n\nInterpretation with feature importance\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nIndividual decision trees can be interpreted easily by simply\nvisualizing the tree structure. Gradient boosting models, however,",
+      "label": "E5"
+    }
+  ],
+  "answer": "RFECV performs RFE inside a cross-validation loop to find the optimal number of features [E1]. Specifically, an RFE selector is fitted on the different cross-validation splits (provided by the `cv` parameter), and its performance is evaluated using `scorer` for different numbers of selected features and aggregated together [E1]. The scores are then averaged across folds, and the number of features selected is set to the number of features that maximize the cross-validation score [E1][E2].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-S06-plan-0",
+    "primary-decompose-S06-answer-0"
+  ],
+  "evidence_tokens": 1876,
+  "online_ms": 1825.81
+}

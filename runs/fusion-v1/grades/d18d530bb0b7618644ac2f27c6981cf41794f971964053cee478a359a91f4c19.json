@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states that MSE cannot be determined from R-squared alone and identifies the missing target variance and sample size.",
+  "calls": [
+    "judge-d18d530bb0b7618644ac2f27c6981cf41794f971964053cee478a359a91f4c19-0"
+  ],
+  "reused_verdict": false
+}

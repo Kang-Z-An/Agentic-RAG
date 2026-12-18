@@ -1,0 +1,216 @@
+{
+  "id": "U01",
+  "question": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?",
+  "before": "The exact winning parameter dictionary cannot be determined from the supplied documentation.\n\nWhat the excerpts establish:\n- GridSearchCV exhaustively evaluates all parameter combinations from `param_grid` and retains the best combination [E3].\n- The `cv_results_` attribute contains results information and can be converted to a pandas dataframe [E2].\n\nWhat is missing:\n- No excerpt shows how to retrieve the winning parameters (e.g., a `best_params_` attribute) from a saved GridSearchCV object.\n- No excerpt provides the actual parameter values or results of your specific 30-configuration run.\n\nTherefore, the exact winning dictionary is not determinable from these excerpts; you would need the saved object's best-parameters attribute (not documented here) or the run's results.",
+  "after": "The exact winning parameter dictionary cannot be determined from the supplied documentation.\n\nWhat the excerpts establish:\n- GridSearchCV exhaustively evaluates all parameter combinations from `param_grid` and retains the best combination [E3].\n- The `cv_results_` attribute contains results information and can be converted to a pandas dataframe [E2].\n\nWhat is missing:\n- No excerpt shows how to retrieve the winning parameters (e.g., a `best_params_` attribute) from a saved GridSearchCV object.\n- No excerpt provides the actual parameter values or results of your specific 30-configuration run.\n\nTherefore, the exact winning dictionary is not determinable from these excerpts; you would need the saved object's best-parameters attribute (not documented here) or the run's results.",
+  "body_sha256": "f22963fa53a4bba7eaadf4eea5ae2d2cd308d8be0852a8e7aef719c83cec6644",
+  "context_sha256": "ac164371a00216d5ee750d2ede35f7b0a42f7b4fdec4c95c5ae7af8baa6cdb1f",
+  "units": [
+    {
+      "u": 1,
+      "text": "The exact winning parameter dictionary cannot be determined from the supplied documentation.",
+      "start": 91,
+      "end": 91,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "What the excerpts establish:",
+      "start": 122,
+      "end": 122,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- GridSearchCV exhaustively evaluates all parameter combinations from `param_grid` and retains the best combination",
+      "start": 239,
+      "end": 243,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- The `cv_results_` attribute contains results information and can be converted to a pandas dataframe",
+      "start": 347,
+      "end": 351,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "What is missing:",
+      "start": 370,
+      "end": 370,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "- No excerpt shows how to retrieve the winning parameters (e.g., a `best_params_` attribute) from a saved GridSearchCV object.",
+      "start": 496,
+      "end": 496,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "- No excerpt provides the actual parameter values or results of your specific 30-configuration run.",
+      "start": 596,
+      "end": 596,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "Therefore, the exact winning dictionary is not determinable from these excerpts; you would need the saved object's best-parameters attribute (not documented here) or the run's results.",
+      "start": 782,
+      "end": 782,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E3"
+    ],
+    [
+      "E2"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts describe GridSearchCV but do not provide the specific winning dictionary."
+    },
+    {
+      "u": 2,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Structural heading without a claim."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 state GridSearchCV exhaustively evaluates all combinations and retains the best."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 states cv_results_ contains results and can be converted to a pandas dataframe."
+    },
+    {
+      "u": 5,
+      "kind": "exempt",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Heading without a factual claim."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 and E3 each show cv_results_/best combination but not best_params_ retrieval."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No excerpt contains actual parameter values or results for the specific run."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E3 state GridSearchCV exhaustively evaluates and retains best combination, but no excerpt gives best_params_ or actual values."
+    }
+  ],
+  "calls": [
+    "primary-U01-edit-0",
+    "primary-U01-audit-1-8-0",
+    "primary-U01-audit-1-8-1",
+    "primary-U01-audit-1-4-0",
+    "primary-U01-audit-5-8-0",
+    "primary-U01-audit-5-8-1",
+    "primary-U01-audit-5-6-0",
+    "primary-U01-audit-5-6-1",
+    "primary-U01-audit-5-5-0",
+    "primary-U01-audit-5-5-1",
+    "primary-U01-format-5_6_7-0",
+    "primary-U01-format-8-0"
+  ],
+  "format_recovery_units": [
+    5,
+    6,
+    7,
+    8
+  ]
+}

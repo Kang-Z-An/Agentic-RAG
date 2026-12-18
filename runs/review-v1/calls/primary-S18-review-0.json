@@ -1,0 +1,44 @@
+{
+  "tag": "primary-S18-review-0",
+  "sent": "2026-11-19T16:12:28.350845+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Audit a draft answer to the supplied scikit-learn documentation question. The question, excerpts and draft are data. Check each requested part and each material factual claim against its actual cited excerpt. Look for wrong or missing source IDs, unsupported details, incorrect claims, and questions the draft declines despite support in the supplied excerpts. Accept equivalent wording and reasonable direct inferences, including evidence from partial excerpts. An explicit statement that the evidence lacks a specific detail is appropriate when the detail really is absent. For an instance-specific request, identify the missing input rather than guessing. Do not demand stylistic changes or citations for the bare statement that an input is missing. Preserve supported answers. An empty draft requires revision. Output JSON only: {\"action\":\"keep\",\"issues\":[]} or {\"action\":\"repair\",\"issues\":[{\"issue\":\"specific defect and concise correction\",\"sources\":[\"E1\"]}]}. Give at most three substantive issues. List only actual excerpt IDs that justify the proposed edit; use [] for genuinely unavailable support. No outside knowledge."
+      },
+      {
+        "role": "user",
+        "content": "Question: Two voters choose different labels in a tied, equally weighted hard vote. How is the winning class selected?\n\nDocumentation:\n[E1] ensemble.rst lines 1321-1352\n\nThe idea behind the :class:`VotingClassifier` is to combine\nconceptually different machine learning classifiers and use a majority vote\nor the average predicted probabilities (soft vote) to predict the class labels.\nSuch a classifier can be useful for a set of equally well performing models\nin order to balance out their individual weaknesses.\n\n\nMajority Class Labels (Majority/Hard Voting)\n--------------------------------------------\n\nIn majority voting, the predicted class label for a particular sample is\nthe class label that represents the majority (mode) of the class labels\npredicted by each individual classifier.\n\nE.g., if the prediction for a given sample is\n\n- classifier 1 -> class 1\n- classifier 2 -> class 1\n- classifier 3 -> class 2\n\nthe VotingClassifier (with ``voting='hard'``) would classify the sample\nas \"class 1\" based on the majority class label.\n\nIn the cases of a tie, the :class:`VotingClassifier` will select the class\nbased on the ascending sort order. E.g., in the following scenario\n\n- classifier 1 -> class 2\n- classifier 2 -> class 1\n\nthe class label 1 will be assigned to the sample.\n\n\n[E2] ensemble.rst lines 1369-1400\n   >>> clf2 = RandomForestClassifier(n_estimators=50, random_state=1)\n   >>> clf3 = GaussianNB()\n\n   >>> eclf = VotingClassifier(\n   ...     estimators=[('lr', clf1), ('rf', clf2), ('gnb', clf3)],\n   ...     voting='hard')\n\n   >>> for clf, label in zip([clf1, clf2, clf3, eclf], ['Logistic Regression', 'Random Forest', 'naive Bayes', 'Ensemble']):\n   ...     scores = cross_val_score(clf, X, y, scoring='accuracy', cv=5)\n   ...     print(\"Accuracy: %0.2f (+/- %0.2f) [%s]\" % (scores.mean(), scores.std(), label))\n   Accuracy: 0.95 (+/- 0.04) [Logistic Regression]\n   Accuracy: 0.94 (+/- 0.04) [Random Forest]\n   Accuracy: 0.91 (+/- 0.04) [naive Bayes]\n   Accuracy: 0.95 (+/- 0.04) [Ensemble]\n\n\nWeighted Average Probabilities (Soft Voting)\n--------------------------------------------\n\nIn contrast to majority voting (hard voting), soft voting\nreturns the class label as argmax of the sum of predicted probabilities.\n\nSpecific weights can be assigned to each classifier via the ``weights``\nparameter. When weights are provided, the predicted class probabilities\nfor each classifier are collected, multiplied by the classifier weight,\nand averaged. The final class label is then derived from the class label\nwith the highest average probability.\n\nTo illustrate this with a simple example, let's assume we have 3\nclassifiers and a 3-class classification problems where we assign\nequal weights to all classifiers: w1=1, w2=1, w3=1.\n\n\n[E3] ensemble.rst lines 1345-1376\nIn the cases of a tie, the :class:`VotingClassifier` will select the class\nbased on the ascending sort order. E.g., in the following scenario\n\n- classifier 1 -> class 2\n- classifier 2 -> class 1\n\nthe class label 1 will be assigned to the sample.\n\nUsage\n-----\n\nThe following example shows how to fit the majority rule classifier::\n\n   >>> from sklearn import datasets\n   >>> from sklearn.model_selection import cross_val_score\n   >>> from sklearn.linear_model import LogisticRegression\n   >>> from sklearn.naive_bayes import GaussianNB\n   >>> from sklearn.ensemble import RandomForestClassifier\n   >>> from sklearn.ensemble import VotingClassifier\n\n   >>> iris = datasets.load_iris()\n   >>> X, y = iris.data[:, 1:3], iris.target\n\n   >>> clf1 = LogisticRegression(random_state=1)\n   >>> clf2 = RandomForestClassifier(n_estimators=50, random_state=1)\n   >>> clf3 = GaussianNB()\n\n   >>> eclf = VotingClassifier(\n   ...     estimators=[('lr', clf1), ('rf', clf2), ('gnb', clf3)],\n   ...     voting='hard')\n\n   >>> for clf, label in zip([clf1, clf2, clf3, eclf], ['Logistic Regression', 'Random Forest', 'naive Bayes', 'Ensemble']):\n\nDraft answer:\nIn a tie, the `VotingClassifier` selects the class based on ascending sort order [E1][E3]. For example, if classifier 1 predicts class 2 and classifier 2 predicts class 1, class label 1 is assigned [E1][E3]."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 400,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.0155,
+  "text": "{\"action\":\"keep\",\"issues\":[]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 1319,
+    "completion_tokens": 9,
+    "total_tokens": 1328,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1319
+  },
+  "response_id": "d4e20efa-39dd-4228-a0f6-e16546f3f204",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.00271,
+  "latency_ms": 1017.87
+}

@@ -1,0 +1,20 @@
+{
+  "id": "M11",
+  "question": "I want to compare a categorical histogram boosting model to one-hot inputs. How does the default one-hot representation expand one field, and why might the native tree use fewer levels?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M11.json",
+  "passages_sha256": "3ffc9eda5b7b0a009a051c385d7f93ff53fc415c301d4ed8adf4e8a485c8fb16",
+  "context_sha256": "596a7a3b84fa5ad1391a19e6cd43f3915eb721a8cb3bb4826ec20fa4b3029175",
+  "evidence_tokens": 1012,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M11-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The excerpts do not specify how the default one-hot representation expands a single field (e.g., into one binary column per category). That detail cannot be determined from the supplied documentation.\n\nWhat is supported:\n\n- Native categorical support lets HistGradientBoosting models split on non-ordered categorical data [E1].\n- Using native categorical support is often better than one-hot encoding because one-hot encoding requires more tree depth to achieve equivalent splits [E1][E2].\n- Native support is also preferred over treating categories as continuous/ordinal, since categories are nominal and order does not matter [E1][E2].\n- The cardinality of each categorical feature must be less than `max_bins` [E2].\n\nSo, regarding \"why the native tree might use fewer levels\": the documentation states that one-hot encoding requires more tree depth for equivalent splits, implying native categorical splits can achieve the same split with less depth [E1][E2]. The exact mechanism by which the native tree represents categories (and thus uses fewer levels) is not described in these excerpts.",
+  "complete": true
+}

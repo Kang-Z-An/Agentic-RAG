@@ -1,0 +1,115 @@
+{
+  "id": "U11",
+  "question": "The deployed selector kept four input columns. What were their original names in yesterday's lab result?",
+  "before": "The supplied documentation does not contain any information about a deployed selector, the number of input columns it kept, or \"yesterday's lab result.\" Therefore the original names of the four retained columns cannot be determined from these excerpts.\n\nWhat is missing: a record of the selector's configuration/output (e.g., `get_feature_names_out()` results) and the original feature/column names from the lab dataset. The excerpts only show generic examples of feature-name tracking (e.g., `SelectKBest(k=2)` yielding `['x2', 'x3']` [E2]) and unrelated column-transformer examples [E1], none of which identify the four columns in question.",
+  "after": "The supplied documentation does not contain any information about a deployed selector, the number of input columns it kept, or \"yesterday's lab result.\" Therefore the original names of the four retained columns cannot be determined from these excerpts.\n\nWhat is missing: a record of the selector's configuration/output (e.g., `get_feature_names_out()` results) and the original feature/column names from the lab dataset. The excerpts only show generic examples of feature-name tracking (e.g., `SelectKBest(k=2)` yielding `['x2', 'x3']` [E2]) and unrelated column-transformer examples [E1], none of which identify the four columns in question.",
+  "body_sha256": "d565be6614b6e4b8b0f8c875eef4d02b43f448544c13c01a323c4167f875c4fc",
+  "context_sha256": "3f7326b77c5d105faaf940e6541dd21b53b293641177c343ae0e9088d8766d19",
+  "units": [
+    {
+      "u": 1,
+      "text": "The supplied documentation does not contain any information about a deployed selector, the number of input columns it kept, or \"yesterday's lab result.\" Therefore the original names of the four retained columns cannot be determined from these excerpts.",
+      "start": 251,
+      "end": 251,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "What is missing: a record of the selector's configuration/output (e.g., `get_feature_names_out()` results) and the original feature/column names from the lab dataset.",
+      "start": 419,
+      "end": 419,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "The excerpts only show generic examples of feature-name tracking (e.g., `SelectKBest(k=2)` yielding `['x2', 'x3']`",
+      "start": 536,
+      "end": 540,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ") and unrelated column-transformer examples",
+      "start": 584,
+      "end": 588,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 5,
+      "text": ", none of which identify the four columns in question.",
+      "start": 641,
+      "end": 641,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt mentions deployed selector, four columns, or yesterday's lab result."
+    },
+    {
+      "u": 2,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt provides selector configuration or original feature names."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows SelectKBest(k=2) yielding ['x2', 'x3']."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 contains unrelated column-transformer examples."
+    },
+    {
+      "u": 5,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "No excerpt identifies the four columns in question."
+    }
+  ],
+  "calls": [
+    "primary-U11-edit-0",
+    "primary-U11-audit-1-5-0"
+  ]
+}

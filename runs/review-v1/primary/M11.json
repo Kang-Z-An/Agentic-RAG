@@ -1,0 +1,20 @@
+{
+  "id": "M11",
+  "question": "I want to compare a categorical histogram boosting model to one-hot inputs. How does the default one-hot representation expand one field, and why might the native tree use fewer levels?",
+  "baseline": "runs/query-study-v2/primary/decompose/M11.json",
+  "passages_sha256": "b0bd114755abdbb6ccc769eaa08344bf2d9aecff7a194c2725055dd416e51264",
+  "context_sha256": "1a4cae81c145fafcba49729f61541720c5dddcc91abf9496dca11d817beea8bc",
+  "evidence_tokens": 986,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M11-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The documentation does not specify how many columns the default one-hot representation creates for a single field. It only states that one-hot encoding \"requires more tree depth to achieve equivalent splits\" than native categorical support [E1][E2]. The native tree can use fewer levels because it \"can consider splits on non-ordered, categorical data\" directly [E1], avoiding the extra depth needed by one-hot encoding [E1][E2].\n\nWhat cannot be determined from the excerpts: the exact expansion size (e.g., one column per category) for a one-hot field, and any specific level-count comparison. The missing information is a description of `OneHotEncoder`'s output shape and a concrete depth/level example.",
+  "complete": true
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies balanced accuracy as the metric and refit to its scoring key, with the caveat about the exact string name not being confirmed.",
+  "calls": [
+    "judge-049763080aabef97bec4367ec9de0b1ec8cacbc934ccd951229ab707ac5820e8-0"
+  ],
+  "reused_verdict": false
+}

@@ -1,0 +1,17 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies sigmoid as the method to preserve ranking and explains isotonic's tie creation as the reason AUC may change, with supporting citations from E1 and E2.",
+  "calls": [
+    "judge-2a6221605d8cbfb16e40b6230d00aad085a5366ec05b28ca10d50612fd479004-0",
+    "judge-2a6221605d8cbfb16e40b6230d00aad085a5366ec05b28ca10d50612fd479004-1"
+  ],
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-2a6221605d8cbfb16e40b6230d00aad085a5366ec05b28ca10d50612fd479004-0"
+}

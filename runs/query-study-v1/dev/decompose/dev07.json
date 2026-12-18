@@ -1,0 +1,70 @@
+{
+  "id": "dev07",
+  "question": "With pipeline caching on, how do I inspect the fitted transformer, and which preprocessing method should I call on test observations?",
+  "queries": [
+    "pipeline caching enabled inspect fitted transformer attributes",
+    "preprocessing transform test data fitted transformer pipeline"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "compose.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L241-L272",
+      "body": "      >>> pca1 = PCA(n_components=10)\n      >>> svm1 = SVC()\n      >>> pipe = Pipeline([('reduce_dim', pca1), ('clf', svm1)])\n      >>> pipe.fit(X_digits, y_digits)\n      Pipeline(steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> # The pca instance can be inspected directly\n      >>> pca1.components_.shape\n      (10, 64)\n\n  Enabling caching triggers a clone of the transformers before fitting.\n  Therefore, the transformer instance given to the pipeline cannot be\n  inspected directly.\n  In following example, accessing the :class:`~sklearn.decomposition.PCA`\n  instance ``pca2`` will raise an ``AttributeError`` since ``pca2`` will be an\n  unfitted transformer.\n  Instead, use the attribute ``named_steps`` to inspect estimators within\n  the pipeline::\n\n      >>> cachedir = mkdtemp()\n      >>> pca2 = PCA(n_components=10)\n      >>> svm2 = SVC()\n      >>> cached_pipe = Pipeline([('reduce_dim', pca2), ('clf', svm2)],\n      ...                        memory=cachedir)\n      >>> cached_pipe.fit(X_digits, y_digits)\n      Pipeline(memory=...,\n               steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> cached_pipe.named_steps['reduce_dim'].components_.shape\n      (10, 64)\n      >>> # Remove the cache directory\n      >>> rmtree(cachedir)\n\n",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L169-L200",
+      "body": "  >>> custom_cv = custom_cv_2folds(X)\n  >>> cross_val_score(clf, X, y, cv=custom_cv)\n  array([1.        , 0.973...])\n\n.. dropdown:: Data transformation with held-out data\n\n  Just as it is important to test a predictor on data held-out from\n  training, preprocessing (such as standardization, feature selection, etc.)\n  and similar :ref:`data transformations <data-transforms>` similarly should\n  be learnt from a training set and applied to held-out data for prediction::\n\n    >>> from sklearn import preprocessing\n    >>> X_train, X_test, y_train, y_test = train_test_split(\n    ...     X, y, test_size=0.4, random_state=0)\n    >>> scaler = preprocessing.StandardScaler().fit(X_train)\n    >>> X_train_transformed = scaler.transform(X_train)\n    >>> clf = svm.SVC(C=1).fit(X_train_transformed, y_train)\n    >>> X_test_transformed = scaler.transform(X_test)\n    >>> clf.score(X_test_transformed, y_test)\n    0.9333...\n\n  A :class:`Pipeline <sklearn.pipeline.Pipeline>` makes it easier to compose\n  estimators, providing this behavior under cross-validation::\n\n    >>> from sklearn.pipeline import make_pipeline\n    >>> clf = make_pipeline(preprocessing.StandardScaler(), svm.SVC(C=1))\n    >>> cross_val_score(clf, X, y, cv=cv)\n    array([0.977..., 0.933..., 0.955..., 0.933..., 0.977...])\n\n  See :ref:`combining_estimators`.\n\n",
+      "label": "E2"
+    },
+    {
+      "file": "compose.rst",
+      "start": 217,
+      "end": 248,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L217-L248",
+      "body": "object::\n\n    >>> from tempfile import mkdtemp\n    >>> from shutil import rmtree\n    >>> from sklearn.decomposition import PCA\n    >>> from sklearn.svm import SVC\n    >>> from sklearn.pipeline import Pipeline\n    >>> estimators = [('reduce_dim', PCA()), ('clf', SVC())]\n    >>> cachedir = mkdtemp()\n    >>> pipe = Pipeline(estimators, memory=cachedir)\n    >>> pipe\n    Pipeline(memory=...,\n             steps=[('reduce_dim', PCA()), ('clf', SVC())])\n    >>> # Clear the cache directory when you don't need it anymore\n    >>> rmtree(cachedir)\n\n.. dropdown:: Side effect of caching transformers\n  :color: warning\n\n  Using a :class:`Pipeline` without cache enabled, it is possible to\n  inspect the original instance such as::\n\n      >>> from sklearn.datasets import load_digits\n      >>> X_digits, y_digits = load_digits(return_X_y=True)\n      >>> pca1 = PCA(n_components=10)\n      >>> svm1 = SVC()\n      >>> pipe = Pipeline([('reduce_dim', pca1), ('clf', svm1)])\n      >>> pipe.fit(X_digits, y_digits)\n      Pipeline(steps=[('reduce_dim', PCA(n_components=10)), ('clf', SVC())])\n      >>> # The pca instance can be inspected directly\n      >>> pca1.components_.shape\n      (10, 64)",
+      "label": "E3"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+      "body": "be the average of the train subset, **not** the average of all the data. If the\ntest subset is included in the average calculation, information from the test\nsubset is influencing the model.\n\nHow to avoid data leakage\n-------------------------\n\nBelow are some tips on avoiding data leakage:\n\n* Always split the data into train and test subsets first, particularly\n  before any preprocessing steps.\n* Never include test data when using the `fit` and `fit_transform`\n  methods. Using all the data, e.g., `fit(X)`, can result in overly optimistic\n  scores.\n\n  Conversely, the `transform` method should be used on both train and test\n  subsets as the same preprocessing should be applied to all the data.\n  This can be achieved by using `fit_transform` on the train subset and\n  `transform` on the test subset.\n* The scikit-learn :ref:`pipeline <pipeline>` is a great way to prevent data\n  leakage as it ensures that the appropriate method is performed on the\n  correct data subset. The pipeline is ideal for use in cross-validation\n  and hyper-parameter tuning functions.\n\nAn example of data leakage during preprocessing is detailed below.\n\nData leakage during pre-processing\n----------------------------------\n\n.. note::\n    We here choose to illustrate data leakage with a feature selection step.\n    This risk of leakage is however relevant with almost all transformations",
+      "label": "E4"
+    },
+    {
+      "file": "compose.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L97-L128",
+      "body": "A sub-pipeline can be extracted using the slicing notation commonly used\nfor Python Sequences such as lists or strings (although only a step of 1 is\npermitted). This is convenient for performing only some of the transformations\n(or their inverse):\n\n    >>> pipe[:1]\n    Pipeline(steps=[('reduce_dim', PCA())])\n    >>> pipe[-1:]\n    Pipeline(steps=[('clf', SVC())])\n\n.. dropdown:: Accessing a step by name or position\n\n  A specific step can also be accessed by index or name by indexing (with ``[idx]``) the\n  pipeline::\n\n      >>> pipe.steps[0]\n      ('reduce_dim', PCA())\n      >>> pipe[0]\n      PCA()\n      >>> pipe['reduce_dim']\n      PCA()\n\n  `Pipeline`'s `named_steps` attribute allows accessing steps by name with tab\n  completion in interactive environments::\n\n      >>> pipe.named_steps.reduce_dim is pipe['reduce_dim']\n      True\n\nTracking feature names in a pipeline\n....................................\n\nTo enable model inspection, :class:`~sklearn.pipeline.Pipeline` has a",
+      "label": "E5"
+    }
+  ],
+  "answer": "With caching enabled, the transformer instance passed to the pipeline is cloned before fitting, so you cannot inspect that original instance directly (accessing it raises an `AttributeError` because it remains unfitted) [E1]. Instead, inspect the fitted transformer via the pipeline's `named_steps` attribute, e.g. `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1].\n\nFor test observations, call `transform` (not `fit` or `fit_transform`): preprocessing should be learned on the training set and applied to held-out data, using `fit_transform` on train and `transform` on test [E2][E4].",
+  "complete": true,
+  "calls": [
+    "dev-decompose-dev07-plan-0",
+    "dev-decompose-dev07-answer-0"
+  ],
+  "evidence_tokens": 1634,
+  "online_ms": 2353.12
+}

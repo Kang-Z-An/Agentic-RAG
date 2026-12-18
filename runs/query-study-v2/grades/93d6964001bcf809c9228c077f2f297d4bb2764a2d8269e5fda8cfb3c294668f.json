@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly describes add_indicator and histogram boosting's native NaN handling, with supporting excerpts for both.",
+  "calls": [
+    "judge-93d6964001bcf809c9228c077f2f297d4bb2764a2d8269e5fda8cfb3c294668f-0"
+  ]
+}

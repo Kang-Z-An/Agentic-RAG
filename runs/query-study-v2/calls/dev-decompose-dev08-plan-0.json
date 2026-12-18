@@ -1,0 +1,44 @@
+{
+  "tag": "dev-decompose-dev08-plan-0",
+  "sent": "2026-11-19T11:14:23.543297+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. If separate information needs could require different passages, produce two self-contained focused queries, one per need. Otherwise produce one. Include shared context only where useful. Output {\"queries\": [\"query text\", ...]}."
+      },
+      {
+        "role": "user",
+        "content": "What numerical decision threshold maximizes profit for my bank's unpublished production dataset?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003858,
+  "text": "{\"queries\": [\"decision threshold maximizing profit custom business metric scikit-learn\", \"tuned threshold classifier precision recall trade-off scikit-learn\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 135,
+    "completion_tokens": 30,
+    "total_tokens": 165,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 135
+  },
+  "response_id": "489cbd32-e709-440d-a235-c8b3e032c38c",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.00051,
+  "latency_ms": 1204.9
+}

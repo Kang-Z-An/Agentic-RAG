@@ -1,0 +1,68 @@
+{
+  "id": "U06",
+  "question": "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?",
+  "queries": [
+    "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?"
+  ],
+  "plan_fallback": true,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "ensemble.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L529-L560",
+      "body": "    of ``n_classes`` regression trees at each iteration,\n    thus, the total number of induced trees equals\n    ``n_classes * n_estimators``. For datasets with a large number\n    of classes we strongly recommend to use\n    :class:`HistGradientBoostingClassifier` as an alternative to\n    :class:`GradientBoostingClassifier` .\n\n.. dropdown:: Regression\n\n  :class:`GradientBoostingRegressor` supports a number of\n  :ref:`different loss functions <gradient_boosting_loss>`\n  for regression which can be specified via the argument\n  ``loss``; the default loss function for regression is squared error\n  (``'squared_error'``).\n\n  ::\n\n      >>> import numpy as np\n      >>> from sklearn.metrics import mean_squared_error\n      >>> from sklearn.datasets import make_friedman1\n      >>> from sklearn.ensemble import GradientBoostingRegressor\n\n      >>> X, y = make_friedman1(n_samples=1200, random_state=0, noise=1.0)\n      >>> X_train, X_test = X[:200], X[200:]\n      >>> y_train, y_test = y[:200], y[200:]\n      >>> est = GradientBoostingRegressor(\n      ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n      ...     loss='squared_error'\n      ... ).fit(X_train, y_train)\n      >>> mean_squared_error(y_test, est.predict(X_test))\n      5.00...\n",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 577,
+      "end": 608,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L577-L608",
+      "body": ".. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_oob.py`\n\n.. _gradient_boosting_warm_start:\n\nFitting additional weak-learners\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nBoth :class:`GradientBoostingRegressor` and :class:`GradientBoostingClassifier`\nsupport ``warm_start=True`` which allows you to add more estimators to an already\nfitted model.\n\n::\n\n  >>> import numpy as np\n  >>> from sklearn.metrics import mean_squared_error\n  >>> from sklearn.datasets import make_friedman1\n  >>> from sklearn.ensemble import GradientBoostingRegressor\n\n  >>> X, y = make_friedman1(n_samples=1200, random_state=0, noise=1.0)\n  >>> X_train, X_test = X[:200], X[200:]\n  >>> y_train, y_test = y[:200], y[200:]\n  >>> est = GradientBoostingRegressor(\n  ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n  ...     loss='squared_error'\n  ... )\n  >>> est = est.fit(X_train, y_train)  # fit with 100 trees\n  >>> mean_squared_error(y_test, est.predict(X_test))\n  5.00...\n  >>> _ = est.set_params(n_estimators=200, warm_start=True)  # set warm_start and increase num of trees",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L601-L632",
+      "body": "  >>> est = GradientBoostingRegressor(\n  ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n  ...     loss='squared_error'\n  ... )\n  >>> est = est.fit(X_train, y_train)  # fit with 100 trees\n  >>> mean_squared_error(y_test, est.predict(X_test))\n  5.00...\n  >>> _ = est.set_params(n_estimators=200, warm_start=True)  # set warm_start and increase num of trees\n  >>> _ = est.fit(X_train, y_train) # fit additional 100 trees to est\n  >>> mean_squared_error(y_test, est.predict(X_test))\n  3.84...\n\n.. _gradient_boosting_tree_size:\n\nControlling the tree size\n^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nThe size of the regression tree base learners defines the level of variable\ninteractions that can be captured by the gradient boosting model. In general,\na tree of depth ``h`` can capture interactions of order ``h`` .\nThere are two ways in which the size of the individual regression trees can\nbe controlled.\n\nIf you specify ``max_depth=h`` then complete binary trees\nof depth ``h`` will be grown. Such trees will have (at most) ``2**h`` leaf nodes\nand ``2**h - 1`` split nodes.\n\nAlternatively, you can control the tree size by specifying the number of\nleaf nodes via the parameter ``max_leaf_nodes``. In this case,\ntrees will be grown using best-first search where nodes with the highest improvement\nin impurity will be expanded first.\nA tree with ``max_leaf_nodes=k`` has ``k - 1`` split nodes and thus can",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 553,
+      "end": 584,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L553-L584",
+      "body": "      >>> y_train, y_test = y[:200], y[200:]\n      >>> est = GradientBoostingRegressor(\n      ...     n_estimators=100, learning_rate=0.1, max_depth=1, random_state=0,\n      ...     loss='squared_error'\n      ... ).fit(X_train, y_train)\n      >>> mean_squared_error(y_test, est.predict(X_test))\n      5.00...\n\n  The figure below shows the results of applying :class:`GradientBoostingRegressor`\n  with least squares loss and 500 base learners to the diabetes dataset\n  (:func:`sklearn.datasets.load_diabetes`).\n  The plot shows the train and test error at each iteration.\n  The train error at each iteration is stored in the\n  `train_score_` attribute of the gradient boosting model.\n  The test error at each iterations can be obtained\n  via the :meth:`~GradientBoostingRegressor.staged_predict` method which returns a\n  generator that yields the predictions at each stage. Plots like these can be used\n  to determine the optimal number of trees (i.e. ``n_estimators``) by early stopping.\n\n  .. figure:: ../auto_examples/ensemble/images/sphx_glr_plot_gradient_boosting_regression_001.png\n    :target: ../auto_examples/ensemble/plot_gradient_boosting_regression.html\n    :align: center\n    :scale: 75\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_regression.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_oob.py`\n\n.. _gradient_boosting_warm_start:\n\nFitting additional weak-learners",
+      "label": "E4"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L241-L272",
+      "body": "'fowlkes_mallows_score'                :func:`metrics.fowlkes_mallows_score`\n'homogeneity_score'                    :func:`metrics.homogeneity_score`\n'mutual_info_score'                    :func:`metrics.mutual_info_score`\n'normalized_mutual_info_score'         :func:`metrics.normalized_mutual_info_score`\n'rand_score'                           :func:`metrics.rand_score`\n'v_measure_score'                      :func:`metrics.v_measure_score`\n\n**Regression**\n'explained_variance'                   :func:`metrics.explained_variance_score`\n'neg_max_error'                        :func:`metrics.max_error`\n'neg_mean_absolute_error'              :func:`metrics.mean_absolute_error`\n'neg_mean_squared_error'               :func:`metrics.mean_squared_error`\n'neg_root_mean_squared_error'          :func:`metrics.root_mean_squared_error`\n'neg_mean_squared_log_error'           :func:`metrics.mean_squared_log_error`\n'neg_root_mean_squared_log_error'      :func:`metrics.root_mean_squared_log_error`\n'neg_median_absolute_error'            :func:`metrics.median_absolute_error`\n'r2'                                   :func:`metrics.r2_score`\n'neg_mean_poisson_deviance'            :func:`metrics.mean_poisson_deviance`\n'neg_mean_gamma_deviance'              :func:`metrics.mean_gamma_deviance`\n'neg_mean_absolute_percentage_error'   :func:`metrics.mean_absolute_percentage_error`\n'd2_absolute_error_score' \t           :func:`metrics.d2_absolute_error_score`\n====================================   ==============================================     ==================================\n\nUsage examples:\n\n    >>> from sklearn import svm, datasets\n    >>> from sklearn.model_selection import cross_val_score\n    >>> X, y = datasets.load_iris(return_X_y=True)\n    >>> clf = svm.SVC(random_state=0)\n    >>> cross_val_score(clf, X, y, cv=5, scoring='recall_macro')\n    array([0.96..., 0.96..., 0.96..., 0.93..., 1.        ])\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "The mean squared error in dollars squared cannot be determined from the supplied documentation.\n\n- The held-out R-squared of 0.70 is given, but R² alone does not determine MSE; converting R² to MSE requires the variance of the target variable (or equivalently the total sum of squares), which is not provided. No excerpt supplies this relationship or the needed variance.\n- The documentation only shows example MSE values for unrelated datasets/models (e.g., 5.00... for a 100-tree model [E1][E4], and 3.84... after adding trees to reach 200 [E3]); these are not tied to an R² of 0.70 and cannot be used to infer the requested value.\n- The excerpts confirm that `mean_squared_error` and `r2` are available metrics [E5], but they do not provide a formula or data linking a specific R² to an MSE in dollars squared.\n\nMissing information: the variance (or total sum of squares) of the held-out target values, or the actual predictions and true values needed to compute MSE directly.",
+  "complete": true,
+  "calls": [
+    "primary-rewrite-U06-plan-0",
+    "primary-rewrite-U06-plan-1",
+    "primary-rewrite-U06-answer-0"
+  ],
+  "evidence_tokens": 1972,
+  "online_ms": 4465.3
+}

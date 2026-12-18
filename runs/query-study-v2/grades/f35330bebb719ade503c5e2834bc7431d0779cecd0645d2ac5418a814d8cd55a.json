@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that multiclass calibration calibrates each class separately in a one-vs-rest fashion and then normalizes the probabilities, which is supported by E1.",
+  "calls": [
+    "judge-f35330bebb719ade503c5e2834bc7431d0779cecd0645d2ac5418a814d8cd55a-0"
+  ]
+}

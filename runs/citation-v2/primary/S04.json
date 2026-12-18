@@ -1,0 +1,95 @@
+{
+  "id": "S04",
+  "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?",
+  "before": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples [E1]. So constant sensor channels (same value in every sample) would be removed [E1].\n\nThe documentation does not specify any additional behavior for \"constant\" channels beyond this zero-variance definition; that is the only removal criterion stated for the default configuration [E1].",
+  "after": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples [E1]. So constant sensor channels (same value in every sample) would be removed [E1].\n\nThe documentation does not specify any additional behavior for \"constant\" channels beyond this zero-variance definition; that is the only removal criterion stated for the default configuration [E1].",
+  "body_sha256": "b9fa878330687a513ab2298565330be0aa25d85ae86e2b47aa8dc481674f0ad0",
+  "context_sha256": "f23d679fee76edfdb119c5c8ca5231dbf3d1acf7603f0b65754fb3d09854697f",
+  "units": [
+    {
+      "u": 1,
+      "text": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples",
+      "start": 127,
+      "end": 131,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "So constant sensor channels (same value in every sample) would be removed",
+      "start": 207,
+      "end": 211,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "The documentation does not specify any additional behavior for \"constant\" channels beyond this zero-variance definition; that is the only removal criterion stated for the default configuration",
+      "start": 407,
+      "end": 411,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states default removes zero-variance features, same value in all samples."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        1
+      ],
+      "why": "E1's zero-variance definition directly implies constant channels are removed."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [
+        1
+      ],
+      "why": "E1 only mentions zero-variance removal; no other default criterion stated."
+    }
+  ],
+  "calls": [
+    "primary-S04-edit-0",
+    "primary-S04-audit-1-3-0"
+  ]
+}

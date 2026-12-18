@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies sigmoid as strictly monotonic and isotonic as introducing ties, both supported by E1.",
+  "calls": [
+    "judge-76e1d2718744631a968a1c608c10ef55be0ba4a4924469fe894b7a6113becd17-0",
+    "judge-76e1d2718744631a968a1c608c10ef55be0ba4a4924469fe894b7a6113becd17-1"
+  ],
+  "reused_verdict": false,
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-76e1d2718744631a968a1c608c10ef55be0ba4a4924469fe894b7a6113becd17-0"
+}

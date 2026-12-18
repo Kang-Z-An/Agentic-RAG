@@ -1,0 +1,17 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the iteration counts and non-equivalence, both supported by E2.",
+  "calls": [
+    "judge-771363e72919ace128e9947ceffc75023b21681933f70e32d82bff0c934a0683-0",
+    "judge-771363e72919ace128e9947ceffc75023b21681933f70e32d82bff0c934a0683-1"
+  ],
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-771363e72919ace128e9947ceffc75023b21681933f70e32d82bff0c934a0683-0"
+}

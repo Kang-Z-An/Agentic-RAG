@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-S24-plan-0",
+  "sent": "2026-11-19T11:14:52.860285+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "Why can an ordinary R-squared score on a nonconstant target be negative, and what score does predicting the evaluation target mean give?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.00373,
+  "text": "{\"query\": \"R-squared score negative nonconstant target predicting mean baseline\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 129,
+    "completion_tokens": 15,
+    "total_tokens": 144,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 129
+  },
+  "response_id": "72079c6b-0ac8-4561-8e6b-efc1867dd43d",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000378,
+  "latency_ms": 1086.41
+}

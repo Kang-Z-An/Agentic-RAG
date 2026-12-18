@@ -1,0 +1,17 @@
+{
+  "facts": [
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer declines to answer due to missing information, which is appropriate because the excerpts do not contain the R² formula or behavior relative to the target mean.",
+  "calls": [
+    "judge-8dcdc223509243e501b5668de106616507543a478dd0e92032bf7a575fc0f68d-0",
+    "judge-8dcdc223509243e501b5668de106616507543a478dd0e92032bf7a575fc0f68d-1"
+  ],
+  "normalized_subfacts": [
+    false,
+    false
+  ],
+  "selected_receipt": "judge-8dcdc223509243e501b5668de106616507543a478dd0e92032bf7a575fc0f68d-0"
+}

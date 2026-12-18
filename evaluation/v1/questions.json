@@ -1,0 +1,242 @@
+[
+  {
+    "id": "S01",
+    "question": "On a binary reliability diagram, what do the two coordinates of a point represent?"
+  },
+  {
+    "id": "S02",
+    "question": "A calibrated binary classifier must keep its original score ordering. Which calibration method should I use and why might the alternative change ROC AUC?"
+  },
+  {
+    "id": "S03",
+    "question": "How does multiclass probability calibration turn separate binary calibrations into a valid probability vector?"
+  },
+  {
+    "id": "S04",
+    "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?"
+  },
+  {
+    "id": "S05",
+    "question": "If I specify seven input features out of ten, how many greedy selection rounds do forward and backward SFS take, and must they agree?"
+  },
+  {
+    "id": "S06",
+    "question": "How does RFECV decide the number of features to retain?"
+  },
+  {
+    "id": "S07",
+    "question": "I want variation across columns to inform an imputation. How is IterativeImputer different from a univariate imputer in what information it can use?"
+  },
+  {
+    "id": "S08",
+    "question": "For a partly observed KNNImputer training column, what happens if a row has no defined distance to any training neighbor for that column?"
+  },
+  {
+    "id": "S09",
+    "question": "Which flag keeps an entirely empty training column in the output of the default SimpleImputer, and what value does the documented example use?"
+  },
+  {
+    "id": "S10",
+    "question": "Our evaluation protocol supplies one validation subset in advance. How do I encode its rows and the training-only rows in PredefinedSplit?"
+  },
+  {
+    "id": "S11",
+    "question": "If I run LeaveOneOut on 19 examples, how many fits do I need and how many examples are in each training set?"
+  },
+  {
+    "id": "S12",
+    "question": "Which variable does the classifier permutation test shuffle, and what does a low p-value suggest?"
+  },
+  {
+    "id": "S13",
+    "question": "What setting makes a parameter search stop with an exception as soon as fitting fails, and what score does a failed fit normally get?"
+  },
+  {
+    "id": "S14",
+    "question": "In successive halving, how does factor=3 affect the nominal resource and candidate counts from one round to the next?"
+  },
+  {
+    "id": "S15",
+    "question": "How do I express a grid where gamma varies for an RBF SVM but is never searched for the linear kernel?"
+  },
+  {
+    "id": "S16",
+    "question": "How do ExtraTrees choose a numeric split threshold when growing a node?"
+  },
+  {
+    "id": "S17",
+    "question": "For a BaggingClassifier, which two switches control sampling with replacement on the row axis and on the feature axis?"
+  },
+  {
+    "id": "S18",
+    "question": "Two voters choose different labels in a tied, equally weighted hard vote. How is the winning class selected?"
+  },
+  {
+    "id": "S19",
+    "question": "How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?"
+  },
+  {
+    "id": "S20",
+    "question": "I need to compare document vectors by dot product after scaling each document individually. What does L2 normalization do to the rows?"
+  },
+  {
+    "id": "S21",
+    "question": "What happens to an unseen category with OneHotEncoder(handle_unknown='infrequent_if_exist') when an infrequent bucket exists, and when it does not?"
+  },
+  {
+    "id": "S22",
+    "question": "Can a feature transformer without a transform method sit between two steps in a Pipeline? What rule applies to the last step?"
+  },
+  {
+    "id": "S23",
+    "question": "In a multiclass confusion matrix, does entry [2, 0] count items actually in class 0 or actually in class 2, assuming labels ordered 0,1,2?"
+  },
+  {
+    "id": "S24",
+    "question": "Why can an ordinary R-squared score on a nonconstant target be negative, and what score does predicting the evaluation target mean give?"
+  },
+  {
+    "id": "M01",
+    "question": "In a multi-metric search for an imbalanced classifier, I want the winning model selected by equal weight per class. Which metric and refit setting accomplish that?"
+  },
+  {
+    "id": "M02",
+    "question": "I want calibrated probabilities for a soft voting classifier. How should I choose calibration data for each already trained voter, and how does weighted voting combine their probabilities?"
+  },
+  {
+    "id": "M03",
+    "question": "I need an unbiased per-row prediction feature for stacking. What restriction must my splitter satisfy, and what input does the stack's final estimator consume?"
+  },
+  {
+    "id": "M04",
+    "question": "My median-imputed dataset hides which measurements were absent. How can I expose this to a linear model, and how could histogram boosting instead learn from NaNs directly?"
+  },
+  {
+    "id": "M05",
+    "question": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?"
+  },
+  {
+    "id": "M06",
+    "question": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?"
+  },
+  {
+    "id": "M07",
+    "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?"
+  },
+  {
+    "id": "M08",
+    "question": "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?"
+  },
+  {
+    "id": "M09",
+    "question": "In a stratified evaluation of a calibrated model, why should I check class presence in every fold even after choosing a class-aware splitter?"
+  },
+  {
+    "id": "M10",
+    "question": "I can afford exactly 14 sampled settings for a pipeline step named clf. How do I limit the randomized search and refer to that step's C parameter?"
+  },
+  {
+    "id": "M11",
+    "question": "I want to compare a categorical histogram boosting model to one-hot inputs. How does the default one-hot representation expand one field, and why might the native tree use fewer levels?"
+  },
+  {
+    "id": "M12",
+    "question": "A fitted ensemble is used to rank five candidate classes per query, and a case counts if its true class is in the top two. Which metric implements this and how does ensemble-mode CalibratedClassifierCV aggregate fold probabilities before ranking?"
+  },
+  {
+    "id": "M13",
+    "question": "I want all preprocessing branches to see the same inputs and to compare several transformation choices with a grid. What merges their outputs, and where do I obtain a table of search results?"
+  },
+  {
+    "id": "M14",
+    "question": "My dataset has very many postal codes. What does stronger smoothing do in binary target encoding, and how can I compare several smoothing values within a named preprocessing pipeline step enc?"
+  },
+  {
+    "id": "M15",
+    "question": "I want one CV call to report fit time and negative MSE as well as another score. Which function returns those results and why does it negate MSE?"
+  },
+  {
+    "id": "M16",
+    "question": "For an imbalanced multilabel tagger, can I replace exact-set accuracy with top-k accuracy to give partial credit? What alternative counts individual label mistakes?"
+  },
+  {
+    "id": "M17",
+    "question": "For a polynomial regression with two numeric inputs, what six columns do default degree-two features generate, and how can I name the transformed features going into the pipeline's regressor?"
+  },
+  {
+    "id": "M18",
+    "question": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?"
+  },
+  {
+    "id": "M19",
+    "question": "After halving tunes a gradient booster, I want to extend its fitted sequence of trees. How does halving allocate resources across candidates and which setting permits additional weak learners later?"
+  },
+  {
+    "id": "M20",
+    "question": "A sensor pipeline uses distance-based imputation. Can neighbors differ for two missing measurements in one row, and how do I evaluate the imputed-data classifier repeatedly on the exact same randomized folds across calls?"
+  },
+  {
+    "id": "M21",
+    "question": "A regression pipeline is judged by squared loss but my report needs a number in the same units as y. What metric should I report and which samples should be used after selecting hyperparameters?"
+  },
+  {
+    "id": "M22",
+    "question": "A classifier supplies no feature coefficients. How could I still greedily select a subset, and how can a splitter produce separately shuffled train/test draws with repeatable randomness?"
+  },
+  {
+    "id": "M23",
+    "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?"
+  },
+  {
+    "id": "M24",
+    "question": "For a class-probability service with limited memory, how can I keep a single calibrated model and use CV predictions to fit its calibrator? What makes shuffled validation risky for timestamped articles?"
+  },
+  {
+    "id": "U01",
+    "question": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?"
+  },
+  {
+    "id": "U02",
+    "question": "My deployed text model encodes the merchant field with OneHotEncoder. Give the exact output column index for merchant QX-917."
+  },
+  {
+    "id": "U03",
+    "question": "A KNN imputer is filling the first glucose reading in my CSV. What exact floating-point value will it write?"
+  },
+  {
+    "id": "U04",
+    "question": "Will switching this deployed classifier to isotonic calibration raise its AUROC by at least 0.02 on next month's traffic?"
+  },
+  {
+    "id": "U05",
+    "question": "A production report shows balanced accuracy of 0.82. How many false positives were there in its positive-versus-negative confusion matrix?"
+  },
+  {
+    "id": "U06",
+    "question": "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?"
+  },
+  {
+    "id": "U07",
+    "question": "For HistGradientBoostingClassifier, which child receives a missing measurement at node 17 of my fitted tree?"
+  },
+  {
+    "id": "U08",
+    "question": "My search used n_jobs=-1 on four hosts. How many seconds will the next 12-configuration run take?"
+  },
+  {
+    "id": "U09",
+    "question": "Which scikit-learn release after 1.6.1 first changed the default for the account-tier encoder in our internal fork?"
+  },
+  {
+    "id": "U10",
+    "question": "My stored calibration diagram has one point per bin. How many positive cases were in bin three if all I know is that the fraction of positives there was 0.6?"
+  },
+  {
+    "id": "U11",
+    "question": "The deployed selector kept four input columns. What were their original names in yesterday's lab result?"
+  },
+  {
+    "id": "U12",
+    "question": "Our team says missing entries were encoded by a negative integer before imputation. Which sentinel did our ingestion job actually use?"
+  }
+]

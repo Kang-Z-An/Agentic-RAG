@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to provide the index and identifies the missing fitted categories, configuration, and column ordering.",
+  "calls": [
+    "judge-03f23e114e49d5ceacf9b2ac86e91e378887b2c7ce8a10f2ed6279897ab897eb-0"
+  ]
+}

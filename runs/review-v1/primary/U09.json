@@ -1,0 +1,20 @@
+{
+  "id": "U09",
+  "question": "Which scikit-learn release after 1.6.1 first changed the default for the account-tier encoder in our internal fork?",
+  "baseline": "runs/query-study-v2/primary/decompose/U09.json",
+  "passages_sha256": "0e24fc463a933590f3f0a194855de8d225b76dfa7536dd3ee6dca235c63cebe3",
+  "context_sha256": "e442d4cd9e53632d1c5706fda64452ecda26bdbe699f88a6313e47ca076b9038",
+  "evidence_tokens": 1389,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U09-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The supplied documentation does not contain any information about an \"account-tier encoder,\" an internal fork, or release histories after scikit-learn 1.6.1. The excerpts cover `TargetEncoder` cross-fitting [E1], precision/recall/F-measure [E2], general preprocessing [E3], and `OrdinalEncoder` [E4] — none mention account-tier encoding or version-specific default changes.\n\nTherefore, the release that first changed that default cannot be determined from these excerpts. Missing information: any documentation of the internal fork, the account-tier encoder, its default parameter, and scikit-learn release notes/changelogs after 1.6.1.",
+  "complete": true
+}

@@ -1,0 +1,28 @@
+{
+  "grader": "deepseek-v4-pro",
+  "grader_fingerprint": "d400d062347a13495558bb956f2a0a0c",
+  "start_utc": "2026-12-18T03:11:46.340575+00:00",
+  "last_sent_utc": "2026-12-18T03:16:50.608656+00:00",
+  "responses": 356,
+  "qa_responses": 17,
+  "citation_responses": 339,
+  "usage_peak_cny": 6.7163532,
+  "reserve_no_usage_cny": 0.26226,
+  "no_usage": [
+    {
+      "task": "qa-S07",
+      "error": "URL gaierror 8",
+      "reserve_cny": 0.106794
+    },
+    {
+      "task": "cite-rewrite-S01-1-2",
+      "error": "TimeoutError",
+      "reserve_cny": 0.155466
+    }
+  ],
+  "supplement_upper_cny": 6.9786132,
+  "previous_upper_cny": 17.46225964,
+  "project_upper_cny": 24.44087284,
+  "cap_cny": 30.0,
+  "remaining_cny": 5.55912716
+}

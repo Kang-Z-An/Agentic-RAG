@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states top-k accuracy is not for multilabel, exact-set accuracy is accuracy_score, and Hamming loss penalizes individual labels, all supported by the cited excerpts.",
+  "calls": [
+    "judge-664a652c424e96bc1e950910d7a1cee942783c379740a7d3210f7df20869fe54-0"
+  ]
+}

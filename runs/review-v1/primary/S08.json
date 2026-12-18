@@ -1,0 +1,20 @@
+{
+  "id": "S08",
+  "question": "For a partly observed KNNImputer training column, what happens if a row has no defined distance to any training neighbor for that column?",
+  "baseline": "runs/query-study-v2/primary/decompose/S08.json",
+  "passages_sha256": "0893b0e0c0d82f4989e5c004ec0ba89f63c7daf77dd78cbc62728ba8d52bacc9",
+  "context_sha256": "41091736ee27ee8faefe051c707e1bd8a5a1238b98d240265907cd02c20b3550",
+  "evidence_tokens": 1209,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S08-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "If a row has no defined distance to any training neighbor for that column, the training set average for that feature is used during imputation [E1]. If there is at least one neighbor with a defined distance, the weighted or unweighted average of the remaining neighbors is used instead [E1].",
+  "complete": true
+}

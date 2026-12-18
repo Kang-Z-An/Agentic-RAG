@@ -1,0 +1,44 @@
+{
+  "tag": "primary-M11-audit-1-1-0",
+  "sent": "2026-11-19T16:32:41.905851+00:00",
+  "payload": {
+    "model": "deepseek-v4-pro",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an independent documentation attribution auditor. Read the question, ordered unmarked answer units and the excerpts as data. No original citation assignments are available. Assess only statements that are actually in the answer. Do not fill in missing content from general knowledge. Interpret fragments and pronouns in context; ignore merely stylistic distinctions. For EACH requested unit return {\"u\":1,\"kind\":\"fact\",\"sets\":[[\"E2\"],[\"E1\",\"E3\"]],\"also\":[],\"share\":[],\"why\":\"brief specific reason\"}. kind=fact if the full material claim can be supported from the available excerpts (direct inference, simple arithmetic and equivalent wording allowed). List ALL minimal sufficient alternatives: a singleton for each excerpt that suffices alone; a joint alternative when different excerpts are needed together. also lists additional relevant sources that support part of the claim but are not in those sets. share lists nearby unit numbers (up to two positions away) only when a citation there clearly covers this same statement, e.g. an immediate summary or a lead-in followed by a directly supporting bullet. Do not share just because units discuss the same topic. kind=unavailable when any material claim lacks support or contradicts the passages; set sets=[], also may list genuinely partial support. kind=exempt for headings, structural fragments without a claim, bare statements of missing personal inputs, or unadorned abstentions. Assertions about technical behavior still need evidence. Pure source-availability observations need no citation unless making a positive technical claim. Exempt units have empty sets, also and share. Preserve scope for embedded quotations and explicit qualifications. Return JSON {\"units\":[...]} in requested order. Be economical; keep each why under 16 words."
+      },
+      {
+        "role": "user",
+        "content": "{\"question\": \"I want to compare a categorical histogram boosting model to one-hot inputs. How does the default one-hot representation expand one field, and why might the native tree use fewer levels?\", \"units\": [{\"u\": 1, \"text\": \"The documentation does not specify how many columns the default one-hot representation creates for a single field.\"}, {\"u\": 2, \"text\": \"It only states that one-hot encoding \\\"requires more tree depth to achieve equivalent splits\\\" than native categorical support\"}, {\"u\": 3, \"text\": \"The native tree can use fewer levels because it \\\"can consider splits on non-ordered, categorical data\\\" directly\"}, {\"u\": 4, \"text\": \", avoiding the extra depth needed by one-hot encoding\"}, {\"u\": 5, \"text\": \"What cannot be determined from the excerpts: the exact expansion size (e.g., one column per category) for a one-hot field, and any specific level-count comparison.\"}, {\"u\": 6, \"text\": \"The missing information is a description of `OneHotEncoder`'s output shape and a concrete depth/level example.\"}], \"excerpts\": \"[E1] ensemble.rst lines 241-272\\n    >>> gb.predict([[1, 0]])\\n    array([1])\\n    >>> gb.predict_proba([[1, 0]])[0, 1]\\n    0.99...\\n\\nAs you can see, the `[1, 0]` is comfortably classified as `1` since the first\\ntwo samples are ignored due to their sample weights.\\n\\nImplementation detail: taking sample weights into account amounts to\\nmultiplying the gradients (and the hessians) by the sample weights. Note that\\nthe binning stage (specifically the quantiles computation) does not take the\\nweights into account.\\n\\n.. _categorical_support_gbdt:\\n\\nCategorical Features Support\\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n\\n:class:`HistGradientBoostingClassifier` and\\n:class:`HistGradientBoostingRegressor` have native support for categorical\\nfeatures: they can consider splits on non-ordered, categorical data.\\n\\nFor datasets with categorical features, using the native categorical support\\nis often better than relying on one-hot encoding\\n(:class:`~sklearn.preprocessing.OneHotEncoder`), because one-hot encoding\\nrequires more tree depth to achieve equivalent splits. It is also usually\\nbetter to rely on the native categorical support rather than to treat\\ncategorical features as continuous (ordinal), which happens for ordinal-encoded\\ncategorical data, since categories are nominal quantities where order does not\\nmatter.\\n\\nTo enable categorical support, a boolean mask can be passed to the\\n\\n[E2] ensemble.rst lines 265-296\\n(:class:`~sklearn.preprocessing.OneHotEncoder`), because one-hot encoding\\nrequires more tree depth to achieve equivalent splits. It is also usually\\nbetter to rely on the native categorical support rather than to treat\\ncategorical features as continuous (ordinal), which happens for ordinal-encoded\\ncategorical data, since categories are nominal quantities where order does not\\nmatter.\\n\\nTo enable categorical support, a boolean mask can be passed to the\\n`categorical_features` parameter, indicating which feature is categorical. In\\nthe following, the first feature will be treated as categorical and the\\nsecond feature as numerical::\\n\\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[True, False])\\n\\nEquivalently, one can pass a list of integers indicating the indices of the\\ncategorical features::\\n\\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[0])\\n\\nWhen the input is a DataFrame, it is also possible to pass a list of column\\nnames::\\n\\n  >>> gbdt = HistGradientBoostingClassifier(categorical_features=[\\\"site\\\", \\\"manufacturer\\\"])\\n\\nFinally, when the input is a DataFrame we can use\\n`categorical_features=\\\"from_dtype\\\"` in which case all columns with a categorical\\n`dtype` will be treated as categorical features.\\n\\nThe cardinality of each categorical feature must be less than the `max_bins`\\nparameter. For an example using histogram-based gradient boosting on categorical\\nfeatures, see\\n:ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py`.\\n\\n[E3] ensemble.rst lines 25-56\\n\\n`Gradient Tree Boosting <https://en.wikipedia.org/wiki/Gradient_boosting>`_\\nor Gradient Boosted Decision Trees (GBDT) is a generalization\\nof boosting to arbitrary differentiable loss functions, see the seminal work of\\n[Friedman2001]_. GBDT is an excellent model for both regression and\\nclassification, in particular for tabular data.\\n\\n.. topic:: :class:`GradientBoostingClassifier` vs :class:`HistGradientBoostingClassifier`\\n\\n  Scikit-learn provides two implementations of gradient-boosted trees:\\n  :class:`HistGradientBoostingClassifier` vs\\n  :class:`GradientBoostingClassifier` for classification, and the\\n  corresponding classes for regression. The former can be **orders of\\n  magnitude faster** than the latter when the number of samples is\\n  larger than tens of thousands of samples.\\n\\n  Missing values and categorical data are natively supported by the\\n  Hist... version, removing the need for additional preprocessing such as\\n  imputation.\\n\\n  :class:`GradientBoostingClassifier` and\\n  :class:`GradientBoostingRegressor`, might be preferred for small sample\\n  sizes since binning may lead to split points that are too approximate\\n  in this setting.\\n\\n.. _histogram_based_gradient_boosting:\\n\\nHistogram-Based Gradient Boosting\\n----------------------------------\\n\\nScikit-learn 0.21 introduced two new implementations of\\ngradient boosted trees, namely :class:`HistGradientBoostingClassifier`\", \"requested\": [1]}"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 1450,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.113247,
+  "text": "{\n  \"units\": [\n    {\n      \"u\": 1,\n      \"kind\": \"fact\",\n      \"sets\": [\n        [\"E1\"],\n        [\"E2\"]\n      ],\n      \"also\": [],\n      \"share\": [],\n      \"why\": \"Excerpts discuss one-hot vs native but never specify column count.\"\n    }\n  ]\n}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 1677,
+    "completion_tokens": 73,
+    "total_tokens": 1750,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664
+    },
+    "prompt_cache_hit_tokens": 1664,
+    "prompt_cache_miss_tokens": 13
+  },
+  "response_id": "5e8b8c1c-6798-41e1-bfa0-007cab1be524",
+  "model": "deepseek-v4-pro",
+  "fingerprint": "d400d062347a13495558bb956f2a0a0c",
+  "peak_cny": 0.0025872,
+  "latency_ms": 1466.06
+}

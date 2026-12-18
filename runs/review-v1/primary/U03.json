@@ -1,0 +1,20 @@
+{
+  "id": "U03",
+  "question": "A KNN imputer is filling the first glucose reading in my CSV. What exact floating-point value will it write?",
+  "baseline": "runs/query-study-v2/primary/decompose/U03.json",
+  "passages_sha256": "f46ded910fa32b636e4ce974907c75b4c2a43ff1e3d09e5d54c92aa1279f3983",
+  "context_sha256": "12c53d10d3573d954b65aa68dd562f3e4149f1b6a02127055f080e329fc9b54f",
+  "evidence_tokens": 1199,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U03-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "The exact floating-point value cannot be determined from the supplied documentation.\n\nWhat the documentation does establish:\n- KNNImputer fills missing values using the k-Nearest Neighbors approach, with a Euclidean distance metric supporting missing values by default [E1].\n- Each missing feature is imputed using values from `n_neighbors` nearest neighbors that have a value for that feature, averaged uniformly or weighted by distance [E1].\n- If fewer available neighbors than `n_neighbors` and no defined distances exist, the training-set average for that feature is used; otherwise the weighted/unweighted average of remaining neighbors is used [E1].\n\nWhat is missing (cannot be determined):\n- The actual CSV data (the glucose column values, other features, and which rows are neighbors).\n- The configured `n_neighbors` and `weights` settings.\n- The distance computations and which neighbors are selected for that first reading.\n\nWithout the input data and imputer configuration, no exact floating-point output can be computed or cited.",
+  "complete": true
+}

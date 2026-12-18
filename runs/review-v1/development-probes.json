@@ -1,0 +1,24 @@
+[
+  {
+    "probe": "empty",
+    "source_development_id": "dev01",
+    "injected_draft": "",
+    "action": "repair",
+    "answer": "Enabling caching triggers a clone of the transformers before fitting, so the original PCA instance given to the pipeline remains unfitted and cannot be inspected directly [E1]. Instead, inspect the fitted transformer through the pipeline's `named_steps` attribute, e.g. `cached_pipe.named_steps['reduce_dim'].components_.shape` [E1].",
+    "calls": [
+      "probe-empty-review-0",
+      "probe-empty-repair-0"
+    ]
+  },
+  {
+    "probe": "invalid-citation",
+    "source_development_id": "dev02",
+    "injected_draft": "Set `remainder='passthrough'` to keep the omitted columns; their values are appended to the end of the transformation [E99]. Alternatively, set `remainder` to an estimator to transform the remaining columns, with the transformed values also appended to the end [E99][E99]. By default, remaining columns are ignored (`remainder='drop'`) [E99].",
+    "action": "repair",
+    "answer": "Set `remainder='passthrough'` to keep omitted columns; their values are appended to the end of the transformation [E1]. Alternatively, set `remainder` to an estimator to transform the remaining columns, with transformed values also appended to the end [E2]. By default, remaining columns are ignored (`remainder='drop'`) [E3].",
+    "calls": [
+      "probe-invalid-citation-review-0",
+      "probe-invalid-citation-repair-0"
+    ]
+  }
+]

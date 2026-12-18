@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer matches the documented instruction in E3 to set test_fold to 0 for validation samples and -1 for all other samples.",
+  "calls": [
+    "judge-be2e4214da4b37627852ddf8271117d8dc8db4c7532ce0da25e73c62fc92419a-0"
+  ]
+}

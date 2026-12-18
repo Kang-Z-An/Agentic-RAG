@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the random threshold selection and best split choice, and the cited excerpt E1 directly supports this.",
+  "calls": [
+    "judge-b8fbbb8d5658cf8bf0ef3edad3e2f0e3b326dfe56076a9a8d70fa11f76ceba59-0"
+  ],
+  "reused_verdict": false
+}

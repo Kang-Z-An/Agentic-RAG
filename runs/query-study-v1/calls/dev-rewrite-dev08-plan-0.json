@@ -1,0 +1,44 @@
+{
+  "tag": "dev-rewrite-dev08-plan-0",
+  "sent": "2026-11-19T11:13:21.568899+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "What numerical decision threshold maximizes profit for my bank's unpublished production dataset?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003688,
+  "text": "{\"queries\": [\"decision threshold maximizing profit custom dataset\", \"predict_proba decision threshold tuning classifier\", \"cost-sensitive classification profit threshold\", \"tune decision threshold business metric\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 120,
+    "completion_tokens": 37,
+    "total_tokens": 157,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 120
+  },
+  "response_id": "d59799b2-7d3c-47ea-8260-596d5a70c03a",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000536,
+  "latency_ms": 1649.7
+}

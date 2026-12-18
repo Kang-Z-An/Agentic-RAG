@@ -1,0 +1,20 @@
+{
+  "id": "M01",
+  "question": "In a multi-metric search for an imbalanced classifier, I want the winning model selected by equal weight per class. Which metric and refit setting accomplish that?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M01.json",
+  "passages_sha256": "0883695e5008c511913e7189f60c98958d50953cea08e095ca0da472a5a615dd",
+  "context_sha256": "8279001de2214689a964ad0ac853ab0767e2bcaf38ab6911186860a117ecb5e5",
+  "evidence_tokens": 1399,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M01-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use **balanced accuracy** as the metric, and set **`refit` to that metric's name** (e.g., `refit=\"balanced_accuracy\"`).\n\n- Balanced accuracy \"avoids inflated performance estimates on imbalanced datasets\" and is \"the macro-average of recall scores per class or, equivalently, raw accuracy where each sample is weighted according to the inverse prevalence of its true class\" — i.e., equal weight per class [E1].\n- With multiple metrics, \"the `refit` parameter must be set to the metric (string) for which the `best_params_` will be found and used to build the `best_estimator_`\" [E2][E4]. Leaving `refit=None` with multiple metrics \"will result in an error\" [E2][E4].\n\nNote: the excerpts do not show the exact predefined scorer string name for balanced accuracy; that specific string cannot be confirmed from the supplied documentation.",
+  "complete": true
+}

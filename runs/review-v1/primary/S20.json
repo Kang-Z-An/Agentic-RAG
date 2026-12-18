@@ -1,0 +1,20 @@
+{
+  "id": "S20",
+  "question": "I need to compare document vectors by dot product after scaling each document individually. What does L2 normalization do to the rows?",
+  "baseline": "runs/query-study-v2/primary/decompose/S20.json",
+  "passages_sha256": "12dfa45c28e5778bb416bc2e75f7bb7708ef308887d9efd1ad2d09efffb869db",
+  "context_sha256": "382a68029266ed088e40312611808771ad5dbfe2606003b4b5781d147c9a2649",
+  "evidence_tokens": 1350,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S20-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "L2 normalization scales each row (sample/document) individually to have unit L2 norm [E1][E4]. It treats samples independently and is stateless (fit does nothing) [E4]. This is useful when using a dot-product or kernel to compare samples [E1]. The example shows rows divided by their L2 norms, e.g., [1, -1, 2] → [0.40…, -0.40…, 0.81…] [E4]. L2 normalization is also called spatial sign preprocessing [E3].\n\nNote: The excerpts do not explicitly state the exact formula (dividing each row by its Euclidean norm), though the unit-norm description and example imply it.",
+  "complete": true
+}

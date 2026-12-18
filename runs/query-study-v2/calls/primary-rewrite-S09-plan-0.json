@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-S09-plan-0",
+  "sent": "2026-11-19T11:15:13.194258+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "Which flag keeps an entirely empty training column in the output of the default SimpleImputer, and what value does the documented example use?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003742,
+  "text": "{\"query\": \"SimpleImputer keep_empty_features default behavior empty column example value\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 130,
+    "completion_tokens": 17,
+    "total_tokens": 147,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 130
+  },
+  "response_id": "1e28f993-8117-4cf6-8a09-0942ffc84651",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000396,
+  "latency_ms": 842.18
+}

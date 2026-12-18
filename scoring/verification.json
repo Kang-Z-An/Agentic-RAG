@@ -1,0 +1,40 @@
+{
+  "suite": {
+    "counts": {
+      "single": 24,
+      "multi": 24,
+      "unanswerable": 12
+    },
+    "span_annotations": 88,
+    "max_dev_question_character_similarity": 0.539,
+    "max_within_test_character_similarity": 0.46
+  },
+  "distinct_pairs": 360,
+  "qa_regraded": [
+    "M01",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M14",
+    "S07",
+    "S11",
+    "S15",
+    "S19",
+    "S21",
+    "S22",
+    "S23"
+  ],
+  "strict_changed": [],
+  "grounded_changed": [],
+  "transitions": {
+    "correct -> correct": 194,
+    "exempt -> exempt": 13,
+    "missing -> correct": 13,
+    "missing -> missing": 67,
+    "missing -> wrong": 1,
+    "unavailable -> unavailable": 21,
+    "wrong -> correct": 1,
+    "wrong -> wrong": 4
+  }
+}

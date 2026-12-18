@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states n_iter=14 and clf__C, both supported by the cited excerpts.",
+  "calls": [
+    "judge-042a29c82a1566117fd9c6d9b6a63576bbec82162d0dd7fd2a812135604794e6-0"
+  ],
+  "reused_verdict": false
+}

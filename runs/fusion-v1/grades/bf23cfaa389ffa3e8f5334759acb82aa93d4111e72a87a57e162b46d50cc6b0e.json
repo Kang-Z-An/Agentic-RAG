@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly distinguishes univariate and multivariate imputation, and all material claims are supported by the cited excerpts.",
+  "calls": [
+    "judge-bf23cfaa389ffa3e8f5334759acb82aa93d4111e72a87a57e162b46d50cc6b0e-0"
+  ],
+  "reused_verdict": false
+}

@@ -1,0 +1,69 @@
+{
+  "id": "S03",
+  "question": "How does multiclass probability calibration turn separate binary calibrations into a valid probability vector?",
+  "before": "`CalibratedClassifierCV` handles multiclass by calibrating each class separately in a one-vs-rest fashion, provided the `base_estimator` supports multiclass predictions [E1]. At prediction time, the calibrated probability for each class is predicted separately; because those per-class probabilities do not necessarily sum to one, a postprocessing step normalizes them into a probability vector [E1].",
+  "after": "`CalibratedClassifierCV` handles multiclass by calibrating each class separately in a one-vs-rest fashion, provided the `base_estimator` supports multiclass predictions [E1]. At prediction time, the calibrated probability for each class is predicted separately; because those per-class probabilities do not necessarily sum to one, a postprocessing step normalizes them into a probability vector [E1].",
+  "body_sha256": "a8da5c4aadd0cf15175ba41d990b63f48837d3b09615797c4a90aa159806b9c1",
+  "context_sha256": "9223e5f0c7ce3326514ad789f5ada7d292c49e94844ddf7c51817ed049390eff",
+  "units": [
+    {
+      "u": 1,
+      "text": "`CalibratedClassifierCV` handles multiclass by calibrating each class separately in a one-vs-rest fashion, provided the `base_estimator` supports multiclass predictions",
+      "start": 169,
+      "end": 173,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "At prediction time, the calibrated probability for each class is predicted separately; because those per-class probabilities do not necessarily sum to one, a postprocessing step normalizes them into a probability vector",
+      "start": 395,
+      "end": 399,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [],
+      "why": "E1 states multiclass calibration is one-vs-rest if base estimator supports multiclass."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says per-class probabilities are predicted separately and normalized."
+    }
+  ],
+  "calls": [
+    "primary-S03-edit-0",
+    "primary-S03-audit-1-2-0"
+  ]
+}

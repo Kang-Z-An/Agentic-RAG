@@ -1,0 +1,66 @@
+{
+  "id": "M08",
+  "question": "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?",
+  "queries": [
+    "I have to shortlist forest features by an importance threshold. Which selector accepts a fitted importance measure, and what bias could make an ID-like column look too valuable?"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "ensemble.rst",
+      "start": 1009,
+      "end": 1040,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+      "body": "\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_hist_grad_boosting_comparison.py`\n\nExtremely Randomized Trees\n--------------------------\n\nIn extremely randomized trees (see :class:`ExtraTreesClassifier`\nand :class:`ExtraTreesRegressor` classes), randomness goes one step\nfurther in the way splits are computed. As in random forests, a random\nsubset of candidate features is used, but instead of looking for the\nmost discriminative thresholds, thresholds are drawn at random for each\ncandidate feature and the best of these randomly-generated thresholds is\npicked as the splitting rule. This usually allows to reduce the variance\nof the model a bit more, at the expense of a slightly greater increase\nin bias::\n\n    >>> from sklearn.model_selection import cross_val_score\n    >>> from sklearn.datasets import make_blobs\n    >>> from sklearn.ensemble import RandomForestClassifier\n    >>> from sklearn.ensemble import ExtraTreesClassifier\n    >>> from sklearn.tree import DecisionTreeClassifier\n\n    >>> X, y = make_blobs(n_samples=10000, n_features=10, centers=100,\n    ...     random_state=0)\n\n    >>> clf = DecisionTreeClassifier(max_depth=None, min_samples_split=2,\n    ...     random_state=0)\n    >>> scores = cross_val_score(clf, X, y, cv=5)\n    >>> scores.mean()\n    0.98...\n\n    >>> clf = RandomForestClassifier(n_estimators=10, max_depth=None,",
+      "label": "E1"
+    },
+    {
+      "file": "compose.rst",
+      "start": 481,
+      "end": 512,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L481-L512",
+      "body": "         [1, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0],\n         [0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],\n         [0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1]]...)\n\nIn the above example, the\n:class:`~sklearn.feature_extraction.text.CountVectorizer` expects a 1D array as\ninput and therefore the columns were specified as a string (``'title'``).\nHowever, :class:`~sklearn.preprocessing.OneHotEncoder`\nas most of other transformers expects 2D data, therefore in that case you need\nto specify the column as a list of strings (``['city']``).\n\nApart from a scalar or a single item list, the column selection can be specified\nas a list of multiple items, an integer array, a slice, a boolean mask, or\nwith a :func:`~sklearn.compose.make_column_selector`. The\n:func:`~sklearn.compose.make_column_selector` is used to select columns based\non data type or column name::\n\n  >>> from sklearn.preprocessing import StandardScaler\n  >>> from sklearn.compose import make_column_selector\n  >>> ct = ColumnTransformer([\n  ...       ('scale', StandardScaler(),\n  ...       make_column_selector(dtype_include=np.number)),\n  ...       ('onehot',\n  ...       OneHotEncoder(),\n  ...       make_column_selector(pattern='city', dtype_include=object))])\n  >>> ct.fit_transform(X)\n  array([[ 0.904...,  0.      ,  1. ,  0. ,  0. ],\n         [-1.507...,  1.414...,  1. ,  0. ,  0. ],\n         [-0.301...,  0.      ,  0. ,  1. ,  0. ],\n         [ 0.904..., -1.414...,  0. ,  0. ,  1. ]])\n\nStrings can reference columns if the input is a DataFrame, integers are always",
+      "label": "E2"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 73,
+      "end": 104,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L73-L104",
+      "body": "   :align: center\n\n.. currentmodule:: sklearn.linear_model\n\n:class:`LogisticRegression` is more likely to return well calibrated predictions by itself as it has a\ncanonical link function for its loss, i.e. the logit-link for the :ref:`log_loss`.\nIn the unpenalized case, this leads to the so-called **balance property**, see [8]_ and :ref:`Logistic_regression`.\nIn the plot above, data is generated according to a linear mechanism, which is\nconsistent with the :class:`LogisticRegression` model (the model is 'well specified'),\nand the value of the regularization parameter `C` is tuned to be\nappropriate (neither too strong nor too low). As a consequence, this model returns\naccurate predictions from its `predict_proba` method.\nIn contrast to that, the other shown models return biased probabilities; with\ndifferent biases per model.\n\n.. currentmodule:: sklearn.naive_bayes\n\n:class:`GaussianNB` (Naive Bayes) tends to push probabilities to 0 or 1 (note the counts\nin the histograms). This is mainly because it makes the assumption that\nfeatures are conditionally independent given the class, which is not the\ncase in this dataset which contains 2 redundant features.\n\n.. currentmodule:: sklearn.ensemble\n\n:class:`RandomForestClassifier` shows the opposite behavior: the histograms\nshow peaks at probabilities approximately 0.2 and 0.9, while probabilities\nclose to 0 or 1 are very rare. An explanation for this is given by\nNiculescu-Mizil and Caruana [3]_: \"Methods such as bagging and random\nforests that average predictions from a base set of models can have\ndifficulty making predictions near 0 and 1 because variance in the\nunderlying base models will bias predictions that should be near zero or one\naway from these values. Because predictions are restricted to the interval",
+      "label": "E3"
+    },
+    {
+      "file": "calibration.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+      "body": ":class:`RandomForestClassifier` shows the opposite behavior: the histograms\nshow peaks at probabilities approximately 0.2 and 0.9, while probabilities\nclose to 0 or 1 are very rare. An explanation for this is given by\nNiculescu-Mizil and Caruana [3]_: \"Methods such as bagging and random\nforests that average predictions from a base set of models can have\ndifficulty making predictions near 0 and 1 because variance in the\nunderlying base models will bias predictions that should be near zero or one\naway from these values. Because predictions are restricted to the interval\n[0,1], errors caused by variance tend to be one-sided near zero and one. For\nexample, if a model should predict p = 0 for a case, the only way bagging\ncan achieve this is if all bagged trees predict zero. If we add noise to the\ntrees that bagging is averaging over, this noise will cause some trees to\npredict values larger than 0 for this case, thus moving the average\nprediction of the bagged ensemble away from 0. We observe this effect most\nstrongly with random forests because the base-level trees trained with\nrandom forests have relatively high variance due to feature subsetting.\" As\na result, the calibration curve shows a characteristic sigmoid shape, indicating that\nthe classifier could trust its \"intuition\" more and return probabilities closer\nto 0 or 1 typically.\n\n.. currentmodule:: sklearn.svm\n\n:class:`LinearSVC` (SVC) shows an even more sigmoid curve than the random forest, which\nis typical for maximum-margin methods (compare Niculescu-Mizil and Caruana [3]_), which\nfocus on difficult to classify samples that are close to the decision boundary (the\nsupport vectors).\n\nCalibrating a classifier\n------------------------\n\n.. currentmodule:: sklearn.calibration\n",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 505,
+      "end": 536,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536",
+      "body": "  :func:`normalize` and :class:`Normalizer` accept **both dense array-like\n  and sparse matrices from scipy.sparse as input**.\n\n  For sparse input the data is **converted to the Compressed Sparse Rows\n  representation** (see ``scipy.sparse.csr_matrix``) before being fed to\n  efficient Cython routines. To avoid unnecessary memory copies, it is\n  recommended to choose the CSR representation upstream.\n\n.. _preprocessing_categorical_features:\n\nEncoding categorical features\n=============================\n\nOften features are not given as continuous values but categorical.\nFor example a person could have features ``[\"male\", \"female\"]``,\n``[\"from Europe\", \"from US\", \"from Asia\"]``,\n``[\"uses Firefox\", \"uses Chrome\", \"uses Safari\", \"uses Internet Explorer\"]``.\nSuch features can be efficiently coded as integers, for instance\n``[\"male\", \"from US\", \"uses Internet Explorer\"]`` could be expressed as\n``[0, 1, 3]`` while ``[\"female\", \"from Asia\", \"uses Chrome\"]`` would be\n``[1, 2, 1]``.\n\nTo convert categorical features to such integer codes, we can use the\n:class:`OrdinalEncoder`. This estimator transforms each categorical feature to one\nnew feature of integers (0 to n_categories - 1)::\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male', 'from US', 'uses Safari'], ['female', 'from Europe', 'uses Firefox']]\n    >>> enc.fit(X)\n    OrdinalEncoder()\n    >>> enc.transform([['female', 'from US', 'uses Safari']])\n    array([[0., 1., 1.]])",
+      "label": "E5"
+    }
+  ],
+  "answer": "The supplied excerpts do not contain enough information to answer this question.\n\n- **Which selector accepts a fitted importance measure:** Not determinable. The excerpts mention `make_column_selector` only for selecting columns by data type or name [E2]; no feature-importance–based selector (e.g., a threshold selector taking `feature_importances_`) is described.\n- **What bias could make an ID-like column look too valuable:** Not determinable. The excerpts discuss randomness in extremely randomized trees [E1] and probability calibration biases in random forests [E3][E4], but nothing about importance bias toward high-cardinality/ID-like features.\n\nMissing information: documentation on `SelectFromModel`/`SelectFromModel`-style selectors and on impurity-based feature importance bias (e.g., toward high-cardinality features).",
+  "complete": true,
+  "calls": [
+    "repeat-raw-M08-answer-0"
+  ],
+  "evidence_tokens": 2102,
+  "online_ms": 1643.09
+}

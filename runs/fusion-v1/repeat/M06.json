@@ -1,0 +1,298 @@
+{
+  "id": "M06",
+  "question": "I want to scale sparse counts and eliminate features with a fixed number of survivors chosen by univariate scores. How can I do both without centering the input?",
+  "queries": [
+    "MaxAbsScaler sparse data scale without centering",
+    "SelectKBest univariate feature selection fixed number of features"
+  ],
+  "rankings": [
+    {
+      "query": "MaxAbsScaler sparse data scale without centering",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L817-L848",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1105-L1136",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1417-L1448",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L577-L608",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1801-L1832",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L409-L440",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1513-L1544"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          0.6534601449966431
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176",
+          0.5369552373886108
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L193-L224",
+          0.4303440451622009
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+          0.39282864332199097
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+          0.3846021294593811
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L841-L872",
+          0.28568077087402344
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L217-L248",
+          0.2694960832595825
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+          0.26887616515159607
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L49-L80",
+          0.24125805497169495
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L481-L512",
+          0.23600804805755615
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L73-L104",
+          0.2235221564769745
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L865-L896",
+          0.2234743982553482
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L97-L128",
+          0.2187310755252838
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+          0.2166256308555603
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L985-L1016",
+          0.2166028469800949
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L97-L128",
+          0.21613803505897522
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L49-L80",
+          0.2149534821510315
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L961-L992",
+          0.21475180983543396
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L97-L128",
+          0.2131263166666031
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L553-L584",
+          0.21006356179714203
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+          0.031754032258064516
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176",
+          0.031754032258064516
+        ]
+      ]
+    },
+    {
+      "query": "SelectKBest univariate feature selection fixed number of features",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1201-L1232",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L145-L176"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          0.5564903616905212
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+          0.35391169786453247
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L1-L32",
+          0.24803388118743896
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L73-L104",
+          0.24470385909080505
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L289-L320",
+          0.22807025909423828
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L169-L200",
+          0.22338686883449554
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+          0.21860843896865845
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L313-L344",
+          0.21762514114379883
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L625-L656",
+          0.21676500141620636
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L673-L704",
+          0.21591849625110626
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L145-L176",
+          0.21085098385810852
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L97-L128",
+          0.20856910943984985
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L265-L296",
+          0.2077866792678833
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656",
+          0.2039916068315506
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/compose.rst#L121-L152",
+          0.20390157401561737
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L193-L224",
+          0.19839848577976227
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L697-L728",
+          0.18840588629245758
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L1-L32",
+          0.18749839067459106
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L289-L320",
+          0.16872486472129822
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L673-L704",
+          0.1676921248435974
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+          0.03200204813108039
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 169,
+      "end": 200,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L169-L200",
+      "body": "  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  ...\n  >>> max_abs_scaler = preprocessing.MaxAbsScaler()\n  >>> X_train_maxabs = max_abs_scaler.fit_transform(X_train)\n  >>> X_train_maxabs\n  array([[ 0.5, -1. ,  1. ],\n         [ 1. ,  0. ,  0. ],\n         [ 0. ,  1. , -0.5]])\n  >>> X_test = np.array([[ -3., -1.,  4.]])\n  >>> X_test_maxabs = max_abs_scaler.transform(X_test)\n  >>> X_test_maxabs\n  array([[-1.5, -1. ,  2. ]])\n  >>> max_abs_scaler.scale_\n  array([2.,  1.,  2.])\n\n\nScaling sparse data\n-------------------\nCentering sparse data would destroy the sparseness structure in the data, and\nthus rarely is a sensible thing to do. However, it can make sense to scale\nsparse inputs, especially if features are on different scales.\n\n:class:`MaxAbsScaler` was specifically designed for scaling\nsparse data, and is the recommended way to go about this.\nHowever, :class:`StandardScaler` can accept ``scipy.sparse``\nmatrices  as input, as long as ``with_mean=False`` is explicitly passed\nto the constructor. Otherwise a ``ValueError`` will be raised as\nsilently centering would break the sparsity and would often crash the\nexecution by allocating excessive amounts of memory unintentionally.\n:class:`RobustScaler` cannot be fitted to sparse inputs, but you can use",
+      "label": "E1"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L49-L80",
+      "body": "\n.. _univariate_feature_selection:\n\nUnivariate feature selection\n============================\n\nUnivariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step\nto an estimator. Scikit-learn exposes feature selection routines\nas objects that implement the ``transform`` method:\n\n* :class:`SelectKBest` removes all but the :math:`k` highest scoring features\n\n* :class:`SelectPercentile` removes all but a user-specified highest scoring\n  percentage of features\n\n* using common univariate statistical tests for each feature:\n  false positive rate :class:`SelectFpr`, false discovery rate\n  :class:`SelectFdr`, or family wise error :class:`SelectFwe`.\n\n* :class:`GenericUnivariateSelect` allows to perform univariate feature\n  selection with a configurable strategy. This allows to select the best\n  univariate selection strategy with hyper-parameter search estimator.\n\nFor instance, we can use a F-test to retrieve the two\nbest features for a dataset as follows:\n\n  >>> from sklearn.datasets import load_iris\n  >>> from sklearn.feature_selection import SelectKBest\n  >>> from sklearn.feature_selection import f_classif\n  >>> X, y = load_iris(return_X_y=True)\n  >>> X.shape",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L97-L128",
+      "body": "  >>> X, y = make_classification(random_state=42)\n  >>> X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=42)\n  >>> pipe = make_pipeline(StandardScaler(), LogisticRegression())\n  >>> pipe.fit(X_train, y_train)  # apply scaling on training data\n  Pipeline(steps=[('standardscaler', StandardScaler()),\n                  ('logisticregression', LogisticRegression())])\n\n  >>> pipe.score(X_test, y_test)  # apply scaling on testing data, without leaking training data.\n  0.96\n\nIt is possible to disable either centering or scaling by either\npassing ``with_mean=False`` or ``with_std=False`` to the constructor\nof :class:`StandardScaler`.\n\n\nScaling features to a range\n---------------------------\n\nAn alternative standardization is scaling features to\nlie between a given minimum and maximum value, often between zero and one,\nor so that the maximum absolute value of each feature is scaled to unit size.\nThis can be achieved using :class:`MinMaxScaler` or :class:`MaxAbsScaler`,\nrespectively.\n\nThe motivation to use this scaling include robustness to very small\nstandard deviations of features and preserving zero entries in sparse data.\n\nHere is an example to scale a toy data matrix to the ``[0, 1]`` range::\n\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])",
+      "label": "E3"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L25-L56",
+      "body": "\nAs an example, suppose that we have a dataset with boolean features,\nand we want to remove all features that are either one or zero (on or off)\nin more than 80% of the samples.\nBoolean features are Bernoulli random variables,\nand the variance of such variables is given by\n\n.. math:: \\mathrm{Var}[X] = p(1 - p)\n\nso we can select using the threshold ``.8 * (1 - .8)``::\n\n  >>> from sklearn.feature_selection import VarianceThreshold\n  >>> X = [[0, 0, 1], [0, 1, 0], [1, 0, 0], [0, 1, 1], [0, 1, 0], [0, 1, 1]]\n  >>> sel = VarianceThreshold(threshold=(.8 * (1 - .8)))\n  >>> sel.fit_transform(X)\n  array([[0, 1],\n         [1, 0],\n         [0, 0],\n         [1, 1],\n         [1, 0],\n         [1, 1]])\n\nAs expected, ``VarianceThreshold`` has removed the first column,\nwhich has a probability :math:`p = 5/6 > .8` of containing a zero.\n\n.. _univariate_feature_selection:\n\nUnivariate feature selection\n============================\n\nUnivariate feature selection works by selecting the best features based on\nunivariate statistical tests. It can be seen as a preprocessing step",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L145-L176",
+      "body": "\nIt is possible to introspect the scaler attributes to find about the exact\nnature of the transformation learned on the training data::\n\n  >>> min_max_scaler.scale_\n  array([0.5       , 0.5       , 0.33...])\n\n  >>> min_max_scaler.min_\n  array([0.        , 0.5       , 0.33...])\n\nIf :class:`MinMaxScaler` is given an explicit ``feature_range=(min, max)`` the\nfull formula is::\n\n    X_std = (X - X.min(axis=0)) / (X.max(axis=0) - X.min(axis=0))\n\n    X_scaled = X_std * (max - min) + min\n\n:class:`MaxAbsScaler` works in a very similar fashion, but scales in a way\nthat the training data lies within the range ``[-1, 1]`` by dividing through\nthe largest maximum value in each feature. It is meant for data\nthat is already centered at zero or sparse data.\n\nHere is how to use the toy data from the previous example with this scaler::\n\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  ...\n  >>> max_abs_scaler = preprocessing.MaxAbsScaler()\n  >>> X_train_maxabs = max_abs_scaler.fit_transform(X_train)\n  >>> X_train_maxabs\n  array([[ 0.5, -1. ,  1. ],",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1729,
+  "retrieval_ms": 6.261083297431469,
+  "reused": false,
+  "answer": "Use `MaxAbsScaler` for the scaling step: it is \"specifically designed for scaling sparse data, and is the recommended way to go about this,\" and it preserves zero entries / is meant for sparse data [E1][E3][E5]. `StandardScaler` can also accept sparse input only if `with_mean=False` is explicitly passed; otherwise a `ValueError` is raised because centering would break sparsity [E1]. `RobustScaler` cannot be fitted to sparse inputs [E1].\n\nFor selecting a fixed number of survivors by univariate scores, use `SelectKBest`, which \"removes all but the k highest scoring features\" [E2]. Combine the two in a pipeline (e.g., `MaxAbsScaler` then `SelectKBest`), since feature selection routines are objects implementing `transform` and can serve as a preprocessing step to an estimator [E2].\n\nThe excerpts do not show a concrete code example combining these two steps, so the exact pipeline syntax cannot be confirmed from the supplied documentation.",
+  "complete": true,
+  "answer_receipts": [
+    "repeat-M06-answer-0"
+  ]
+}

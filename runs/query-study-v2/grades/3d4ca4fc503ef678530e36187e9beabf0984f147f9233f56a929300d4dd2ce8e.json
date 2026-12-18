@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer accurately reflects the documentation's description of one-vs-rest calibration followed by normalization.",
+  "calls": [
+    "judge-3d4ca4fc503ef678530e36187e9beabf0984f147f9233f56a929300d4dd2ce8e-0"
+  ]
+}

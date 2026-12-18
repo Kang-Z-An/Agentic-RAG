@@ -1,0 +1,144 @@
+{
+  "id": "M18",
+  "question": "For a multiclass experiment I want a baseline that always predicts the majority class but reports class priors as probabilities. How can I also retain each fitted baseline and its test indices for later inspection during CV?",
+  "before": "Use `DummyClassifier(strategy='prior')`: it predicts the class maximizing the class prior (like `most_frequent`) and `predict_proba` returns the class prior [E1][E3].\n\nTo retain each fitted baseline and the test indices during CV, use `cross_validate` with `return_estimator=True` and `return_indices=True` [E2][E4]. `cross_validate` returns a dict that can optionally include fitted estimators and train-test split indices [E4], and setting `return_estimator=True` retains the estimator fitted on each training set while `return_indices=True` retains the training and testing indices for each CV split [E2].\n\nNot determinable from the excerpts: the exact key names under which the estimators and indices are stored in the returned dict (the excerpts only describe the option flags, not those key names).",
+  "after": "Use `DummyClassifier(strategy='prior')`: it predicts the class maximizing the class prior (like `most_frequent`) and `predict_proba` returns the class prior [E1][E3].\n\nTo retain each fitted baseline and the test indices during CV, use `cross_validate` with `return_estimator=True` and `return_indices=True` [E2][E4]. `cross_validate` returns a dict that can optionally include fitted estimators and train-test split indices [E4], and setting `return_estimator=True` retains the estimator fitted on each training set while `return_indices=True` retains the training and testing indices for each CV split [E2].\n\nNot determinable from the excerpts: the exact key names under which the estimators and indices are stored in the returned dict (the excerpts only describe the option flags, not those key names).",
+  "body_sha256": "5ab2567db4b01d2e800642099551163c7471ed02f11c3e57fa486600f5bd4621",
+  "context_sha256": "20dfc755f95134ade410a97ad434a39b37b70bf7c31c6f6fa5fea82894c173da",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use `DummyClassifier(strategy='prior')`: it predicts the class maximizing the class prior (like `most_frequent`) and `predict_proba` returns the class prior",
+      "start": 157,
+      "end": 165,
+      "ids": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "To retain each fitted baseline and the test indices during CV, use `cross_validate` with `return_estimator=True` and `return_indices=True`",
+      "start": 307,
+      "end": 315,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "`cross_validate` returns a dict that can optionally include fitted estimators and train-test split indices",
+      "start": 424,
+      "end": 428,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ", and setting `return_estimator=True` retains the estimator fitted on each training set while `return_indices=True` retains the training and testing indices for each CV split",
+      "start": 603,
+      "end": 607,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "Not determinable from the excerpts: the exact key names under which the estimators and indices are stored in the returned dict (the excerpts only describe the option flags, not those key names).",
+      "start": 803,
+      "end": 803,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E3"
+    ],
+    [
+      "E2",
+      "E4"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E2"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 both state prior predicts majority class and predict_proba returns class prior."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E2 explicitly mentions return_estimator=True and return_indices=True."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [],
+      "why": "E4 says cross_validate returns dict optionally containing fitted estimators and split indices."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E2 states return_estimator retains fitted estimator, return_indices retains train/test indices."
+    },
+    {
+      "u": 5,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Excerpts do not specify key names for estimators and indices."
+    }
+  ],
+  "calls": [
+    "primary-M18-edit-0",
+    "primary-M18-audit-1-5-0"
+  ]
+}

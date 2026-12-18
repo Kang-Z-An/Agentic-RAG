@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt E1 explicitly states sigmoid is strictly monotonic and keeps ranking, while isotonic introduces ties and may change AUC.",
+  "calls": [
+    "judge-369ab2938e64b8b7ebe55c65f6d770d5741aaba81d44b51ce018077f5f2e2d8f-0",
+    "judge-369ab2938e64b8b7ebe55c65f6d770d5741aaba81d44b51ce018077f5f2e2d8f-1"
+  ],
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-369ab2938e64b8b7ebe55c65f6d770d5741aaba81d44b51ce018077f5f2e2d8f-0",
+  "receipt_dir": "runs/query-study-v2/calls"
+}

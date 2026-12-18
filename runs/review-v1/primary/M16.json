@@ -1,0 +1,20 @@
+{
+  "id": "M16",
+  "question": "For an imbalanced multilabel tagger, can I replace exact-set accuracy with top-k accuracy to give partial credit? What alternative counts individual label mistakes?",
+  "baseline": "runs/query-study-v2/primary/decompose/M16.json",
+  "passages_sha256": "0569afcc5dd5cba7fa4c5bd8e06729bea9d005e6665ca68b0b8c3c6963bcc90e",
+  "context_sha256": "bc82330fc46fc057dc45ce9515488c12e97e28a0a4c784f8084d6feba002b039",
+  "evidence_tokens": 1442,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M16-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**Can top-k accuracy replace exact-set accuracy for a multilabel tagger?** No. The documentation states that `top_k_accuracy_score` \"covers the binary and multiclass classification cases but not the multilabel case\" [E1][E5]. So it cannot be used as a multilabel metric here.\n\n**What alternative counts individual label mistakes?** Hamming loss. The docs note that \"while zero-one loss penalizes prediction sets that do not strictly match true sets, the Hamming loss penalizes individual labels\" [E4]. Hamming loss is listed among metrics that work in the multilabel case [E3], and a multilabel example is given [E4].\n\n**What cannot be determined:** The excerpts do not state whether any other metric (e.g., Jaccard score, F1) provides partial credit in a top-k sense for multilabel problems; only that top-k accuracy itself is not supported for multilabel [E1][E5].",
+  "complete": true
+}

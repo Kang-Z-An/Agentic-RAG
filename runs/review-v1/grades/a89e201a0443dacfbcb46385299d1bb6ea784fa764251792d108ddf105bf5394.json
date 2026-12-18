@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The cited excerpt explicitly states forward needs 7 iterations and backward needs 3, and that they do not yield equivalent results.",
+  "calls": [
+    "judge-a89e201a0443dacfbcb46385299d1bb6ea784fa764251792d108ddf105bf5394-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

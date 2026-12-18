@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly reports RMSE and held-out evaluation, both supported by the cited excerpts.",
+  "calls": [
+    "judge-dbcc395359630391b85d366c5c7f1591de576df39015123155b5f6b0c2ffe0ee-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

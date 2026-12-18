@@ -1,0 +1,70 @@
+{
+  "id": "M05",
+  "question": "Outliers affect both sensor readings and prediction errors. Which scaler and which regression loss give me an outlier-resistant preprocessing and evaluation pair?",
+  "queries": [
+    "robust scaler outlier resistant preprocessing scikit-learn",
+    "regression loss robust to outliers Huber epsilon-insensitive squared_error"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 1,
+      "end": 32,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L1-L32",
+      "body": ".. _preprocessing:\n\n==================\nPreprocessing data\n==================\n\n.. currentmodule:: sklearn.preprocessing\n\nThe ``sklearn.preprocessing`` package provides several common\nutility functions and transformer classes to change raw feature vectors\ninto a representation that is more suitable for the downstream estimators.\n\nIn general, many learning algorithms such as linear models benefit from standardization of the data set\n(see :ref:`sphx_glr_auto_examples_preprocessing_plot_scaling_importance.py`).\nIf some outliers are present in the set, robust scalers or other transformers can\nbe more appropriate. The behaviors of the different scalers, transformers, and\nnormalizers on a dataset containing marginal outliers is highlighted in\n:ref:`sphx_glr_auto_examples_preprocessing_plot_all_scaling.py`.\n\n\n.. _preprocessing_scaler:\n\nStandardization, or mean removal and variance scaling\n=====================================================\n\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 745,
+      "end": 776,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L745-L776",
+      "body": "  the :math:`M` iterations. The probability that :math:`x_i` belongs to class\n  k is modeled as a softmax of the :math:`F_{M,k}(x_i)` values.\n\n  Note that even for a classification task, the :math:`h_m` sub-estimator is\n  still a regressor, not a classifier. This is because the sub-estimators are\n  trained to predict (negative) *gradients*, which are always continuous\n  quantities.\n\n.. _gradient_boosting_loss:\n\nLoss Functions\n^^^^^^^^^^^^^^\n\nThe following loss functions are supported and can be specified using\nthe parameter ``loss``:\n\n.. dropdown:: Regression\n\n  * Squared error (``'squared_error'``): The natural choice for regression\n    due to its superior computational properties. The initial model is\n    given by the mean of the target values.\n  * Absolute error (``'absolute_error'``): A robust loss function for\n    regression. The initial model is given by the median of the\n    target values.\n  * Huber (``'huber'``): Another robust loss function that combines\n    least squares and least absolute deviation; use ``alpha`` to\n    control the sensitivity with regards to outliers (see [Friedman2001]_ for\n    more details).\n  * Quantile (``'quantile'``): A loss function for quantile regression.\n    Use ``0 < alpha < 1`` to specify the quantile. This loss function\n    can be used to create prediction intervals\n    (see :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_quantile.py`).",
+      "label": "E2"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L121-L152",
+      "body": "The motivation to use this scaling include robustness to very small\nstandard deviations of features and preserving zero entries in sparse data.\n\nHere is an example to scale a toy data matrix to the ``[0, 1]`` range::\n\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  ...\n  >>> min_max_scaler = preprocessing.MinMaxScaler()\n  >>> X_train_minmax = min_max_scaler.fit_transform(X_train)\n  >>> X_train_minmax\n  array([[0.5       , 0.        , 1.        ],\n         [1.        , 0.5       , 0.33333333],\n         [0.        , 1.        , 0.        ]])\n\nThe same instance of the transformer can then be applied to some new test data\nunseen during the fit call: the same scaling and shifting operations will be\napplied to be consistent with the transformation performed on the train data::\n\n  >>> X_test = np.array([[-3., -1.,  4.]])\n  >>> X_test_minmax = min_max_scaler.transform(X_test)\n  >>> X_test_minmax\n  array([[-1.5       ,  0.        ,  1.66666667]])\n\nIt is possible to introspect the scaler attributes to find about the exact\nnature of the transformation learned on the training data::\n\n  >>> min_max_scaler.scale_\n  array([0.5       , 0.5       , 0.33...])\n\n  >>> min_max_scaler.min_",
+      "label": "E3"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 769,
+      "end": 800,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L769-L800",
+      "body": "  * Huber (``'huber'``): Another robust loss function that combines\n    least squares and least absolute deviation; use ``alpha`` to\n    control the sensitivity with regards to outliers (see [Friedman2001]_ for\n    more details).\n  * Quantile (``'quantile'``): A loss function for quantile regression.\n    Use ``0 < alpha < 1`` to specify the quantile. This loss function\n    can be used to create prediction intervals\n    (see :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_quantile.py`).\n\n.. dropdown:: Classification\n\n  * Binary log-loss (``'log-loss'``): The binomial\n    negative log-likelihood loss function for binary classification. It provides\n    probability estimates.  The initial model is given by the\n    log odds-ratio.\n  * Multi-class log-loss (``'log-loss'``): The multinomial\n    negative log-likelihood loss function for multi-class classification with\n    ``n_classes`` mutually exclusive classes. It provides\n    probability estimates.  The initial model is given by the\n    prior probability of each class. At each iteration ``n_classes``\n    regression trees have to be constructed which makes GBRT rather\n    inefficient for data sets with a large number of classes.\n  * Exponential loss (``'exponential'``): The same loss function\n    as :class:`AdaBoostClassifier`. Less robust to mislabeled\n    examples than ``'log-loss'``; can only be used for binary\n    classification.\n\n.. _gradient_boosting_shrinkage:\n\nShrinkage via learning rate\n^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L25-L56",
+      "body": "\n**Standardization** of datasets is a **common requirement for many\nmachine learning estimators** implemented in scikit-learn; they might behave\nbadly if the individual features do not more or less look like standard\nnormally distributed data: Gaussian with **zero mean and unit variance**.\n\nIn practice we often ignore the shape of the distribution and just\ntransform the data to center it by removing the mean value of each\nfeature, then scale it by dividing non-constant features by their\nstandard deviation.\n\nFor instance, many elements used in the objective function of\na learning algorithm (such as the RBF kernel of Support Vector\nMachines or the l1 and l2 regularizers of linear models) may assume that\nall features are centered around zero or have variance in the same\norder. If a feature has a variance that is orders of magnitude larger\nthan others, it might dominate the objective function and make the\nestimator unable to learn from other features correctly as expected.\n\n\nThe :mod:`~sklearn.preprocessing` module provides the\n:class:`StandardScaler` utility class, which is a quick and\neasy way to perform the following operation on an array-like\ndataset::\n\n  >>> from sklearn import preprocessing\n  >>> import numpy as np\n  >>> X_train = np.array([[ 1., -1.,  2.],\n  ...                     [ 2.,  0.,  0.],\n  ...                     [ 0.,  1., -1.]])\n  >>> scaler = preprocessing.StandardScaler().fit(X_train)\n  >>> scaler",
+      "label": "E5"
+    }
+  ],
+  "answer": "**Scaler:** Use a robust scaler. The documentation states that \"If some outliers are present in the set, robust scalers or other transformers can be more appropriate\" [E1]. (Note: the excerpts do not name a specific robust scaler class or describe its parameters.)\n\n**Regression loss:** Use a robust loss such as `'absolute_error'` or `'huber'`. The docs describe `'absolute_error'` as \"A robust loss function for regression\" [E2], and `'huber'` as \"Another robust loss function that combines least squares and least absolute deviation; use `alpha` to control the sensitivity with regards to outliers\" [E2][E4].\n\n**Pair:** robust scaler + `'absolute_error'` or `'huber'` loss.\n\n**What cannot be determined:** The excerpts do not specify which particular robust scaler class to use, nor do they compare the outlier resistance of `'absolute_error'` vs. `'huber'` for evaluation. They also do not state that these losses are used for *evaluation* metrics (they are described as training loss functions for gradient boosting) [E2][E4].",
+  "complete": true,
+  "calls": [
+    "repeat-decompose-M05-plan-0",
+    "repeat-decompose-M05-answer-0"
+  ],
+  "evidence_tokens": 1741,
+  "online_ms": 2519.55
+}

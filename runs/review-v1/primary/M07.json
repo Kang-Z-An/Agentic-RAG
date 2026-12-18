@@ -1,0 +1,20 @@
+{
+  "id": "M07",
+  "question": "We regress on a transformed target but report worst-case error in the target's original units. Which wrapper and metric fit those requirements?",
+  "baseline": "runs/query-study-v2/primary/decompose/M07.json",
+  "passages_sha256": "86a230c1600a09bc26b12648e829e07b03c9fb31144abb6f1dfa056ad19111cc",
+  "context_sha256": "005e60e3998d701246827baec4843761e1efa12effc9b966b35c6e7ef6bd2437",
+  "evidence_tokens": 1878,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-M07-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use **`TransformedTargetRegressor`** as the wrapper and **`neg_max_error`** (i.e., `metrics.max_error`) as the metric.\n\n- `TransformedTargetRegressor` transforms `y` before fitting and maps predictions back to the original space via an inverse transform [E1]. It can be configured with either a `transformer` or `func`/`inverse_func` pair [E1][E3][E5].\n- `neg_max_error` corresponds to `metrics.max_error` in the regression scoring list [E2], which is the worst-case (maximum) error metric.\n\nCaveat: the excerpts do not explicitly state that scoring is computed in the original target units after inverse transformation; that is implied by predictions being mapped back to the original space [E1], but the exact scoring-unit behavior is not directly documented here.",
+  "complete": true
+}

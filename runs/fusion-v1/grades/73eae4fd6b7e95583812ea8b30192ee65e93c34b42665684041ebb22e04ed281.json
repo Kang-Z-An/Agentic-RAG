@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly describes ensemble=False using cross_val_predict and a single classifier-calibrator pair, and the timestamped article risk is directly supported by E4.",
+  "calls": [
+    "judge-73eae4fd6b7e95583812ea8b30192ee65e93c34b42665684041ebb22e04ed281-0"
+  ],
+  "reused_verdict": false
+}

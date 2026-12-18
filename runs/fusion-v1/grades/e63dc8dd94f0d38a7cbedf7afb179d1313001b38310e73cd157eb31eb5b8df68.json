@@ -1,0 +1,14 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states that stronger smoothing increases weight on the global mean, uses the nested parameter name enc__smooth, and supplies candidate values in GridSearchCV's param_grid.",
+  "calls": [
+    "judge-e63dc8dd94f0d38a7cbedf7afb179d1313001b38310e73cd157eb31eb5b8df68-0"
+  ],
+  "reused_verdict": false
+}

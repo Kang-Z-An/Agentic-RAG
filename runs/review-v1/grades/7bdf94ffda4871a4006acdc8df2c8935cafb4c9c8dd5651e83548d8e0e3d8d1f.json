@@ -1,0 +1,18 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states both behaviors and cites E1 for all-zeros and E2 for mapping to infrequent when enabled.",
+  "calls": [
+    "judge-7bdf94ffda4871a4006acdc8df2c8935cafb4c9c8dd5651e83548d8e0e3d8d1f-0",
+    "judge-7bdf94ffda4871a4006acdc8df2c8935cafb4c9c8dd5651e83548d8e0e3d8d1f-1"
+  ],
+  "normalized_subfacts": [
+    true,
+    true
+  ],
+  "selected_receipt": "judge-7bdf94ffda4871a4006acdc8df2c8935cafb4c9c8dd5651e83548d8e0e3d8d1f-0",
+  "receipt_dir": "runs/query-study-v2/calls"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "S13",
+  "question": "What setting makes a parameter search stop with an exception as soon as fitting fails, and what score does a failed fit normally get?",
+  "before": "Setting `error_score=\"raise\"` makes the parameter search raise an exception as soon as a fit fails [E1]. By default, a failed fit's score is `np.nan` [E1].",
+  "after": "Setting `error_score=\"raise\"` makes the parameter search raise an exception as soon as a fit fails [E1]. By default, a failed fit's score is `np.nan` [E1].",
+  "body_sha256": "9b0c02f6927dfad337793ad5c7da26700bffa18adc3cd09983b22cf3a11ccf62",
+  "context_sha256": "dfb640072df821548b4b06c61843706da4ec2041f028c99a9ddc8abd822c6c34",
+  "units": [
+    {
+      "u": 1,
+      "text": "Setting `error_score=\"raise\"` makes the parameter search raise an exception as soon as a fit fails",
+      "start": 99,
+      "end": 103,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "By default, a failed fit's score is `np.nan`",
+      "start": 150,
+      "end": 154,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states error_score=\"raise\" raises an exception if one fit fails."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states by default the score for those settings will be np.nan."
+    }
+  ],
+  "calls": [
+    "primary-S13-edit-0",
+    "primary-S13-audit-1-2-0"
+  ]
+}

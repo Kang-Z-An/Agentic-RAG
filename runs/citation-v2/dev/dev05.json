@@ -1,0 +1,72 @@
+{
+  "id": "dev05",
+  "question": "How can IterativeImputer produce several different imputations for the same input matrix?",
+  "before": "IterativeImputer can produce several different imputations for the same input matrix by being applied repeatedly to the same dataset with different random seeds when `sample_posterior=True` [E1]. A single call to `transform` cannot achieve multiple imputations, because `transform` is not allowed to change the number of samples [E1][E4].",
+  "after": "IterativeImputer can produce several different imputations for the same input matrix by being applied repeatedly to the same dataset with different random seeds when `sample_posterior=True` [E1]. A single call to `transform` cannot achieve multiple imputations, because `transform` is not allowed to change the number of samples [E1][E4].",
+  "body_sha256": "ebbfddf92c8bef5c032ba452098cf5f21d27e79f0c2f0f12f66d269e369eea7b",
+  "context_sha256": "c5e0508e53c536c0f0b352efa3796f237ef065469d3c99199e44a02d1b8a9926",
+  "units": [
+    {
+      "u": 1,
+      "text": "IterativeImputer can produce several different imputations for the same input matrix by being applied repeatedly to the same dataset with different random seeds when `sample_posterior=True`",
+      "start": 190,
+      "end": 194,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "A single call to `transform` cannot achieve multiple imputations, because `transform` is not allowed to change the number of samples",
+      "start": 329,
+      "end": 337,
+      "ids": [
+        "E1",
+        "E4"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E4"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 explicitly states applying repeatedly with different seeds when sample_posterior=True."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1/E4 state transform cannot change sample count, so single call cannot achieve multiple imputations."
+    }
+  ],
+  "calls": [
+    "dev-dev05-edit-0",
+    "dev-dev05-audit-1-2-0"
+  ]
+}

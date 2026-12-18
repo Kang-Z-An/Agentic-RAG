@@ -1,0 +1,20 @@
+{
+  "id": "U04",
+  "question": "Will switching this deployed classifier to isotonic calibration raise its AUROC by at least 0.02 on next month's traffic?",
+  "baseline": "runs/query-study-v2/primary/decompose/U04.json",
+  "passages_sha256": "66aa522450e23c7385823a6482cd3fb5935f63523792139c67720cf21fece6fd",
+  "context_sha256": "9a298bf255fc53abdb7163969df9bdd4212db3f82178ea96c93ef7e5332df48c",
+  "evidence_tokens": 2098,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-U04-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**No — this cannot be determined from the documentation, and the docs do not support a guarantee of a ≥0.02 AUROC increase.**\n\nWhat the documentation does say:\n\n- Calibration is generally expected **not** to affect ranking metrics such as ROC-AUC [E1].\n- However, with `method=\"isotonic\"`, AUC scores **might differ** after calibration because isotonic regression introduces ties in predicted probabilities [E1].\n- If you strictly want to preserve ranking and AUC, the docs recommend `method=\"sigmoid\"`, which is strictly monotonic and keeps the ranking [E1].\n- Isotonic is more prone to overfitting, especially on small datasets, and performs as well as or better than sigmoid when there is enough data (greater than ~1000 samples) [E1].\n\nWhat cannot be determined:\n\n- Whether switching to isotonic will **raise** AUROC at all, let alone by **at least 0.02**, on next month's traffic. The docs only say AUC \"might differ\" and describe ties as within model-prediction uncertainty [E1]; they give no expected direction or magnitude of change.\n- The size and characteristics of next month's traffic, which would matter for overfitting risk [E1], are not provided.\n\nMissing information: empirical validation on your data (e.g., held-out or time-based evaluation) and the sample size/distribution of next month's traffic.",
+  "complete": true
+}

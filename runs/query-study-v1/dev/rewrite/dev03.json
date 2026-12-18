@@ -1,0 +1,68 @@
+{
+  "id": "dev03",
+  "question": "Repeated visits from one patient must stay on one side of each split. Which cross-validation splitter can enforce this across patients?",
+  "queries": [
+    "cross-validation splitter group patients same group one side split GroupKFold"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L721-L752",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L697-L728"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "cross_validation.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L601-L632",
+      "body": "e.g. when searching for hyperparameters.\n\nFor example, when using a validation set, set the ``test_fold`` to 0 for all\nsamples that are part of the validation set, and to -1 for all other samples.\n\n.. _group_cv:\n\nCross-validation iterators for grouped data\n-------------------------------------------\n\nThe i.i.d. assumption is broken if the underlying generative process yields\ngroups of dependent samples.\n\nSuch a grouping of data is domain specific. An example would be when there is\nmedical data collected from multiple patients, with multiple samples taken from\neach patient. And such data is likely to be dependent on the individual group.\nIn our example, the patient id for each sample will be its group identifier.\n\nIn this case we would like to know if a model trained on a particular set of\ngroups generalizes well to the unseen groups. To measure this, we need to\nensure that all the samples in the validation fold come from groups that are\nnot represented at all in the paired training fold.\n\nThe following cross-validation splitters can be used to do that.\nThe grouping identifier for the samples is specified via the ``groups``\nparameter.\n\n.. _group_k_fold:\n\nGroup k-fold\n^^^^^^^^^^^^\n",
+      "label": "E1"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 649,
+      "end": 680,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L649-L680",
+      "body": "  >>> for train, test in gkf.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))\n  [0 1 2 3 4 5] [6 7 8 9]\n  [0 1 2 6 7 8 9] [3 4 5]\n  [3 4 5 6 7 8 9] [0 1 2]\n\nEach subject is in a different testing fold, and the same subject is never in\nboth testing and training. Notice that the folds do not have exactly the same\nsize due to the imbalance in the data. If class proportions must be balanced\nacross folds, :class:`StratifiedGroupKFold` is a better option.\n\nHere is a visualization of the cross-validation behavior.\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_007.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\nSimilar to :class:`KFold`, the test sets from :class:`GroupKFold` will form a\ncomplete partition of all the data.\n\nWhile :class:`GroupKFold` attempts to place the same number of samples in each\nfold when ``shuffle=False``, when ``shuffle=True`` it attempts to place equal\nnumber of distinct groups in each fold (but doesn not account for group sizes).\n\n.. _stratified_group_k_fold:\n\nStratifiedGroupKFold\n^^^^^^^^^^^^^^^^^^^^\n\n:class:`StratifiedGroupKFold` is a cross-validation scheme that combines both\n:class:`StratifiedKFold` and :class:`GroupKFold`. The idea is to try to",
+      "label": "E2"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 721,
+      "end": 752,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L721-L752",
+      "body": "\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_005.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\n.. _leave_one_group_out:\n\nLeave One Group Out\n^^^^^^^^^^^^^^^^^^^\n\n:class:`LeaveOneGroupOut` is a cross-validation scheme where each split holds\nout samples belonging to one specific group. Group information is\nprovided via an array that encodes the group of each sample.\n\nEach training set is thus constituted by all the samples except the ones\nrelated to a specific group. This is the same as :class:`LeavePGroupsOut` with\n`n_groups=1` and the same as :class:`GroupKFold` with `n_splits` equal to the\nnumber of unique labels passed to the `groups` parameter.\n\nFor example, in the cases of multiple experiments, :class:`LeaveOneGroupOut`\ncan be used to create a cross-validation based on the different experiments:\nwe create a training set using the samples of all the experiments except one::\n\n  >>> from sklearn.model_selection import LeaveOneGroupOut\n\n  >>> X = [1, 5, 10, 50, 60, 70, 80]\n  >>> y = [0, 1, 1, 2, 2, 2, 2]\n  >>> groups = [1, 1, 2, 2, 3, 3, 3]\n  >>> logo = LeaveOneGroupOut()\n  >>> for train, test in logo.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))",
+      "label": "E3"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 625,
+      "end": 656,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L625-L656",
+      "body": "The grouping identifier for the samples is specified via the ``groups``\nparameter.\n\n.. _group_k_fold:\n\nGroup k-fold\n^^^^^^^^^^^^\n\n:class:`GroupKFold` is a variation of k-fold which ensures that the same group is\nnot represented in both testing and training sets. For example if the data is\nobtained from different subjects with several samples per-subject and if the\nmodel is flexible enough to learn from highly person specific features it\ncould fail to generalize to new subjects. :class:`GroupKFold` makes it possible\nto detect this kind of overfitting situations.\n\nImagine you have three subjects, each with an associated number from 1 to 3::\n\n  >>> from sklearn.model_selection import GroupKFold\n\n  >>> X = [0.1, 0.2, 2.2, 2.4, 2.3, 4.55, 5.8, 8.8, 9, 10]\n  >>> y = [\"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"d\", \"d\", \"d\"]\n  >>> groups = [1, 1, 1, 2, 2, 2, 3, 3, 3, 3]\n\n  >>> gkf = GroupKFold(n_splits=3)\n  >>> for train, test in gkf.split(X, y, groups=groups):\n  ...     print(\"%s %s\" % (train, test))\n  [0 1 2 3 4 5] [6 7 8 9]\n  [0 1 2 6 7 8 9] [3 4 5]\n  [3 4 5 6 7 8 9] [0 1 2]\n\nEach subject is in a different testing fold, and the same subject is never in\nboth testing and training. Notice that the folds do not have exactly the same",
+      "label": "E4"
+    },
+    {
+      "file": "cross_validation.rst",
+      "start": 697,
+      "end": 728,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/cross_validation.rst#L697-L728",
+      "body": "\n.. dropdown:: Implementation notes\n\n  - With the current implementation full shuffle is not possible in most\n    scenarios. When shuffle=True, the following happens:\n\n    1. All groups are shuffled.\n    2. Groups are sorted by standard deviation of classes using stable sort.\n    3. Sorted groups are iterated over and assigned to folds.\n\n    That means that only groups with the same standard deviation of class\n    distribution will be shuffled, which might be useful when each group has only\n    a single class.\n  - The algorithm greedily assigns each group to one of n_splits test sets,\n    choosing the test set that minimises the variance in class distribution\n    across test sets. Group assignment proceeds from groups with highest to\n    lowest variance in class frequency, i.e. large groups peaked on one or few\n    classes are assigned first.\n  - This split is suboptimal in a sense that it might produce imbalanced splits\n    even if perfect stratification is possible. If you have relatively close\n    distribution of classes in each group, using :class:`GroupKFold` is better.\n\n\nHere is a visualization of cross-validation behavior for uneven groups:\n\n.. figure:: ../auto_examples/model_selection/images/sphx_glr_plot_cv_indices_005.png\n   :target: ../auto_examples/model_selection/plot_cv_indices.html\n   :align: center\n   :scale: 75%\n\n.. _leave_one_group_out:\n",
+      "label": "E5"
+    }
+  ],
+  "answer": "**GroupKFold** can enforce this: it \"ensures that the same group is not represented in both testing and training sets\" [E4], and the grouping identifier (e.g., patient id) is supplied via the `groups` parameter [E1][E4]. The docs explicitly use the medical example of multiple samples per patient as the motivating case [E1], and state that \"the same subject is never in both testing and training\" [E2][E4].\n\nRelated options also enforce group separation:\n- **StratifiedGroupKFold** combines StratifiedKFold and GroupKFold [E2], and is recommended when class proportions must be balanced across folds [E2].\n- **LeaveOneGroupOut** holds out all samples of one specific group per split [E3], and is equivalent to GroupKFold with `n_splits` equal to the number of unique groups [E3].\n\nSo for keeping all visits from one patient on one side of each split, GroupKFold (or StratifiedGroupKFold if class balance is needed) is the appropriate splitter.",
+  "complete": true,
+  "calls": [
+    "dev-rewrite-dev03-plan-0",
+    "dev-rewrite-dev03-plan-1",
+    "dev-rewrite-dev03-answer-0"
+  ],
+  "evidence_tokens": 1813,
+  "online_ms": 3984.85
+}

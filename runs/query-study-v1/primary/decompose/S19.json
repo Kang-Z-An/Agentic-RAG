@@ -1,0 +1,54 @@
+{
+  "id": "S19",
+  "question": "How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?",
+  "queries": [
+    "histogram gradient boosting monotonic constraints increasing decreasing",
+    "HistGradientBoostingRegressor monotonic_cst parameter unconstrained features"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "ensemble.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L361-L392",
+      "body": "to belong to the positive class.\n\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\nfollowing modelling constraint:\n\n.. math::\n    x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2')\n\nAlso, monotonic constraints are not supported for multiclass classification.\n\n.. note::\n    Since categories are unordered quantities, it is not possible to enforce\n    monotonic constraints on categorical features.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_monotonic_constraints.py`\n* :ref:`sphx_glr_auto_examples_ensemble_plot_hgbt_regression.py`\n\n.. _interaction_cst_hgbt:\n\nInteraction constraints\n^^^^^^^^^^^^^^^^^^^^^^^\n\nA priori, the histogram gradient boosted trees are allowed to use any feature\nto split a node into child nodes. This creates so called interactions between\nfeatures, i.e. usage of different features as split along a branch. Sometimes,\none wants to restrict the possible interactions, see [Mayer2022]_. This can be\ndone by the parameter ``interaction_cst``, where one can specify the indices\nof features that are allowed to interact.\nFor instance, with 3 features in total, ``interaction_cst=[{0}, {1}, {2}]``",
+      "label": "E1"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L337-L368",
+      "body": "For a predictor :math:`F` with two features:\n\n- a **monotonic increase constraint** is a constraint of the form:\n\n  .. math::\n      x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2)\n\n- a **monotonic decrease constraint** is a constraint of the form:\n\n  .. math::\n      x_1 \\leq x_1' \\implies F(x_1, x_2) \\geq F(x_1', x_2)\n\nYou can specify a monotonic constraint on each feature using the\n`monotonic_cst` parameter. For each feature, a value of 0 indicates no\nconstraint, while 1 and -1 indicate a monotonic increase and\nmonotonic decrease constraint, respectively::\n\n  >>> from sklearn.ensemble import HistGradientBoostingRegressor\n\n  ... # monotonic increase, monotonic decrease, and no constraint on the 3 features\n  >>> gbdt = HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])\n\nIn a binary classification context, imposing a monotonic increase (decrease) constraint means that higher values of the feature are supposed\nto have a positive (negative) effect on the probability of samples\nto belong to the positive class.\n\nNevertheless, monotonic constraints only marginally constrain feature effects on the output.\nFor instance, monotonic increase and decrease constraints cannot be used to enforce the\nfollowing modelling constraint:\n\n.. math::\n    x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2')",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 313,
+      "end": 344,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L313-L344",
+      "body": "  the variance of the target, for each category `k`. Once the categories are\n  sorted, one can consider *continuous partitions*, i.e. treat the categories\n  as if they were ordered continuous values (see Fisher [Fisher1958]_ for a\n  formal proof). As a result, only :math:`K - 1` splits need to be considered\n  instead of :math:`2^{K - 1} - 1`. The initial sorting is a\n  :math:`\\mathcal{O}(K \\log(K))` operation, leading to a total complexity of\n  :math:`\\mathcal{O}(K \\log(K) + K)`, instead of :math:`\\mathcal{O}(2^K)`.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_gradient_boosting_categorical.py`\n\n.. _monotonic_cst_gbdt:\n\nMonotonic Constraints\n^^^^^^^^^^^^^^^^^^^^^\n\nDepending on the problem at hand, you may have prior knowledge indicating\nthat a given feature should in general have a positive (or negative) effect\non the target value. For example, all else being equal, a higher credit\nscore should increase the probability of getting approved for a loan.\nMonotonic constraints allow you to incorporate such prior knowledge into the\nmodel.\n\nFor a predictor :math:`F` with two features:\n\n- a **monotonic increase constraint** is a constraint of the form:\n\n  .. math::\n      x_1 \\leq x_1' \\implies F(x_1, x_2) \\leq F(x_1', x_2)\n\n- a **monotonic decrease constraint** is a constraint of the form:",
+      "label": "E3"
+    }
+  ],
+  "answer": "Use the `monotonic_cst` parameter on the histogram gradient boosting estimator. For each feature, a value of 0 indicates no constraint, while 1 and -1 indicate a monotonic increase and monotonic decrease constraint, respectively [E2]. For example, to specify monotonic increase, monotonic decrease, and no constraint on 3 features: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` [E2].\n\nA monotonic increase constraint means x₁ ≤ x₁′ implies F(x₁, x₂) ≤ F(x₁′, x₂), and a monotonic decrease constraint means x₁ ≤ x₁′ implies F(x₁, x₂) ≥ F(x₁′, x₂) [E2].\n\nNote that monotonic constraints only marginally constrain feature effects on the output [E1][E2], are not supported for multiclass classification [E1], and cannot be enforced on categorical features [E1].",
+  "complete": true,
+  "calls": [
+    "primary-decompose-S19-plan-0",
+    "primary-decompose-S19-answer-0"
+  ],
+  "evidence_tokens": 1067,
+  "online_ms": 2309.64
+}

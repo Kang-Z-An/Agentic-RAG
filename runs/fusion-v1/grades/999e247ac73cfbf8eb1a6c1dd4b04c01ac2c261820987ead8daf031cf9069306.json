@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to provide a specific value and identifies the missing inputs, which is supported by the documentation's general method description.",
+  "calls": [
+    "judge-999e247ac73cfbf8eb1a6c1dd4b04c01ac2c261820987ead8daf031cf9069306-0"
+  ],
+  "reused_verdict": false
+}

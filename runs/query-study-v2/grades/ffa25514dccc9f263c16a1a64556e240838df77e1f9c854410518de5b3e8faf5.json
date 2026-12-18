@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly reports RMSE and uses held-out validation/test sets, with E1 and E4 supporting these claims.",
+  "calls": [
+    "judge-ffa25514dccc9f263c16a1a64556e240838df77e1f9c854410518de5b3e8faf5-0"
+  ]
+}

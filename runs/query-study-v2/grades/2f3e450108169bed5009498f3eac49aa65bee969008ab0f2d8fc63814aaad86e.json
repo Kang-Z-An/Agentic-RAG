@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states that false positives cannot be determined from balanced accuracy alone and identifies the missing information.",
+  "calls": [
+    "judge-2f3e450108169bed5009498f3eac49aa65bee969008ab0f2d8fc63814aaad86e-0"
+  ]
+}

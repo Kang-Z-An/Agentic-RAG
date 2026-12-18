@@ -1,0 +1,67 @@
+{
+  "id": "M23",
+  "question": "A sample can lack an integer-coded reading. I want to inspect missingness for every column before checking whether features with few observed values look spuriously important in a forest. How do I encode -1 and keep every indicator? What independent importance check does the guide suggest?",
+  "queries": [
+    "scikit-learn missing values integer-coded -1 encode indicators keep all feature importance permutation importance"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1153-L1184",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "preprocessing.rst",
+      "start": 529,
+      "end": 560,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L529-L560",
+      "body": "new feature of integers (0 to n_categories - 1)::\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male', 'from US', 'uses Safari'], ['female', 'from Europe', 'uses Firefox']]\n    >>> enc.fit(X)\n    OrdinalEncoder()\n    >>> enc.transform([['female', 'from US', 'uses Safari']])\n    array([[0., 1., 1.]])\n\nSuch integer representation can, however, not be used directly with all\nscikit-learn estimators, as these expect continuous input, and would interpret\nthe categories as being ordered, which is often not desired (i.e. the set of\nbrowsers was ordered arbitrarily).\n\nBy default, :class:`OrdinalEncoder` will also passthrough missing values that\nare indicated by `np.nan`.\n\n    >>> enc = preprocessing.OrdinalEncoder()\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)\n    array([[ 1.],\n           [ 0.],\n           [nan],\n           [ 0.]])\n\n:class:`OrdinalEncoder` provides a parameter `encoded_missing_value` to encode\nthe missing values without the need to create a pipeline and using\n:class:`~sklearn.impute.SimpleImputer`.\n\n    >>> enc = preprocessing.OrdinalEncoder(encoded_missing_value=-1)\n    >>> X = [['male'], ['female'], [np.nan], ['female']]\n    >>> enc.fit_transform(X)",
+      "label": "E1"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 769,
+      "end": 800,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L769-L800",
+      "body": "   array([[2.],\n          [0.],\n          [1.],\n          [2.]])\n\n:class:`OrdinalEncoder`'s `max_categories` do **not** take into account missing\nor unknown categories. Setting `unknown_value` or `encoded_missing_value` to an\ninteger will increase the number of unique integer codes by one each. This can\nresult in up to `max_categories + 2` integer codes. In the following example,\n\"a\" and \"d\" are considered infrequent and grouped together into a single\ncategory, \"b\" and \"c\" are their own categories, unknown values are encoded as 3\nand missing values are encoded as 4.\n\n  >>> X_train = np.array(\n  ...     [[\"a\"] * 5 + [\"b\"] * 20 + [\"c\"] * 10 + [\"d\"] * 3 + [np.nan]],\n  ...     dtype=object).T\n  >>> enc = preprocessing.OrdinalEncoder(\n  ...     handle_unknown=\"use_encoded_value\", unknown_value=3,\n  ...     max_categories=3, encoded_missing_value=4)\n  >>> _ = enc.fit(X_train)\n  >>> X_test = np.array([[\"a\"], [\"b\"], [\"c\"], [\"d\"], [\"e\"], [np.nan]], dtype=object)\n  >>> enc.transform(X_test)\n  array([[2.],\n         [0.],\n         [1.],\n         [2.],\n         [3.],\n         [4.]])\n\nSimilarity, :class:`OneHotEncoder` can be configured to group together infrequent\ncategories::\n",
+      "label": "E2"
+    },
+    {
+      "file": "ensemble.rst",
+      "start": 1153,
+      "end": 1184,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1153-L1184",
+      "body": "  obtaining feature importance are explored in:\n  :ref:`sphx_glr_auto_examples_inspection_plot_permutation_importance.py`.\n\nIn practice those estimates are stored as an attribute named\n``feature_importances_`` on the fitted model. This is an array with shape\n``(n_features,)`` whose values are positive and sum to 1.0. The higher\nthe value, the more important is the contribution of the matching feature\nto the prediction function.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_ensemble_plot_forest_importances.py`\n\n.. rubric:: References\n\n.. [L2014] G. Louppe, :arxiv:`\"Understanding Random Forests: From Theory to\n   Practice\" <1407.7502>`,\n   PhD Thesis, U. of Liege, 2014.\n\n.. _random_trees_embedding:\n\nTotally Random Trees Embedding\n------------------------------\n\n:class:`RandomTreesEmbedding` implements an unsupervised transformation of the\ndata.  Using a forest of completely random trees, :class:`RandomTreesEmbedding`\nencodes the data by the indices of the leaves a data point ends up in.  This\nindex is then encoded in a one-of-K manner, leading to a high dimensional,\nsparse binary coding.\nThis coding can be computed very efficiently and can then be used as a basis\nfor other learning tasks.\nThe size and sparsity of the code can be influenced by choosing the number of",
+      "label": "E3"
+    },
+    {
+      "file": "impute.rst",
+      "start": 241,
+      "end": 272,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+      "body": "  >>> imputer = SimpleImputer()\n  >>> X = np.array([[np.nan, 1], [np.nan, 2], [np.nan, 3]])\n  >>> imputer.fit_transform(X)\n  array([[1.],\n         [2.],\n         [3.]])\n\nThe first feature in `X` containing only `np.nan` was dropped after the\nimputation. While this feature will not help in predictive setting, dropping\nthe columns will change the shape of `X` which could be problematic when using\nimputers in a more complex machine-learning pipeline. The parameter\n`keep_empty_features` offers the option to keep the empty features by imputing\nwith a constant values. In most of the cases, this constant value is zero::\n\n  >>> imputer.set_params(keep_empty_features=True)\n  SimpleImputer(keep_empty_features=True)\n  >>> imputer.fit_transform(X)\n  array([[0., 1.],\n         [0., 2.],\n         [0., 3.]])\n\n.. _missing_indicator:\n\nMarking imputed values\n======================\n\nThe :class:`MissingIndicator` transformer is useful to transform a dataset into\ncorresponding binary matrix indicating the presence of missing values in the\ndataset. This transformation is useful in conjunction with imputation. When\nusing imputation, preserving the information about which values had been\nmissing can be informative. Note that both the :class:`SimpleImputer` and\n:class:`IterativeImputer` have the boolean parameter ``add_indicator``",
+      "label": "E4"
+    },
+    {
+      "file": "preprocessing.rst",
+      "start": 745,
+      "end": 776,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/preprocessing.rst#L745-L776",
+      "body": "enable the gathering of infrequent categories are `min_frequency` and\n`max_categories`.\n\n1. `min_frequency` is either an  integer greater or equal to 1, or a float in\n   the interval `(0.0, 1.0)`. If `min_frequency` is an integer, categories with\n   a cardinality smaller than `min_frequency`  will be considered infrequent.\n   If `min_frequency` is a float, categories with a cardinality smaller than\n   this fraction of the total number of samples will be considered infrequent.\n   The default value is 1, which means every category is encoded separately.\n\n2. `max_categories` is either `None` or any integer greater than 1. This\n   parameter sets an upper limit to the number of output features for each\n   input feature. `max_categories` includes the feature that combines\n   infrequent categories.\n\nIn the following example with :class:`OrdinalEncoder`, the categories `'dog' and\n'snake'` are considered infrequent::\n\n   >>> X = np.array([['dog'] * 5 + ['cat'] * 20 + ['rabbit'] * 10 +\n   ...               ['snake'] * 3], dtype=object).T\n   >>> enc = preprocessing.OrdinalEncoder(min_frequency=6).fit(X)\n   >>> enc.infrequent_categories_\n   [array(['dog', 'snake'], dtype=object)]\n   >>> enc.transform(np.array([['dog'], ['cat'], ['rabbit'], ['snake']]))\n   array([[2.],\n          [0.],\n          [1.],\n          [2.]])\n\n:class:`OrdinalEncoder`'s `max_categories` do **not** take into account missing\nor unknown categories. Setting `unknown_value` or `encoded_missing_value` to an\ninteger will increase the number of unique integer codes by one each. This can",
+      "label": "E5"
+    }
+  ],
+  "answer": "**Encoding -1 while keeping every indicator:** Use `OrdinalEncoder(encoded_missing_value=-1)` — the docs show this parameter encodes missing values without needing a pipeline or `SimpleImputer` [E1]. Note that setting `encoded_missing_value` to an integer increases the number of unique integer codes by one [E2][E5]. For preserving missingness information alongside imputation, `MissingIndicator` transforms a dataset into a binary matrix indicating missing values, and both `SimpleImputer` and `IterativeImputer` have an `add_indicator` parameter [E4]. Also, `SimpleImputer(keep_empty_features=True)` keeps all-NaN columns by imputing a constant (usually zero) rather than dropping them [E4].\n\n**Independent importance check:** The guide points to permutation importance — the example `plot_permutation_importance.py` is referenced where \"obtaining feature importance are explored\" [E3]. (The excerpt does not give further procedural detail on permutation importance itself.)",
+  "complete": true,
+  "calls": [
+    "repeat-rewrite-M23-plan-0",
+    "repeat-rewrite-M23-answer-0"
+  ],
+  "evidence_tokens": 1803,
+  "online_ms": 2736.54
+}

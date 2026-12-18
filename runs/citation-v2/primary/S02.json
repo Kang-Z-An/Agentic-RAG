@@ -1,0 +1,87 @@
+{
+  "id": "S02",
+  "question": "A calibrated binary classifier must keep its original score ordering. Which calibration method should I use and why might the alternative change ROC AUC?",
+  "before": "Use `method=\"sigmoid\"`. It is a strictly monotonic transformation and therefore keeps the ranking (and thus AUC scores) [E1]. The alternative, `method=\"isotonic\"`, introduces ties in the predicted probabilities, so ranking metrics like ROC-AUC may differ after calibration [E1].",
+  "after": "Use `method=\"sigmoid\"`. It is a strictly monotonic transformation and therefore keeps the ranking (and thus AUC scores) [E1]. The alternative, `method=\"isotonic\"`, introduces ties in the predicted probabilities, so ranking metrics like ROC-AUC may differ after calibration [E1].",
+  "body_sha256": "bb1839dfcc598eb2a4ea632fe17d1f3ffedb8e3154a8b45c92175fd3f6a22102",
+  "context_sha256": "f1d01a85d8213e7fd80a16053fd02bbd0c0c66cd4b45a867d51ab5a199e25f47",
+  "units": [
+    {
+      "u": 1,
+      "text": "Use `method=\"sigmoid\"`.",
+      "start": 22,
+      "end": 22,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "It is a strictly monotonic transformation and therefore keeps the ranking (and thus AUC scores)",
+      "start": 120,
+      "end": 124,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "The alternative, `method=\"isotonic\"`, introduces ties in the predicted probabilities, so ranking metrics like ROC-AUC may differ after calibration",
+      "start": 273,
+      "end": 277,
+      "ids": [
+        "E1"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 explicitly says use method='sigmoid' to keep ranking."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states sigmoid is strictly monotonic and keeps ranking/AUC."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 notes isotonic introduces ties, so ROC-AUC may differ."
+    }
+  ],
+  "calls": [
+    "primary-S02-edit-0",
+    "primary-S02-audit-1-3-0"
+  ]
+}

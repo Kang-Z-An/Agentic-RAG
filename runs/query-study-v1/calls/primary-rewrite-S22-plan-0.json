@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-S22-plan-0",
+  "sent": "2026-11-19T11:13:45.537689+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object with the single field \"queries\", a list of short strings. Rewrite the entire question as exactly one search query covering all information needs."
+      },
+      {
+        "role": "user",
+        "content": "Can a feature transformer without a transform method sit between two steps in a Pipeline? What rule applies to the last step?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003746,
+  "text": "{\"queries\": [\"Pipeline intermediate steps transform method requirement\", \"Pipeline last step estimator fit transform rule\", \"Pipeline final estimator requirement fit predict\", \"Pipeline steps transformer transform method\"]}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 130,
+    "completion_tokens": 37,
+    "total_tokens": 167,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 130
+  },
+  "response_id": "813c79bf-98fd-464a-9cf9-95dfd1ecd0af",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000556,
+  "latency_ms": 960.29
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly declines to answer due to missing information in the excerpts, and the excerpts do not contain the required details.",
+  "calls": [
+    "judge-73dc1d929915b8ad1b8bfba77fe70639a179d7cbbffb8dda2312fa9e0f109a51-0"
+  ]
+}

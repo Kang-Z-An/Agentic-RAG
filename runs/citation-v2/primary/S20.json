@@ -1,0 +1,172 @@
+{
+  "id": "S20",
+  "question": "I need to compare document vectors by dot product after scaling each document individually. What does L2 normalization do to the rows?",
+  "before": "L2 normalization scales each row (sample/document) individually to have unit L2 norm [E1][E4]. It treats samples independently and is stateless (fit does nothing) [E4]. This is useful when using a dot-product or kernel to compare samples [E1]. The example shows rows divided by their L2 norms, e.g., [1, -1, 2] → [0.40…, -0.40…, 0.81…] [E4]. L2 normalization is also called spatial sign preprocessing [E3].\n\nNote: The excerpts do not explicitly state the exact formula (dividing each row by its Euclidean norm), though the unit-norm description and example imply it.",
+  "after": "L2 normalization scales each row (sample/document) individually to have unit L2 norm [E1][E4]. It treats samples independently and is stateless (fit does nothing) [E4]. This is useful when using a dot-product or kernel to compare samples [E1]. The example shows rows divided by their L2 norms, e.g., [1, -1, 2] → [0.40…, -0.40…, 0.81…] [E4]. L2 normalization is also called spatial sign preprocessing [E3].\n\nNote: The excerpts do not explicitly state the exact formula (dividing each row by its Euclidean norm), though the unit-norm description and example imply it.",
+  "body_sha256": "b9583185093fc3f3865970c9e01e51e545be29bdee9d26d8c12bf47bc1501868",
+  "context_sha256": "382a68029266ed088e40312611808771ad5dbfe2606003b4b5781d147c9a2649",
+  "units": [
+    {
+      "u": 1,
+      "text": "L2 normalization scales each row (sample/document) individually to have unit L2 norm",
+      "start": 85,
+      "end": 93,
+      "ids": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "It treats samples independently and is stateless (fit does nothing)",
+      "start": 163,
+      "end": 167,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "This is useful when using a dot-product or kernel to compare samples",
+      "start": 238,
+      "end": 242,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "The example shows rows divided by their L2 norms, e.g., [1, -1, 2] → [0.40…, -0.40…, 0.81…]",
+      "start": 336,
+      "end": 340,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "L2 normalization is also called spatial sign preprocessing",
+      "start": 401,
+      "end": 405,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "Note: The excerpts do not explicitly state the exact formula (dividing each row by its Euclidean norm), though the unit-norm description and example imply it.",
+      "start": 565,
+      "end": 565,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1",
+      "E4"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E3"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E1 states normalization scales individual samples to unit norm."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E4 says fit is useless, stateless, treats samples independently."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E4"
+      ],
+      "share": [],
+      "why": "E1 says useful for dot-product or kernel similarity."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E4 shows example rows divided by L2 norms."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 explicitly states L2 normalization is spatial sign preprocessing."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1",
+          "E4"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 gives unit norm, E4 example implies division by Euclidean norm."
+    }
+  ],
+  "calls": [
+    "primary-S20-edit-0",
+    "primary-S20-audit-1-6-0"
+  ]
+}

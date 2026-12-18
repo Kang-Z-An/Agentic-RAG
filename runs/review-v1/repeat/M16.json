@@ -1,0 +1,20 @@
+{
+  "id": "M16",
+  "question": "For an imbalanced multilabel tagger, can I replace exact-set accuracy with top-k accuracy to give partial credit? What alternative counts individual label mistakes?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M16.json",
+  "passages_sha256": "031feabe5c30b53e2cdc88fd05826e613b46288b42dff21eb1c150830b856a25",
+  "context_sha256": "01f931a44d8ef2b8dfe3e9606c154eeddadb114525aee7f8159bee370c09ee7c",
+  "evidence_tokens": 1442,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M16-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**No — top-k accuracy cannot be used for a multilabel tagger.** The documentation states that `top_k_accuracy_score` \"covers the binary and multiclass classification cases but not the multilabel case\" [E5][E1]. So replacing exact-set accuracy with top-k accuracy is not supported for multilabel problems.\n\n**Alternative that counts individual label mistakes: Hamming loss.** The docs note that \"while zero-one loss penalizes prediction sets that do not strictly match true sets, the Hamming loss penalizes individual labels\" [E2]. Hamming loss is listed among metrics that work in the multilabel case [E3], and a multilabel example is given [E2].\n\nOther multilabel-capable metrics listed include `accuracy_score`, `f1_score`, `fbeta_score`, `jaccard_score`, `precision_score`, `recall_score`, and `multilabel_confusion_matrix` [E3][E4], but the excerpt only explicitly describes Hamming loss as penalizing individual labels [E2].",
+  "complete": true
+}

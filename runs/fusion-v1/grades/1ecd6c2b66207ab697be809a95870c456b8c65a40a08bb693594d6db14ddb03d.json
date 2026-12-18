@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer accurately describes RFECV's selection of the feature count maximizing the cross-validation score, as supported by E1 and E4.",
+  "calls": [
+    "judge-1ecd6c2b66207ab697be809a95870c456b8c65a40a08bb693594d6db14ddb03d-0"
+  ],
+  "reused_verdict": false
+}

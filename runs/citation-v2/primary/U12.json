@@ -1,0 +1,252 @@
+{
+  "id": "U12",
+  "question": "Our team says missing entries were encoded by a negative integer before imputation. Which sentinel did our ingestion job actually use?",
+  "before": "The documentation does not identify which sentinel your ingestion job actually used. It only shows that `-1` is a commonly used example placeholder for missing values in scikit-learn:\n\n- `MissingIndicator(missing_values=-1)` is demonstrated using `-1` as the missing-value placeholder [E2].\n- `OrdinalEncoder(encoded_missing_value=-1)` is shown encoding missing values as `-1` [E4].\n- A pipeline equivalent uses `SimpleImputer(strategy=\"constant\", fill_value=-1)` [E4].\n\nHowever, none of these excerpts describe your team's ingestion job or its configuration. Therefore, the actual sentinel used by your ingestion job cannot be determined from the supplied documentation. What is missing is any record of the ingestion job's `missing_values`/`encoded_missing_value`/`fill_value` setting or its data-processing configuration.",
+  "after": "The documentation does not identify which sentinel your ingestion job actually used. It only shows that `-1` is a commonly used example placeholder for missing values in scikit-learn:\n\n- `MissingIndicator(missing_values=-1)` is demonstrated using `-1` as the missing-value placeholder [E2].\n- `OrdinalEncoder(encoded_missing_value=-1)` is shown encoding missing values as `-1` [E4].\n- A pipeline equivalent uses `SimpleImputer(strategy=\"constant\", fill_value=-1)` [E4].\n\nHowever, none of these excerpts describe your team's ingestion job or its configuration. Therefore, the actual sentinel used by your ingestion job cannot be determined from the supplied documentation. What is missing is any record of the ingestion job's `missing_values`/`encoded_missing_value`/`fill_value` setting or its data-processing configuration.",
+  "body_sha256": "80a7842e590fc4ae4b00914b51030f29d495fcfc0b22fffc65500be179c36c62",
+  "context_sha256": "66a1c04a0e11be0206059496c9fd88cd8755f561fdcc7808649972d081e38b6b",
+  "units": [
+    {
+      "u": 1,
+      "text": "The documentation does not identify which sentinel your ingestion job actually used.",
+      "start": 83,
+      "end": 83,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "It only shows that `-1` is a commonly used example placeholder for missing values in scikit-learn:",
+      "start": 183,
+      "end": 183,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "- `MissingIndicator(missing_values=-1)` is demonstrated using `-1` as the missing-value placeholder",
+      "start": 285,
+      "end": 289,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- `OrdinalEncoder(encoded_missing_value=-1)` is shown encoding missing values as `-1`",
+      "start": 377,
+      "end": 381,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "- A pipeline equivalent uses `SimpleImputer(strategy=\"constant\", fill_value=-1)`",
+      "start": 464,
+      "end": 468,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "However, none of these excerpts describe your team's ingestion job or its configuration.",
+      "start": 558,
+      "end": 558,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "Therefore, the actual sentinel used by your ingestion job cannot be determined from the supplied documentation.",
+      "start": 670,
+      "end": 670,
+      "ids": []
+    },
+    {
+      "u": 8,
+      "text": "What is missing is any record of the ingestion job's `missing_values`/`encoded_missing_value`/`fill_value` setting or its data-processing configuration.",
+      "start": 823,
+      "end": 823,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [],
+    [
+      "E2"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E4"
+    ],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts describe scikit-learn features, not the team's ingestion job."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [
+        "E1",
+        "E4"
+      ],
+      "share": [],
+      "why": "E2 shows -1 as example placeholder for missing values."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 demonstrates MissingIndicator(missing_values=-1)."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "E4 shows OrdinalEncoder(encoded_missing_value=-1) encoding missing values as -1."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E4 shows pipeline with SimpleImputer(strategy=\"constant\", fill_value=-1)."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "None of the excerpts describe the team's ingestion job or its configuration."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts only show examples; none describe the ingestion job's actual sentinel."
+    },
+    {
+      "u": 8,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ],
+        [
+          "E4"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No excerpt contains ingestion job configuration or sentinel setting."
+    }
+  ],
+  "calls": [
+    "primary-U12-edit-0",
+    "primary-U12-audit-1-8-0",
+    "primary-U12-audit-1-8-1",
+    "primary-U12-audit-1-4-0",
+    "primary-U12-audit-1-4-1",
+    "primary-U12-audit-1-2-0",
+    "primary-U12-audit-1-2-1",
+    "primary-U12-audit-1-1-0",
+    "primary-U12-audit-1-1-1",
+    "primary-U12-format-1_2_3-0",
+    "primary-U12-format-4_5_6-0",
+    "primary-U12-format-7_8-0"
+  ],
+  "format_recovery_units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly declines to answer because the provided excerpts lack information on SelectFromModel and importance bias.",
+  "calls": [
+    "judge-1606e1082ce6d587355176430cf538d8b604b55e7cdc9cdf9afa773d792a3a92-0"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies balanced accuracy as the metric and refit to its scoring key, supported by E1 and E2/E4.",
+  "calls": [
+    "judge-25b8723fe4d3d918788d29cd2b28500f4f661fff315b56c1c59ed24d66e0409e-0"
+  ]
+}

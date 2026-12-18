@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the splitter restriction and final estimator input, both supported by the cited excerpts.",
+  "calls": [
+    "judge-30ac349a85f9e39d8d1dbe14f2d58300e1ef16205c52ca20b6253cb63231a9ac-0"
+  ]
+}

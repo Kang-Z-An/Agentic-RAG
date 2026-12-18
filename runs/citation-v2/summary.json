@@ -1,0 +1,123 @@
+{
+  "questions": 60,
+  "spans": 314,
+  "origins": {
+    "wrong": {
+      "n": 5,
+      "after": {
+        "wrong": 4,
+        "correct": 1
+      },
+      "with_citations_before": 5,
+      "with_citations_after": 5,
+      "irrelevant_labels_before": 4,
+      "irrelevant_labels_after": 4
+    },
+    "missing": {
+      "n": 81,
+      "after": {
+        "missing": 67,
+        "correct": 13,
+        "wrong": 1
+      },
+      "with_citations_before": 0,
+      "with_citations_after": 14,
+      "irrelevant_labels_before": 0,
+      "irrelevant_labels_after": 0
+    },
+    "correct": {
+      "n": 194,
+      "after": {
+        "correct": 194
+      },
+      "with_citations_before": 191,
+      "with_citations_after": 193,
+      "irrelevant_labels_before": 0,
+      "irrelevant_labels_after": 0
+    },
+    "unavailable": {
+      "n": 21,
+      "after": {
+        "unavailable": 21
+      },
+      "with_citations_before": 6,
+      "with_citations_after": 5,
+      "irrelevant_labels_before": 5,
+      "irrelevant_labels_after": 3
+    },
+    "exempt": {
+      "n": 13,
+      "after": {
+        "exempt": 13
+      },
+      "with_citations_before": 0,
+      "with_citations_after": 0,
+      "irrelevant_labels_before": 0,
+      "irrelevant_labels_after": 0
+    }
+  },
+  "transitions_question_ids": {
+    "wrong_to_correct": [
+      "S07"
+    ],
+    "missing_to_correct": [
+      "M01",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "S11",
+      "S15",
+      "S19",
+      "S21",
+      "S22",
+      "S23"
+    ],
+    "correct_to_error": []
+  },
+  "question_results": {
+    "fully_correct_both": 22,
+    "fully_correct_neither": 32,
+    "fully_correct_new": 6
+  },
+  "changed_answers": 13,
+  "changed_slots": 22,
+  "editor_fallbacks": 0,
+  "budget": {
+    "prior_upper_cny": 9.31458832,
+    "current_usage_peak_cny": 2.5703073200000013,
+    "current_reserve_cny": 5.577364,
+    "total_project_upper_cny": 17.462259640000003,
+    "remaining_cny": 2.5377403599999973,
+    "stages": {
+      "rejected_development": {
+        "n": 57,
+        "receipted": 0,
+        "usage_peak_cny": 0.0,
+        "unreceipted_reserve_cny": 5.577364
+      },
+      "dev": {
+        "n": 18,
+        "receipted": 18,
+        "usage_peak_cny": 0.28950079999999995,
+        "unreceipted_reserve_cny": 0.0
+      },
+      "primary": {
+        "n": 171,
+        "receipted": 171,
+        "usage_peak_cny": 2.277835400000001,
+        "unreceipted_reserve_cny": 0.0
+      },
+      "probe": {
+        "n": 1,
+        "receipted": 1,
+        "usage_peak_cny": 0.00297112,
+        "unreceipted_reserve_cny": 0.0
+      }
+    },
+    "provider_fingerprints": {
+      "deepseek-v4-pro d400d062347a13495558bb956f2a0a0c": 121,
+      "deepseek-flash bc19ba97cbe016479903222bb1578db6": 69
+    }
+  }
+}

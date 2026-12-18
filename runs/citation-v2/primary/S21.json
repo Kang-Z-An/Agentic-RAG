@@ -1,0 +1,135 @@
+{
+  "id": "S21",
+  "question": "What happens to an unseen category with OneHotEncoder(handle_unknown='infrequent_if_exist') when an infrequent bucket exists, and when it does not?",
+  "before": "When an unseen category is encountered during transform with `handle_unknown='infrequent_if_exist'`, no error is raised; the resulting one-hot encoded columns for that feature will be all zeros or considered as an infrequent category if enabled [E1].\n\n- **When an infrequent bucket exists (enabled):** the unknown category is considered infrequent. With `min_frequency=6`, transforming `[['dragon']]` yields `[[0., 0., 1.]]`, i.e., it maps to the infrequent category column [E2].\n- **When it does not exist (not enabled):** the encoded columns for that feature are all zeros [E1].\n\nNote: The excerpts do not explicitly state the exact condition that \"enables\" the infrequent bucket beyond the `min_frequency` example; that precise enabling criterion cannot be fully determined from the supplied text.",
+  "after": "When an unseen category is encountered during transform with `handle_unknown='infrequent_if_exist'`, no error is raised; the resulting one-hot encoded columns for that feature will be all zeros or considered as an infrequent category if enabled [E1].\n\n- **When an infrequent bucket exists (enabled):** the unknown category is considered infrequent[E2]. With `min_frequency=6`, transforming `[['dragon']]` yields `[[0., 0., 1.]]`, i.e., it maps to the infrequent category column [E2].\n- **When it does not exist (not enabled):** the encoded columns for that feature are all zeros [E1].\n\nNote: The excerpts do not explicitly state the exact condition that \"enables\" the infrequent bucket beyond the `min_frequency` example; that precise enabling criterion cannot be fully determined from the supplied text.",
+  "body_sha256": "d2fc1cf6f3b30678b29953829d5c410ae5775bf2bdecae969f07317defd2f5c1",
+  "context_sha256": "9f3cfec86121d2b05a035152b1ce8164a3587b67a895b9cb697025fd1189e227",
+  "units": [
+    {
+      "u": 1,
+      "text": "When an unseen category is encountered during transform with `handle_unknown='infrequent_if_exist'`, no error is raised; the resulting one-hot encoded columns for that feature will be all zeros or considered as an infrequent category if enabled",
+      "start": 245,
+      "end": 249,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "- **When an infrequent bucket exists (enabled):** the unknown category is considered infrequent.",
+      "start": 347,
+      "end": 347,
+      "ids": []
+    },
+    {
+      "u": 3,
+      "text": "With `min_frequency=6`, transforming `[['dragon']]` yields `[[0., 0., 1.]]`, i.e., it maps to the infrequent category column",
+      "start": 474,
+      "end": 478,
+      "ids": [
+        "E2"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "- **When it does not exist (not enabled):** the encoded columns for that feature are all zeros",
+      "start": 575,
+      "end": 579,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "Note: The excerpts do not explicitly state the exact condition that \"enables\" the infrequent bucket beyond the `min_frequency` example; that precise enabling criterion cannot be fully determined from the supplied text.",
+      "start": 799,
+      "end": 799,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E2"
+    ],
+    [
+      "E1"
+    ],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 state no error, all zeros or infrequent if enabled."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 says unknown categories will be considered infrequent."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E2 shows dragon maps to infrequent column."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 and E3 state all zeros when infrequent not enabled."
+    },
+    {
+      "u": 5,
+      "kind": "unavailable",
+      "sets": [],
+      "also": [],
+      "share": [],
+      "why": "Exact enabling criterion not stated in excerpts."
+    }
+  ],
+  "calls": [
+    "primary-S21-edit-0",
+    "primary-S21-audit-1-5-0"
+  ]
+}

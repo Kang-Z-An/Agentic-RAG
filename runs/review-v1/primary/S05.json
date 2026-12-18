@@ -1,0 +1,20 @@
+{
+  "id": "S05",
+  "question": "If I specify seven input features out of ten, how many greedy selection rounds do forward and backward SFS take, and must they agree?",
+  "baseline": "runs/query-study-v2/primary/decompose/S05.json",
+  "passages_sha256": "d1b8b06c3d78de33345b2bf1712130023854196afb94df8a8c061fb117780d04",
+  "context_sha256": "856d05e4757f758e85e24260389195fdf09151f6202d1d2f58cae4dacb65c534",
+  "evidence_tokens": 1185,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S05-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Forward SFS would need 7 iterations, while backward SFS would need 3 [E1]. They are not required to agree: \"In general, forward and backward selection do not yield equivalent results\" [E1].",
+  "complete": true
+}

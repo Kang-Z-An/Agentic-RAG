@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to provide an index and identifies the missing fitted categories, encoder configuration, and column order.",
+  "calls": [
+    "judge-360d76e18641f0d9c577cad440ebe81a566e0952c0970c066ea5cbd59bfb7605-0"
+  ]
+}

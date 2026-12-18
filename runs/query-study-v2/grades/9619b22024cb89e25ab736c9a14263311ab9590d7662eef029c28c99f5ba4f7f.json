@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states the factor=3 effect and cites E1/E2 for the general rule and E4 for the integer division formula.",
+  "calls": [
+    "judge-9619b22024cb89e25ab736c9a14263311ab9590d7662eef029c28c99f5ba4f7f-0"
+  ]
+}

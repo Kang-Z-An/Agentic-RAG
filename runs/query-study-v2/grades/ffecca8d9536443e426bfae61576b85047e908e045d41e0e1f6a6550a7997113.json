@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites clf__C but does not provide the n_iter=14 setting for RandomizedSearchCV.",
+  "calls": [
+    "judge-ffecca8d9536443e426bfae61576b85047e908e045d41e0e1f6a6550a7997113-0"
+  ]
+}

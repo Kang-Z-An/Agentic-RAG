@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly cites E2 for approximate class preservation and E3 for the zero-probability and missing-test consequences, with the truncated test consequence appropriately noted.",
+  "calls": [
+    "judge-4c6e8b301a83185d5c53b20af998cd43a09baabea73cd4b5646cd0975e699acc-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

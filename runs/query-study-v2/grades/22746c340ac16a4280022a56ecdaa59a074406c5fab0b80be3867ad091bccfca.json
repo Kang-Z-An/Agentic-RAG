@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that the documentation does not identify the actual sentinel used by the ingestion job and that the configuration is missing.",
+  "calls": [
+    "judge-22746c340ac16a4280022a56ecdaa59a074406c5fab0b80be3867ad091bccfca-0"
+  ]
+}

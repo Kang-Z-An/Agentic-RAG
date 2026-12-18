@@ -1,0 +1,20 @@
+{
+  "id": "S04",
+  "question": "My schema contains constant sensor channels. What will an unconfigured VarianceThreshold remove?",
+  "baseline": "runs/query-study-v2/primary/decompose/S04.json",
+  "passages_sha256": "f599f2e73f5cd04132aa07f89924cba49acabbabc9279faf08dba002a9327608",
+  "context_sha256": "f23d679fee76edfdb119c5c8ca5231dbf3d1acf7603f0b65754fb3d09854697f",
+  "evidence_tokens": 1541,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S04-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "An unconfigured `VarianceThreshold` removes all zero-variance features, i.e., features that have the same value in all samples [E1]. So constant sensor channels (same value in every sample) would be removed [E1].\n\nThe documentation does not specify any additional behavior for \"constant\" channels beyond this zero-variance definition; that is the only removal criterion stated for the default configuration [E1].",
+  "complete": true
+}

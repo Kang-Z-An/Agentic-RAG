@@ -1,0 +1,542 @@
+[
+  {
+    "id": "S01",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S02",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 3,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S03",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S04",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 3,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "S05",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S06",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 3,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S07",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 4,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "S08",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S09",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "S10",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 1,
+    "before_correct": 1,
+    "after_correct": 1,
+    "unavailable": 0
+  },
+  {
+    "id": "S11",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 4,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "S12",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S13",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S14",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "S15",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 3,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "S16",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 1,
+    "after_correct": 1,
+    "unavailable": 0
+  },
+  {
+    "id": "S17",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 1,
+    "before_correct": 1,
+    "after_correct": 1,
+    "unavailable": 0
+  },
+  {
+    "id": "S18",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "S19",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 6,
+    "after_correct": 7,
+    "unavailable": 0
+  },
+  {
+    "id": "S20",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 5,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "S21",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 3,
+    "after_correct": 4,
+    "unavailable": 1
+  },
+  {
+    "id": "S22",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 4,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "S23",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 2,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "S24",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "M01",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 2,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "M02",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 3,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "M03",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 3,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "M04",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 7,
+    "after_correct": 7,
+    "unavailable": 0
+  },
+  {
+    "id": "M05",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 8,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "M06",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 12,
+    "before_correct": 9,
+    "after_correct": 10,
+    "unavailable": 0
+  },
+  {
+    "id": "M07",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 2,
+    "after_correct": 4,
+    "unavailable": 2
+  },
+  {
+    "id": "M08",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 5,
+    "after_correct": 6,
+    "unavailable": 0
+  },
+  {
+    "id": "M09",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 4,
+    "after_correct": 5,
+    "unavailable": 2
+  },
+  {
+    "id": "M10",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 1
+  },
+  {
+    "id": "M11",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "M12",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "M13",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 1
+  },
+  {
+    "id": "M14",
+    "changed": true,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 1
+  },
+  {
+    "id": "M15",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "M16",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 1
+  },
+  {
+    "id": "M17",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "M18",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 1
+  },
+  {
+    "id": "M19",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 6,
+    "after_correct": 6,
+    "unavailable": 0
+  },
+  {
+    "id": "M20",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 5,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "M21",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 3,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "M22",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 5,
+    "after_correct": 5,
+    "unavailable": 0
+  },
+  {
+    "id": "M23",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 1
+  },
+  {
+    "id": "M24",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 4,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "U01",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "U02",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 5,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 1
+  },
+  {
+    "id": "U03",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 8,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "U04",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 8,
+    "before_correct": 5,
+    "after_correct": 5,
+    "unavailable": 3
+  },
+  {
+    "id": "U05",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "U06",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "U07",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  },
+  {
+    "id": "U08",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 3
+  },
+  {
+    "id": "U09",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 6,
+    "before_correct": 4,
+    "after_correct": 4,
+    "unavailable": 0
+  },
+  {
+    "id": "U10",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 7,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 0
+  },
+  {
+    "id": "U11",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 2,
+    "before_correct": 2,
+    "after_correct": 2,
+    "unavailable": 3
+  },
+  {
+    "id": "U12",
+    "changed": false,
+    "editor_fallback": false,
+    "supportable": 8,
+    "before_correct": 3,
+    "after_correct": 3,
+    "unavailable": 0
+  }
+]

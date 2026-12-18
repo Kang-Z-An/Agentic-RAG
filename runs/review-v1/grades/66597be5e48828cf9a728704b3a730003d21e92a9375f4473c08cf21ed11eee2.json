@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly identifies TransformedTargetRegressor and max_error, and the cited excerpts support the wrapper's inverse mapping and the metric's worst-case definition.",
+  "calls": [
+    "judge-66597be5e48828cf9a728704b3a730003d21e92a9375f4473c08cf21ed11eee2-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

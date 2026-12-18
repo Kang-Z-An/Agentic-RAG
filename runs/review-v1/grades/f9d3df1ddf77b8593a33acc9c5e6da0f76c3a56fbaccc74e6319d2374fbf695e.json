@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly declines to provide a specific value and identifies the missing data and configuration, which is supported by the cited documentation.",
+  "calls": [
+    "judge-f9d3df1ddf77b8593a33acc9c5e6da0f76c3a56fbaccc74e6319d2374fbf695e-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

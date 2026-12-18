@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E4 for add_indicator but explicitly states the histogram boosting information is missing, so the second criterion is not affirmatively answered.",
+  "calls": [
+    "judge-b97dd38e188f4c24da817477d519504862fdb07222b1b8f998f5e3ff52906ffa-0"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "U06",
+  "question": "A 200-tree model has held-out R-squared of 0.70. What was its mean squared error in dollars squared?",
+  "before": "The MSE cannot be determined from the given information.\n\n- R-squared (0.70) and MSE are distinct regression metrics; the documentation lists them separately as `'r2'` and `'neg_mean_squared_error'` [E1], and defines MSE as the mean of squared errors [E3], without providing any formula converting R² to MSE.\n- The number of trees (200) is not relevant to computing MSE from R² based on these excerpts.\n- To compute MSE from R², one would need the variance of the target variable (since R² = 1 − MSE/Var(y)), but no such value is supplied in the documentation.\n\nMissing information: the variance (or standard deviation) of the held-out target values, or the MSE itself.",
+  "after": "The MSE cannot be determined from the given information.\n\n- R-squared (0.70) and MSE are distinct regression metrics; the documentation lists them separately as `'r2'` and `'neg_mean_squared_error'` [E1], and defines MSE as the mean of squared errors [E3], without providing any formula converting R² to MSE.\n- The number of trees (200) is not relevant to computing MSE from R² based on these excerpts.\n- To compute MSE from R², one would need the variance of the target variable (since R² = 1 − MSE/Var(y)), but no such value is supplied in the documentation.\n\nMissing information: the variance (or standard deviation) of the held-out target values, or the MSE itself.",
+  "body_sha256": "24b91c7564dab28c575947009d1429e66a621f5c007cb27f45a9cf7f6cdc5f30",
+  "context_sha256": "ae800079bb8da86f4da1e5e1f7c7bf25fa5bb8ff7619e2145a993bec9dfdc0fd",
+  "units": [
+    {
+      "u": 1,
+      "text": "The MSE cannot be determined from the given information.",
+      "start": 55,
+      "end": 55,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "- R-squared (0.70) and MSE are distinct regression metrics; the documentation lists them separately as `'r2'` and `'neg_mean_squared_error'`",
+      "start": 199,
+      "end": 203,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": ", and defines MSE as the mean of squared errors",
+      "start": 251,
+      "end": 255,
+      "ids": [
+        "E3"
+      ]
+    },
+    {
+      "u": 4,
+      "text": ", without providing any formula converting R² to MSE.",
+      "start": 307,
+      "end": 307,
+      "ids": []
+    },
+    {
+      "u": 5,
+      "text": "- The number of trees (200) is not relevant to computing MSE from R² based on these excerpts.",
+      "start": 401,
+      "end": 401,
+      "ids": []
+    },
+    {
+      "u": 6,
+      "text": "- To compute MSE from R², one would need the variance of the target variable (since R² = 1 − MSE/Var(y)), but no such value is supplied in the documentation.",
+      "start": 559,
+      "end": 559,
+      "ids": []
+    },
+    {
+      "u": 7,
+      "text": "Missing information: the variance (or standard deviation) of the held-out target values, or the MSE itself.",
+      "start": 668,
+      "end": 668,
+      "ids": []
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E1"
+    ],
+    [
+      "E3"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts list R² and MSE separately without conversion formula."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 lists 'r2' and 'neg_mean_squared_error' as distinct metrics."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 defines MSE as mean of squared errors."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "No formula converting R² to MSE appears in excerpts."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "Excerpts do not mention number of trees in MSE computation."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 gives MSE formula; R² formula not provided, but inference from standard relation."
+    },
+    {
+      "u": 7,
+      "kind": "fact",
+      "sets": [
+        [
+          "E3"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E3 defines MSE requiring target values; variance not mentioned."
+    }
+  ],
+  "calls": [
+    "primary-U06-edit-0",
+    "primary-U06-audit-1-7-0"
+  ]
+}

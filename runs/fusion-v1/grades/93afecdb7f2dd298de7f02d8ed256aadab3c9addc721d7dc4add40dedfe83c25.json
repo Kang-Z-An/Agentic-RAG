@@ -1,0 +1,14 @@
+{
+  "facts": [
+    true,
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly states that top-k accuracy excludes multilabel, subset accuracy requires exact match, and Hamming loss penalizes individual labels, all supported by the cited excerpts.",
+  "calls": [
+    "judge-93afecdb7f2dd298de7f02d8ed256aadab3c9addc721d7dc4add40dedfe83c25-0"
+  ],
+  "reused_verdict": false
+}

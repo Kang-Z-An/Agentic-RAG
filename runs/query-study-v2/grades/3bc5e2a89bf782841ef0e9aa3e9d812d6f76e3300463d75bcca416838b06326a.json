@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": false,
+  "reason": "The candidate answer declines to provide the requested methods, stating the documentation lacks the relevant information, so it does not affirmatively satisfy either reference criterion.",
+  "calls": [
+    "judge-3bc5e2a89bf782841ef0e9aa3e9d812d6f76e3300463d75bcca416838b06326a-0"
+  ]
+}

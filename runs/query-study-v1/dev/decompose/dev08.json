@@ -1,0 +1,70 @@
+{
+  "id": "dev08",
+  "question": "What numerical decision threshold maximizes profit for my bank's unpublished production dataset?",
+  "queries": [
+    "decision threshold maximizing profit custom dataset",
+    "threshold tuning precision recall tradeoff business cost"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1105-L1136",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "model_evaluation.rst",
+      "start": 337,
+      "end": 368,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L337-L368",
+      "body": "  the ``greater_is_better`` parameter to ``False`` (``True`` by default; see the\n  parameter description below).\n\n.. _scoring_custom:\n\nCreating a custom scorer object\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nYou can create your own custom scorer object using\n:func:`make_scorer` or for the most flexibility, from scratch. See below for details.\n\n.. dropdown:: Custom scorer objects using `make_scorer`\n\n  You can build a completely custom scorer object\n  from a simple python function using :func:`make_scorer`, which can\n  take several parameters:\n\n  * the python function you want to use (``my_custom_loss_func``\n    in the example below)\n\n  * whether the python function returns a score (``greater_is_better=True``,\n    the default) or a loss (``greater_is_better=False``). If a loss, the output\n    of the python function is negated by the scorer object, conforming to\n    the cross validation convention that scorers return higher values for better models.\n\n  * for classification metrics only: whether the python function you provided requires\n    continuous decision certainties. If the scoring function only accepts probability\n    estimates (e.g. :func:`metrics.log_loss`), then one needs to set the parameter\n    `response_method=\"predict_proba\"`. Some scoring\n    functions do not necessarily require probability estimates but rather non-thresholded\n    decision values (e.g. :func:`metrics.roc_auc_score`). In this case, one can provide a\n    list (e.g., `response_method=[\"decision_function\", \"predict_proba\"]`),",
+      "label": "E1"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 1105,
+      "end": 1136,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L1105-L1136",
+      "body": "  >>> import numpy as np\n  >>> from sklearn.metrics import precision_recall_curve\n  >>> from sklearn.metrics import average_precision_score\n  >>> y_true = np.array([0, 0, 1, 1])\n  >>> y_scores = np.array([0.1, 0.4, 0.35, 0.8])\n  >>> precision, recall, threshold = precision_recall_curve(y_true, y_scores)\n  >>> precision\n  array([0.5       , 0.66..., 0.5       , 1.        , 1.        ])\n  >>> recall\n  array([1. , 1. , 0.5, 0.5, 0. ])\n  >>> threshold\n  array([0.1 , 0.35, 0.4 , 0.8 ])\n  >>> average_precision_score(y_true, y_scores)\n  0.83...\n\n\n\nMulticlass and multilabel classification\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nIn a multiclass and multilabel classification task, the notions of precision,\nrecall, and F-measures can be applied to each label independently.\nThere are a few ways to combine results across labels,\nspecified by the ``average`` argument to the\n:func:`average_precision_score`, :func:`f1_score`,\n:func:`fbeta_score`, :func:`precision_recall_fscore_support`,\n:func:`precision_score` and :func:`recall_score` functions, as described\n:ref:`above <average>`.\n\nNote the following behaviors when averaging:\n\n* If all labels are included, \"micro\"-averaging in a multiclass setting will produce\n  precision, recall and :math:`F` that are all identical to accuracy.",
+      "label": "E2"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 361,
+      "end": 392,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L361-L392",
+      "body": "\n  * for classification metrics only: whether the python function you provided requires\n    continuous decision certainties. If the scoring function only accepts probability\n    estimates (e.g. :func:`metrics.log_loss`), then one needs to set the parameter\n    `response_method=\"predict_proba\"`. Some scoring\n    functions do not necessarily require probability estimates but rather non-thresholded\n    decision values (e.g. :func:`metrics.roc_auc_score`). In this case, one can provide a\n    list (e.g., `response_method=[\"decision_function\", \"predict_proba\"]`),\n    and scorer will use the first available method, in the order given in the list,\n    to compute the scores.\n\n  * any additional parameters of the scoring function, such as ``beta`` or ``labels``.\n\n  Here is an example of building custom scorers, and of using the\n  ``greater_is_better`` parameter::\n\n      >>> import numpy as np\n      >>> def my_custom_loss_func(y_true, y_pred):\n      ...     diff = np.abs(y_true - y_pred).max()\n      ...     return np.log1p(diff)\n      ...\n      >>> # score will negate the return value of my_custom_loss_func,\n      >>> # which will be np.log(2), 0.693, given the values for X\n      >>> # and y defined below.\n      >>> score = make_scorer(my_custom_loss_func, greater_is_better=False)\n      >>> X = [[1], [1]]\n      >>> y = [0, 1]\n      >>> from sklearn.dummy import DummyClassifier\n      >>> clf = DummyClassifier(strategy='most_frequent', random_state=0)\n      >>> clf = clf.fit(X, y)\n      >>> my_custom_loss_func(y, clf.predict(X))\n      0.69...",
+      "label": "E3"
+    },
+    {
+      "file": "model_evaluation.rst",
+      "start": 961,
+      "end": 992,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/model_evaluation.rst#L961-L992",
+      "body": "\nThe :func:`average_precision_score` function computes the\n`average precision <https://en.wikipedia.org/w/index.php?title=Information_retrieval&oldid=793358396#Average_precision>`_\n(AP) from prediction scores. The value is between 0 and 1 and higher is better.\nAP is defined as\n\n.. math::\n    \\text{AP} = \\sum_n (R_n - R_{n-1}) P_n\n\nwhere :math:`P_n` and :math:`R_n` are the precision and recall at the\nnth threshold. With random predictions, the AP is the fraction of positive\nsamples.\n\nReferences [Manning2008]_ and [Everingham2010]_ present alternative variants of\nAP that interpolate the precision-recall curve. Currently,\n:func:`average_precision_score` does not implement any interpolated variant.\nReferences [Davis2006]_ and [Flach2015]_ describe why a linear interpolation of\npoints on the precision-recall curve provides an overly-optimistic measure of\nclassifier performance. This linear interpolation is used when computing area\nunder the curve with the trapezoidal rule in :func:`auc`.\n\nSeveral functions allow you to analyze the precision, recall and F-measures\nscore:\n\n.. autosummary::\n\n   average_precision_score\n   f1_score\n   fbeta_score\n   precision_recall_curve\n   precision_recall_fscore_support\n   precision_score",
+      "label": "E4"
+    },
+    {
+      "file": "feature_selection.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/feature_selection.rst#L145-L176",
+      "body": "features that maximize the cross-validation score.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_digits.py`: A recursive feature elimination example\n  showing the relevance of pixels in a digit classification task.\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_rfe_with_cross_validation.py`: A recursive feature\n  elimination example with automatic tuning of the number of features\n  selected with cross-validation.\n\n.. _select_from_model:\n\nFeature selection using SelectFromModel\n=======================================\n\n:class:`SelectFromModel` is a meta-transformer that can be used alongside any\nestimator that assigns importance to each feature through a specific attribute (such as\n``coef_``, ``feature_importances_``) or via an `importance_getter` callable after fitting.\nThe features are considered unimportant and removed if the corresponding\nimportance of the feature values are below the provided\n``threshold`` parameter. Apart from specifying the threshold numerically,\nthere are built-in heuristics for finding a threshold using a string argument.\nAvailable heuristics are \"mean\", \"median\" and float multiples of these like\n\"0.1*mean\". In combination with the `threshold` criteria, one can use the\n`max_features` parameter to set a limit on the number of features to select.\n\nFor examples on how it is to be used refer to the sections below.\n\n.. rubric:: Examples\n\n* :ref:`sphx_glr_auto_examples_feature_selection_plot_select_from_model_diabetes.py`",
+      "label": "E5"
+    }
+  ],
+  "answer": "The supplied documentation does not contain any information about your bank's unpublished production dataset, so the numerical decision threshold that maximizes profit cannot be determined from these excerpts. What is missing includes: the dataset itself, the profit/cost structure, and any procedure for optimizing a threshold against profit.\n\nThe excerpts only cover general scikit-learn functionality: custom scorers via `make_scorer` and `greater_is_better` [E1][E3], `precision_recall_curve` returning precision, recall, and thresholds [E2], `average_precision_score` [E4], and feature-selection thresholds (unrelated to decision thresholds) [E5]. None of these specify a profit-maximizing decision threshold for a particular dataset.",
+  "complete": true,
+  "calls": [
+    "dev-decompose-dev08-plan-0",
+    "dev-decompose-dev08-answer-0"
+  ],
+  "evidence_tokens": 1839,
+  "online_ms": 2916.62
+}

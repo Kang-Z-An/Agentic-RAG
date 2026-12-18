@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate correctly cites E1/E4 for add_indicator, but the documentation excerpts do not mention histogram boosting's NaN handling, so the second criterion is unanswerable and the candidate appropriately declines.",
+  "calls": [
+    "judge-eab01b1edeee1d426c792bc42b988d47272f4cf17336b0c03c87421b5929941a-0"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly declines to provide the names and identifies the missing fitted selector and input feature names, matching the reference criterion.",
+  "calls": [
+    "judge-4f5a9c12727175068768d2dd828971e4b5729f9263dd38b014232d50e4e8913f-0"
+  ]
+}

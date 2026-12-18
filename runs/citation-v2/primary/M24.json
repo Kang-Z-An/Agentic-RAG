@@ -1,0 +1,123 @@
+{
+  "id": "M24",
+  "question": "For a class-probability service with limited memory, how can I keep a single calibrated model and use CV predictions to fit its calibrator? What makes shuffled validation risky for timestamped articles?",
+  "before": "To keep a single calibrated model and use CV predictions to fit its calibrator, use `CalibratedClassifierCV` with `ensemble=False`: cross-validation obtains \"unbiased\" predictions for all the data via `cross_val_predict`, and those predictions train the calibrator; `calibrated_classifiers_` then contains only one `(classifier, calibrator)` couple, with the classifier trained on all the data [E1]. This reduces fit time, decreases final model size, and increases prediction speed compared with `ensemble=True` [E1].\n\nShuffled validation is risky for timestamped articles because time series data has autocorrelation between nearby observations, while classical CV methods such as `KFold` and `ShuffleSplit` assume samples are independent and identically distributed; this can produce unreasonable correlation between training and testing instances and poor generalization-error estimates [E4]. Time-series evaluation should instead use \"future\" observations least like the training data, e.g., `TimeSeriesSplit` [E2][E4].",
+  "after": "To keep a single calibrated model and use CV predictions to fit its calibrator, use `CalibratedClassifierCV` with `ensemble=False`: cross-validation obtains \"unbiased\" predictions for all the data via `cross_val_predict`, and those predictions train the calibrator; `calibrated_classifiers_` then contains only one `(classifier, calibrator)` couple, with the classifier trained on all the data [E1]. This reduces fit time, decreases final model size, and increases prediction speed compared with `ensemble=True` [E1].\n\nShuffled validation is risky for timestamped articles because time series data has autocorrelation between nearby observations, while classical CV methods such as `KFold` and `ShuffleSplit` assume samples are independent and identically distributed; this can produce unreasonable correlation between training and testing instances and poor generalization-error estimates [E4]. Time-series evaluation should instead use \"future\" observations least like the training data, e.g., `TimeSeriesSplit` [E2][E4].",
+  "body_sha256": "25767d52ba9ea8390c00ac90faed11ef05c32a642e163b189b7f2e34e0d09481",
+  "context_sha256": "bcd91506d6dfc24aa20275ee365a175d0c997014e164a5287250c059a65877a4",
+  "units": [
+    {
+      "u": 1,
+      "text": "To keep a single calibrated model and use CV predictions to fit its calibrator, use `CalibratedClassifierCV` with `ensemble=False`: cross-validation obtains \"unbiased\" predictions for all the data via `cross_val_predict`, and those predictions train the calibrator; `calibrated_classifiers_` then contains only one `(classifier, calibrator)` couple, with the classifier trained on all the data",
+      "start": 394,
+      "end": 398,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "This reduces fit time, decreases final model size, and increases prediction speed compared with `ensemble=True`",
+      "start": 512,
+      "end": 516,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "Shuffled validation is risky for timestamped articles because time series data has autocorrelation between nearby observations, while classical CV methods such as `KFold` and `ShuffleSplit` assume samples are independent and identically distributed; this can produce unreasonable correlation between training and testing instances and poor generalization-error estimates",
+      "start": 890,
+      "end": 894,
+      "ids": [
+        "E4"
+      ]
+    },
+    {
+      "u": 4,
+      "text": "Time-series evaluation should instead use \"future\" observations least like the training data, e.g., `TimeSeriesSplit`",
+      "start": 1014,
+      "end": 1022,
+      "ids": [
+        "E2",
+        "E4"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E4"
+    ],
+    [
+      "E2",
+      "E4"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 states ensemble=False uses cross_val_predict and single classifier-calibrator pair."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says ensemble=False reduces fit time, model size, increases prediction speed."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [],
+      "why": "E4 explains autocorrelation and KFold/ShuffleSplit i.i.d. assumption causing poor estimates."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E4"
+        ]
+      ],
+      "also": [
+        "E2"
+      ],
+      "share": [],
+      "why": "E4 recommends evaluating on future observations least like training, e.g., TimeSeriesSplit."
+    }
+  ],
+  "calls": [
+    "primary-M24-edit-0",
+    "primary-M24-audit-1-4-0"
+  ]
+}

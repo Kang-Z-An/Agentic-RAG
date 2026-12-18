@@ -1,0 +1,11 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states the documentation lacks evidence to predict AUROC change and cites E2 for ties affecting ranking.",
+  "calls": [
+    "judge-8d590129be3593dc6c7309ee029a790d94858b26175d49d7398ac7e383264d61-0"
+  ]
+}

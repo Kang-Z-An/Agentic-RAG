@@ -1,0 +1,188 @@
+{
+  "id": "dev05",
+  "question": "How can IterativeImputer produce several different imputations for the same input matrix?",
+  "queries": [
+    "IterativeImputer multiple imputations different results sample_posterior random_state"
+  ],
+  "rankings": [
+    {
+      "query": "IterativeImputer multiple imputations different results sample_posterior random_state",
+      "bm25": [
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L169-L200",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L505-L536",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L337-L368",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L481-L512",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1225-L1256",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L1-L32",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L73-L104",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L265-L296",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L313-L344",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1609-L1640",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L457-L488",
+        "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L193-L224"
+      ],
+      "cosine": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+          0.6163574457168579
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+          0.6097540855407715
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+          0.5067216157913208
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L241-L272",
+          0.3788880705833435
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+          0.3736207187175751
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L121-L152",
+          0.3683203458786011
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L961-L992",
+          0.35676562786102295
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L265-L296",
+          0.3509664535522461
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L937-L968",
+          0.3477582335472107
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1129-L1160",
+          0.3375282287597656
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1249-L1280",
+          0.3344528079032898
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/calibration.rst#L97-L128",
+          0.3315194845199585
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L361-L392",
+          0.323459267616272
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1273-L1304",
+          0.3162492513656616
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1057-L1088",
+          0.31375184655189514
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L73-L104",
+          0.31264516711235046
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L1009-L1040",
+          0.3093235492706299
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L529-L560",
+          0.3091711401939392
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L505-L536",
+          0.30749958753585815
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/ensemble.rst#L985-L1016",
+          0.30713599920272827
+        ]
+      ],
+      "selected": [
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+          0.03278688524590164
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+          0.03225806451612903
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+          0.031746031746031744
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+          0.030090497737556562
+        ],
+        [
+          "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L265-L296",
+          0.029857397504456328
+        ]
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "file": "impute.rst",
+      "start": 145,
+      "end": 176,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L145-L176",
+      "body": "See :ref:`sphx_glr_auto_examples_impute_plot_iterative_imputer_variants_comparison.py`.\n\n\n.. _multiple_imputation:\n\nMultiple vs. Single Imputation\n------------------------------\n\nIn the statistics community, it is common practice to perform multiple\nimputations, generating, for example, ``m`` separate imputations for a single\nfeature matrix. Each of these ``m`` imputations is then put through the\nsubsequent analysis pipeline (e.g. feature engineering, clustering, regression,\nclassification). The ``m`` final analysis results (e.g. held-out validation\nerrors) allow the data scientist to obtain understanding of how analytic\nresults may differ as a consequence of the inherent uncertainty caused by the\nmissing values. The above practice is called multiple imputation.\n\nOur implementation of :class:`IterativeImputer` was inspired by the R MICE\npackage (Multivariate Imputation by Chained Equations) [1]_, but differs from\nit by returning a single imputation instead of multiple imputations.  However,\n:class:`IterativeImputer` can also be used for multiple imputations by applying\nit repeatedly to the same dataset with different random seeds when\n``sample_posterior=True``. See [2]_, chapter 4 for more discussion on multiple\nvs. single imputations.\n\nIt is still an open problem as to how useful single vs. multiple imputation is\nin the context of prediction and classification when the user is not\ninterested in measuring uncertainty due to missing values.\n\nNote that a call to the ``transform`` method of :class:`IterativeImputer` is\nnot allowed to change the number of samples. Therefore multiple imputations\ncannot be achieved by a single call to ``transform``.",
+      "label": "E1"
+    },
+    {
+      "file": "impute.rst",
+      "start": 121,
+      "end": 152,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L121-L152",
+      "body": "    >>> from sklearn.impute import IterativeImputer\n    >>> imp = IterativeImputer(max_iter=10, random_state=0)\n    >>> imp.fit([[1, 2], [3, 6], [4, 8], [np.nan, 3], [7, np.nan]])\n    IterativeImputer(random_state=0)\n    >>> X_test = [[np.nan, 2], [6, np.nan], [np.nan, 6]]\n    >>> # the model learns that the second feature is double the first\n    >>> print(np.round(imp.transform(X_test)))\n    [[ 1.  2.]\n     [ 6. 12.]\n     [ 3.  6.]]\n\nBoth :class:`SimpleImputer` and :class:`IterativeImputer` can be used in a\nPipeline as a way to build a composite estimator that supports imputation.\nSee :ref:`sphx_glr_auto_examples_impute_plot_missing_values.py`.\n\nFlexibility of IterativeImputer\n-------------------------------\n\nThere are many well-established imputation packages in the R data science\necosystem: Amelia, mi, mice, missForest, etc. missForest is popular, and turns\nout to be a particular instance of different sequential imputation algorithms\nthat can all be implemented with :class:`IterativeImputer` by passing in\ndifferent regressors to be used for predicting missing feature values. In the\ncase of missForest, this regressor is a Random Forest.\nSee :ref:`sphx_glr_auto_examples_impute_plot_iterative_imputer_variants_comparison.py`.\n\n\n.. _multiple_imputation:\n\nMultiple vs. Single Imputation\n------------------------------\n",
+      "label": "E2"
+    },
+    {
+      "file": "impute.rst",
+      "start": 97,
+      "end": 128,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L97-L128",
+      "body": "\nA more sophisticated approach is to use the :class:`IterativeImputer` class,\nwhich models each feature with missing values as a function of other features,\nand uses that estimate for imputation. It does so in an iterated round-robin\nfashion: at each step, a feature column is designated as output ``y`` and the\nother feature columns are treated as inputs ``X``. A regressor is fit on ``(X,\ny)`` for known ``y``. Then, the regressor is used to predict the missing values\nof ``y``.  This is done for each feature in an iterative fashion, and then is\nrepeated for ``max_iter`` imputation rounds. The results of the final\nimputation round are returned.\n\n.. note::\n\n   This estimator is still **experimental** for now: default parameters or\n   details of behaviour might change without any deprecation cycle. Resolving\n   the following issues would help stabilize :class:`IterativeImputer`:\n   convergence criteria (:issue:`14338`) and default estimators\n   (:issue:`13286`). To use it, you need to explicitly import\n   ``enable_iterative_imputer``.\n\n::\n\n    >>> import numpy as np\n    >>> from sklearn.experimental import enable_iterative_imputer\n    >>> from sklearn.impute import IterativeImputer\n    >>> imp = IterativeImputer(max_iter=10, random_state=0)\n    >>> imp.fit([[1, 2], [3, 6], [4, 8], [np.nan, 3], [7, np.nan]])\n    IterativeImputer(random_state=0)\n    >>> X_test = [[np.nan, 2], [6, np.nan], [np.nan, 6]]\n    >>> # the model learns that the second feature is double the first\n    >>> print(np.round(imp.transform(X_test)))\n    [[ 1.  2.]",
+      "label": "E3"
+    },
+    {
+      "file": "impute.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/impute.rst#L25-L56",
+      "body": "(e.g. :class:`SimpleImputer`). By contrast, multivariate imputation\nalgorithms use the entire set of available feature dimensions to estimate the\nmissing values (e.g. :class:`IterativeImputer`).\n\n\n.. _single_imputer:\n\nUnivariate feature imputation\n=============================\n\nThe :class:`SimpleImputer` class provides basic strategies for imputing missing\nvalues. Missing values can be imputed with a provided constant value, or using\nthe statistics (mean, median or most frequent) of each column in which the\nmissing values are located. This class also allows for different missing values\nencodings.\n\nThe following snippet demonstrates how to replace missing values,\nencoded as ``np.nan``, using the mean value of the columns (axis 0)\nthat contain the missing values::\n\n    >>> import numpy as np\n    >>> from sklearn.impute import SimpleImputer\n    >>> imp = SimpleImputer(missing_values=np.nan, strategy='mean')\n    >>> imp.fit([[1, 2], [np.nan, 3], [7, 6]])\n    SimpleImputer()\n    >>> X = [[np.nan, 2], [6, np.nan], [7, 6]]\n    >>> print(imp.transform(X))\n    [[4.          2.        ]\n     [6.          3.666...]\n     [7.          6.        ]]\n\nThe :class:`SimpleImputer` class also supports sparse matrices::",
+      "label": "E4"
+    },
+    {
+      "file": "common_pitfalls.rst",
+      "start": 265,
+      "end": 296,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/common_pitfalls.rst#L265-L296",
+      "body": "\n- If an integer is passed, calling `fit` or `split` multiple times always\n  yields the same results.\n- If `None` or a `RandomState` instance is passed: `fit` and `split` will\n  yield different results each time they are called, and the succession of\n  calls explores all sources of entropy. `None` is the default value for all\n  `random_state` parameters.\n\nWe here illustrate these rules for both estimators and CV splitters.\n\n.. note::\n    Since passing `random_state=None` is equivalent to passing the global\n    `RandomState` instance from `numpy`\n    (`random_state=np.random.mtrand._rand`), we will not explicitly mention\n    `None` here. Everything that applies to instances also applies to using\n    `None`.\n\nEstimators\n..........\n\nPassing instances means that calling `fit` multiple times will not yield the\nsame results, even if the estimator is fitted on the same data and with the\nsame hyper-parameters::\n\n    >>> from sklearn.linear_model import SGDClassifier\n    >>> from sklearn.datasets import make_classification\n    >>> import numpy as np\n\n    >>> rng = np.random.RandomState(0)\n    >>> X, y = make_classification(n_features=5, random_state=rng)\n    >>> sgd = SGDClassifier(random_state=rng)\n",
+      "label": "E5"
+    }
+  ],
+  "evidence_tokens": 1837,
+  "retrieval_ms": 5.794125143438578,
+  "reused": false,
+  "answer": "IterativeImputer can produce several different imputations for the same input matrix by being applied repeatedly to the same dataset with different random seeds when `sample_posterior=True` [E1]. A single call to `transform` cannot achieve multiple imputations, because `transform` is not allowed to change the number of samples [E1].",
+  "complete": true,
+  "answer_receipts": [
+    "dev-dev05-answer-0"
+  ]
+}

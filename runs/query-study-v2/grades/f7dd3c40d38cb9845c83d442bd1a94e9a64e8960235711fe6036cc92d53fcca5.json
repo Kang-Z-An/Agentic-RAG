@@ -1,0 +1,12 @@
+{
+  "facts": [
+    false,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly states that the supplied excerpts do not document top-k accuracy or CalibratedClassifierCV ensemble aggregation, so it declines to answer and identifies the missing information.",
+  "calls": [
+    "judge-f7dd3c40d38cb9845c83d442bd1a94e9a64e8960235711fe6036cc92d53fcca5-0"
+  ]
+}

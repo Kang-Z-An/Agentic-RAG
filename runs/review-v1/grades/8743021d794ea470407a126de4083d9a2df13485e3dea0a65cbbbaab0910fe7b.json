@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly declines to provide the index and identifies the missing fitted categories and configuration, which is supported by the cited excerpts.",
+  "calls": [
+    "judge-8743021d794ea470407a126de4083d9a2df13485e3dea0a65cbbbaab0910fe7b-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly states that stratified splitters only approximately preserve class frequencies and that missing classes in train/test cause zero probability or ineffective calibration, supported by E2 and E5.",
+  "calls": [
+    "judge-77ac41ae720e0d0dc5c087e66a0c0c3eb505b8606cf742a8042eff7939820813-0"
+  ],
+  "reused_verdict": false
+}

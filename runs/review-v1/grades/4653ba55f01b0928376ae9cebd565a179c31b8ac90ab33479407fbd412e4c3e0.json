@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate answer correctly identifies FeatureUnion and cv_results_ with supporting excerpts, and explicitly notes the unconfirmed input-sharing guarantee.",
+  "calls": [
+    "judge-4653ba55f01b0928376ae9cebd565a179c31b8ac90ab33479407fbd412e4c3e0-0"
+  ],
+  "receipt_dir": "runs/query-study-v2/calls"
+}

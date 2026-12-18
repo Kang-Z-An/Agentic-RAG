@@ -1,0 +1,17 @@
+{
+  "facts": [
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The candidate declines to answer due to missing information, so the reference criteria are not affirmatively addressed.",
+  "calls": [
+    "judge-9b57aeb88ab7b429e7b0628a145035ed21870cacf84777a0ee0b68f6c3af40ce-0",
+    "judge-9b57aeb88ab7b429e7b0628a145035ed21870cacf84777a0ee0b68f6c3af40ce-1"
+  ],
+  "normalized_subfacts": [
+    false,
+    false
+  ],
+  "selected_receipt": "judge-9b57aeb88ab7b429e7b0628a145035ed21870cacf84777a0ee0b68f6c3af40ce-0"
+}

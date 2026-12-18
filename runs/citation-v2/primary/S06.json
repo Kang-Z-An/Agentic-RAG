@@ -1,0 +1,93 @@
+{
+  "id": "S06",
+  "question": "How does RFECV decide the number of features to retain?",
+  "before": "RFECV performs RFE inside a cross-validation loop to find the optimal number of features [E1]. Specifically, an RFE selector is fitted on the different cross-validation splits (provided by the `cv` parameter), and its performance is evaluated using `scorer` for different numbers of selected features and aggregated together [E1]. The scores are then averaged across folds, and the number of features selected is set to the number of features that maximize the cross-validation score [E1][E2].",
+  "after": "RFECV performs RFE inside a cross-validation loop to find the optimal number of features [E1]. Specifically, an RFE selector is fitted on the different cross-validation splits (provided by the `cv` parameter), and its performance is evaluated using `scorer` for different numbers of selected features and aggregated together [E1]. The scores are then averaged across folds, and the number of features selected is set to the number of features that maximize the cross-validation score [E1][E2].",
+  "body_sha256": "f6594bcf452dfd84bfc00104c3872ef5615983b8dccd0e3ea32c96eb767548dd",
+  "context_sha256": "e0f0092912d7bde47984ff11e8a056be17da08acd5ef49e2d694807f0a5a8557",
+  "units": [
+    {
+      "u": 1,
+      "text": "RFECV performs RFE inside a cross-validation loop to find the optimal number of features",
+      "start": 89,
+      "end": 93,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 2,
+      "text": "Specifically, an RFE selector is fitted on the different cross-validation splits (provided by the `cv` parameter), and its performance is evaluated using `scorer` for different numbers of selected features and aggregated together",
+      "start": 325,
+      "end": 329,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "The scores are then averaged across folds, and the number of features selected is set to the number of features that maximize the cross-validation score",
+      "start": 484,
+      "end": 492,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [
+      "E1"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 states RFECV performs RFE in a cross-validation loop to find optimal number of features."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 describes fitting RFE on CV splits and evaluating with scorer for different feature counts."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [],
+      "share": [],
+      "why": "E1 says scores are averaged across folds and number of features set to maximize CV score."
+    }
+  ],
+  "calls": [
+    "primary-S06-edit-0",
+    "primary-S06-audit-1-3-0"
+  ]
+}

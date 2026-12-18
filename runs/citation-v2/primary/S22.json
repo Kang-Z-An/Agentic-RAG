@@ -1,0 +1,190 @@
+{
+  "id": "S22",
+  "question": "Can a feature transformer without a transform method sit between two steps in a Pipeline? What rule applies to the last step?",
+  "before": "No. All steps except the last must be transformers, i.e., must have a `transform` method [E2][E3]. A feature transformer without a `transform` method therefore cannot sit between two steps.\n\nRule for the last step: the last estimator may be any type (transformer, classifier, etc.) [E2][E3]; it can be a transformer, a predictor, or a clustering estimator which might or might not have a `.predict(...)` method [E1]. The pipeline exposes the methods provided by the last estimator [E1][E2].",
+  "after": "No. All steps except the last must be transformers, i.e., must have a `transform` method [E2][E3]. A feature transformer without a `transform` method therefore cannot sit between two steps[E1][E2].\n\nRule for the last step: the last estimator may be any type (transformer, classifier, etc.) [E2][E3]; it can be a transformer, a predictor, or a clustering estimator which might or might not have a `.predict(...)` method [E1]. The pipeline exposes the methods provided by the last estimator [E1][E2].",
+  "body_sha256": "e98ee05a6e26139ea2053791415d0123190b77251748a94bf674b7531395f940",
+  "context_sha256": "3c1a0c1412040777c015c5c1246561f3ba70f71347814ab87ec6e2a22d273265",
+  "units": [
+    {
+      "u": 1,
+      "text": "No.",
+      "start": 2,
+      "end": 2,
+      "ids": []
+    },
+    {
+      "u": 2,
+      "text": "All steps except the last must be transformers, i.e., must have a `transform` method",
+      "start": 89,
+      "end": 97,
+      "ids": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "u": 3,
+      "text": "A feature transformer without a `transform` method therefore cannot sit between two steps.",
+      "start": 188,
+      "end": 188,
+      "ids": []
+    },
+    {
+      "u": 4,
+      "text": "Rule for the last step: the last estimator may be any type (transformer, classifier, etc.)",
+      "start": 282,
+      "end": 290,
+      "ids": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "u": 5,
+      "text": "; it can be a transformer, a predictor, or a clustering estimator which might or might not have a `.predict(...)` method",
+      "start": 411,
+      "end": 415,
+      "ids": [
+        "E1"
+      ]
+    },
+    {
+      "u": 6,
+      "text": "The pipeline exposes the methods provided by the last estimator",
+      "start": 481,
+      "end": 489,
+      "ids": [
+        "E1",
+        "E2"
+      ]
+    }
+  ],
+  "edited_ids": [
+    [],
+    [
+      "E2",
+      "E3"
+    ],
+    [
+      "E1",
+      "E2"
+    ],
+    [
+      "E2",
+      "E3"
+    ],
+    [
+      "E1"
+    ],
+    [
+      "E1",
+      "E2"
+    ]
+  ],
+  "editor_fallback": false,
+  "audit": [
+    {
+      "u": 1,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "E2/E3 state all except last must be transformers, so a non-transformer cannot be between steps."
+    },
+    {
+      "u": 2,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "E2/E3 explicitly say all estimators except last must have transform method."
+    },
+    {
+      "u": 3,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "Follows from rule that all except last must be transformers."
+    },
+    {
+      "u": 4,
+      "kind": "fact",
+      "sets": [
+        [
+          "E2"
+        ],
+        [
+          "E3"
+        ]
+      ],
+      "also": [
+        "E1"
+      ],
+      "share": [],
+      "why": "E2/E3 state last estimator may be any type."
+    },
+    {
+      "u": 5,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E2",
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 explicitly lists transformer, predictor, clustering estimator with/without predict."
+    },
+    {
+      "u": 6,
+      "kind": "fact",
+      "sets": [
+        [
+          "E1"
+        ]
+      ],
+      "also": [
+        "E2",
+        "E3"
+      ],
+      "share": [],
+      "why": "E1 says pipeline exposes all methods provided by last estimator."
+    }
+  ],
+  "calls": [
+    "primary-S22-edit-0",
+    "primary-S22-audit-1-6-0"
+  ]
+}

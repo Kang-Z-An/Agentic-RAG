@@ -1,0 +1,20 @@
+{
+  "id": "S06",
+  "question": "How does RFECV decide the number of features to retain?",
+  "baseline": "runs/query-study-v2/primary/decompose/S06.json",
+  "passages_sha256": "4086ff76367f604c1a164c974a7bc6e9c008b16cf57ca99da2857f01597089c0",
+  "context_sha256": "e0f0092912d7bde47984ff11e8a056be17da08acd5ef49e2d694807f0a5a8557",
+  "evidence_tokens": 1876,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S06-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "RFECV performs RFE inside a cross-validation loop to find the optimal number of features [E1]. Specifically, an RFE selector is fitted on the different cross-validation splits (provided by the `cv` parameter), and its performance is evaluated using `scorer` for different numbers of selected features and aggregated together [E1]. The scores are then averaged across folds, and the number of features selected is set to the number of features that maximize the cross-validation score [E1][E2].",
+  "complete": true
+}

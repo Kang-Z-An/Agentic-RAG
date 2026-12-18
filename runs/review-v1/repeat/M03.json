@@ -1,0 +1,20 @@
+{
+  "id": "M03",
+  "question": "I need an unbiased per-row prediction feature for stacking. What restriction must my splitter satisfy, and what input does the stack's final estimator consume?",
+  "baseline": "runs/query-study-v2/repeat/decompose/M03.json",
+  "passages_sha256": "8dca2aba6a15fa7093b74791d8be59eb9e9beef92871e493ae76686de0c0cdd9",
+  "context_sha256": "c13087060a5af71cc64266bdc322f7e5d31b573746d97794f871e5c11a712087",
+  "evidence_tokens": 1700,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "repeat-M03-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "**Splitter restriction:** The splitter must keep groups disjoint between training and test folds — all samples in a validation fold must come from groups not represented at all in the paired training fold [E3]. GroupKFold satisfies this: each subject is in a different testing fold, and the same subject is never in both testing and training [E1].\n\n**Input to the final estimator:** The `final_estimator` uses the predictions of the `estimators` as input [E4]. More generally, the predictions of each individual estimator are stacked together and used as input to a final estimator to compute the prediction [E2].\n\n**Note on \"unbiased per-row prediction\":** The excerpts state that the final estimator is trained through cross-validation [E2], but they do not explicitly describe the out-of-fold prediction mechanism for producing unbiased per-row meta-features. That specific detail cannot be determined from the supplied excerpts.",
+  "complete": true
+}

@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    false
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The second criterion is not affirmatively answered because the candidate explicitly states the integer random_state guarantee is not documented in the supplied passages.",
+  "calls": [
+    "judge-b7b32b297297673a41f6646afd06585b1d3f89d40b373e48fe35af953e2c2ab6-0"
+  ]
+}

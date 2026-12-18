@@ -1,0 +1,13 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "Both criteria are directly supported by the cited excerpts E1 and E4.",
+  "calls": [
+    "judge-bd5fbe197e457ee814da033ef095973ea86b60b957a3087257a17ee41ee5bd5c-0"
+  ],
+  "reused_verdict": false
+}

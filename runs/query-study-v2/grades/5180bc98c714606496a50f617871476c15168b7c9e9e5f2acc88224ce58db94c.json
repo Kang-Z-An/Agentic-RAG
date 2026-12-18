@@ -1,0 +1,12 @@
+{
+  "facts": [
+    true,
+    true
+  ],
+  "material_error": false,
+  "citations_support": true,
+  "reason": "The answer correctly uses ensemble=False with cross_val_predict and cites E2, and correctly explains timestamp shuffling risk with E1.",
+  "calls": [
+    "judge-5180bc98c714606496a50f617871476c15168b7c9e9e5f2acc88224ce58db94c-0"
+  ]
+}

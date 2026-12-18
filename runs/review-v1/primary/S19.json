@@ -1,0 +1,20 @@
+{
+  "id": "S19",
+  "question": "How do I encode increasing, decreasing and unconstrained input effects in histogram gradient boosting?",
+  "baseline": "runs/query-study-v2/primary/decompose/S19.json",
+  "passages_sha256": "21d50b94bf17eb0020ab656f1627aa64d2546bdce145685e200b5279d3f055d2",
+  "context_sha256": "817ce38869a55d63e4a059c2bff789bb8b1af1250c675bff9e6151818459bfee",
+  "evidence_tokens": 1067,
+  "review": {
+    "action": "keep",
+    "issues": []
+  },
+  "route": "keep",
+  "review_calls": [
+    "primary-S19-review-0"
+  ],
+  "repair_calls": [],
+  "used_revision": false,
+  "answer": "Use the `monotonic_cst` parameter on the histogram gradient boosting estimator. For each feature, `0` means no constraint, `1` means monotonic increase, and `-1` means monotonic decrease [E2]. Example: `HistGradientBoostingRegressor(monotonic_cst=[1, -1, 0])` specifies monotonic increase, monotonic decrease, and no constraint on the three features respectively [E2].\n\nA monotonic increase constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\le F(x_1',x_2)\\), and a monotonic decrease constraint means \\(x_1 \\le x_1' \\implies F(x_1,x_2) \\ge F(x_1',x_2)\\) [E2]. In binary classification, an increase (decrease) constraint means higher feature values are supposed to have a positive (negative) effect on the probability of belonging to the positive class [E2].\n\nCaveats: monotonic constraints only marginally constrain feature effects on the output [E1][E2], are not supported for multiclass classification, and cannot be enforced on categorical features [E1].",
+  "complete": true
+}

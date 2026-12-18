@@ -1,0 +1,44 @@
+{
+  "tag": "primary-rewrite-S01-plan-0",
+  "sent": "2026-11-19T11:15:07.811568+00:00",
+  "payload": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Write English BM25 search queries to find relevant passages in the scikit-learn 1.6.1 user guide. Retain meaningful names and constraints, use likely documentation terms, omit conversational filler. Do not answer the question. Return a JSON object. Rewrite the whole question as ONE short retrieval query covering all its information needs. Output {\"query\": \"one string\"}."
+      },
+      {
+        "role": "user",
+        "content": "On a binary reliability diagram, what do the two coordinates of a point represent?"
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 150,
+    "thinking": {
+      "type": "disabled"
+    },
+    "stream": false,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "reserve_cny": 0.003622,
+  "text": "{\"query\": \"binary reliability diagram point coordinates meaning\"}",
+  "finish": "stop",
+  "usage": {
+    "prompt_tokens": 119,
+    "completion_tokens": 11,
+    "total_tokens": 130,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 119
+  },
+  "response_id": "292f2b0a-7613-4565-ac84-4de9cdc05447",
+  "model": "deepseek-flash",
+  "fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "peak_cny": 0.000326,
+  "latency_ms": 666.33
+}

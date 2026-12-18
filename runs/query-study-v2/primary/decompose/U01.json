@@ -1,0 +1,62 @@
+{
+  "id": "U01",
+  "question": "A GridSearchCV object was saved after trying 30 SVM configurations. Which exact parameter dictionary won my run?",
+  "queries": [
+    "GridSearchCV best_params_ attribute retrieve best parameter settings after fitting",
+    "GridSearchCV cv_results_ params ranking best estimator parameters"
+  ],
+  "plan_fallback": false,
+  "raw_candidates": [
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512"
+    ],
+    [
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+      "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632"
+    ]
+  ],
+  "passages": [
+    {
+      "file": "grid_search.rst",
+      "start": 25,
+      "end": 56,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L25-L56",
+      "body": "A search consists of:\n\n- an estimator (regressor or classifier such as ``sklearn.svm.SVC()``);\n- a parameter space;\n- a method for searching or sampling candidates;\n- a cross-validation scheme; and\n- a :ref:`score function <gridsearch_scoring>`.\n\nTwo generic approaches to parameter search are provided in\nscikit-learn: for given values, :class:`GridSearchCV` exhaustively considers\nall parameter combinations, while :class:`RandomizedSearchCV` can sample a\ngiven number of candidates from a parameter space with a specified\ndistribution. Both these tools have successive halving counterparts\n:class:`HalvingGridSearchCV` and :class:`HalvingRandomSearchCV`, which can be\nmuch faster at finding a good parameter combination.\n\nAfter describing these tools we detail :ref:`best practices\n<grid_search_tips>` applicable to these approaches. Some models allow for\nspecialized, efficient parameter search strategies, outlined in\n:ref:`alternative_cv`.\n\nNote that it is common that a small subset of those parameters can have a large\nimpact on the predictive or computation performance of the model while others\ncan be left to their default values. It is recommended to read the docstring of\nthe estimator class to get a finer understanding of their expected behavior,\npossibly by reading the enclosed reference to the literature.\n\nExhaustive Grid Search\n======================\n\nThe grid search provided by :class:`GridSearchCV` exhaustively generates\ncandidates from a grid of parameter values specified with the ``param_grid``",
+      "label": "E1"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 481,
+      "end": 512,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L481-L512",
+      "body": "  candidates as necessary using ``min_resources`` resources::\n\n      >>> sh = HalvingGridSearchCV(base_estimator, param_grid, cv=5,\n      ...                            factor=2,\n      ...                            max_resources=40,\n      ...                            aggressive_elimination=True,\n      ...                            ).fit(X, y)\n      >>> sh.n_resources_\n      [20, 20, 40]\n      >>> sh.n_candidates_\n      [6, 3, 2]\n\n  Notice that we end with 2 candidates at the last iteration since we have\n  eliminated enough candidates during the first iterations, using ``n_resources =\n  min_resources = 20``.\n\n.. _successive_halving_cv_results:\n\nAnalyzing results with the `cv_results_` attribute\n--------------------------------------------------\n\nThe ``cv_results_`` attribute contains useful information for analyzing the\nresults of a search. It can be converted to a pandas dataframe with ``df =\npd.DataFrame(est.cv_results_)``. The ``cv_results_`` attribute of\n:class:`HalvingGridSearchCV` and :class:`HalvingRandomSearchCV` is similar\nto that of :class:`GridSearchCV` and :class:`RandomizedSearchCV`, with\nadditional information related to the successive halving process.\n\n.. dropdown:: Example of a (truncated) output dataframe:\n\n  ====  ======  ===============  =================  ========================================================================================\n    ..    iter      n_resources    mean_test_score  params",
+      "label": "E2"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 49,
+      "end": 80,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L49-L80",
+      "body": "the estimator class to get a finer understanding of their expected behavior,\npossibly by reading the enclosed reference to the literature.\n\nExhaustive Grid Search\n======================\n\nThe grid search provided by :class:`GridSearchCV` exhaustively generates\ncandidates from a grid of parameter values specified with the ``param_grid``\nparameter. For instance, the following ``param_grid``::\n\n  param_grid = [\n    {'C': [1, 10, 100, 1000], 'kernel': ['linear']},\n    {'C': [1, 10, 100, 1000], 'gamma': [0.001, 0.0001], 'kernel': ['rbf']},\n   ]\n\nspecifies that two grids should be explored: one with a linear kernel and\nC values in [1, 10, 100, 1000], and the second one with an RBF kernel,\nand the cross-product of C values ranging in [1, 10, 100, 1000] and gamma\nvalues in [0.001, 0.0001].\n\nThe :class:`GridSearchCV` instance implements the usual estimator API: when\n\"fitting\" it on a dataset all the possible combinations of parameter values are\nevaluated and the best combination is retained.\n\n.. currentmodule:: sklearn.model_selection\n\n.. rubric:: Examples\n\n- See :ref:`sphx_glr_auto_examples_model_selection_plot_nested_cross_validation_iris.py`\n  for an example of Grid Search within a cross validation loop on the iris\n  dataset. This is the best practice for evaluating the performance of a\n  model with grid search.",
+      "label": "E3"
+    },
+    {
+      "file": "grid_search.rst",
+      "start": 601,
+      "end": 632,
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/f159b78dc59f250cdde8fe391a21f0bc871960ad/doc/modules/grid_search.rst#L601-L632",
+      "body": "``<estimator>__<parameter>`` syntax::\n\n  >>> from sklearn.model_selection import GridSearchCV\n  >>> from sklearn.calibration import CalibratedClassifierCV\n  >>> from sklearn.ensemble import RandomForestClassifier\n  >>> from sklearn.datasets import make_moons\n  >>> X, y = make_moons()\n  >>> calibrated_forest = CalibratedClassifierCV(\n  ...    estimator=RandomForestClassifier(n_estimators=10))\n  >>> param_grid = {\n  ...    'estimator__max_depth': [2, 4, 6, 8]}\n  >>> search = GridSearchCV(calibrated_forest, param_grid, cv=5)\n  >>> search.fit(X, y)\n  GridSearchCV(cv=5,\n               estimator=CalibratedClassifierCV(estimator=RandomForestClassifier(n_estimators=10)),\n               param_grid={'estimator__max_depth': [2, 4, 6, 8]})\n\nHere, ``<estimator>`` is the parameter name of the nested estimator,\nin this case ``estimator``.\nIf the meta-estimator is constructed as a collection of estimators as in\n`pipeline.Pipeline`, then ``<estimator>`` refers to the name of the estimator,\nsee :ref:`pipeline_nested_parameters`. In practice, there can be several\nlevels of nesting::\n\n  >>> from sklearn.pipeline import Pipeline\n  >>> from sklearn.feature_selection import SelectKBest\n  >>> pipe = Pipeline([\n  ...    ('select', SelectKBest()),\n  ...    ('model', calibrated_forest)])\n  >>> param_grid = {\n  ...    'select__k': [1, 2],\n  ...    'model__estimator__max_depth': [2, 4, 6, 8]}",
+      "label": "E4"
+    }
+  ],
+  "answer": "The exact winning parameter dictionary cannot be determined from the supplied documentation.\n\nWhat the excerpts establish:\n- GridSearchCV exhaustively evaluates all parameter combinations from `param_grid` and retains the best combination [E3].\n- The `cv_results_` attribute contains results information and can be converted to a pandas dataframe [E2].\n\nWhat is missing:\n- No excerpt shows how to retrieve the winning parameters (e.g., a `best_params_` attribute) from a saved GridSearchCV object.\n- No excerpt provides the actual parameter values or results of your specific 30-configuration run.\n\nTherefore, the exact winning dictionary is not determinable from these excerpts; you would need the saved object's best-parameters attribute (not documented here) or the run's results.",
+  "complete": true,
+  "calls": [
+    "primary-decompose-U01-plan-0",
+    "primary-decompose-U01-answer-0"
+  ],
+  "evidence_tokens": 1434,
+  "online_ms": 2961.01
+}
